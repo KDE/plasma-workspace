@@ -32,13 +32,12 @@ Kirigami.Dialog {
         Kirigami.FormLayout {
             id: formLayout
 
-            readonly property bool cursorImmutable: kcm.launchFeedbackSettings.isBusyCursorImmutable || kcm.launchFeedbackSettings.isBlinkingImmutable || kcm.launchFeedbackSettings.isBouncingImmutable
+            readonly property bool cursorImmutable: kcm.launchFeedbackSettings.isBusyCursorImmutable || kcm.launchFeedbackSettings.isBouncingImmutable
 
             QQC2.ButtonGroup {
                 id: busyCursorGroup
                 onCheckedButtonChanged: {
-                    kcm.launchFeedbackSettings.busyCursor = busyCursorStatic.checked || busyCursorBlinking.checked || busyCursorBouncing.checked || busyCursorSpinner.checked;
-                    kcm.launchFeedbackSettings.blinking = busyCursorBlinking.checked;
+                    kcm.launchFeedbackSettings.busyCursor = busyCursorStatic.checked || busyCursorBouncing.checked || busyCursorSpinner.checked;
                     kcm.launchFeedbackSettings.bouncing = busyCursorBouncing.checked;
                     kcm.launchFeedbackSettings.spinner = busyCursorSpinner.checked;
                 }
@@ -49,7 +48,7 @@ Kirigami.Dialog {
 
                 Kirigami.FormData.label: i18nc("@label", "Pointer feedback:")
                 text: i18nc("@option:radio No pointer feedback when launching apps", "None")
-                checked: !kcm.launchFeedbackSettings.busyCursor && !kcm.launchFeedbackSettings.blinking && !kcm.launchFeedbackSettings.bouncing && !kcm.launchFeedbackSettings.spinner
+                checked: !kcm.launchFeedbackSettings.busyCursor && !kcm.launchFeedbackSettings.bouncing && !kcm.launchFeedbackSettings.spinner
                 enabled: !formLayout.cursorImmutable
                 QQC2.ButtonGroup.group: busyCursorGroup
             }
@@ -58,16 +57,7 @@ Kirigami.Dialog {
                 id: busyCursorStatic
 
                 text: i18nc("@option:radio", "Static")
-                checked: kcm.launchFeedbackSettings.busyCursor && !busyCursorBlinking.checked && !busyCursorBouncing.checked && !busyCursorSpinner.checked
-                enabled: !formLayout.cursorImmutable
-                QQC2.ButtonGroup.group: busyCursorGroup
-            }
-
-            QQC2.RadioButton {
-                id: busyCursorBlinking
-
-                text: i18nc("@option:radio", "Blinking")
-                checked: kcm.launchFeedbackSettings.blinking
+                checked: kcm.launchFeedbackSettings.busyCursor && !busyCursorBouncing.checked && !busyCursorSpinner.checked
                 enabled: !formLayout.cursorImmutable
                 QQC2.ButtonGroup.group: busyCursorGroup
             }

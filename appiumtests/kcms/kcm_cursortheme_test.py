@@ -66,7 +66,9 @@ class KCMCursorThemeTest(KCMTest):
         self.driver.find_element(AppiumBy.NAME, "Test Cursor Theme (DO NOT TRANSLATE)")
 
         self.driver.find_element(AppiumBy.NAME, "&Configure Launch Feedback…").click()
-        self.driver.find_element(AppiumBy.NAME, "Blinking")
+        self.driver.find_element(AppiumBy.NAME, "None")
+        self.driver.find_element(AppiumBy.NAME, "Static")
+        self.driver.find_element(AppiumBy.NAME, "Bouncing")
         close_button = self.driver.find_element(AppiumBy.XPATH, "//button[@name='Close' and contains(@accessibility-id, 'LaunchFeedbackDialog')]")
         close_button.click()
         WebDriverWait(self.driver, 10).until(EC.invisibility_of_element(close_button))

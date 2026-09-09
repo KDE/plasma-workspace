@@ -32,7 +32,6 @@ customize the mouse cursor appearance.
 <keyword>cursor</keyword>
 <keyword>pointer</keyword>
 <keyword>bouncing</keyword>
-<keyword>blinking</keyword>
 <keyword>animation</keyword>
 <keyword>launch</keyword>
 <keyword>feedback</keyword>
@@ -131,8 +130,8 @@ can configure how long this icon is displayed beside your cursor with the
 default is 5 seconds.</para>
 
 <para>There are several variations of busy cursor available, including
-a <guilabel>No Feedback</guilabel>, a <guilabel>Blinking</guilabel>, a 
-<guilabel>Bouncing</guilabel> or a <guilabel>Static</guilabel> cursor 
+a <guilabel>No Feedback</guilabel>, a <guilabel>Bouncing</guilabel> or a
+<guilabel>Static</guilabel> cursor
 icon with no animation.</para>
 
 <para>Traditional &plasma; launch notification has taken another form,

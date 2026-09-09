@@ -9,9 +9,6 @@ SPDX-License-Identifier: LGPL-2.0-only
       http://www.kde.org/standards/kcfg/1.0/kcfg.xsd" >
   <kcfgfile name="klaunchrc"/>
   <group name="BusyCursorSettings">
-    <entry name="blinking" key="Blinking" type="Bool">
-      <default>false</default>
-    </entry>
     <entry name="bouncing" key="Bouncing" type="Bool">
       <default>true</default>
     </entry>
