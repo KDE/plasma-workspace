@@ -727,7 +727,6 @@ QtObject {
         }
         onObjectAdded: (index, object) => {
             globals.positionPopups();
-            object.visible = true;
             globals.popupNotificationsModel.playSoundHint(globals.popupNotificationsModel.index(index, 0));
         }
         onObjectRemoved: (index, object) => {
