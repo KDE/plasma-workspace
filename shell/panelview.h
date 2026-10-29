@@ -231,9 +231,9 @@ public:
 
     Q_INVOKABLE void clonePanelTo(Plasma::Types::Location location, QScreen *screen);
 
-    /* Both Shared with script/panel.cpp */
     static KConfigGroup panelConfig(ShellCorona *corona, Plasma::Containment *containment, QScreen *screen);
-    static KConfigGroup panelConfigDefaults(ShellCorona *corona, Plasma::Containment *containment, QScreen *screen);
+    /* Shared with scripting/panel.cpp */
+    static KConfigGroup panelConfigDefaults(ShellCorona *corona, Plasma::Containment *containment);
 
     void updateExclusiveZone();
 

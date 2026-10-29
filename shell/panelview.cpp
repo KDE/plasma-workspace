@@ -158,9 +158,9 @@ KConfigGroup PanelView::panelConfig(ShellCorona *corona, Plasma::Containment *co
     }
 }
 
-KConfigGroup PanelView::panelConfigDefaults(ShellCorona *corona, Plasma::Containment *containment, QScreen *screen)
+KConfigGroup PanelView::panelConfigDefaults(ShellCorona *corona, Plasma::Containment *containment)
 {
-    if (!containment || !screen) {
+    if (!containment) {
         return {};
     }
 
@@ -197,7 +197,7 @@ KConfigGroup PanelView::resolutionDependentConfig()
 
 KConfigGroup PanelView::configDefaults() const
 {
-    return panelConfigDefaults(m_corona, containment(), m_screenToFollow);
+    return panelConfigDefaults(m_corona, containment());
 }
 
 Qt::Alignment PanelView::alignment() const
