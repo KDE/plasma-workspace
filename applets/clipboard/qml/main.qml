@@ -13,7 +13,6 @@ import QtQuick.Controls as QQC2 // For StackView
 import QtQuick.Templates as T
 import org.kde.plasma.plasmoid
 import org.kde.plasma.core as PlasmaCore
-import org.kde.ksvg as KSvg
 import org.kde.plasma.extras as PlasmaExtras
 import org.kde.kirigami as Kirigami
 
@@ -23,8 +22,8 @@ PlasmoidItem {
     id: main
 
     readonly property bool isClipboardEmpty: historyModel.sourceCount === 0
-    readonly property bool clipboardHasPassword: historyModel.sourceModel.clipboardHasPassword
-    readonly property bool selectionHasPassword: historyModel.sourceModel.selectionHasPassword
+    readonly property bool clipboardHasPassword: historyModel.clipboardHasPassword
+    readonly property bool selectionHasPassword: historyModel.selectionHasPassword
     readonly property bool hasNothingToShow: isClipboardEmpty && !clipboardHasPassword && !selectionHasPassword
 
     switchWidth: Kirigami.Units.gridUnit * 12
