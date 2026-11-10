@@ -460,6 +460,9 @@ public:
     QHash<PlasmaWindow *, AppData> appDataCache;
     QHash<PlasmaWindow *, QDateTime> lastActivated;
     PlasmaWindow *activeWindow = nullptr;
+    PlasmaWindow *focusedWindow = nullptr;
+    // The represented task can disappear while the active window stays mapped.
+    QDateTime focusedWindowLastActivated;
     std::vector<std::unique_ptr<PlasmaWindow>> windows;
     // key=transient child, value=leader
     QHash<PlasmaWindow *, PlasmaWindow *> transients;
@@ -475,6 +478,7 @@ public:
     void initWayland();
     auto findWindow(PlasmaWindow *window) const;
     void addWindow(PlasmaWindow *window);
+    void updateActiveTask();
 
     const AppData &appData(PlasmaWindow *window);
 
@@ -539,6 +543,8 @@ void WaylandTasksModel::Private::initWayland()
 
     QObject::connect(windowManagement.get(), &PlasmaWindowManagement::activeChanged, q, [this] {
         q->beginResetModel();
+        focusedWindow = nullptr;
+        activeWindow = nullptr;
         windows.clear();
         q->endResetModel();
     });
@@ -571,6 +577,11 @@ void WaylandTasksModel::Private::addWindow(PlasmaWindow *window)
     }
 
     auto removeWindow = [window, this] {
+        if (focusedWindow == window) {
+            focusedWindow = nullptr;
+            updateActiveTask();
+        }
+
         // findWindow() is const, we need a non-const iterator for the "take" below.
         auto it = std::ranges::find_if(windows, [window](const std::unique_ptr<PlasmaWindow> &candidate) {
             return candidate.get() == window;
@@ -631,42 +642,22 @@ void WaylandTasksModel::Private::addWindow(PlasmaWindow *window)
                           QList<int>{Qt::DecorationRole, AppId, AppName, GenericName, LauncherUrl, LauncherUrlWithoutIcon, SkipTaskbar, CanLaunchNewInstance});
     });
 
-    if (window->windowState & PlasmaWindow::state::state_active) {
-        PlasmaWindow *effectiveActive = window;
-        while (effectiveActive->parentWindow) {
-            effectiveActive = effectiveActive->parentWindow;
+    const auto updateActiveWindow = [window, this] {
+        if (window->windowState & PlasmaWindow::state::state_active) {
+            focusedWindow = window;
+            focusedWindowLastActivated = QDateTime::currentDateTime();
+            updateActiveTask();
+        } else if (focusedWindow == window) {
+            focusedWindow = nullptr;
+            updateActiveTask();
         }
-
-        lastActivated[effectiveActive] = QDateTime::currentDateTime();
-        activeWindow = effectiveActive;
-    }
-
-    QObject::connect(window, &PlasmaWindow::activeChanged, q, [window, this] {
-        const bool active = window->windowState & PlasmaWindow::state::state_active;
-
-        PlasmaWindow *effectiveWindow = window;
-
-        while (effectiveWindow->parentWindow) {
-            effectiveWindow = effectiveWindow->parentWindow;
-        }
-
-        if (active) {
-            lastActivated[effectiveWindow] = QDateTime::currentDateTime();
-
-            if (activeWindow != effectiveWindow) {
-                activeWindow = effectiveWindow;
-                this->dataChanged(effectiveWindow, IsActive);
-            }
-        } else {
-            if (activeWindow == effectiveWindow) {
-                activeWindow = nullptr;
-                this->dataChanged(effectiveWindow, IsActive);
-            }
-        }
-    });
+    };
+    updateActiveWindow();
+    QObject::connect(window, &PlasmaWindow::activeChanged, q, updateActiveWindow);
 
     QObject::connect(window, &PlasmaWindow::parentWindowChanged, q, [window, this] {
         PlasmaWindow *leader = window->parentWindow.data();
+        updateActiveTask();
 
         // Migrate demanding attention to new leader.
         if (window->windowState.testFlag(PlasmaWindow::state::state_demands_attention)) {
@@ -863,6 +854,26 @@ QString WaylandTasksModel::Private::groupMimeType()
     // Use a unique format id to make this intentionally useless for
     // cross-process DND.
     return u"windowsystem/multiple-winids+" + uuid.toString();
+}
+
+void WaylandTasksModel::Private::updateActiveTask()
+{
+    // A change anywhere in the active window's parent chain can change its task.
+    PlasmaWindow *task = focusedWindow;
+    while (task && task->parentWindow) {
+        task = task->parentWindow.data();
+    }
+
+    if (task) {
+        lastActivated[task] = focusedWindowLastActivated;
+    }
+
+    if (activeWindow != task) {
+        PlasmaWindow *oldActiveTask = activeWindow;
+        activeWindow = task;
+        dataChanged(oldActiveTask, IsActive);
+        dataChanged(activeWindow, QList<int>{IsActive, LastActivated});
+    }
 }
 
 void WaylandTasksModel::Private::dataChanged(PlasmaWindow *window, int role)
