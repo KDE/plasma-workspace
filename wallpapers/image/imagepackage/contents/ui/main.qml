@@ -70,7 +70,8 @@ WallpaperItem {
 
         source: {
             if (root.pluginName === "org.kde.slideshow") {
-                return imageWallpaper.image;
+                // Keep showing the last slide until the slideshow has found its images
+                return imageWallpaper.image || root.configuration.Image;
             }
             if (root.configuration.PreviewImage !== "null") {
                 return root.configuration.PreviewImage;
