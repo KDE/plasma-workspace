@@ -115,7 +115,7 @@ QDateTime Clock::jsDateTime() const
     auto tzTime = nowUtc.toTimeZone(m_timeZone);
 
     // Javascript doesn't have a concept of timezones, only a value from UTC in the system timezone
-    return nowUtc.addSecs(-systemTime.offsetFromUtc() + tzTime.offsetFromUtc());
+    return nowUtc.addSecs(-systemTime.offsetFromUtc() + tzTime.offsetFromUtc()).toLocalTime();
 }
 
 QDateTime Clock::now() const
