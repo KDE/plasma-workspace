@@ -703,14 +703,14 @@ QtObject {
                     model.wasAddedDuringInhibition = false; // Don't count already shown notifications
                 }
 
-                if (type === NotificationManager.Notifications.NotificationType && desktopEntry) {
-                    // Register apps that were seen spawning a popup so they can be configured later
-                    // Apps with notifyrc can already be configured anyway
-                    if (!notifyRcName) {
-                        globals.notificationSettings.registerKnownApplication(desktopEntry);
-                        globals.notificationSettings.save();
-                    }
+                // Register apps that were seen spawning a popup so they can be configured later
+                // Apps with notifyrc can already be configured anyway
+                if (desktopEntry && !notifyRcName) {
+                    globals.notificationSettings.registerKnownApplication(desktopEntry);
+                    globals.notificationSettings.save();
+                }
 
+                if (type === NotificationManager.Notifications.NotificationType && desktopEntry) {
                     // If there is no default action, check if there is a window we could activate instead
                     if (!popup.hasDefaultAction) {
                         for (let i = 0; i < globals.tasksModel.rowCount(); ++i) {
