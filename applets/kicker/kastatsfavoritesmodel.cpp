@@ -173,7 +173,7 @@ public:
 
     Private(KAStatsFavoritesModel *parent, const QString &clientId)
         : q(parent)
-        , m_query(LinkedResources | Agent{AGENT_APPLICATIONS, AGENT_DOCUMENTS} | Type::any() | Activity::current() | Activity::global() | Limit(100))
+        , m_query(LinkedResources | Agent{AGENT_APPLICATIONS, AGENT_DOCUMENTS} | Type::any() | Activity::current() | Activity::global() | Limit(1000))
         , m_watcher(m_query)
         , m_clientId(clientId)
     {
