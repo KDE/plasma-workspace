@@ -18,6 +18,7 @@
 #include <QTimer>
 #include <QUuid>
 
+#include <KAcceleratorManager>
 #include <KApplicationTrader>
 #include <KIO/ApplicationLauncherJob>
 #include <KLocalizedString>
@@ -215,6 +216,7 @@ void URLGrabber::actionMenu(HistoryItemConstPtr item, bool automatically_invoked
 
         auto *cancelAction = new QAction(QIcon::fromTheme(QStringLiteral("dialog-cancel")), i18n("&Cancel"), m_myMenu.get());
         m_myMenu->addAction(cancelAction);
+        KAcceleratorManager::manage(m_myMenu.get());
         m_myClipItem = item;
 
         if (m_myPopupKillTimeout > 0)
