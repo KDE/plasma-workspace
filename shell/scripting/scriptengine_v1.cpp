@@ -390,6 +390,13 @@ QJSValue ScriptEngine::V1::loadSerializedLayout(const QJSValue &data)
 
         Q_ASSERT(panel);
 
+        // Put the panel back on its saved screen if that screen is connected
+        bool hasScreen = false;
+        const int screen = panelData.property(u"config"_s).property(u"/"_s).property(u"lastScreen"_s).toVariant().toInt(&hasScreen);
+        if (hasScreen && static_cast<ShellCorona *>(m_engine->m_corona)->screenPool()->screenForId(screen)) {
+            panel->setScreen(screen);
+        }
+
         // Basic panel setup
         panel->setLocation(panelData.property(u"location"_s).toString());
         panel->setHeight(panelData.property(u"height"_s).toNumber() * gridUnit());
