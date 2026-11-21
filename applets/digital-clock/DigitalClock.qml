@@ -426,6 +426,8 @@ MouseArea {
                     family: fontHelper.font.family
                     weight: fontHelper.font.weight
                     italic: fontHelper.font.italic
+                    underline: fontHelper.font.underline
+                    strikeout: fontHelper.font.strikeout
                     features: Object.assign({}, Kirigami.Theme.defaultFont.features, { "tnum": 1 })
                     pixelSize: 1024
                 }
@@ -444,6 +446,8 @@ MouseArea {
                 font.family: timeLabel.font.family
                 font.weight: timeLabel.font.weight
                 font.italic: timeLabel.font.italic
+                font.underline: timeLabel.font.underline
+                font.strikeout: timeLabel.font.strikeout
                 font.pixelSize: 1024
                 minimumPixelSize: 1
 
@@ -462,6 +466,8 @@ MouseArea {
             font.family: timeLabel.font.family
             font.weight: timeLabel.font.weight
             font.italic: timeLabel.font.italic
+            font.underline: timeLabel.font.underline
+            font.strikeout: timeLabel.font.strikeout
             font.pixelSize: 1024
             minimumPixelSize: 1
 
@@ -496,6 +502,8 @@ MouseArea {
         font.family: (Plasmoid.configuration.autoFontAndSize || Plasmoid.configuration.fontFamily.length === 0) ? Kirigami.Theme.defaultFont.family : Plasmoid.configuration.fontFamily
         font.weight: Plasmoid.configuration.autoFontAndSize ? Kirigami.Theme.defaultFont.weight : Plasmoid.configuration.fontWeight
         font.italic: Plasmoid.configuration.autoFontAndSize ? Kirigami.Theme.defaultFont.italic : Plasmoid.configuration.italicText
+        font.underline: Plasmoid.configuration.autoFontAndSize ? Kirigami.Theme.defaultFont.underline : Plasmoid.configuration.underlineText
+        font.strikeout: Plasmoid.configuration.autoFontAndSize ? Kirigami.Theme.defaultFont.strikeout : Plasmoid.configuration.strikeoutText
         font.pixelSize: Plasmoid.configuration.autoFontAndSize ? 3 * Kirigami.Theme.defaultFont.pixelSize : main.pointToPixel(Plasmoid.configuration.fontSize)
         fontSizeMode: Text.VerticalFit
 
