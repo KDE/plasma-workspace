@@ -770,21 +770,19 @@ AppletContainer *AppletsLayout::createContainerForApplet(PlasmaQuick::AppletQuic
 
     const bool geometryWasSaved = m_layoutManager->restoreItem(container);
 
-    if (!geometryWasSaved) {
-        container->setPosition(QPointF(appletItem->x() - container->leftPadding(), appletItem->y() - container->topPadding()));
-
-        if (!appletSize.isEmpty()) {
-            container->setSize(QSizeF(qMax(m_minimumItemSize.width(), appletSize.width() + container->leftPadding() + container->rightPadding()),
-                                      qMax(m_minimumItemSize.height(), appletSize.height() + container->topPadding() + container->bottomPadding())));
-        }
-    }
-
     if (m_appletContainerComponent && createdFromQml) {
         m_appletContainerComponent->completeCreate();
     }
 
     // NOTE: This has to be done here as we need the component completed to have all the bindings evaluated
-    if (!geometryWasSaved && appletSize.isEmpty()) {
+    if (!geometryWasSaved) {
+        container->setPosition(QPointF(appletItem->x() - container->leftPadding(), appletItem->y() - container->topPadding()));
+    }
+
+    if (!geometryWasSaved && !appletSize.isEmpty()) {
+        container->setSize(QSizeF(qMax(m_minimumItemSize.width(), appletSize.width() + container->leftPadding() + container->rightPadding()),
+                                  qMax(m_minimumItemSize.height(), appletSize.height() + container->topPadding() + container->bottomPadding())));
+    } else if (!geometryWasSaved) {
         if (container->initialSize().width() > m_minimumItemSize.width() && container->initialSize().height() > m_minimumItemSize.height()) {
             const QSizeF size = m_layoutManager->cellAlignedContainingSize(container->initialSize());
             container->setSize(size);
