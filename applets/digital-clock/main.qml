@@ -60,7 +60,15 @@ PlasmoidItem {
             formattedTime = Qt.locale().toString(dateTime, compactRepresentationItem.item.timeFormat);
         }
 
-        if (dateTime.getDay() !== currentClock.dateTime.getDay()) {
+        const current = currentClock.dateTime;
+        const dayDifference = Math.round((Date.UTC(dateTime.getFullYear(), dateTime.getMonth(), dateTime.getDate())
+            - Date.UTC(current.getFullYear(), current.getMonth(), current.getDate())) / (1000 * 60 * 60 * 24));
+
+        if (dayDifference === 1) {
+            return i18nc("@info time in another time zone, where it is already the next day", "%1 tomorrow", formattedTime);
+        } else if (dayDifference === -1) {
+            return i18nc("@info time in another time zone, where it is still the previous day", "%1 yesterday", formattedTime);
+        } else if (dayDifference !== 0) {
             formattedTime += " " + Qt.locale().toString(dateTime, "dddd");
         }
 
