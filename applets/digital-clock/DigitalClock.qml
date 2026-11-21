@@ -534,7 +534,7 @@ MouseArea {
         const delimiter = match[2];
         const minutes = match[3]
         const seconds = "ss";
-        const amPm = "AP";
+        const amPm = "Ap";
         const uses24hFormatByDefault = timeFormatString.toLowerCase().indexOf("ap") === -1;
 
         // because QLocale is incredibly stupid and does not convert 12h/24h clock format
