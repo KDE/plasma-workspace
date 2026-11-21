@@ -258,7 +258,7 @@ void SystemTray::restoreContents(KConfigGroup &group)
     initRegistry();
 }
 
-void SystemTray::showPlasmoidMenu(QQuickItem *appletInterface, int x, int y)
+void SystemTray::showPlasmoidMenu(QQuickItem *appletInterface, int x, int y, bool showTrayConfigure)
 {
     if (!appletInterface) {
         return;
@@ -309,6 +309,11 @@ void SystemTray::showPlasmoidMenu(QQuickItem *appletInterface, int x, int y)
 
     if (applet->internalAction(QStringLiteral("configure"))) {
         desktopMenu->addAction(applet->internalAction(QStringLiteral("configure")));
+    }
+
+    if (QAction *trayConfigure = internalAction(QStringLiteral("configure")); showTrayConfigure && trayConfigure) {
+        desktopMenu->addSeparator();
+        desktopMenu->addAction(trayConfigure);
     }
 
     if (desktopMenu->isEmpty()) {

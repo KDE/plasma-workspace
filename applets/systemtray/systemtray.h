@@ -45,7 +45,7 @@ public:
     /**
      * Given an AppletInterface pointer, shows a proper context menu for it
      */
-    Q_INVOKABLE void showPlasmoidMenu(QQuickItem *appletInterface, int x, int y);
+    Q_INVOKABLE void showPlasmoidMenu(QQuickItem *appletInterface, int x, int y, bool showTrayConfigure = false);
 
     /**
      * Find out global coordinates for a popup given local MouseArea
