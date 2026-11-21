@@ -20,6 +20,7 @@
 
 #include <actions/checkaction.h>
 #include <actions/defaultaction.h>
+#include <actions/ejectaction.h>
 #include <actions/mountaction.h>
 #include <actions/mountandopenaction.h>
 #include <actions/openwithfilemanageraction.h>
@@ -149,6 +150,14 @@ void ActionsInfo::addActions()
     }
 
     action = new MountAction(m_storageInfo, m_stateInfo, this);
+    connect(action, &ActionInterface::isValidChanged, this, &ActionsInfo::onIsActionValidChanged);
+    if (action->isValid()) {
+        m_actions.append(action);
+    } else {
+        m_notValidActions[action->name()] = std::make_pair(m_actions.size(), action);
+    }
+
+    action = new EjectAction(m_storageInfo, m_stateInfo, this);
     connect(action, &ActionInterface::isValidChanged, this, &ActionsInfo::onIsActionValidChanged);
     if (action->isValid()) {
         m_actions.append(action);
