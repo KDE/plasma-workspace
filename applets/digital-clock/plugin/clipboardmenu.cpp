@@ -55,10 +55,6 @@ void ClipboardMenu::setupMenu(QAction *action)
         if (!m_timezone.isEmpty()) {
             currentDateTime.setTimeZone(QTimeZone(m_timezone));
         }
-        if (!m_secondsIncluded) {
-            QTime timeWithoutSeconds(currentDateTime.time().hour(), currentDateTime.time().minute(), 0);
-            currentDateTime.setTime(timeWithoutSeconds);
-        }
 
         const QDate date = currentDateTime.date();
         const QTime time = currentDateTime.time();
