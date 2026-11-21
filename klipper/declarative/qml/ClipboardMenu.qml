@@ -457,8 +457,9 @@ PlasmaComponents3.ScrollView {
         model: KItemModels.KSortFilterProxyModel {
             sourceModel: clipboardMenu.model
             filterRoleName: "display"
-            filterRegularExpression: RegExp(filter.text, "i")
-            onFilterRegularExpressionChanged: {
+            filterString: filter.text
+            filterCaseSensitivity: Qt.CaseInsensitive
+            onFilterStringChanged: {
                 menuListView.currentIndex = 0;
                 menuListView.positionViewAtBeginning();
                 hoverBlock.reset();
