@@ -638,7 +638,11 @@ void WaylandTasksModel::Private::addWindow(PlasmaWindow *window)
         }
 
         lastActivated[effectiveActive] = QDateTime::currentDateTime();
-        activeWindow = effectiveActive;
+        PlasmaWindow *previousActive = std::exchange(activeWindow, effectiveActive);
+        if (previousActive != effectiveActive) {
+            this->dataChanged(previousActive, IsActive);
+            this->dataChanged(effectiveActive, IsActive);
+        }
     }
 
     QObject::connect(window, &PlasmaWindow::activeChanged, q, [window, this] {
