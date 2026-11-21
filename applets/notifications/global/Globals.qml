@@ -395,7 +395,10 @@ QtObject {
                 // positioning it again, hence the temporary Qt.rect with explicit "y" and not just the popup as a whole
                 if (obstructingDialog && obstructingDialog.visible
                         && rectIntersect(obstructingDialog, Qt.rect(popup.x, y, popup.width, popup.height))) {
-                    y = obstructingDialog.y + obstructingDialog.height + popupEdgeDistance;
+                    const dodgedY = obstructingDialog.y + obstructingDialog.height + popupEdgeDistance;
+                    if (dodgedY + popup.height <= screenRect.y + screenRect.height - popupEdgeDistance) {
+                        y = dodgedY;
+                    }
                 }
                 popup.y = y;
                 // If the popup isn't ready yet, ignore its occupied space for now.
@@ -405,7 +408,10 @@ QtObject {
                 y -= popup.height;
                 if (obstructingDialog && obstructingDialog.visible
                         && rectIntersect(obstructingDialog, Qt.rect(popup.x, y, popup.width, popup.height))) {
-                    y = obstructingDialog.y - popup.height - popupEdgeDistance;
+                    const dodgedY = obstructingDialog.y - popup.height - popupEdgeDistance;
+                    if (dodgedY >= screenRect.y + popupEdgeDistance) {
+                        y = dodgedY;
+                    }
                 }
                 popup.y = y;
                 if (popup.height > 0) {
