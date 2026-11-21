@@ -680,12 +680,21 @@ QVariant TaskGroupingProxyModel::data(const QModelIndex &proxyIndex, int role) c
             return winIds;
         }
 
-        case AbstractTasksModel::MimeType:
-            return QStringLiteral("windowsystem/multiple-winids");
+        case AbstractTasksModel::MimeType: {
+            QString mimeType = index(0, 0, proxyIndex).data(AbstractTasksModel::MimeType).toString();
+            mimeType.replace(QLatin1String("windowsystem/winid"), QLatin1String("windowsystem/multiple-winids"));
+            return mimeType;
+        }
 
-        case AbstractTasksModel::MimeData:
-            // FIXME TODO: Implement.
-            return {};
+        case AbstractTasksModel::MimeData: {
+            QStringList data;
+
+            for (int i = 0; i < rowCount(proxyIndex); ++i) {
+                data.append(index(i, 0, proxyIndex).data(AbstractTasksModel::MimeData).toString());
+            }
+
+            return data.join(QLatin1Char('\n'));
+        }
 
         case AbstractTasksModel::IsGroupParent:
             return true;

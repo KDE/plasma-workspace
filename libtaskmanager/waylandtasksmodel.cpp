@@ -1392,9 +1392,19 @@ QList<QUuid> WaylandTasksModel::winIdsFromMimeData(const QMimeData *mimeData, bo
         return ids;
     }
 
-    // FIXME: Extracting multiple winids is still unimplemented;
-    // TaskGroupingProxy::data(..., ::MimeData) can't produce
-    // a payload with them anyways.
+    const QList<QByteArray> lines = mimeData->data(Private::groupMimeType()).split('\n');
+
+    for (const QByteArray &line : lines) {
+        const QUuid id(line);
+
+        if (!id.isNull()) {
+            ids << id;
+        }
+    }
+
+    if (ok) {
+        *ok = !ids.isEmpty();
+    }
 
     return ids;
 }
