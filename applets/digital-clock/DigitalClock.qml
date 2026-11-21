@@ -151,13 +151,13 @@ MouseArea {
                 main.Layout.maximumWidth: main.Layout.minimumWidth
 
                 contentItem.height: timeLabel.height + (contentItem.Plasmoid.configuration.showDate || timeZoneLabel.visible ? 0.8 * timeLabel.height : 0)
-                contentItem.width: Math.max(timeLabel.width + (contentItem.Plasmoid.configuration.showDate ? timeZoneLabel.paintedWidth : 0),
+                contentItem.width: Math.max(sizehelper.contentWidth + (contentItem.Plasmoid.configuration.showDate ? timeZoneLabel.paintedWidth : 0),
                                 timeZoneLabel.paintedWidth, dateLabel.paintedWidth) + Kirigami.Units.largeSpacing
 
                 labelsGrid.rows: labelsGrid.Plasmoid.configuration.showDate ? 1 : 2
 
                 timeLabel.height: sizehelper.height
-                timeLabel.width: sizehelper.contentWidth
+                timeLabel.width: timeLabel.Plasmoid.configuration.showDate ? timeLabel.implicitWidth : sizehelper.contentWidth
                 timeLabel.font.pixelSize: timeLabel.height
 
                 timeZoneLabel.height: timeZoneLabel.Plasmoid.configuration.showDate ? 0.7 * timeLabel.height : 0.8 * timeLabel.height
