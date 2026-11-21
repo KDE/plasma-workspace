@@ -114,6 +114,11 @@ QString AppInterface::languageId() const
     return QLocale::system().bcp47Name().section(QLatin1Char('-'), 0, 0);
 }
 
+QString AppInterface::shell() const
+{
+    return m_env->corona()->kPackage().metadata().pluginId();
+}
+
 bool AppInterface::multihead() const
 {
     return false;

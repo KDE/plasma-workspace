@@ -121,6 +121,7 @@ void ScriptEngine::setupEngine()
                 get locale() {return __AppInterface.locale;},\
                 get language() {return __AppInterface.language;},\
                 get languageId() {return __AppInterface.languageId;},\
+                get shell() {return __AppInterface.shell;},\
             }"_s);
     Q_ASSERT(!res.isError());
     // methods from AppInterface
