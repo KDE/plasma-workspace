@@ -283,6 +283,18 @@ PlasmoidItem {
     }
 
     Connections {
+        target: Plasmoid
+
+        function onDestroyedChanged(destroyed: bool): void {
+            if (destroyed) {
+                Notifications.Globals.forget(root);
+            } else {
+                Notifications.Globals.adopt(root);
+            }
+        }
+    }
+
+    Connections {
         target: Notifications.Globals.popupNotificationsModel
 
         // The user requested to show the notifications popup, probably by 
