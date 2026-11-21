@@ -2011,28 +2011,25 @@ QString ShellCorona::evaluateScript(const QString &script)
     }
 
     WorkspaceScripting::ScriptEngine scriptEngine(this);
-    QString buffer;
-    QTextStream bufferStream(&buffer, QIODevice::WriteOnly | QIODevice::Text);
+    QStringList output;
 
-    connect(&scriptEngine, &WorkspaceScripting::ScriptEngine::printError, this, [&bufferStream](const QString &msg) {
+    connect(&scriptEngine, &WorkspaceScripting::ScriptEngine::printError, this, [&output](const QString &msg) {
         qCWarning(PLASMASHELL) << msg;
-        bufferStream << msg;
+        output << msg;
     });
-    connect(&scriptEngine, &WorkspaceScripting::ScriptEngine::print, this, [&bufferStream](const QString &msg) {
+    connect(&scriptEngine, &WorkspaceScripting::ScriptEngine::print, this, [&output](const QString &msg) {
         qCDebug(PLASMASHELL) << msg;
-        bufferStream << msg;
+        output << msg;
     });
 
     scriptEngine.evaluateScript(script);
-
-    bufferStream.flush();
 
     if (calledFromDBus() && !scriptEngine.errorString().isEmpty()) {
         sendErrorReply(QDBusError::Failed, scriptEngine.errorString());
         return {};
     }
 
-    return buffer;
+    return output.join(u'\n');
 #else
     Q_UNUSED(script)
     return QString();
