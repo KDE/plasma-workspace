@@ -28,14 +28,14 @@ PlasmoidItem {
             if (Plasmoid.formFactor === PlasmaCore.Types.Vertical) {
                 return 0
             } else if (Plasmoid.formFactor === PlasmaCore.Types.Horizontal) {
-                return height < root.minButtonSize * visibleButtons ? height * visibleButtons : height / visibleButtons;
+                return height < root.minButtonSize * visibleButtons ? buttonLength * visibleButtons : height / visibleButtons;
             } else {
                 return width > height ? root.minButtonSize * visibleButtons : root.minButtonSize
             }
         }
         Layout.minimumHeight: {
             if (Plasmoid.formFactor === PlasmaCore.Types.Vertical) {
-                return width >= root.minButtonSize * visibleButtons ? width / visibleButtons : width * visibleButtons
+                return width >= root.minButtonSize * visibleButtons ? width / visibleButtons : buttonLength * visibleButtons
             } else if (Plasmoid.formFactor === PlasmaCore.Types.Horizontal) {
                 return 0
             } else {
@@ -45,6 +45,9 @@ PlasmoidItem {
 
         Layout.preferredWidth: Layout.minimumWidth
         Layout.preferredHeight: Layout.minimumHeight
+
+        readonly property int buttonThickness: Plasmoid.formFactor === PlasmaCore.Types.Vertical ? width : height
+        readonly property int buttonLength: Kirigami.Units.iconSizes.roundedIconSize(Math.min(buttonThickness, Kirigami.Units.iconSizes.enormous)) + Kirigami.Units.smallSpacing * 2
 
         readonly property int visibleButtons: {
             var count = 0
