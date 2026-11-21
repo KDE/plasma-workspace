@@ -1207,7 +1207,8 @@ bool PanelView::event(QEvent *e)
                                 positionAdjustedForContainment(me->scenePosition()) + position(),
                                 me->button(),
                                 me->buttons(),
-                                me->modifiers());
+                                me->modifiers(),
+                                me->pointingDevice());
                 me2.setTimestamp(me->timestamp());
 
                 m_fakeEventPending = true;
