@@ -233,14 +233,12 @@ void AppMenuApplet::trigger(QQuickItem *ctx, int idx)
                      qBound(geo.y(), pos.y(), geo.y() + geo.height() - m_currentMenu->height()));
 
         if (view() == FullView) {
-            if (m_currentMenu->isVisible()) {
-                m_currentMenu->move(pos);
-            } else {
+            if (!m_currentMenu->isVisible()) {
                 m_currentMenu->installEventFilter(this);
                 m_currentMenu->winId(); // create window handle
                 m_currentMenu->windowHandle()->setTransientParent(ctx->window());
-                m_currentMenu->popup(pos);
             }
+            m_currentMenu->popup(pos);
         } else if (view() == CompactView) {
             if (m_currentMenu->isEmpty()) {
                 // don't try to popup an empty menu in case the app gives us one
