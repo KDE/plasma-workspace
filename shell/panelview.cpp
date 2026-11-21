@@ -1261,6 +1261,8 @@ bool PanelView::event(QEvent *e)
             m_fakeEventPending = true;
             QCoreApplication::sendEvent(this, &de2);
             m_fakeEventPending = false;
+            de->setDropAction(de2.dropAction());
+            de->setAccepted(de2.isAccepted());
             return true;
         }
         break;
@@ -1280,6 +1282,8 @@ bool PanelView::event(QEvent *e)
             m_fakeEventPending = true;
             QCoreApplication::sendEvent(this, &de2);
             m_fakeEventPending = false;
+            de->setDropAction(de2.dropAction());
+            de->setAccepted(de2.isAccepted());
             return true;
         }
         break;
@@ -1293,6 +1297,8 @@ bool PanelView::event(QEvent *e)
             m_fakeEventPending = true;
             QCoreApplication::sendEvent(this, &de2);
             m_fakeEventPending = false;
+            de->setDropAction(de2.dropAction());
+            de->setAccepted(de2.isAccepted());
             return true;
         }
         break;
