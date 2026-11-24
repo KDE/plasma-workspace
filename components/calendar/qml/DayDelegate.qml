@@ -263,6 +263,7 @@ PlasmaComponents.AbstractButton {
                 horizontalAlignment: Text.AlignHCenter
                 verticalAlignment: Text.AlignVCenter
                 maximumLineCount: 1
+                color: dayStyle.today || dayStyle.selected ? Kirigami.Theme.textColor : Kirigami.Theme.highlightColor
                 opacity: label.opacity
                 // Prefer sublabel over day number
                 text: dayStyle.model.subDayLabel || dayStyle.model.alternateDayNumber?.toString() || ''
