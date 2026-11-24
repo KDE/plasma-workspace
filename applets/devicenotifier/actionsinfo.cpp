@@ -66,6 +66,11 @@ QString ActionsInfo::defaultActionName() const
     return m_defaultAction->name();
 }
 
+bool ActionsInfo::isDefaultActionValid() const
+{
+    return m_defaultAction->isValid();
+}
+
 QString ActionsInfo::defaultActionIcon() const
 {
     return m_defaultAction->icon();

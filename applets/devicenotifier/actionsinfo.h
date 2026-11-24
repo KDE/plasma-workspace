@@ -24,6 +24,7 @@ class ActionsInfo : public QAbstractListModel
     QML_UNCREATABLE("Non-createable type that is associated with a specific device")
 
     Q_PROPERTY(QString defaultActionName READ defaultActionName CONSTANT)
+    Q_PROPERTY(bool defaultActionValid READ isDefaultActionValid CONSTANT)
     Q_PROPERTY(QString defaultActionIcon READ defaultActionIcon NOTIFY defaultActionIconChanged)
     Q_PROPERTY(QString defaultActionText READ defaultActionText NOTIFY defaultActionTextChanged)
 
@@ -52,6 +53,7 @@ public:
 
 private:
     QString defaultActionName() const;
+    bool isDefaultActionValid() const;
     QString defaultActionIcon() const;
     QString defaultActionText() const;
 

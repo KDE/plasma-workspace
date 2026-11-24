@@ -38,6 +38,7 @@ private Q_SLOTS:
 private:
     bool m_hasStorageAccess;
     bool m_isOpticalDisk;
+    bool m_isBlankDisc;
     bool m_isRoot;
 
     bool m_hasCamera;

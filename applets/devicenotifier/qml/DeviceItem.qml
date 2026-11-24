@@ -127,7 +127,7 @@ PlasmaExtras.ExpandableListItem {
         return Kirigami.Theme.textColor;
     }
 
-    defaultActionButtonAction: deviceActions !== undefined && isFree ? defaultAction : null
+    defaultActionButtonAction: deviceActions !== undefined && deviceActions.defaultActionValid && isFree ? defaultAction : null
 
     QQC2.Action {
         id: defaultAction

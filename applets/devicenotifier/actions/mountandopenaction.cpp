@@ -22,6 +22,7 @@ MountAndOpenAction::MountAndOpenAction(const std::shared_ptr<StorageInfo> &stora
 
     m_hasStorageAccess = false;
     m_isOpticalDisk = false;
+    m_isBlankDisc = false;
     m_isRoot = false;
 
     m_hasPortableMediaPlayer = false;
@@ -40,6 +41,9 @@ MountAndOpenAction::MountAndOpenAction(const std::shared_ptr<StorageInfo> &stora
                 m_isOpticalDisk = true;
             }
         }
+    } else if (device.is<Solid::OpticalDisc>()) {
+        auto *opticaldisc = device.as<Solid::OpticalDisc>();
+        m_isBlankDisc = opticaldisc && opticaldisc->isBlank();
     }
 
     if (device.is<Solid::PortableMediaPlayer>()) {
@@ -106,7 +110,7 @@ QString MountAndOpenAction::predicate() const
 
 bool MountAndOpenAction::isValid() const
 {
-    return true;
+    return !m_isBlankDisc;
 }
 
 QString MountAndOpenAction::name() const
