@@ -390,6 +390,11 @@ KCMUtils.ScrollViewKCM {
                     text: i18nc("@action:button", "Search")
                     displayHint: Kirigami.DisplayHint.KeepVisible
                     displayComponent: Kirigami.SearchField {
+                        Component.onCompleted: {
+                            if (!Kirigami.InputMethod.willShowOnActive) {
+                                forceActiveFocus();
+                            }
+                        }
                         onTextChanged: configModel.filterText = text
                     }
                 },
