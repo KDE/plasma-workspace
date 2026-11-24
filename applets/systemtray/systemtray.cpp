@@ -422,11 +422,8 @@ void SystemTray::onEnabledAppletsChanged()
         } else {
             const QString task = applet->pluginMetaData().pluginId();
             if (!m_settings->isEnabledPlugin(task)) {
-                // in those cases we do delete the applet config completely
-                // as they were explicitly disabled by the user
-                applet->config().parent().deleteGroup();
+                // keep the applet config, so it is restored if the user enables it again
                 delete applet;
-                m_configGroupIds.remove(task);
             }
         }
     }
