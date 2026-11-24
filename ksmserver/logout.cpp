@@ -364,6 +364,10 @@ void KSMServer::completeShutdownOrCheckpoint()
             SmsSaveComplete(c->connection());
         }
         state = Idle;
+        KNotification::event(KNotification::Notification,
+                             i18nc("@title:notification", "Session Saved"),
+                             i18nc("@info:status", "The applications that are open now will be restored on the next login."),
+                             QStringLiteral("system-save-session"));
     }
 }
 
