@@ -97,6 +97,10 @@ PlasmaComponents.ItemDelegate {
 
     onHoveredChanged: if (hovered) ListView.view.currentIndex = index
 
+    PlasmaComponents.ToolTip.text: i18nd("klipper", "Click to copy to the clipboard")
+    PlasmaComponents.ToolTip.delay: Kirigami.Units.toolTipDelay
+    PlasmaComponents.ToolTip.visible: hovered && !dragHandler.active && !(toolButtonsLoader.item as DelegateToolButtons)?.hovered
+
     // The highlight at a listview level is disabled as by default Listview then scrolls to keep that index in view
     // see https://bugs.kde.org/show_bug.cgi?id=387797
     // Instead place highlight in each delegate and we don't keep the highlight in view
