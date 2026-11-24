@@ -359,7 +359,7 @@ void ShellContainmentModel::load()
         d.screen = cont->screen();
         d.edge = cont->location();
         d.activity = cont->activity();
-        d.isActive = cont->screen() != -1;
+        d.isActive = m_corona->screenPool()->screenForId(cont->screen()) != nullptr;
         d.containment = cont;
         d.image = containmentPreview(const_cast<Plasma::Containment *>(cont));
 
