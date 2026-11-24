@@ -144,7 +144,11 @@ int main(int argc, char **argv)
             // animation start event before we potentially trigger client side changes
             QDBusConnection::sessionBus().call(msg);
 
+            settings->setAccentColor(QColor(accentColor));
+            settings->setLastUsedCustomAccentColor(QColor(accentColor));
+            settings->setAccentColorFromWallpaper(false);
             applyScheme(path, settings->config(), KConfig::Notify, {accentColor});
+            settings->save();
             notifyKcmChange(GlobalChangeType::PaletteChanged);
 
             ts << i18n("Successfully applied the accent color %1", accentColor) << Qt::endl;
