@@ -128,6 +128,7 @@ KCM.SimpleKCM {
 
     Kirigami.Form {
         Kirigami.FormGroup {
+            title: i18nc("@title:group FormGroup title", "System fonts")
             FontWidget {
                 id: generalFontWidget
                 Layout.fillWidth: true
@@ -227,6 +228,7 @@ KCM.SimpleKCM {
         }
 
         Kirigami.FormGroup{
+            title: i18nc("@title:group FormGroup title", "Font display options")
             Kirigami.FormEntry {
                 title: i18nc("@title:group", "Anti-Aliasing:")
                 contentItem: QtControls.CheckBox {
