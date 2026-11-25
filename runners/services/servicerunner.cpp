@@ -397,12 +397,12 @@ private:
                 continue; // Skip services that are not part of the test.
             }
 
-            KRunner::QueryMatch match(m_runner);
             auto score = fuzzyScore(service);
             if (!score || disqualify(service)) {
                 continue;
             }
 
+            KRunner::QueryMatch match(m_runner);
             setupMatch(service, match);
             match.setCategoryRelevance(score->categoryRelevance);
             match.setRelevance(score->value);
