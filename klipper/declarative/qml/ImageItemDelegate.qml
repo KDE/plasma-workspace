@@ -26,8 +26,8 @@ ClipboardItemDelegate {
         Image {
             id: previewImage
 
-            width: Math.min(Math.round(height * menuItem.imageSize.width / menuItem.imageSize.height), parent.width)
-            height: sourceSize.height
+            width: Math.min(Math.round(sourceSize.height * menuItem.imageSize.width / menuItem.imageSize.height), parent.width)
+            height: Math.round(width * menuItem.imageSize.height / menuItem.imageSize.width)
 
             // align left
             // right in RTL
@@ -36,7 +36,7 @@ ClipboardItemDelegate {
             asynchronous: true
             cache: false
             source: menuItem.decoration
-            sourceSize.height: Math.min(menuItem.imageSize.height, Kirigami.Units.gridUnit * 4 + Kirigami.Units.smallSpacing * 2)
+            sourceSize.height: Math.min(menuItem.imageSize.height, Kirigami.Units.gridUnit * 8)
             smooth: true
             fillMode: Image.PreserveAspectFit
         }
