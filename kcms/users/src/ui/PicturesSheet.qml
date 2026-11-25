@@ -4,7 +4,7 @@
 
     SPDX-License-Identifier: LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL
 */
-
+pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Controls as QQC2
 import QtQuick.Dialogs as Dialogs
@@ -135,6 +135,15 @@ Kirigami.Dialog {
                 text: i18nc("@action:button", "Choose File…")
 
                 contentItem: Item {
+                    Loader {
+                        id: cropSheetLoader
+                        active: false
+                        sourceComponent: CropSheet {
+                            imageUrl: fileDialog.selectedFile
+                            usersDetailPage: picturesSheet.usersDetailPage
+                            picturesSheet: picturesSheet
+                        }
+                    }
                     Dialogs.FileDialog {
                         id: fileDialog
                         title: i18nc("@title", "Choose a picture")
@@ -145,17 +154,9 @@ Kirigami.Dialog {
                         ]
                         onAccepted: {
                             usersDetailPage.user.lastFileDialogLocation = currentFolder;
-                            const component = Qt.createComponent("CropSheet.qml");
-                            const obj = component.incubateObject(usersDetailPage, {
-                                imageUrl: fileDialog.selectedFile,
-                                usersDetailPage: usersDetailPage,
-                                picturesSheet: picturesSheet,
-                                focus: true
-                            });
-                            if (obj == null) {
-                                console.log(component.errorString())
-                            }
-                            component.destroy();
+                            cropSheetLoader.active = true;
+                            (cropSheetLoader.item as CropSheet).open();
+                            (cropSheetLoader.item as CropSheet).forceActiveFocus(Qt.PopupFocusReason);
                         }
                     }
 
