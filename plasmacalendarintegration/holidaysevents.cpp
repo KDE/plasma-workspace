@@ -40,20 +40,35 @@ void HolidaysEventsPlugin::loadEventsForDateRange(const QDate &startDate, const 
     QMultiHash<QDate, CalendarEvents::EventData> data;
     QHash<QDate, CalendarEvents::CalendarEventsPlugin::SubLabel> subLabelData;
 
+    QList<std::pair<KHolidays::HolidayRegion *, KHolidays::Holiday::List>> holidaysPerRegion;
+    QHash<QDate, QSet<KHolidays::HolidayRegion *>> regionsPerDay;
     for (KHolidays::HolidayRegion *region : std::as_const(m_regions)) {
         const KHolidays::Holiday::List holidays = region->rawHolidays(startDate, endDate);
+        for (const KHolidays::Holiday &holiday : holidays) {
+            for (QDate d = holiday.observedStartDate(); d <= holiday.observedEndDate(); d = d.addDays(1)) {
+                regionsPerDay[d].insert(region);
+            }
+        }
+        holidaysPerRegion.append({region, holidays});
+    }
 
+    for (const auto &[region, holidays] : std::as_const(holidaysPerRegion)) {
         for (const KHolidays::Holiday &holiday : holidays) {
             CalendarEvents::EventData eventData;
             eventData.setStartDateTime(holiday.observedStartDate().startOfDay());
             eventData.setEndDateTime(holiday.observedEndDate().endOfDay());
             eventData.setIsAllDay(true);
-            eventData.setTitle(holiday.name());
             eventData.setEventType(CalendarEvents::EventData::Holiday);
             eventData.setIsMinor(false);
 
             // make sure to add events spanning multiple days to all of them
             for (QDate d = holiday.observedStartDate(); d <= holiday.observedEndDate(); d = d.addDays(1)) {
+                // only name the region when holidays from several regions share the day
+                if (regionsPerDay.value(d).size() > 1) {
+                    eventData.setTitle(QStringLiteral("%1 (%2)").arg(holiday.name(), region->name()));
+                } else {
+                    eventData.setTitle(holiday.name());
+                }
                 data.insert(d, eventData);
             }
 
