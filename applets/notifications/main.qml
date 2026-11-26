@@ -35,6 +35,7 @@ PlasmoidItem {
 
     readonly property int effectiveStatus: historyModel.activeJobsCount > 0
                      || historyModel.unreadNotificationsCount > 0
+                     || historyModel.expiredNotificationsCount > 0
                      || historyModel.dismissedResidentNotificationsCount > 0
                      || Notifications.Globals.inhibited ? PlasmaCore.Types.ActiveStatus
                                           : PlasmaCore.Types.PassiveStatus
