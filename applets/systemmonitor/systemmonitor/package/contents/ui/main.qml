@@ -59,8 +59,11 @@ PlasmoidItem {
 
     preferredRepresentation: Plasmoid.formFactor === PlasmaCore.Types.Planar ? fullRepresentation : null
 
+    readonly property bool titleCleared: Plasmoid.faceController?.title === ""
+
     Plasmoid.title: Plasmoid.faceController?.title || i18n("System Monitor")
-    toolTipSubText: totalSensor.sensorId ? i18nc("Sensor name: value", "%1: %2", totalSensor.name, totalSensor.formattedValue) : ""
+    toolTipMainText: titleCleared ? "" : Plasmoid.title
+    toolTipSubText: !titleCleared && totalSensor.sensorId ? i18nc("Sensor name: value", "%1: %2", totalSensor.name, totalSensor.formattedValue) : ""
 
     compactRepresentation: CompactRepresentation {
     }
