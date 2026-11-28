@@ -26,6 +26,11 @@
       <default>false</default>
     </entry>
   </group>
+  <group name="GTK">
+    <entry name="gtkTheme" type="String">
+      <default>Breeze</default>
+    </entry>
+  </group>
   <group name="Toolbar style">
     <entry name="toolButtonStyle" key="ToolButtonStyle" type="String">
       <label>Main toolbar label</label>

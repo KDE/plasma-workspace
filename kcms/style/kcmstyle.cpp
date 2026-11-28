@@ -83,7 +83,7 @@ KCMStyle::KCMStyle(QObject *parent, const KPluginMetaData &data)
         m_effectsDirty = true;
     });
 
-    m_gtkPage = new GtkPage(this);
+    m_gtkPage = new GtkPage(styleSettings(), this);
     connect(m_gtkPage, &GtkPage::gtkThemeSettingsChanged, this, [this]() {
         settingsChanged();
     });
@@ -391,9 +391,8 @@ void KCMStyle::load()
 {
     checkGtkConfigKdedModuleLoaded();
 
-    m_gtkPage->load();
-
     KQuickManagedConfigModule::load();
+    m_gtkPage->load();
     m_stylesModel->load();
     m_previousStyle = styleSettings()->widgetStyle();
 

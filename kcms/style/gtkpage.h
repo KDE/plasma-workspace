@@ -14,6 +14,8 @@
 
 #include "kdegtkconfig_interface.h"
 
+class StyleSettings;
+
 class GtkPage : public QObject
 {
     Q_OBJECT
@@ -21,7 +23,7 @@ class GtkPage : public QObject
     Q_PROPERTY(GtkThemesModel *gtkThemesModel MEMBER m_gtkThemesModel NOTIFY gtkThemesModelChanged)
 
 public:
-    explicit GtkPage(QObject *parent = nullptr);
+    explicit GtkPage(const StyleSettings *settings, QObject *parent = nullptr);
     ~GtkPage() override;
 
     Q_INVOKABLE void load();
@@ -47,7 +49,11 @@ Q_SIGNALS:
     void gtkThemeSettingsChanged();
 
 private:
+    const StyleSettings *m_settings;
+
     GtkThemesModel *m_gtkThemesModel;
+
+    QString m_defaultGtkTheme;
 
     OrgKdeGtkConfigInterface m_gtkConfigInterface;
 
