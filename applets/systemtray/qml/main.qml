@@ -323,7 +323,7 @@ ContainmentItem {
                 }
             }
 
-            floating: Plasmoid.location == PlasmaCore.Desktop
+            floating: Plasmoid.location == PlasmaCore.Types.Floating
 
             removeBorderStrategy: Plasmoid.location === PlasmaCore.Types.Floating
                 ? PlasmaCore.AppletPopup.AtScreenEdges
