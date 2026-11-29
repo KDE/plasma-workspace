@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmstyle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:11+0000\n"
+"POT-Creation-Date: 2026-11-29 01:10+0000\n"
 "PO-Revision-Date: 2026-08-01 17:57+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -246,14 +246,20 @@ msgstr "பட்டன்களில் சின்னங்களை கா�
 msgid "Show icons in menus"
 msgstr "பட்டிகளில் சின்னங்களை காட்டு"
 
+#. i18n: ectx: label, entry (colorizeAdwaita), group (KDE)
+#: stylesettings.kcfg:25 ui/GtkStylePage.qml:137
+#, kde-format
+msgid "Colorize Adwaita apps"
+msgstr ""
+
 #. i18n: ectx: label, entry (toolButtonStyle), group (Toolbar style)
-#: stylesettings.kcfg:27
+#: stylesettings.kcfg:31
 #, kde-format
 msgid "Main toolbar label"
 msgstr "பிரதான கருவிப்பட்டையில் பெயர்கள்"
 
 #. i18n: ectx: label, entry (toolButtonStyleOtherToolbars), group (Toolbar style)
-#: stylesettings.kcfg:31
+#: stylesettings.kcfg:35
 #, kde-format
 msgid "Secondary toolbar label"
 msgstr "மற்ற கருவிப்பட்டைகளில் பெயர்கள்"
@@ -309,45 +315,45 @@ msgstr "சின்னத்திற்கு கீழே"
 msgid "Secondary toolbar label:"
 msgstr "மற்ற கருவிப்பட்டைகளில் பெயர்கள்:"
 
-#: ui/GtkStylePage.qml:17
+#: ui/GtkStylePage.qml:18
 #, kde-format
 msgid "GNOME/GTK Application Style"
 msgstr "GNOME/GTK செயலி தோற்றம்"
 
-#: ui/GtkStylePage.qml:38
+#: ui/GtkStylePage.qml:39
 #, kde-format
 msgctxt "@action:button"
 msgid "Install from File…"
 msgstr "கோப்பிலிருந்து நிறுவு…"
 
-#: ui/GtkStylePage.qml:43
+#: ui/GtkStylePage.qml:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Get New…"
 msgstr "புதியவற்றை பெறு…"
 
-#: ui/GtkStylePage.qml:60
+#: ui/GtkStylePage.qml:61
 #, kde-format
 msgid "GTK theme:"
 msgstr "GTK தோற்றத்திட்டம்:"
 
-#: ui/GtkStylePage.qml:93
+#: ui/GtkStylePage.qml:94
 #, kde-format
 msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
 msgid "GTK %1"
 msgstr ""
 
-#: ui/GtkStylePage.qml:111
+#: ui/GtkStylePage.qml:112
 #, kde-format
 msgid "Preview…"
 msgstr "முன்தோற்றம்…"
 
-#: ui/GtkStylePage.qml:117
+#: ui/GtkStylePage.qml:118
 #, kde-format
 msgid "Preview supports GTK4 themes only"
 msgstr ""
 
-#: ui/GtkStylePage.qml:130
+#: ui/GtkStylePage.qml:131
 #, kde-format
 msgctxt "@info %1 is a list of GTK versions"
 msgid ""
@@ -357,10 +363,15 @@ msgstr ""
 
 #: ui/GtkStylePage.qml:143
 #, kde-format
+msgid "Apply the Plasma color-scheme to Adwaita styled GTK 4 apps."
+msgstr ""
+
+#: ui/GtkStylePage.qml:160
+#, kde-format
 msgid "Select GTK Theme Archive"
 msgstr "GTK தோற்றத்திட்ட பெட்டகத்தை தேர்வு செய்தல்"
 
-#: ui/GtkStylePage.qml:145
+#: ui/GtkStylePage.qml:162
 #, kde-format
 msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
 msgstr "GTK தோற்றத்திட்ட பெட்டகம் (*.tar.xz *.tar.gz *.tar.bz2)"

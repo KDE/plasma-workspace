@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmstyle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:11+0000\n"
+"POT-Creation-Date: 2026-11-29 01:10+0000\n"
 "PO-Revision-Date: 2004-07-04 17:23+0100\n"
 "Last-Translator: KD at KGyfieithu <kyfieithu@dotmon.com>\n"
 "Language-Team: Cymraeg <cy@li.org>\n"
@@ -252,14 +252,20 @@ msgstr "Dan&gos eiconau ar fotymau"
 msgid "Show icons in menus"
 msgstr "Dan&gos eiconau ar fotymau"
 
+#. i18n: ectx: label, entry (colorizeAdwaita), group (KDE)
+#: stylesettings.kcfg:25 ui/GtkStylePage.qml:137
+#, kde-format
+msgid "Colorize Adwaita apps"
+msgstr ""
+
 #. i18n: ectx: label, entry (toolButtonStyle), group (Toolbar style)
-#: stylesettings.kcfg:27
+#: stylesettings.kcfg:31
 #, kde-format
 msgid "Main toolbar label"
 msgstr ""
 
 #. i18n: ectx: label, entry (toolButtonStyleOtherToolbars), group (Toolbar style)
-#: stylesettings.kcfg:31
+#: stylesettings.kcfg:35
 #, kde-format
 msgid "Secondary toolbar label"
 msgstr ""
@@ -320,47 +326,47 @@ msgstr "Testun Dan Eiconau"
 msgid "Secondary toolbar label:"
 msgstr ""
 
-#: ui/GtkStylePage.qml:17
+#: ui/GtkStylePage.qml:18
 #, fuzzy, kde-format
 #| msgid "Application Level"
 msgid "GNOME/GTK Application Style"
 msgstr "Safon Cymhwysiant"
 
-#: ui/GtkStylePage.qml:38
+#: ui/GtkStylePage.qml:39
 #, kde-format
 msgctxt "@action:button"
 msgid "Install from File…"
 msgstr ""
 
-#: ui/GtkStylePage.qml:43
+#: ui/GtkStylePage.qml:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Get New…"
 msgstr ""
 
-#: ui/GtkStylePage.qml:60
+#: ui/GtkStylePage.qml:61
 #, kde-format
 msgid "GTK theme:"
 msgstr ""
 
-#: ui/GtkStylePage.qml:93
+#: ui/GtkStylePage.qml:94
 #, kde-format
 msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
 msgid "GTK %1"
 msgstr ""
 
-#: ui/GtkStylePage.qml:111
+#: ui/GtkStylePage.qml:112
 #, fuzzy, kde-format
 #| msgid "Preview"
 msgid "Preview…"
 msgstr "Rhagolwg"
 
-#: ui/GtkStylePage.qml:117
+#: ui/GtkStylePage.qml:118
 #, kde-format
 msgid "Preview supports GTK4 themes only"
 msgstr ""
 
-#: ui/GtkStylePage.qml:130
+#: ui/GtkStylePage.qml:131
 #, kde-format
 msgctxt "@info %1 is a list of GTK versions"
 msgid ""
@@ -370,10 +376,15 @@ msgstr ""
 
 #: ui/GtkStylePage.qml:143
 #, kde-format
+msgid "Apply the Plasma color-scheme to Adwaita styled GTK 4 apps."
+msgstr ""
+
+#: ui/GtkStylePage.qml:160
+#, kde-format
 msgid "Select GTK Theme Archive"
 msgstr ""
 
-#: ui/GtkStylePage.qml:145
+#: ui/GtkStylePage.qml:162
 #, kde-format
 msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
 msgstr ""
