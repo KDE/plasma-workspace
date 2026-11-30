@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 01:10+0000\n"
-"PO-Revision-Date: 2026-09-10 06:16+0200\n"
+"PO-Revision-Date: 2026-11-29 06:30+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: gtkpage.cpp:83
 #, kde-format
@@ -247,7 +247,7 @@ msgstr "მენიუებში ხატულების ჩვენე�
 #: stylesettings.kcfg:25 ui/GtkStylePage.qml:137
 #, kde-format
 msgid "Colorize Adwaita apps"
-msgstr ""
+msgstr "Adwaita-ის აპლიკაციების გაფერადება"
 
 #. i18n: ectx: label, entry (toolButtonStyle), group (Toolbar style)
 #: stylesettings.kcfg:31
@@ -338,7 +338,7 @@ msgstr "GTK-ის თემა:"
 #, kde-format
 msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
 msgid "GTK %1"
-msgstr ""
+msgstr "GTK %1"
 
 #: ui/GtkStylePage.qml:112
 #, kde-format
@@ -348,7 +348,7 @@ msgstr "გადახედვა…"
 #: ui/GtkStylePage.qml:118
 #, kde-format
 msgid "Preview supports GTK4 themes only"
-msgstr ""
+msgstr "მინიატურას, მხოლოდ, GTK4-ის თემების მხარდაჭერა აქვს"
 
 #: ui/GtkStylePage.qml:131
 #, kde-format
@@ -357,11 +357,15 @@ msgid ""
 "This theme does not support GTK %1. Applications built with those versions "
 "will fall back to GTK defaults."
 msgstr ""
+"ამ თემას GTK %1-ის მხარდაჭერა არ აქვს. აპლიკაციები, რომლებიც ამ ვერსიებითაა "
+"აგებული, GTK-ის ნაგულისხმევ ვერსიებზე გადაერთვება."
 
 #: ui/GtkStylePage.qml:143
 #, kde-format
 msgid "Apply the Plasma color-scheme to Adwaita styled GTK 4 apps."
 msgstr ""
+"Plasma-ის ფერთა სქემების გადატარება Adwaita-ის სტილების მქონე GTK 4-ის "
+"აპლიკაციებზე."
 
 #: ui/GtkStylePage.qml:160
 #, kde-format

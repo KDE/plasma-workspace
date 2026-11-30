@@ -22,7 +22,7 @@ msgstr ""
 "Project-Id-Version: kcmstyle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 01:10+0000\n"
-"PO-Revision-Date: 2026-11-28 15:10+0200\n"
+"PO-Revision-Date: 2026-11-29 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -273,7 +273,7 @@ msgstr "Показывать значки в меню"
 #: stylesettings.kcfg:25 ui/GtkStylePage.qml:137
 #, kde-format
 msgid "Colorize Adwaita apps"
-msgstr ""
+msgstr "Раскрашивать приложения Adwaita"
 
 #. i18n: ectx: label, entry (toolButtonStyle), group (Toolbar style)
 #: stylesettings.kcfg:31
@@ -389,7 +389,7 @@ msgstr ""
 #: ui/GtkStylePage.qml:143
 #, kde-format
 msgid "Apply the Plasma color-scheme to Adwaita styled GTK 4 apps."
-msgstr ""
+msgstr "Применять цветовую схему Plasma к приложениям GTK 4 в стиле Adwaita."
 
 #: ui/GtkStylePage.qml:160
 #, kde-format

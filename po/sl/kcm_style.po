@@ -2,7 +2,7 @@
 # translation of kcmstyle.po to Slovenian
 # KDEBASE TRANSLATION TO SLOVENIAN LANGUAGE.
 # Copyright (C) 2001,2002, 2003, 2004 Free Software Foundation, Inc.
-# $Id: kcm_style.po 1754858 2026-11-29 01:52:23Z scripty $
+# $Id: kcm_style.po 1754906 2026-11-30 01:46:14Z scripty $
 # $Source$
 #
 # Roman Maurer <roman.maurer@amis.net>, 2000.
@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: kcmstyle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 01:10+0000\n"
-"PO-Revision-Date: 2026-09-10 07:23+0200\n"
+"PO-Revision-Date: 2026-11-29 20:09+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -26,7 +26,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: gtkpage.cpp:83
 #, kde-format
@@ -260,7 +260,7 @@ msgstr "Pokaži ikone v menijih"
 #: stylesettings.kcfg:25 ui/GtkStylePage.qml:137
 #, kde-format
 msgid "Colorize Adwaita apps"
-msgstr ""
+msgstr "Obarvaj aplikacije Adwaita"
 
 #. i18n: ectx: label, entry (toolButtonStyle), group (Toolbar style)
 #: stylesettings.kcfg:31
@@ -351,7 +351,7 @@ msgstr "Tema GTK:"
 #, kde-format
 msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
 msgid "GTK %1"
-msgstr ""
+msgstr "GTK %1"
 
 #: ui/GtkStylePage.qml:112
 #, kde-format
@@ -361,7 +361,7 @@ msgstr "Predogled…"
 #: ui/GtkStylePage.qml:118
 #, kde-format
 msgid "Preview supports GTK4 themes only"
-msgstr ""
+msgstr "Predogled podpira samo teme GTK4"
 
 #: ui/GtkStylePage.qml:131
 #, kde-format
@@ -370,11 +370,13 @@ msgid ""
 "This theme does not support GTK %1. Applications built with those versions "
 "will fall back to GTK defaults."
 msgstr ""
+"Ta tema ne podpira GTK %1. Aplikacije, izdelane s temi različicami, bodo "
+"uporabljale privzete nastavitve GTK."
 
 #: ui/GtkStylePage.qml:143
 #, kde-format
 msgid "Apply the Plasma color-scheme to Adwaita styled GTK 4 apps."
-msgstr ""
+msgstr "Uporabi barvno shemo Plasma za aplikacije GTK 4 v slogu Adwaita."
 
 #: ui/GtkStylePage.qml:160
 #, kde-format

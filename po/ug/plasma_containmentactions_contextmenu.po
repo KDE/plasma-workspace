@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_containmentactions_contextmenu\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-11-29 07:24+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -18,54 +18,54 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.9\n"
 
-#: menu.cpp:107
+#: menu.cpp:110
 #, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "Show KRunner"
 msgstr "KRunner نى كۆرسەت"
 
-#: menu.cpp:112
+#: menu.cpp:115
 #, kde-format
 msgid "Open Terminal"
 msgstr "تېرمىنال ئاچ"
 
-#: menu.cpp:116
+#: menu.cpp:119
 #, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "Lock Screen"
 msgstr "ئېكراننى قۇلۇپلا"
 
-#: menu.cpp:125
+#: menu.cpp:128
 #, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "Show Logout Screen"
 msgstr "تىزىمدىن چىقىش ئېكرانىنى كۆرسەت"
 
-#: menu.cpp:130
+#: menu.cpp:133
 #, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "Display Configuration"
 msgstr "كۆرسەتكۈچ سەپلىمىسى"
 
-#: menu.cpp:278
+#: menu.cpp:300
 #, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "Configure Contextual Menu Plugin"
 msgstr "مەزمۇن تىزىملىك قىستۇرمىسىنى سەپلە"
 
-#: menu.cpp:288
+#: menu.cpp:310
 #, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "[Other Actions]"
 msgstr "[باشقا مەشغۇلات]"
 
-#: menu.cpp:291
+#: menu.cpp:313
 #, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "Wallpaper Actions"
 msgstr "تام قەغەز مەشغۇلاتى"
 
-#: menu.cpp:295
+#: menu.cpp:317
 #, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "[Separator]"

@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 01:10+0000\n"
-"PO-Revision-Date: 2026-11-28 09:02+0100\n"
+"PO-Revision-Date: 2026-11-29 11:48+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -265,7 +265,7 @@ msgstr "Mostra les icones als menús"
 #: stylesettings.kcfg:25 ui/GtkStylePage.qml:137
 #, kde-format
 msgid "Colorize Adwaita apps"
-msgstr ""
+msgstr "Acoloreix les aplicacions Adwaita"
 
 #. i18n: ectx: label, entry (toolButtonStyle), group (Toolbar style)
 #: stylesettings.kcfg:31
@@ -382,6 +382,8 @@ msgstr ""
 #, kde-format
 msgid "Apply the Plasma color-scheme to Adwaita styled GTK 4 apps."
 msgstr ""
+"Aplica l'esquema de colors del Plasma a les aplicacions GTK 4 amb estil "
+"Adwaita."
 
 #: ui/GtkStylePage.qml:160
 #, kde-format

@@ -11,15 +11,15 @@ msgstr ""
 "Project-Id-Version: kcmstyle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 01:10+0000\n"
-"PO-Revision-Date: 2026-09-10 12:36+0200\n"
-"Last-Translator: Libor Filipek <libor.filipek@gmail.com>\n"
+"PO-Revision-Date: 2026-11-29 12:41+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: gtkpage.cpp:83
 #, kde-format
@@ -257,7 +257,7 @@ msgstr "Zobrazovat ikony v nabídkách"
 #: stylesettings.kcfg:25 ui/GtkStylePage.qml:137
 #, kde-format
 msgid "Colorize Adwaita apps"
-msgstr ""
+msgstr "Obarvit aplikace Adwaita"
 
 #. i18n: ectx: label, entry (toolButtonStyle), group (Toolbar style)
 #: stylesettings.kcfg:31
@@ -349,7 +349,7 @@ msgstr "Motiv GTK:"
 #, kde-format
 msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
 msgid "GTK %1"
-msgstr ""
+msgstr "GTK %1"
 
 #: ui/GtkStylePage.qml:112
 #, kde-format
@@ -359,7 +359,7 @@ msgstr "Náhled…"
 #: ui/GtkStylePage.qml:118
 #, kde-format
 msgid "Preview supports GTK4 themes only"
-msgstr ""
+msgstr "Náhled podporuje pouze motivy GTK4"
 
 #: ui/GtkStylePage.qml:131
 #, kde-format
@@ -368,11 +368,13 @@ msgid ""
 "This theme does not support GTK %1. Applications built with those versions "
 "will fall back to GTK defaults."
 msgstr ""
+"Tento motiv nepodporuje GTK %1. Aplikace vytvořené s těmito verzemi budou "
+"používat výchozí nastavení GTK."
 
 #: ui/GtkStylePage.qml:143
 #, kde-format
 msgid "Apply the Plasma color-scheme to Adwaita styled GTK 4 apps."
-msgstr ""
+msgstr "Použít barevné schéma Plasma na aplikace GTK 4 ve stylu Adwaita."
 
 #: ui/GtkStylePage.qml:160
 #, kde-format

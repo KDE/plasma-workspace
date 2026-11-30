@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 17:09+0000\n"
+"POT-Creation-Date: 2026-11-29 18:41+0000\n"
 "PO-Revision-Date: 2014-08-21 16:22+0200\n"
 "Last-Translator: Sönke Dibbern <s_dibbern@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -119,6 +119,58 @@ msgstr ""
 #, fuzzy, kde-format
 msgid "Favorites"
 msgstr "Na de Leestekens tofögen"
+
+#: qml/IconButton.qml:30
+#, fuzzy, kde-format
+#| msgid "Icon"
+msgctxt "@label prefix for icon-only button"
+msgid "Icon:"
+msgstr "Lüttbild"
+
+#: qml/IconButton.qml:41
+#, kde-format
+msgctxt "@action:button %1 is widget name"
+msgid "Change %1's icon"
+msgstr ""
+
+#: qml/IconButton.qml:42
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Current icon is %1. Click to open menu to change the current icon or reset "
+"to the default icon."
+msgstr ""
+
+#: qml/IconButton.qml:46
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Icon name is \"%1\""
+msgstr ""
+
+#: qml/IconButton.qml:113
+#, kde-format
+msgctxt "@item:inmenu Open icon chooser dialog"
+msgid "Choose…"
+msgstr ""
+
+#: qml/IconButton.qml:115
+#, fuzzy, kde-format
+#| msgid "Choose an image"
+msgctxt "@info:whatsthis"
+msgid "Choose an icon for %1"
+msgstr "Bitte en Bild utsöken"
+
+#: qml/IconButton.qml:119
+#, kde-format
+msgctxt "@item:inmenu Reset icon to default"
+msgid "Reset to default icon"
+msgstr ""
+
+#: qml/IconButton.qml:125
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove icon"
+msgstr ""
 
 #: recentusagemodel.cpp:143
 #, kde-format
@@ -362,11 +414,6 @@ msgstr ""
 #~ msgid "Show In Favorites"
 #~ msgstr "Na de Leestekens tofögen"
 
-#, fuzzy
-#~| msgid "Icon"
-#~ msgid "Icon:"
-#~ msgstr "Lüttbild"
-
 #~ msgid "Show applications as:"
 #~ msgstr "Programmen so wiesen:"
 
@@ -501,9 +548,6 @@ msgstr ""
 
 #~ msgid "Use custom image:"
 #~ msgstr "Egen Lüttbild bruken:"
-
-#~ msgid "Choose an image"
-#~ msgstr "Bitte en Bild utsöken"
 
 #~ msgid "Image Files (*.png *.jpg *.jpeg *.bmp *.svg *.svgz)"
 #~ msgstr "Bilddateien (*.png *.jpg *.jpeg *.bmp *.svg *.svgz)"

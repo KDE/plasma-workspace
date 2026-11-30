@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 17:09+0000\n"
+"POT-Creation-Date: 2026-11-29 18:41+0000\n"
 "PO-Revision-Date: 2026-04-23 09:33+0200\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -116,6 +116,57 @@ msgstr "Computator"
 #, kde-format
 msgid "Favorites"
 msgstr "Favoritos"
+
+#: qml/IconButton.qml:30
+#, fuzzy, kde-format
+#| msgid "Icon"
+msgctxt "@label prefix for icon-only button"
+msgid "Icon:"
+msgstr "Icone"
+
+#: qml/IconButton.qml:41
+#, kde-format
+msgctxt "@action:button %1 is widget name"
+msgid "Change %1's icon"
+msgstr ""
+
+#: qml/IconButton.qml:42
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Current icon is %1. Click to open menu to change the current icon or reset "
+"to the default icon."
+msgstr ""
+
+#: qml/IconButton.qml:46
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Icon name is \"%1\""
+msgstr ""
+
+#: qml/IconButton.qml:113
+#, kde-format
+msgctxt "@item:inmenu Open icon chooser dialog"
+msgid "Choose…"
+msgstr ""
+
+#: qml/IconButton.qml:115
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Choose an icon for %1"
+msgstr ""
+
+#: qml/IconButton.qml:119
+#, kde-format
+msgctxt "@item:inmenu Reset icon to default"
+msgid "Reset to default icon"
+msgstr ""
+
+#: qml/IconButton.qml:125
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove icon"
+msgstr ""
 
 #: recentusagemodel.cpp:143
 #, kde-format
@@ -349,11 +400,6 @@ msgstr "Actiones de systema"
 #~| msgid "Add to Favorites"
 #~ msgid "Show In Favorites"
 #~ msgstr "Adde a favoritos"
-
-#, fuzzy
-#~| msgid "Icon"
-#~ msgid "Icon:"
-#~ msgstr "Icone"
 
 #~ msgid "Show applications as:"
 #~ msgstr "Monstra applicationes como:"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkicker\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 17:09+0000\n"
+"POT-Creation-Date: 2026-11-29 18:41+0000\n"
 "PO-Revision-Date: 2026-05-16 13:53+0200\n"
 "Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -119,6 +119,61 @@ msgstr "Rechner"
 #, kde-format
 msgid "Favorites"
 msgstr "Favoriten"
+
+#: qml/IconButton.qml:30
+#, fuzzy, kde-format
+#| msgid "Icon:"
+msgctxt "@label prefix for icon-only button"
+msgid "Icon:"
+msgstr "Symbol:"
+
+#: qml/IconButton.qml:41
+#, kde-format
+msgctxt "@action:button %1 is widget name"
+msgid "Change %1's icon"
+msgstr ""
+
+#: qml/IconButton.qml:42
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Current icon is %1. Click to open menu to change the current icon or reset "
+"to the default icon."
+msgstr ""
+
+#: qml/IconButton.qml:46
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Icon name is \"%1\""
+msgstr ""
+
+#: qml/IconButton.qml:113
+#, fuzzy, kde-format
+#| msgctxt "@item:inmenu Open icon chooser dialog"
+#| msgid "Choose..."
+msgctxt "@item:inmenu Open icon chooser dialog"
+msgid "Choose…"
+msgstr "Auswählen ..."
+
+#: qml/IconButton.qml:115
+#, fuzzy, kde-format
+#| msgid "Choose an image"
+msgctxt "@info:whatsthis"
+msgid "Choose an icon for %1"
+msgstr "Wählen Sie ein Bild"
+
+#: qml/IconButton.qml:119
+#, fuzzy, kde-format
+#| msgid "Restore Tabs to Default"
+msgctxt "@item:inmenu Reset icon to default"
+msgid "Reset to default icon"
+msgstr "Unterfenster zurücksetzen"
+
+#: qml/IconButton.qml:125
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove icon"
+msgstr ""
 
 #: recentusagemodel.cpp:143
 #, kde-format
@@ -364,13 +419,6 @@ msgstr "Systemfunktionen"
 #~ msgid "Show In Favorites"
 #~ msgstr "In Favoriten anzeigen"
 
-#~ msgid "Icon:"
-#~ msgstr "Symbol:"
-
-#~ msgctxt "@item:inmenu Open icon chooser dialog"
-#~ msgid "Choose..."
-#~ msgstr "Auswählen ..."
-
 #~ msgctxt "@item:inmenu Reset icon to default"
 #~ msgid "Clear Icon"
 #~ msgstr "Symbol zurücksetzen"
@@ -502,9 +550,6 @@ msgstr "Systemfunktionen"
 
 #~ msgid "Use custom image:"
 #~ msgstr "Eigenes Bild verwenden:"
-
-#~ msgid "Choose an image"
-#~ msgstr "Wählen Sie ein Bild"
 
 #~ msgid "Image Files (*.png *.jpg *.jpeg *.bmp *.svg *.svgz)"
 #~ msgstr "Bilddateien (*.png *.jpg *.jpeg *.bmp *.svg *.svgz)"
@@ -712,9 +757,6 @@ msgstr "Systemfunktionen"
 
 #~ msgid "Show Desktop Tool Box"
 #~ msgstr "Werkzeugkasten der Arbeitsfläche anzeigen"
-
-#~ msgid "Restore Tabs to Default"
-#~ msgstr "Unterfenster zurücksetzen"
 
 #~ msgid ""
 #~ "Are you sure you want to restore tabs?\n"

@@ -42,13 +42,13 @@ msgstr "Přidat novou událost"
 #, kde-format
 msgctxt "@action:button"
 msgid "Collapse"
-msgstr ""
+msgstr "Svinout"
 
 #: CalendarView.qml:421
 #, kde-format
 msgctxt "@action:button"
 msgid "Expand"
-msgstr ""
+msgstr "Rozvinout"
 
 #: CalendarView.qml:442
 #, kde-format

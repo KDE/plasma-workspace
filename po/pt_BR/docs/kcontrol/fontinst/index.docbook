@@ -22,7 +22,7 @@
 ><affiliation
 ><address
 > <email
->marcus.gama@gmail.com</email
+>marcus.gama@kde.org</email
 ></address
 ></affiliation
 ><contrib
@@ -51,7 +51,7 @@
 >Gerenciamento de fontes</title>
 
 <para
->Este módulo é responsável por instalar, desinstalar, visualizar e gerenciar as suas fontes.</para>
+>Este aplicativo é responsável por instalar, desinstalar, visualizar e gerenciar as suas fontes.</para>
 
 <sect2 id="font-groups">
 <title
