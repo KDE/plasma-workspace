@@ -35,7 +35,7 @@ DelegateChooser {
         delegate: MapPolygon {
             id: mapPolygon
             required property var modelData
-            readonly property string tzid: modelData?.properties?.tzid || parent.tzid || ""
+            readonly property string tzid: modelData?.properties?.tzid || parent?.tzid || ""
             readonly property var centroid: {
                 let raw = modelData?.properties?.centroid || parent?.modelData?.properties?.centroid || [0, 0]
                 return QtPositioning.coordinate(raw[1], raw[0])
