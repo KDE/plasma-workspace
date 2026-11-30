@@ -12,7 +12,7 @@ SPDX-License-Identifier: GPL-2.0-or-later
   <action id="org.kde.localegenhelper.enableLocales">
     <message>Authentication is required to generate the system locale</message>
     <defaults>
-      <allow_active>auth_self</allow_active>
+      <allow_active>auth_admin</allow_active>
     </defaults>
   </action>
 
