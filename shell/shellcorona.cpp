@@ -2360,12 +2360,12 @@ void ShellCorona::populateAddPanelsMenu()
     const KPluginMetaData emptyInfo;
 
     const QList<KPluginMetaData> panelContainmentPlugins = Plasma::PluginLoader::listContainmentsMetaDataOfType(QStringLiteral("Panel"));
-    QMap<QString, QPair<KPluginMetaData, KPluginMetaData>> sorted;
+    QMap<QString, std::pair<KPluginMetaData, KPluginMetaData>> sorted;
     for (const KPluginMetaData &plugin : panelContainmentPlugins) {
         if (plugin.rawData().value(u"NoDisplay").toBool()) {
             continue;
         }
-        sorted.insert(plugin.name(), qMakePair(plugin, KPluginMetaData()));
+        sorted.insert(plugin.name(), std::make_pair(plugin, KPluginMetaData()));
     }
 
     auto filter = [](const KPluginMetaData &md) -> bool {
@@ -2373,14 +2373,14 @@ void ShellCorona::populateAddPanelsMenu()
     };
     const QList<KPluginMetaData> templates = KPackage::PackageLoader::self()->findPackages(QStringLiteral("Plasma/LayoutTemplate"), QString(), filter);
     for (const auto &tpl : templates) {
-        sorted.insert(tpl.name(), qMakePair(emptyInfo, tpl));
+        sorted.insert(tpl.name(), std::make_pair(emptyInfo, tpl));
     }
 
-    QMapIterator<QString, QPair<KPluginMetaData, KPluginMetaData>> it(sorted);
+    QMapIterator<QString, std::pair<KPluginMetaData, KPluginMetaData>> it(sorted);
     KPackage::Package package = KPackage::PackageLoader::self()->loadPackage(QStringLiteral("Plasma/LayoutTemplate"));
     while (it.hasNext()) {
         it.next();
-        QPair<KPluginMetaData, KPluginMetaData> pair = it.value();
+        std::pair<KPluginMetaData, KPluginMetaData> pair = it.value();
         if (pair.first.isValid()) {
             KPluginMetaData plugin = pair.first;
             QAction *action = m_addPanelsMenu->addAction(i18nc("Creates an empty containment (%1 is the containment name)", "Empty %1", plugin.name()));

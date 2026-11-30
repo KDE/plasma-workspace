@@ -508,7 +508,7 @@ void Notification::Private::processPortalProperties(const QVariantMap &props)
         } else {
             const QDBusArgument iconArg = iconValue.value<QDBusArgument>();
             if (iconArg.currentSignature() == "(sv)"_L1) {
-                const auto iconPair = qdbus_cast<QPair<QString, QDBusVariant>>(iconArg);
+                const auto iconPair = qdbus_cast<std::pair<QString, QDBusVariant>>(iconArg);
 
                 if (iconPair.first == "themed"_L1) {
                     const QStringList iconNames = iconPair.second.variant().toStringList();

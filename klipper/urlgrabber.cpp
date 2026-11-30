@@ -207,7 +207,7 @@ void URLGrabber::actionMenu(HistoryItemConstPtr item, bool automatically_invoked
                 if (!command.icon.isEmpty())
                     action->setIcon(QIcon::fromTheme(command.icon));
 
-                m_myCommandMapper.insert(id, qMakePair(clipAct, i));
+                m_myCommandMapper.insert(id, std::make_pair(clipAct, i));
                 m_myMenu->addAction(action);
             }
         }
@@ -239,7 +239,7 @@ void URLGrabber::slotItemSelected(QAction *action)
     }
 
     // first is action ptr, second is command index
-    QPair<ClipAction *, int> actionCommand = m_myCommandMapper.value(id);
+    std::pair<ClipAction *, int> actionCommand = m_myCommandMapper.value(id);
 
     if (actionCommand.first)
         execute(actionCommand.first, actionCommand.second);

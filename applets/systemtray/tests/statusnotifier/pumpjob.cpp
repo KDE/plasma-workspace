@@ -54,8 +54,8 @@ void PumpJob::init()
 {
     Q_EMIT description(this,
                        i18n("Pump Job"),
-                       qMakePair(i18n("Source"), QStringLiteral("this is the source")),
-                       qMakePair(i18n("Destination"), QStringLiteral("destination, baby")));
+                       std::make_pair(i18n("Source"), QStringLiteral("this is the source")),
+                       std::make_pair(i18n("Destination"), QStringLiteral("destination, baby")));
     d->timer->start();
 }
 

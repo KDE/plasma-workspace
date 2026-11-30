@@ -254,9 +254,9 @@ void AbstractNotificationsModel::Private::removeRows(const QList<int> &rows)
     QList<int> rowsToBeRemoved(rows);
     std::ranges::sort(rowsToBeRemoved);
 
-    QList<QPair<int, int>> clearQueue;
+    QList<std::pair<int, int>> clearQueue;
 
-    QPair<int, int> clearRange{rowsToBeRemoved.constFirst(), rowsToBeRemoved.constFirst()};
+    std::pair<int, int> clearRange{rowsToBeRemoved.constFirst(), rowsToBeRemoved.constFirst()};
 
     for (int row : rowsToBeRemoved) {
         if (row > clearRange.second + 1) {

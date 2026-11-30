@@ -237,15 +237,15 @@ void TimeZoneModel::sortTimeZones()
 QStringList TimeZoneUtils::sortedTimeZones(const QStringList timeZones) const
 {
     const QDateTime now = QDateTime::currentDateTime();
-    QVector<QPair<int, QString>> offsetIdPairs;
+    QVector<std::pair<int, QString>> offsetIdPairs;
 
     for (const QString &tzId : timeZones) {
         QTimeZone timeZone = tzId == QLatin1String("Local") ? QTimeZone(QTimeZone::LocalTime) : QTimeZone(tzId.toUtf8());
         int offset = timeZone.offsetFromUtc(now); // Offset in seconds
-        offsetIdPairs.append(qMakePair(offset, tzId));
+        offsetIdPairs.append(std::make_pair(offset, tzId));
     }
 
-    std::sort(offsetIdPairs.begin(), offsetIdPairs.end(), [](const QPair<int, QString> &a, const QPair<int, QString> &b) {
+    std::sort(offsetIdPairs.begin(), offsetIdPairs.end(), [](const std::pair<int, QString> &a, const std::pair<int, QString> &b) {
         return a.first < b.first;
     });
 

@@ -83,7 +83,7 @@ public:
 
     QString originName() const;
 
-    // should we group the two into a QPair or something?
+    // should we group the two into a std::pair or something?
     QStringList actionNames() const;
     QStringList actionLabels() const;
     bool hasDefaultAction() const;

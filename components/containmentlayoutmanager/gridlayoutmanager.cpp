@@ -193,7 +193,7 @@ bool GridLayoutManager::isRectAvailable(const QRectF &rect)
 
     for (int row = cellItemGeom.top(); row <= cellItemGeom.bottom(); ++row) {
         for (int column = cellItemGeom.left(); column <= cellItemGeom.right(); ++column) {
-            if (!isCellAvailable(QPair<int, int>(row, column))) {
+            if (!isCellAvailable(std::pair<int, int>(row, column))) {
                 return false;
             }
         }
@@ -214,7 +214,7 @@ bool GridLayoutManager::assignSpaceImpl(ItemContainer *item, QRectF geometry)
 
     for (int row = cellItemGeom.top(); row <= cellItemGeom.bottom(); ++row) {
         for (int column = cellItemGeom.left(); column <= cellItemGeom.right(); ++column) {
-            QPair<int, int> cell(row, column);
+            std::pair<int, int> cell(row, column);
             m_grid.insert(cell, item);
             m_pointsForItem[item].insert(cell);
         }
@@ -339,12 +339,12 @@ QRect GridLayoutManager::cellBasedBoundingGeometry(const QRectF &geom) const
                  ceil((qreal)geom.height() / cellSize().height()));
 }
 
-bool GridLayoutManager::isOutOfBounds(const QPair<int, int> &cell) const
+bool GridLayoutManager::isOutOfBounds(const std::pair<int, int> &cell) const
 {
     return cell.first < 0 || cell.second < 0 || cell.first >= rows() || cell.second >= columns();
 }
 
-bool GridLayoutManager::isCellAvailable(const QPair<int, int> &cell) const
+bool GridLayoutManager::isCellAvailable(const std::pair<int, int> &cell) const
 {
     return !isOutOfBounds(cell) && !m_grid.contains(cell);
 }
@@ -354,10 +354,10 @@ QRectF GridLayoutManager::itemGeometry(QQuickItem *item) const
     return {item->property("x").toReal(), item->property("y").toReal(), item->width(), item->height()};
 }
 
-QPair<int, int>
-GridLayoutManager::nextCell(const QPair<int, int> &cell, AppletsLayout::PreferredLayoutDirection direction, AppletsLayout::WrapDirection wrap) const
+std::pair<int, int>
+GridLayoutManager::nextCell(const std::pair<int, int> &cell, AppletsLayout::PreferredLayoutDirection direction, AppletsLayout::WrapDirection wrap) const
 {
-    QPair<int, int> nCell = cell;
+    std::pair<int, int> nCell = cell;
 
     const int wrapStep = wrap == AppletsLayout::WrapBackward ? -1 : 1;
 
@@ -392,11 +392,12 @@ GridLayoutManager::nextCell(const QPair<int, int> &cell, AppletsLayout::Preferre
     return nCell;
 }
 
-QPair<int, int>
-GridLayoutManager::nextAvailableCell(const QPair<int, int> &cell, AppletsLayout::PreferredLayoutDirection direction, AppletsLayout::WrapDirection wrap) const
+std::pair<int, int> GridLayoutManager::nextAvailableCell(const std::pair<int, int> &cell,
+                                                         AppletsLayout::PreferredLayoutDirection direction,
+                                                         AppletsLayout::WrapDirection wrap) const
 {
     // Let's start from the nearest cell in the grid
-    QPair<int, int> nCell = {std::min(cell.first, rows() - 1), std::min(cell.second, columns() - 1)};
+    std::pair<int, int> nCell = {std::min(cell.first, rows() - 1), std::min(cell.second, columns() - 1)};
     const int wrapStep = wrap == AppletsLayout::WrapBackward ? -1 : 1;
 
     while (!isOutOfBounds(nCell)) {
@@ -421,13 +422,13 @@ GridLayoutManager::nextAvailableCell(const QPair<int, int> &cell, AppletsLayout:
         }
     }
 
-    return QPair<int, int>(-1, -1);
+    return std::pair<int, int>(-1, -1);
 }
 
-QPair<int, int>
-GridLayoutManager::nextTakenCell(const QPair<int, int> &cell, AppletsLayout::PreferredLayoutDirection direction, AppletsLayout::WrapDirection wrap) const
+std::pair<int, int>
+GridLayoutManager::nextTakenCell(const std::pair<int, int> &cell, AppletsLayout::PreferredLayoutDirection direction, AppletsLayout::WrapDirection wrap) const
 {
-    QPair<int, int> nCell = {std::min(cell.first, rows() - 1), std::min(cell.second, columns() - 1)};
+    std::pair<int, int> nCell = {std::min(cell.first, rows() - 1), std::min(cell.second, columns() - 1)};
     while (!isOutOfBounds(nCell)) {
         nCell = nextCell(nCell, direction, wrap);
 
@@ -454,15 +455,15 @@ GridLayoutManager::nextTakenCell(const QPair<int, int> &cell, AppletsLayout::Pre
         }
     }
 
-    return QPair<int, int>(-1, -1);
+    return std::pair<int, int>(-1, -1);
 }
 
-int GridLayoutManager::freeSpaceInDirection(const QPair<int, int> &cell,
+int GridLayoutManager::freeSpaceInDirection(const std::pair<int, int> &cell,
                                             AppletsLayout::PreferredLayoutDirection direction,
                                             AppletsLayout::WrapDirection wrap,
                                             int maxCellsNeeded) const
 {
-    QPair<int, int> nCell = cell;
+    std::pair<int, int> nCell = cell;
 
     int avail = 0;
 
@@ -491,7 +492,7 @@ QRectF GridLayoutManager::nextAvailableSpace(ItemContainer *item,
 
     QSize partialSize;
 
-    QPair<int, int> cell(itemCellGeom.y(), itemCellGeom.x());
+    std::pair<int, int> cell(itemCellGeom.y(), itemCellGeom.x());
     if (direction == AppletsLayout::AppletsLayout::RightToLeft) {
         cell.second += itemCellGeom.width();
     } else if (direction == AppletsLayout::AppletsLayout::BottomToTop) {
@@ -508,7 +509,7 @@ QRectF GridLayoutManager::nextAvailableSpace(ItemContainer *item,
 
             int currentRow = cell.first;
             for (; currentRow < cell.first + itemCellGeom.height(); ++currentRow) {
-                const int freeRow = freeSpaceInDirection(QPair<int, int>(currentRow, cell.second), direction, wrap, itemCellGeom.width());
+                const int freeRow = freeSpaceInDirection(std::pair<int, int>(currentRow, cell.second), direction, wrap, itemCellGeom.width());
 
                 partialSize.setWidth(qMin(partialSize.width(), freeRow));
 
@@ -529,7 +530,7 @@ QRectF GridLayoutManager::nextAvailableSpace(ItemContainer *item,
 
             int currentColumn = cell.second;
             for (; currentColumn < cell.second + itemCellGeom.width(); ++currentColumn) {
-                const int freeColumn = freeSpaceInDirection(QPair<int, int>(cell.first, currentColumn), direction, wrap, itemCellGeom.height());
+                const int freeColumn = freeSpaceInDirection(std::pair<int, int>(cell.first, currentColumn), direction, wrap, itemCellGeom.height());
 
                 partialSize.setHeight(qMin(partialSize.height(), freeColumn));
 

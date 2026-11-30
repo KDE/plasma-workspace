@@ -7,13 +7,13 @@
 #pragma once
 
 #include <QIcon>
-#include <QPair>
 #include <QSortFilterProxyModel>
 #include <QStandardItem>
+#include <utility>
 
 namespace KCategorizedItemsViewModels
 {
-typedef QPair<QString, QVariant> Filter;
+typedef std::pair<QString, QVariant> Filter;
 
 /**
  * Abstract class that needs to be implemented and used with the ItemModel

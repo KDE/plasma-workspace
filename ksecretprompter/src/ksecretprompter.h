@@ -18,7 +18,7 @@ class KSecretPrompter : public QObject, protected QDBusContext
     Q_OBJECT
 
 public:
-    using Id = QPair<QString, QString>;
+    using Id = std::pair<QString, QString>;
     KSecretPrompter(QObject *parent = nullptr);
 
 public Q_SLOTS:

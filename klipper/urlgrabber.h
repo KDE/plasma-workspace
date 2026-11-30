@@ -95,7 +95,7 @@ private:
     std::shared_ptr<const HistoryItem> m_myClipItem;
 
     // holds mappings of menu action IDs to action commands (action+cmd index in it)
-    QHash<QString, QPair<ClipAction *, int>> m_myCommandMapper;
+    QHash<QString, std::pair<ClipAction *, int>> m_myCommandMapper;
     std::unique_ptr<QMenu, QScopedPointerDeleteLater> m_myMenu;
     QTimer *m_myPopupKillTimer;
     int m_myPopupKillTimeout;

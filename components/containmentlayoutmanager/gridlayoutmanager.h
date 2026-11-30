@@ -67,25 +67,27 @@ private:
     inline QRect cellBasedBoundingGeometry(const QRectF &geom) const;
 
     // true if the cell is out of the bounds of the containment
-    inline bool isOutOfBounds(const QPair<int, int> &cell) const;
+    inline bool isOutOfBounds(const std::pair<int, int> &cell) const;
 
     // True if the space for the given cell is available
-    inline bool isCellAvailable(const QPair<int, int> &cell) const;
+    inline bool isCellAvailable(const std::pair<int, int> &cell) const;
 
     // Returns the qrect geometry for an item
     inline QRectF itemGeometry(QQuickItem *item) const;
 
     // The next cell given the direction
-    QPair<int, int> nextCell(const QPair<int, int> &cell, AppletsLayout::PreferredLayoutDirection direction, AppletsLayout::WrapDirection wrap) const;
+    std::pair<int, int> nextCell(const std::pair<int, int> &cell, AppletsLayout::PreferredLayoutDirection direction, AppletsLayout::WrapDirection wrap) const;
 
     // The next cell that is available given the direction
-    QPair<int, int> nextAvailableCell(const QPair<int, int> &cell, AppletsLayout::PreferredLayoutDirection direction, AppletsLayout::WrapDirection wrap) const;
+    std::pair<int, int>
+    nextAvailableCell(const std::pair<int, int> &cell, AppletsLayout::PreferredLayoutDirection direction, AppletsLayout::WrapDirection wrap) const;
 
     // The next cell that is has something in it given the direction
-    QPair<int, int> nextTakenCell(const QPair<int, int> &cell, AppletsLayout::PreferredLayoutDirection direction, AppletsLayout::WrapDirection wrap) const;
+    std::pair<int, int>
+    nextTakenCell(const std::pair<int, int> &cell, AppletsLayout::PreferredLayoutDirection direction, AppletsLayout::WrapDirection wrap) const;
 
     // How many cells are available in the row starting from the given cell and direction
-    int freeSpaceInDirection(const QPair<int, int> &cell,
+    int freeSpaceInDirection(const std::pair<int, int> &cell,
                              AppletsLayout::PreferredLayoutDirection direction,
                              AppletsLayout::WrapDirection wrap,
                              int maxCellsNeeded) const;
@@ -97,8 +99,8 @@ private:
 
     // What is the item that occupies the point. The point is expressed in cells rather than pixels. a qpair rather a QPointF as QHash doesn't support
     // identification by QPointF
-    QHash<QPair<int, int>, ItemContainer *> m_grid;
-    QHash<ItemContainer *, QSet<QPair<int, int>>> m_pointsForItem;
+    QHash<std::pair<int, int>, ItemContainer *> m_grid;
+    QHash<ItemContainer *, QSet<std::pair<int, int>>> m_pointsForItem;
 
     QHash<QString, Geom> m_parsedConfig;
     QSet<QString> m_restoredItemKeys;

@@ -587,15 +587,15 @@ void reloadSystemd()
 
 bool hasSystemdService(const QString &serviceName)
 {
-    qDBusRegisterMetaType<QPair<QString, QString>>();
-    qDBusRegisterMetaType<QList<QPair<QString, QString>>>();
+    qDBusRegisterMetaType<std::pair<QString, QString>>();
+    qDBusRegisterMetaType<QList<std::pair<QString, QString>>>();
     auto msg = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.systemd1"),
                                               QStringLiteral("/org/freedesktop/systemd1"),
                                               QStringLiteral("org.freedesktop.systemd1.Manager"),
                                               QStringLiteral("ListUnitFilesByPatterns"));
     msg << QStringList({QStringLiteral("enabled"), QStringLiteral("static"), QStringLiteral("linked"), QStringLiteral("linked-runtime")});
     msg << QStringList({serviceName});
-    QDBusReply<QList<QPair<QString, QString>>> reply = QDBusConnection::sessionBus().call(msg);
+    QDBusReply<QList<std::pair<QString, QString>>> reply = QDBusConnection::sessionBus().call(msg);
     if (!reply.isValid()) {
         return false;
     }
