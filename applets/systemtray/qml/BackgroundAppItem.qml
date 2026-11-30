@@ -62,7 +62,13 @@ AbstractItem {
     }
 
     function openContextMenu(pos = Qt.point(width/2, height/2)) {
-        contextMenu.open(pos)
+        if (taskIcon.inHiddenLayout) {
+            contextMenu.visualParent = taskIcon;
+            contextMenu.openRelative();
+        } else {
+            contextMenu.visualParent = null;
+            contextMenu.open(pos);
+        }
     }
 
     onActivated: pos => {
@@ -72,6 +78,8 @@ AbstractItem {
 
     Menu {
         id: contextMenu
+        placement: Menu.BottomPosedLeftAlignedPopup
+
         MenuItem {
             text: i18nc("@action:inmenu", "Quit %1", taskIcon.text)
             icon: "application-exit"
