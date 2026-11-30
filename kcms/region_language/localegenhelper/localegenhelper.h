@@ -14,8 +14,6 @@
 #include <QRegularExpression>
 #include <QTimer>
 
-#include <set>
-
 using namespace std::chrono;
 class LocaleGenHelper : public QObject, protected QDBusContext
 {
@@ -27,20 +25,10 @@ public:
 Q_SIGNALS:
     Q_SCRIPTABLE void success();
     Q_SCRIPTABLE void error(const QString &msg);
-private Q_SLOTS:
-    void enableLocalesPrivate(PolkitQt1::Authority::Result result);
-
 private:
     void handleLocaleGen(int statusCode, QProcess::ExitStatus status, QProcess *process);
-    bool editLocaleGen();
+    bool editLocaleGen(const QStringList &locales);
     void exitAfterTimeOut();
-    bool shouldGenerate();
-    void processLocales(const QStringList &locales);
-
-    std::atomic<bool> m_isGenerating = false;
-    bool m_comment = false;
-    std::set<QString> m_alreadyEnabled;
-    PolkitQt1::Authority *m_authority = nullptr;
-    QStringList m_locales;
+    QStringList shouldGenerate(const QStringList &locales);
     QTimer m_timer;
 };
