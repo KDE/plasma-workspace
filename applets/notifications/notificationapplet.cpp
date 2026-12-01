@@ -80,17 +80,6 @@ QQuickItem *NotificationApplet::systemTrayRepresentation() const
     return PlasmaQuick::AppletQuickItem::itemForApplet(c);
 }
 
-bool NotificationApplet::isPrimaryScreen(const QRect &rect) const
-{
-    QScreen *screen = QGuiApplication::primaryScreen();
-    if (!screen) {
-        return false;
-    }
-
-    // HACK
-    return rect == screen->geometry();
-}
-
 K_PLUGIN_CLASS_WITH_JSON(NotificationApplet, "metadata.json")
 
 #include "notificationapplet.moc"
