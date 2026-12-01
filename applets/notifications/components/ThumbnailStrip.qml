@@ -74,7 +74,7 @@ Item {
         dragImage: thumbnailer.hasPreview ? thumbnailer.image : thumbnailer.iconName
         dragUrl: thumbnailer.url
 
-        onActivated: thumbnailArea.modelInterface.openUrl(thumbnailer.url)
+        onActivated: thumbnailArea.modelInterface.openUrl(thumbnailer.url, thumbnailer.mimeType)
         onContextMenuRequested: (pos) => {
             // avoid menu button glowing if we didn't actually press it
             menuButton.checked = false;

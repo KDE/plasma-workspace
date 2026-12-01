@@ -149,10 +149,11 @@ ColumnLayout {
 
         PlasmaComponents3.Button {
             id: openButton
+            property string mimeType: fileInfo.mimeType
             width: Math.min(implicitWidth, jobItem.width - otherFileActionsButton.width - fileActionsRow.spacing)
             height: Math.max(implicitHeight, otherFileActionsButton.implicitHeight)
             text: i18nd("plasma_applet_org.kde.plasma.notifications", "Open")
-            onClicked: jobItem.modelInterface.openUrl(jobItem.modelInterface.jobDetails.effectiveDestUrl)
+            onClicked: jobItem.modelInterface.openUrl(jobItem.modelInterface.jobDetails.effectiveDestUrl, mimeType)
 
             states: [
                 State {
@@ -160,6 +161,7 @@ ColumnLayout {
                     PropertyChanges {
                         openButton.text: i18nd("plasma_applet_org.kde.plasma.notifications", "Open Containing Folder")
                         openButton.icon.name: "folder-open-symbolic"
+                        openButton.mimeType: "inode/directory"
                     }
                 },
                 State {

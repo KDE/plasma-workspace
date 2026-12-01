@@ -40,6 +40,21 @@ public:
     QWindow *focussedPlasmaDialog() const;
     QQuickItem *systemTrayRepresentation() const;
 
+    /*!
+     * Open the given URL using KIO::OpenUrlJob
+     *
+     * Qt.openUrlExternally goes via the portal but for Plasma any
+     * additional indirection is a source of potential problems.
+     *
+     * This method also allows to supply a mimeType, if already known
+     * in advance from e.g. FileInfo, which speeds up the launch.
+     * It also uses KNotificationJobUiDelegate.
+     *
+     * \param url The URL to open
+     * \param mimeType The mime type, if known in advance
+     */
+    Q_INVOKABLE void openUrl(const QUrl &url, const QString &mimeType = QString()) const;
+
 Q_SIGNALS:
     void focussedPlasmaDialogChanged();
 };

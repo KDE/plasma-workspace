@@ -17,6 +17,9 @@
 #include <PlasmaQuick/Dialog>
 #include <PlasmaQuick/PlasmaWindow>
 
+#include <KIO/OpenUrlJob>
+#include <KNotificationJobUiDelegate>
+
 void InputDisabler::makeTransparentForInput(QQuickItem *item)
 {
     if (item) {
@@ -78,6 +81,17 @@ QQuickItem *NotificationApplet::systemTrayRepresentation() const
     }
 
     return PlasmaQuick::AppletQuickItem::itemForApplet(c);
+}
+
+void NotificationApplet::openUrl(const QUrl &url, const QString &mimeType) const
+{
+    if (!url.isValid()) {
+        return;
+    }
+
+    auto *job = new KIO::OpenUrlJob(url, mimeType);
+    job->setUiDelegate(new KNotificationJobUiDelegate(KJobUiDelegate::AutoErrorHandlingEnabled));
+    job->start();
 }
 
 K_PLUGIN_CLASS_WITH_JSON(NotificationApplet, "metadata.json")

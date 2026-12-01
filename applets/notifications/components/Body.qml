@@ -36,7 +36,7 @@ Kirigami.SelectableLabel {
     // Selectable only when we are in desktop mode
     selectByMouse: !Kirigami.Settings.tabletMode
 
-    onLinkActivated: link => Qt.openUrlExternally(link)
+    onLinkActivated: link => modelInterface.openUrl(link, "")
 
     onClicked: modelInterface.bodyClicked()
 

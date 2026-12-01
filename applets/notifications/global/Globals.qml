@@ -642,8 +642,8 @@ QtObject {
                     const behavior = resident ? NotificationManager.Notifications.None : NotificationManager.Notifications.Close;
                     globals.popupNotificationsModel.reply(globals.popupNotificationsModel.index(index, 0), text, behavior);
                 }
-                onOpenUrl: url => {
-                    Qt.openUrlExternally(url);
+                onOpenUrl: (url, mimeType) => {
+                    plasmoid.openUrl(url, mimeType);
                     // Client isn't informed of this action, so we always hide the popup
                     if (resident) {
                         model.expired = true;

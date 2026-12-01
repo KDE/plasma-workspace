@@ -295,7 +295,7 @@ PlasmaExtras.Representation {
                 // Trigger thumbnail URL if there's one
                 var urls = fullRepresentationRoot.historyModel.data(idx, NotificationManager.Notifications.UrlsRole);
                 if (urls && urls.length === 1) {
-                    Qt.openUrlExternally(urls[0]);
+                    Plasmoid.openUrl(urls[0]);
                     return;
                 }
 
@@ -551,8 +551,8 @@ PlasmaExtras.Representation {
                                 fullRepresentationRoot.historyModel.invokeAction(fullRepresentationRoot.historyModel.index(index, 0), actionName, behavior);
                             }
                         }
-                        onOpenUrl: url => {
-                            Qt.openUrlExternally(url);
+                        onOpenUrl: (url, mimeType) => {
+                            Plasmoid.openUrl(url, mimeType);
                             delegateLoader.expire();
                         }
                         onFileActionInvoked: action => {

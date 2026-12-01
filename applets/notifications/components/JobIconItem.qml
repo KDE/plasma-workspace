@@ -62,7 +62,7 @@ Item {
                     fileInfo.openAction.trigger();
                     jobDragIconItem.modelInterface.fileActionInvoked(fileInfo.openAction);
                 } else {
-                    jobDragIconItem.modelInterface.openUrl(jobDragIconItem.modelInterface.jobDetails?.effectiveDestUrl);
+                    jobDragIconItem.modelInterface.openUrl(jobDragIconItem.modelInterface.jobDetails?.effectiveDestUrl, fileInfo.mimeType);
                 }
             }
             onContextMenuRequested: (pos) => {

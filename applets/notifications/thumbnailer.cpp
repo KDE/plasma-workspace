@@ -95,6 +95,19 @@ QString Thumbnailer::iconName() const
     return m_iconName;
 }
 
+QString Thumbnailer::mimeType() const
+{
+    return m_mimeType;
+}
+
+void Thumbnailer::setMimeType(const QString &mimeType)
+{
+    if (m_mimeType != mimeType) {
+        m_mimeType = mimeType;
+        Q_EMIT mimeTypeChanged();
+    }
+}
+
 bool Thumbnailer::menuVisible() const
 {
     return m_menuVisible;
@@ -128,6 +141,13 @@ void Thumbnailer::generatePreview()
             m_iconName.clear();
             Q_EMIT iconNameChanged();
         }
+
+        // PreviewJob conveniently also reports the item's mime type if possible.
+        if (item.isMimeTypeKnown()) {
+            setMimeType(item.mimetype());
+        } else {
+            setMimeType(QString());
+        }
     });
 
     connect(job, &KIO::PreviewJob::failed, this, [this](const KFileItem &item) {
@@ -138,6 +158,12 @@ void Thumbnailer::generatePreview()
         if (m_iconName != iconName) {
             m_iconName = iconName;
             Q_EMIT iconNameChanged();
+        }
+
+        if (item.isMimeTypeKnown()) {
+            setMimeType(item.mimetype());
+        } else {
+            setMimeType(QString());
         }
     });
 
