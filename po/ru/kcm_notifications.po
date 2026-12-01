@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-06-06 00:45+0000\n"
-"PO-Revision-Date: 2026-01-22 19:32+0300\n"
+"PO-Revision-Date: 2026-11-30 07:54+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -60,12 +60,13 @@ msgstr "Настройка событий"
 msgid ""
 "This application does not support configuring notifications on a per-event "
 "basis"
-msgstr "Это приложение не поддерживает уведомления, основанные на событиях"
+msgstr ""
+"Это приложение не поддерживает настройку уведомлений для отдельных событий"
 
 #: ui/ApplicationConfiguration.qml:282
 #, kde-format
 msgid "Show a message in a pop-up"
-msgstr "Показать сообщение во всплывающем окне"
+msgstr "Показывать сообщение во всплывающем окне"
 
 #: ui/ApplicationConfiguration.qml:291
 #, kde-format
@@ -109,8 +110,8 @@ msgid ""
 "a standalone widget."
 msgstr ""
 "Не удалось обнаружить виджет «Уведомления», необходимый для вывода "
-"уведомлений. Убедитесь, что он используется в качестве системного лотка или "
-"в качестве отдельного виджета рабочего стола."
+"уведомлений. Убедитесь, что он включён в системном лотке или добавлен как "
+"отдельный виджет."
 
 #: ui/main.qml:107
 #, kde-format
