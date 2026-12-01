@@ -48,7 +48,14 @@ ecm_add_qml_module(kickerplugin
     URI "org.kde.plasma.private.kicker"
     VERSION 0.1
     SOURCES ${kickerplugin_SRCS}
-    QML_FILES qml/IconButton.qml qml/code/Tools.js
+    QML_FILES
+        qml/IconButton.qml
+        qml/code/Tools.js
+        qml/FormEntries/AppNameFormatEntry.qml
+        qml/FormEntries/HighlightNewEntry.qml
+        qml/FormEntries/IconEntry.qml
+        qml/FormEntries/MenuLabelEntry.qml
+        qml/FormEntries/SortEntry.qml
     DEPENDENCIES QtCore QtQuick org.kde.plasma.core
     GENERATE_PLUGIN_SOURCE
 )

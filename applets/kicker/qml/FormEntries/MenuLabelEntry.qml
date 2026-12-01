@@ -1,0 +1,44 @@
+/*
+ *    SPDX-FileCopyrightText: 2013 David Edmundson <davidedmundson@kde.org>
+ *    SPDX-FileCopyrightText: 2014 Eike Hein <hein@kde.org>
+ *    SPDX-FileCopyrightText: 2021 Mikel Johnson <mikel5764@gmail.com>
+ *    SPDX-FileCopyrightText: 2022 Nate Graham <nate@kde.org>
+ *    SPDX-FileCopyrightText: 2022 ivan tkachenko <me@ratijas.tk>
+ *
+ *    SPDX-License-Identifier: GPL-2.0-or-later
+ */
+
+pragma ComponentBehavior: Bound
+
+import QtQuick
+import QtQuick.Controls as QQC2
+
+import org.kde.plasma.core as PlasmaCore
+import org.kde.kirigami as Kirigami
+import org.kde.plasma.plasmoid
+
+Kirigami.FormEntry {
+    id: labelEntry
+    property string labelText: menuLabel.text
+
+    title: i18nc("@label:textbox", "Text label:")
+    enabled: Plasmoid.formFactor !== PlasmaCore.Types.Vertical
+    contentItem: Kirigami.ActionTextField {
+        id: menuLabel
+        text: labelEntry.labelText
+        placeholderText: i18nc("@info:placeholder", "Type here to add a text label")
+        onEditingFinished: {
+            labelEntry.labelText = menuLabel.text
+        }
+        rightActions: QQC2.Action {
+            icon.name: "edit-clear"
+            enabled: menuLabel.text !== ""
+            text: i18nc("@action:button", "Reset menu label")
+            onTriggered: {
+                menuLabel.clear()
+                labelEntry.labelText = ""
+            }
+        }
+    }
+    subtitle: enabled ? "" : i18nc("@info", "A text label cannot be set when the Panel is vertical.")
+}
