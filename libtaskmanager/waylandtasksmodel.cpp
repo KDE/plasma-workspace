@@ -138,7 +138,10 @@ protected:
         }
         get_icon(pipeFds[1]);
         ::close(pipeFds[1]);
-        auto readIcon = [uuid = uuid](int fd) {
+        // Deserializing a QIcon may create QPixmaps, which requires a live QGuiApplication in the
+        // main thread. Only read the raw bytes in the worker thread and deserialize them once the
+        // result is delivered back to the main thread.
+        auto readIconData = [uuid = uuid](int fd) {
             auto closeGuard = qScopeGuard([fd]() {
                 ::close(fd);
             });
@@ -150,34 +153,41 @@ protected:
                 int ready = poll(&pollFd, 1, 1000);
                 if (ready < 0 && errno != EINTR) {
                     qCWarning(TASKMANAGER_DEBUG) << "polling for icon of window" << uuid << "failed";
-                    return QIcon();
+                    return QByteArray();
                 } else if (ready == 0) {
                     qCWarning(TASKMANAGER_DEBUG) << "time out polling for icon of window" << uuid;
-                    return QIcon();
+                    return QByteArray();
                 } else {
                     char buffer[4096];
                     int n = read(fd, buffer, sizeof(buffer));
                     if (n < 0) {
                         qCWarning(TASKMANAGER_DEBUG) << "error reading icon of window" << uuid;
-                        return QIcon();
+                        return QByteArray();
                     } else if (n > 0) {
                         data.append(buffer, n);
                     } else {
-                        QIcon icon;
-                        QDataStream ds(data);
-                        ds >> icon;
-                        return icon;
+                        return data;
                     }
                 }
             }
         };
-        QFuture<QIcon> future = QtConcurrent::run(readIcon, pipeFds[0]);
-        auto watcher = new QFutureWatcher<QIcon>();
-        connect(watcher, &QFutureWatcher<QIcon>::finished, this, [this, watcher] {
-            icon = watcher->future().result();
+        QFuture<QByteArray> future = QtConcurrent::run(readIconData, pipeFds[0]);
+        auto watcher = new QFutureWatcher<QByteArray>(this);
+        connect(watcher, &QFutureWatcher<QByteArray>::finished, this, [this, watcher] {
+            if (!QGuiApplication::instance() || QGuiApplication::closingDown()) {
+                return;
+            }
+            const QByteArray data = watcher->future().result();
+            if (data.isEmpty()) {
+                return;
+            }
+            QDataStream ds(data);
+            QIcon icon;
+            ds >> icon;
+            this->icon = icon;
             Q_EMIT iconChanged();
         });
-        connect(watcher, &QFutureWatcher<QIcon>::finished, watcher, &QObject::deleteLater);
+        connect(watcher, &QFutureWatcher<QByteArray>::finished, watcher, &QObject::deleteLater);
         watcher->setFuture(future);
     }
     void org_kde_plasma_window_themed_icon_name_changed(const QString &name) override
