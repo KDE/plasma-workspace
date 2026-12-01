@@ -40,7 +40,9 @@ QQC2.Button {
 
     Accessible.name: i18nc("@action:button %1 is widget name", "Change %1's icon", iconButton.widgetName)
     Accessible.description: i18nc("@info:whatsthis", "Current icon is %1. Click to open menu to change the current icon or reset to the default icon.", iconButton.iconName)
-    Accessible.role: Accessible.ButtonMenu
+    // disabled as it's broken with desktop-style and Union in different ways.
+    // should be reenabled once we have switched to Union and have proper styling
+    // Accessible.role: Accessible.ButtonMenu
 
     QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
     QQC2.ToolTip.text: i18nc("@info:tooltip", "Icon name is \"%1\"", iconButton.iconName)
