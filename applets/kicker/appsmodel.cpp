@@ -528,6 +528,9 @@ void AppsModel::refreshInternal()
             return;
         }
 
+        // This refresh already reads the current application database.
+        m_changeTimer->stop();
+
         bool sortByGenericName = (appNameFormat() == AppEntry::GenericNameOnly || appNameFormat() == AppEntry::GenericNameAndName);
 
         KServiceGroup::List list =
