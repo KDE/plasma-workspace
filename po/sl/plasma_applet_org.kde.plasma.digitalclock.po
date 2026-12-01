@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 17:46+0000\n"
-"PO-Revision-Date: 2026-04-14 09:50+0200\n"
+"PO-Revision-Date: 2026-11-30 14:01+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: CalendarView.qml:137
 #, kde-format
@@ -42,13 +42,13 @@ msgstr "Dodaj nov dogodek"
 #, kde-format
 msgctxt "@action:button"
 msgid "Collapse"
-msgstr ""
+msgstr "Strni"
 
 #: CalendarView.qml:421
 #, kde-format
 msgctxt "@action:button"
 msgid "Expand"
-msgstr ""
+msgstr "Razširi"
 
 #: CalendarView.qml:442
 #, kde-format
@@ -86,36 +86,31 @@ msgid "Calendar"
 msgstr "Koledar"
 
 #: configAppearance.qml:59
-#, fuzzy, kde-format
-#| msgid "Show date"
+#, kde-format
 msgctxt "@option:check also @label:listbox"
 msgid "Show date:"
-msgstr "Pokaži datum"
+msgstr "Pokaži datum:"
 
 #: configAppearance.qml:64
-#, fuzzy, kde-format
-#| msgid "Always below time"
+#, kde-format
 msgctxt "@option:check completes Show date …"
 msgid "Below time"
-msgstr "Vedno pod časom"
+msgstr "Pod časom"
 
 #: configAppearance.qml:73
-#, fuzzy, kde-format
-#| msgid "Adaptive location"
+#, kde-format
 msgctxt "@item:inlistbox for Show date"
 msgid "Adaptive location"
 msgstr "Prilagodljiva lokacija"
 
 #: configAppearance.qml:74
-#, fuzzy, kde-format
-#| msgid "Always beside time"
+#, kde-format
 msgctxt "@item:inlistbox for Show date"
 msgid "Always beside time"
 msgstr "Vedno zraven časa"
 
 #: configAppearance.qml:75
-#, fuzzy, kde-format
-#| msgid "Always below time"
+#, kde-format
 msgctxt "@item:inlistbox for Show date"
 msgid "Always below time"
 msgstr "Vedno pod časom"
@@ -126,73 +121,61 @@ msgid "Show seconds:"
 msgstr "Pokaži sekunde:"
 
 #: configAppearance.qml:87
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Never"
+#, kde-format
 msgctxt "@item:inlistbox Show Seconds"
 msgid "Never"
 msgstr "Nikoli"
 
 #: configAppearance.qml:88
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Only in the tooltip"
+#, kde-format
 msgctxt "@item:inlistbox Show Seconds"
 msgid "Only in the tooltip"
 msgstr "Samo v orodnem namigu"
 
 #: configAppearance.qml:89
-#, fuzzy, kde-format
-#| msgid "Always"
+#, kde-format
 msgctxt "@item:inlistbox Show Seconds"
 msgid "Always"
 msgstr "Vedno"
 
 #: configAppearance.qml:96
-#, fuzzy, kde-format
-#| msgid "Show time zone:"
+#, kde-format
 msgctxt "@title:group prefix for group of radio buttons, e.g. Always"
 msgid "Show time zone:"
 msgstr "Pokaži časovni pas:"
 
 #: configAppearance.qml:100
-#, fuzzy, kde-format
-#| msgid "Only when different from local time zone"
+#, kde-format
 msgctxt "@option:radio Show time zone"
 msgid "Only when different from local time zone"
 msgstr "Samo kadar je različen od krajevnega časovnega pasu"
 
 #: configAppearance.qml:108
-#, fuzzy, kde-format
-#| msgid "Always"
+#, kde-format
 msgctxt "@option:radio Show time zone"
 msgid "Always"
 msgstr "Vedno"
 
 #: configAppearance.qml:115
-#, fuzzy, kde-format
-#| msgid "Display time zone as:"
+#, kde-format
 msgctxt "@label:listbox e.g. City"
 msgid "Display time zone as:"
 msgstr "Pokaži časovni pas kot:"
 
 #: configAppearance.qml:121
-#, fuzzy, kde-format
-#| msgid "Code"
+#, kde-format
 msgctxt "@item:inlistbox Display time zone as"
 msgid "Code"
 msgstr "Koda"
 
 #: configAppearance.qml:122
-#, fuzzy, kde-format
-#| msgid "City"
+#, kde-format
 msgctxt "@item:inlistbox Display time zone as"
 msgid "City"
 msgstr "Mesto"
 
 #: configAppearance.qml:123
-#, fuzzy, kde-format
-#| msgid "Offset from UTC time"
+#, kde-format
 msgctxt "@item:inlistbox Display time zone as"
 msgid "Offset from UTC time"
 msgstr "Odmik od časa UTC"
@@ -266,10 +249,7 @@ msgid "Custom"
 msgstr "Po meri"
 
 #: configAppearance.qml:234
-#, fuzzy, kde-format
-#| msgid ""
-#| "<a href=\"https://doc.qt.io/qt-6/qml-qtqml-qt.html#formatDateTime-method"
-#| "\">Time Format Documentation</a>"
+#, kde-format
 msgctxt "@info:usagetip"
 msgid ""
 "<a href=\"https://doc.qt.io/qt-6/qml-qtqml-qt.html#formatDateTime-method"
@@ -478,7 +458,7 @@ msgstr[3] " • %1 ure prej"
 #, kde-format
 msgctxt "@info offset from current time in hours and minutes"
 msgid " • %1:%2 earlier"
-msgstr "• %1:%2 prej"
+msgstr " • %1:%2 prej"
 
 #: main.qml:195
 #, kde-format

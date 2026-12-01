@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-17 13:09+0000\n"
+"POT-Creation-Date: 2026-11-30 12:09+0000\n"
 "PO-Revision-Date: 2026-11-19 03:41+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -21,7 +21,7 @@ msgstr ""
 "X-Language: cs_CZ\n"
 "X-Source-Language: en_US\n"
 
-#: qml/BackgroundAppItem.qml:76
+#: qml/BackgroundAppItem.qml:84
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Quit %1"

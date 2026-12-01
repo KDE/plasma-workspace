@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 18:41+0000\n"
-"PO-Revision-Date: 2026-04-23 09:22+0200\n"
+"POT-Creation-Date: 2026-11-30 06:59+0000\n"
+"PO-Revision-Date: 2026-11-30 09:41+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -67,18 +67,18 @@ msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
 msgstr "Desinstal·la o gestiona complements…"
 
-#: appentry.cpp:410
+#: appentry.cpp:420
 #, kde-format
 msgid "Hide Application"
 msgstr "Oculta l'aplicació"
 
-#: appentry.cpp:472
+#: appentry.cpp:482
 #, kde-format
 msgctxt "App name (Comment or Generic name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appentry.cpp:474
+#: appentry.cpp:484
 #, kde-format
 msgctxt "Generic name (App name)"
 msgid "%1 (%2)"
@@ -125,13 +125,13 @@ msgstr "Preferits"
 #, kde-format
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
-msgstr ""
+msgstr "Icona:"
 
 #: qml/IconButton.qml:41
 #, kde-format
 msgctxt "@action:button %1 is widget name"
 msgid "Change %1's icon"
-msgstr ""
+msgstr "Canvia la icona de %1"
 
 #: qml/IconButton.qml:42
 #, kde-format
@@ -140,36 +140,38 @@ msgid ""
 "Current icon is %1. Click to open menu to change the current icon or reset "
 "to the default icon."
 msgstr ""
+"La icona actual és %1. Feu-hi clic per a obrir un menú per a canviar la "
+"icona actual o restablir la icona predeterminada."
 
 #: qml/IconButton.qml:46
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Icon name is \"%1\""
-msgstr ""
+msgstr "El nom de la icona és «%1»"
 
 #: qml/IconButton.qml:113
 #, kde-format
 msgctxt "@item:inmenu Open icon chooser dialog"
 msgid "Choose…"
-msgstr ""
+msgstr "Trieu…"
 
 #: qml/IconButton.qml:115
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose an icon for %1"
-msgstr ""
+msgstr "Trieu una icona per a %1"
 
 #: qml/IconButton.qml:119
 #, kde-format
 msgctxt "@item:inmenu Reset icon to default"
 msgid "Reset to default icon"
-msgstr ""
+msgstr "Restableix a la icona predeterminada"
 
 #: qml/IconButton.qml:125
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove icon"
-msgstr ""
+msgstr "Elimina la icona"
 
 #: recentusagemodel.cpp:143
 #, kde-format

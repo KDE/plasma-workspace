@@ -3,13 +3,13 @@
 # This file is distributed under the license LGPL version 2.1 or
 # version 3 or later versions approved by the membership of KDE e.V.
 #
-# Yuri Chornoivan <yurchor@ukr.net>, 2014, 2015, 2016, 2017, 2019, 2020, 2021, 2024, 2025, 2026.
+# SPDX-FileCopyrightText: 2014, 2015, 2016, 2017, 2019, 2020, 2021, 2024, 2025, 2026 Yuri Chornoivan <yurchor@ukr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: libkicker\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 18:41+0000\n"
-"PO-Revision-Date: 2026-04-23 14:13+0300\n"
+"POT-Creation-Date: 2026-11-30 06:59+0000\n"
+"PO-Revision-Date: 2026-11-30 09:10+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Lokalize 23.04.3\n"
+"X-Generator: Lokalize 25.12.1\n"
 
 #: actionlist.cpp:93
 #, kde-format
@@ -66,18 +66,18 @@ msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
 msgstr "Вилучити додатки або керувати ними…"
 
-#: appentry.cpp:410
+#: appentry.cpp:420
 #, kde-format
 msgid "Hide Application"
 msgstr "Приховати програму"
 
-#: appentry.cpp:472
+#: appentry.cpp:482
 #, kde-format
 msgctxt "App name (Comment or Generic name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appentry.cpp:474
+#: appentry.cpp:484
 #, kde-format
 msgctxt "Generic name (App name)"
 msgid "%1 (%2)"
@@ -121,8 +121,7 @@ msgid "Favorites"
 msgstr "Улюблене"
 
 #: qml/IconButton.qml:30
-#, fuzzy, kde-format
-#| msgid "Icon:"
+#, kde-format
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
 msgstr "Піктограма:"
@@ -131,7 +130,7 @@ msgstr "Піктограма:"
 #, kde-format
 msgctxt "@action:button %1 is widget name"
 msgid "Change %1's icon"
-msgstr ""
+msgstr "Змінити піктограму %1"
 
 #: qml/IconButton.qml:42
 #, kde-format
@@ -140,39 +139,38 @@ msgid ""
 "Current icon is %1. Click to open menu to change the current icon or reset "
 "to the default icon."
 msgstr ""
+"Поточною піктограмою є %1. Натисніть, щоб відкрити меню для зміни поточної "
+"піктограми або відновлення типової піктограми."
 
 #: qml/IconButton.qml:46
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Icon name is \"%1\""
-msgstr ""
+msgstr "Назвою піктограми є «%1»"
 
 #: qml/IconButton.qml:113
-#, fuzzy, kde-format
-#| msgctxt "@item:inmenu Open icon chooser dialog"
-#| msgid "Choose..."
+#, kde-format
 msgctxt "@item:inmenu Open icon chooser dialog"
 msgid "Choose…"
 msgstr "Вибрати…"
 
 #: qml/IconButton.qml:115
-#, fuzzy, kde-format
-#| msgid "Choose an image"
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose an icon for %1"
-msgstr "Виберіть зображення"
+msgstr "Вибрати піктограму для %1"
 
 #: qml/IconButton.qml:119
 #, kde-format
 msgctxt "@item:inmenu Reset icon to default"
 msgid "Reset to default icon"
-msgstr ""
+msgstr "Відновити типову піктограму"
 
 #: qml/IconButton.qml:125
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove icon"
-msgstr ""
+msgstr "Вилучити піктограму"
 
 #: recentusagemodel.cpp:143
 #, kde-format

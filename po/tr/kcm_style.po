@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: kcmstyle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 01:10+0000\n"
-"PO-Revision-Date: 2026-11-16 19:27+0300\n"
+"PO-Revision-Date: 2026-11-30 21:41+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -248,7 +248,7 @@ msgstr "Menülerde simgeleri göster"
 #: stylesettings.kcfg:25 ui/GtkStylePage.qml:137
 #, kde-format
 msgid "Colorize Adwaita apps"
-msgstr ""
+msgstr "Adwaita Uygulamalarını Renklendir"
 
 #. i18n: ectx: label, entry (toolButtonStyle), group (Toolbar style)
 #: stylesettings.kcfg:31
@@ -339,7 +339,7 @@ msgstr "GTK teması:"
 #, kde-format
 msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
 msgid "GTK %1"
-msgstr ""
+msgstr "GTK %1"
 
 #: ui/GtkStylePage.qml:112
 #, kde-format
@@ -349,7 +349,7 @@ msgstr "Ön İzle…"
 #: ui/GtkStylePage.qml:118
 #, kde-format
 msgid "Preview supports GTK4 themes only"
-msgstr ""
+msgstr "Ön izleme, yalnızca GTK4 temalarını destekler"
 
 #: ui/GtkStylePage.qml:131
 #, kde-format
@@ -358,11 +358,14 @@ msgid ""
 "This theme does not support GTK %1. Applications built with those versions "
 "will fall back to GTK defaults."
 msgstr ""
+"Bu tema, GTK %1 sürümünü desteklememektedir. Söz konusu sürümlerle "
+"oluşturulmuş uygulamalar, GTK varsayılan ayarlarına geri dönecektir."
 
 #: ui/GtkStylePage.qml:143
 #, kde-format
 msgid "Apply the Plasma color-scheme to Adwaita styled GTK 4 apps."
 msgstr ""
+"Plasma renk şemasını, Adwaita tarzındaki GTK 4 uygulamalarına uygulayın."
 
 #: ui/GtkStylePage.qml:160
 #, kde-format
