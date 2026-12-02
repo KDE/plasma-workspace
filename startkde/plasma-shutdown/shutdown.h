@@ -41,6 +41,7 @@ private:
     void startLogout();
     void notifyShutdownInhibited(ShutdownType shutdownType, const ShutdownInhibition &inhibition);
     void runShutdownScripts();
+    void closeWindows();
     bool usingSystemdManagedSession();
     ShutdownType m_shutdownType = ShutdownTypeNone;
     std::unique_ptr<KNotification> m_inhibitedNotification;

@@ -159,6 +159,26 @@ void Shutdown::saveSession()
 
 void Shutdown::ksmServerComplete()
 {
+    // Tell portal session monitors the session is ending
+    auto msg = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.impl.portal.desktop.kde"),
+                                              QStringLiteral("/org/kde/SessionState"),
+                                              QStringLiteral("org.kde.SessionState"),
+                                              QStringLiteral("endSession"));
+    // No portal running means no monitors to tell
+    msg.setAutoStartService(false);
+    // Close windows only once the state change went out
+    auto watcher = new QDBusPendingCallWatcher(QDBusConnection::sessionBus().asyncCall(msg), this);
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *watcher) {
+        watcher->deleteLater();
+        if (watcher->isError()) {
+            qCDebug(PLASMA_SESSION) << "Could not end the portal session:" << watcher->error().message();
+        }
+        closeWindows();
+    });
+}
+
+void Shutdown::closeWindows()
+{
     const KConfigGroup c(KSharedConfig::openConfig(QStringLiteral("ksmserverrc")), QStringLiteral("General"));
 
     if (c.readEntry("loginMode", "restorePreviousLogout") == QLatin1String("restorePreviousLogout")) {
