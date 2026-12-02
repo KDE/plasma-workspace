@@ -10,10 +10,12 @@
 
 #include <KAuthorized>
 #include <KConfigGroup>
+#include <KLocalizedString>
 #include <KSharedConfig>
 
 #include <QDBusPendingCallWatcher>
 #include <QEventLoopLocker>
+#include <QStringList>
 
 #include <iostream>
 
@@ -72,6 +74,7 @@ SessionManagement::SessionManagement(QObject *parent)
     connect(backend, &SessionBackend::canHybridSuspendChanged, this, &SessionManagement::canHybridSuspendChanged);
     connect(backend, &SessionBackend::canHibernateChanged, this, &SessionManagement::canHibernateChanged);
     connect(backend, &SessionBackend::canSuspendThenHibernateChanged, this, &SessionManagement::canSuspendThenHibernateChanged);
+    connect(backend, &SessionBackend::shutdownInhibitorsChanged, this, &SessionManagement::shutdownInhibitorsChanged);
     connect(backend, &SessionBackend::aboutToSuspend, this, &SessionManagement::aboutToSuspend);
     connect(backend, &SessionBackend::resumingFromSuspend, this, &SessionManagement::resumingFromSuspend);
 
@@ -134,6 +137,43 @@ bool SessionManagement::canSaveSession() const
 {
     const KConfigGroup c(KSharedConfig::openConfig(u"ksmserverrc"_s), u"General"_s);
     return canLogout() && c.readEntry("loginMode") == QLatin1String("restoreSavedSession");
+}
+
+QList<ShutdownInhibitor> SessionManagement::shutdownInhibitors() const
+{
+    return SessionBackend::self()->shutdownInhibitors();
+}
+
+QString SessionManagement::formatShutdownInhibitors(const QList<ShutdownInhibitor> &inhibitors)
+{
+    if (inhibitors.isEmpty()) {
+        return {};
+    }
+
+    if (inhibitors.size() == 1) {
+        const auto &inhibitor = inhibitors.constFirst();
+        if (inhibitor.why.isEmpty()) {
+            return i18nc("@info:status %1 is an application name", "%1 is currently blocking shutdown.", inhibitor.who);
+        }
+        return i18nc("@info:status %1 is an application name, %2 is the reason it gives for blocking shutdown",
+                     "%1 is currently blocking shutdown: %2",
+                     inhibitor.who,
+                     inhibitor.why);
+    }
+
+    QStringList applications;
+    applications.reserve(inhibitors.size());
+    for (const auto &inhibitor : inhibitors) {
+        applications.append(inhibitor.why.isEmpty()
+                                ? inhibitor.who
+                                : i18nc("@item %1 is an application name, %2 is the reason it gives for blocking shutdown",
+                                        "%1: %2",
+                                        inhibitor.who,
+                                        inhibitor.why));
+    }
+    return i18nc("@info:status %1 is a list of applications and their reasons, one per line",
+                 "The following applications are currently blocking shutdown:\n%1",
+                 applications.join(u'\n'));
 }
 
 SessionManagement::State SessionManagement::state() const

@@ -7,8 +7,23 @@
 #pragma once
 
 #include "kworkspace_export.h"
+#include <QList>
 #include <QObject>
+#include <QString>
 #include <qqmlregistration.h>
+
+class KWORKSPACE_EXPORT ShutdownInhibitor
+{
+    Q_GADGET
+    Q_PROPERTY(QString who MEMBER who CONSTANT FINAL)
+    Q_PROPERTY(QString why MEMBER why CONSTANT FINAL)
+
+public:
+    QString who;
+    QString why;
+
+    bool operator==(const ShutdownInhibitor &other) const = default;
+};
 
 /**
     Public facing API for SessionManagement
@@ -38,6 +53,7 @@ class KWORKSPACE_EXPORT SessionManagement : public QObject
     Q_PROPERTY(bool canSwitchUser READ canSwitchUser NOTIFY canSwitchUserChanged)
     Q_PROPERTY(bool canLock READ canLock NOTIFY canLockChanged)
     Q_PROPERTY(bool canSaveSession READ canSaveSession NOTIFY canSaveSessionChanged)
+    Q_PROPERTY(QList<ShutdownInhibitor> shutdownInhibitors READ shutdownInhibitors NOTIFY shutdownInhibitorsChanged)
 
 public:
     enum class State {
@@ -87,6 +103,8 @@ public:
     bool canSwitchUser() const;
     bool canLock() const;
     bool canSaveSession() const;
+    QList<ShutdownInhibitor> shutdownInhibitors() const;
+    static QString formatShutdownInhibitors(const QList<ShutdownInhibitor> &inhibitors);
 
 public Q_SLOTS:
     /**
@@ -125,6 +143,7 @@ Q_SIGNALS:
     void canSwitchUserChanged();
     void canLockChanged();
     void canSaveSessionChanged();
+    void shutdownInhibitorsChanged();
 
     void aboutToSuspend();
     void resumingFromSuspend();

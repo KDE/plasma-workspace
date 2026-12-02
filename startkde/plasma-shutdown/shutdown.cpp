@@ -8,6 +8,9 @@
 #include <QStandardPaths>
 #include <QTimer>
 
+#include <KLocalizedString>
+#include <KNotification>
+
 #include "debug.h"
 #include "ksmserver_interface.h"
 #include "kwin_interface.h"
@@ -20,7 +23,7 @@ Shutdown::Shutdown(QObject *parent)
 {
     // handle the obscure case where we are started but the caller doesn't call any of the shutdown methods
     QTimer::singleShot(100, this, [this]() {
-        if (m_shutdownType == ShutdownTypeNone) {
+        if (m_shutdownType == ShutdownTypeNone && !m_inhibitedNotification) {
             qCWarning(PLASMA_SESSION) << "No shutdown type specified, quitting";
             qApp->quit();
             return;
@@ -31,32 +34,65 @@ Shutdown::Shutdown(QObject *parent)
     QDBusConnection::sessionBus().registerService(QStringLiteral("org.kde.Shutdown"));
 }
 
+Shutdown::~Shutdown()
+{
+    m_inhibitedNotification.reset();
+}
+
 void Shutdown::logout()
 {
-    startLogout(ShutdownTypeLogout);
+    if (prepareLogout(ShutdownTypeLogout)) {
+        startLogout();
+    }
 }
 
 void Shutdown::logoutAndShutdown()
 {
-    startLogout(ShutdownTypeHalt);
+    if (!prepareLogout(ShutdownTypeHalt)) {
+        return;
+    }
+
+    SessionBackend::self()->checkInhibition(SessionBackend::PowerAction::PowerOff, this, [this](const ShutdownInhibition &inhibition) {
+        if (inhibition.inhibited) {
+            m_shutdownType = ShutdownTypeNone;
+            notifyShutdownInhibited(ShutdownTypeHalt, inhibition);
+            return;
+        }
+        startLogout();
+    });
 }
 
 void Shutdown::logoutAndReboot()
 {
-    startLogout(ShutdownTypeReboot);
+    if (!prepareLogout(ShutdownTypeReboot)) {
+        return;
+    }
+
+    SessionBackend::self()->checkInhibition(SessionBackend::PowerAction::Reboot, this, [this](const ShutdownInhibition &inhibition) {
+        if (inhibition.inhibited) {
+            m_shutdownType = ShutdownTypeNone;
+            notifyShutdownInhibited(ShutdownTypeReboot, inhibition);
+            return;
+        }
+        startLogout();
+    });
 }
 
-void Shutdown::startLogout(ShutdownType shutdownType)
+bool Shutdown::prepareLogout(ShutdownType shutdownType)
 {
     // Ignore a second concurrent request instead of racing a duplicate flow
     // against the first one (BUG: 525911).
     if (m_shutdownType != ShutdownTypeNone) {
         qCWarning(PLASMA_SESSION) << "Logout already in progress, ignoring duplicate request";
-        return;
+        return false;
     }
 
     m_shutdownType = shutdownType;
+    return true;
+}
 
+void Shutdown::startLogout()
+{
     OrgKdeKSMServerInterfaceInterface ksmserverIface(QStringLiteral("org.kde.ksmserver"), QStringLiteral("/KSMServer"), QDBusConnection::sessionBus());
     ksmserverIface.setTimeout(
         INT32_MAX); // KSMServer closeSession can take a long time to reply, as apps may have prompts.  Value corresponds to DBUS_TIMEOUT_INFINITE
@@ -76,6 +112,30 @@ void Shutdown::startLogout(ShutdownType shutdownType)
             logoutCancelled();
         }
     });
+}
+
+void Shutdown::notifyShutdownInhibited(ShutdownType shutdownType, const ShutdownInhibition &inhibition)
+{
+    const QString title =
+        shutdownType == ShutdownTypeReboot ? i18nc("@title:notification", "Cannot Restart") : i18nc("@title:notification", "Cannot Shut Down");
+    const QString text = inhibition.inhibitors.isEmpty() ? i18nc("@info:status", "An unknown application is currently preventing it.")
+                                                        : SessionManagement::formatShutdownInhibitors(inhibition.inhibitors);
+
+    m_inhibitedNotification.reset();
+    m_inhibitedNotification = std::make_unique<KNotification>(QStringLiteral("cancellogout"));
+    m_inhibitedNotification->setAutoDelete(false);
+    m_inhibitedNotification->setComponentName(QStringLiteral("plasma_workspace"));
+    m_inhibitedNotification->setTitle(title);
+    m_inhibitedNotification->setText(text.toHtmlEscaped());
+    m_inhibitedNotification->setIconName(QStringLiteral("system-shutdown"));
+    m_inhibitedNotification->setUrgency(KNotification::CriticalUrgency);
+    connect(m_inhibitedNotification.get(), &KNotification::closed, this, [this]() {
+        // Deleting the notification may emit closed() synchronously.
+        if (m_inhibitedNotification && m_shutdownType == ShutdownTypeNone) {
+            qApp->quit();
+        }
+    });
+    m_inhibitedNotification->sendEvent();
 }
 
 void Shutdown::saveSession()

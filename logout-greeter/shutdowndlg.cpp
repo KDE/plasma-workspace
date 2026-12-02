@@ -104,6 +104,14 @@ KSMShutdownDlg::KSMShutdownDlg(QQmlEngine *engine, ShutdownType sdtype, bool win
     context->setContextProperty(QStringLiteral("spdMethods"), mapSpdMethods);
     context->setContextProperty(QStringLiteral("canLogout"), m_session.canLogout());
 
+    const auto updateShutdownInhibitors = [this, context]() {
+        const auto inhibitors = m_session.shutdownInhibitors();
+        context->setContextProperty(u"shutdownInhibitors"_s, QVariant::fromValue(inhibitors));
+        context->setContextProperty(u"shutdownInhibitorsText"_s, SessionManagement::formatShutdownInhibitors(inhibitors));
+    };
+    updateShutdownInhibitors();
+    connect(&m_session, &SessionManagement::shutdownInhibitorsChanged, context, updateShutdownInhibitors);
+
     // Trying to access a non-existent context property throws an error, always create the property and then update it later
     context->setContextProperty(u"rebootToFirmwareSetup"_s, false);
     context->setContextProperty(u"isUefi"_s, false);

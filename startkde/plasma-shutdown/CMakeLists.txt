@@ -1,3 +1,8 @@
+# SPDX-FileCopyrightText: 2020 David Edmundson <davidedmundson@kde.org>
+# SPDX-License-Identifier: BSD-2-Clause
+
+add_definitions(-DTRANSLATION_DOMAIN=\"ksmserver\")
+
 set(plasma_shutdown_SRCS
     main.cpp
     shutdown.cpp
@@ -20,6 +25,8 @@ target_link_libraries(plasma-shutdown
     Qt::Core
     Qt::DBus
     KF6::ConfigCore
+    KF6::I18n
+    KF6::Notifications
     PW::KWorkspace
 )
 

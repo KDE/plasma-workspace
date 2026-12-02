@@ -9,6 +9,10 @@
 #pragma once
 
 #include <QObject>
+#include <memory>
+
+class KNotification;
+struct ShutdownInhibition;
 
 enum ShutdownType {
     ShutdownTypeNone = 0,
@@ -22,6 +26,7 @@ class Shutdown : public QObject
     Q_OBJECT
 public:
     Shutdown(QObject *parent = nullptr);
+    ~Shutdown() override;
     void logout();
     void logoutAndShutdown();
     void logoutAndReboot();
@@ -32,9 +37,11 @@ private Q_SLOTS:
     void ksmServerComplete();
 
 private:
-    void startLogout(ShutdownType shutdownType);
+    bool prepareLogout(ShutdownType shutdownType);
+    void startLogout();
+    void notifyShutdownInhibited(ShutdownType shutdownType, const ShutdownInhibition &inhibition);
     void runShutdownScripts();
     bool usingSystemdManagedSession();
-    // ShutdownTypeNone means idle, see startLogout().
     ShutdownType m_shutdownType = ShutdownTypeNone;
+    std::unique_ptr<KNotification> m_inhibitedNotification;
 };
