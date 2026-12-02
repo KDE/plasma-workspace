@@ -20,8 +20,6 @@
 #include "logoutpromptadaptor.h"
 #include "shutdowndlg.h"
 
-#include <algorithm>
-
 using namespace std::chrono_literals;
 using namespace Qt::StringLiterals;
 
@@ -53,34 +51,6 @@ void Greeter::init()
         return;
     }
 
-    if (!m_windowed) {
-        // Quit if we lost focus or failed to gain it after 3 seconds
-        auto *quitTimer = new QTimer(this);
-        QObject::connect(quitTimer, &QTimer::timeout, this, [this] {
-            qCWarning(LOGOUT_GREETER) << "Failed to get focus after 3 seconds, quitting";
-            quit();
-        });
-        quitTimer->setInterval(3s);
-        quitTimer->setSingleShot(true);
-        quitTimer->start();
-        QObject::connect(qApp, &QGuiApplication::applicationStateChanged, this, [this, quitTimer = QPointer(quitTimer)](Qt::ApplicationState state) {
-            switch (state) {
-            case Qt::ApplicationActive:
-                if (!quitTimer.isNull()) {
-                    quitTimer->stop();
-                    quitTimer->deleteLater();
-                }
-                break;
-            case Qt::ApplicationInactive:
-                qCWarning(LOGOUT_GREETER) << "Lost focus, quitting";
-                quit();
-                break;
-            default:
-                break;
-            }
-        });
-    }
-
     const auto screens = qApp->screens();
     for (QScreen *screen : screens) {
         adoptScreen(screen);
@@ -100,7 +70,6 @@ void Greeter::adoptScreen(QScreen *screen)
     if (screen->geometry().isNull()) {
         return;
     }
-    // TODO: last argument is the theme, maybe add command line option for it?
     auto *w = new KSMShutdownDlg(m_engine.get(), m_shutdownType, m_windowed, screen);
     m_dialogs << w;
 
