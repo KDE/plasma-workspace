@@ -21,8 +21,6 @@
 #include "debug.h"
 #include "greeter.h"
 
-#include <sessionmanagement.h>
-
 using namespace Qt::StringLiterals;
 
 QString shellPackage()

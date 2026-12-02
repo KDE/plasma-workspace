@@ -36,7 +36,6 @@ public Q_SLOTS:
     void promptAll();
 
 private:
-    void quit();
     void adoptScreen(QScreen *screen);
 
     bool m_running = false;

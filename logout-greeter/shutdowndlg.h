@@ -42,12 +42,8 @@ public:
     KSMShutdownDlg(QQmlEngine *engine, ShutdownType sdtype, bool windowed, QScreen *screen);
 
     void init(const KPackage::Package &package);
-    bool result() const;
 
 private:
     bool m_windowed = false;
-    QString m_bootOption;
-    QStringList rebootOptions;
-    bool m_result : 1;
     SessionManagement m_session;
 };

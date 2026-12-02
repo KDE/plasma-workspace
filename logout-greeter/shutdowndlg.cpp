@@ -9,7 +9,6 @@
 
 #include <QApplication>
 #include <QFile>
-#include <QPainter>
 #include <QQmlContext>
 #include <QQmlEngine>
 #include <QQmlPropertyMap>
@@ -48,8 +47,6 @@ KSMShutdownDlg::KSMShutdownDlg(QQmlEngine *engine, ShutdownType sdtype, bool win
 
     setResizeMode(QQuickView::SizeRootObjectToView);
 
-    // QQuickView *windowContainer = QQuickView::createWindowContainer(m_view, this);
-    // windowContainer->setSizePolicy(QSizePolicy::Preferred, QSizePolicy::Preferred);
     QQmlContext *context = rootContext();
     context->setContextProperty(QStringLiteral("sdtype"), sdtype);
 
