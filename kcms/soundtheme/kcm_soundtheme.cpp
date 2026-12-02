@@ -10,6 +10,7 @@
 #include "kcm_soundtheme_debug.h"
 #include "soundthemedata.h"
 
+#include <KIO/DeleteJob>
 #include <KIO/FileCopyJob>
 
 #include <QtCore>
@@ -21,6 +22,7 @@
 
 #include <QCollator>
 #include <QDir>
+#include <QFileInfo>
 #include <QMimeDatabase>
 
 #include <KConfig>
@@ -157,6 +159,19 @@ void KCMSoundTheme::loadThemes()
                 theme->comment = i18n("Fallback sound theme from freedesktop.org");
             }
             m_themes << theme;
+
+            if (m_pendingDeletions.contains(dirName)) {
+                theme->pendingDeletion = true; // restore flag
+            }
+            connect(theme, &ThemeInfo::pendingDeletionChanged, this, [this, theme] {
+                if (theme->pendingDeletion) {
+                    m_pendingDeletions.insert(theme->id);
+                } else {
+                    m_pendingDeletions.remove(theme->id);
+                }
+                Q_EMIT pendingDeletionsChanged();
+                settingsChanged();
+            });
         }
     }
 
@@ -174,6 +189,12 @@ void KCMSoundTheme::loadThemes()
 
     Q_EMIT themesLoaded();
     Q_EMIT themeChanged();
+}
+
+void KCMSoundTheme::save()
+{
+    KQuickManagedConfigModule::save();
+    processPendingDeletions();
 }
 
 ca_context *KCMSoundTheme::canberraContext()
@@ -389,6 +410,21 @@ void KCMSoundTheme::onPlayingFinished()
     Q_EMIT playingChanged();
 }
 
+bool KCMSoundTheme::isSaveNeeded() const
+{
+    return !m_pendingDeletions.isEmpty();
+}
+
+void KCMSoundTheme::processPendingDeletions()
+{
+    for (const QString &themeId : m_pendingDeletions) {
+        const QString path = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + QStringLiteral("/sounds/") + themeId;
+        KIO::del(QUrl::fromLocalFile(path), KIO::HideProgressInfo)->exec();
+    }
+    m_pendingDeletions.clear();
+    load();
+}
+
 ThemeInfo::ThemeInfo(const QString &themeId, QObject *parent)
     : QObject(parent)
 {
@@ -415,6 +451,10 @@ ThemeInfo::ThemeInfo(const QString &themeId, QObject *parent)
     example = themeGroup.readEntry("Example", {});
 
     isValid = true;
+
+    const QFileInfo info(QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + QStringLiteral("/sounds/") + themeId);
+    isWritable = info.isDir() && info.isWritable();
+    pendingDeletion = false;
 }
 
 #include "kcm_soundtheme.moc"
