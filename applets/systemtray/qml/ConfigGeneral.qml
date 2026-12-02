@@ -370,12 +370,12 @@ KCMUtils.ScrollViewKCM {
         headerPositioning: ListView.OverlayHeader
         header: Kirigami.InlineViewHeader {
             width: itemsList.width
-            text: i18nc("@title:column", "Icons")
+            text: i18nc("@title:column", "Entries")
             actions: [
                 Kirigami.Action {
                     id: showAllCheckBox
                     checkable: true
-                    text: i18nc("@option:check, This is referring to system tray icons", "Always show all")
+                    text: i18nc("@option:check, This is referring to system tray entries", "Always show all")
                     onToggled: iconsPage.cfg_showAllItems = checked
                     checked: iconsPage.cfg_showAllItems
                     displayComponent: QQC2.CheckBox {
@@ -424,8 +424,8 @@ KCMUtils.ScrollViewKCM {
                 },
                 Kirigami.Action {
                     enabled: !iconsPage.isGroupedByCategory && iconsPage.cfg_iconOrder.length > 0
-                    icon.name: "edit-reset-symbolic"
-                    text: i18nc("@action:button Restore the default order of System Tray icons", "Reset order")
+                    icon.name: "edit-clear-all-symbolic"
+                    text: i18nc("@action:button Clear the user-defined order of System Tray icons", "Clear custom order")
                     onTriggered: iconsPage.cfg_iconOrder = []
                 }
             ]
@@ -549,7 +549,7 @@ KCMUtils.ScrollViewKCM {
                     listView: itemsList
                     visible: configModel.filterText.length === 0 && !iconsPage.isGroupedByCategory
 
-                    Accessible.name: i18nc("@info:whatsthis %1 is the name of the system tray icon", "Reorder %1", listItem.displayText)
+                    Accessible.name: i18nc("@info:whatsthis %1 is the name of the system tray entry", "Reorder %1", listItem.displayText)
 
                     onMoveRequested: (oldIndex, newIndex) => configModel.move(oldIndex, newIndex)
                 }
