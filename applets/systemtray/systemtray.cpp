@@ -369,7 +369,7 @@ bool SystemTray::isSystemTrayApplet(const QString &appletId)
     return false;
 }
 
-SystemTrayModel *SystemTray::systemTrayModel()
+QAbstractItemModel *SystemTray::systemTrayModel()
 {
     if (!m_systemTrayModel) {
         // Ensure settings and registry are initialized before creating the model.
@@ -403,19 +403,10 @@ SystemTrayModel *SystemTray::systemTrayModel()
 QAbstractItemModel *SystemTray::sortedSystemTrayModel()
 {
     if (!m_sortedSystemTrayModel) {
-        m_sortedSystemTrayModel = new SortedSystemTrayModel(SortedSystemTrayModel::SortingType::SystemTray, this);
+        m_sortedSystemTrayModel = new SortedSystemTrayModel(m_settings, this);
         m_sortedSystemTrayModel->setSourceModel(systemTrayModel());
     }
     return m_sortedSystemTrayModel;
-}
-
-QAbstractItemModel *SystemTray::configSystemTrayModel()
-{
-    if (!m_configSystemTrayModel) {
-        m_configSystemTrayModel = new SortedSystemTrayModel(SortedSystemTrayModel::SortingType::ConfigurationPage, this);
-        m_configSystemTrayModel->setSourceModel(systemTrayModel());
-    }
-    return m_configSystemTrayModel;
 }
 
 void SystemTray::onEnabledAppletsChanged()

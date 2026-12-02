@@ -6,6 +6,7 @@
     SPDX-FileCopyrightText: 2025 Kristen McWilliam <kristen@kde.org>
     SPDX-FileCopyrightText: 2025 Nate Graham <nate@kde.org>
     SPDX-FileCopyrightText: 2026 Nathaniel Krebs <areyoufeelingitnowmrkrebs@gmail.com>
+    SPDX-FileCopyrightText: 2026 Ramil Nurmanov <ramil2004nur@gmail.com>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -18,9 +19,9 @@ import QtQuick.Layouts
 
 import org.kde.kcmutils as KCMUtils
 import org.kde.kirigami as Kirigami
-import org.kde.kitemmodels as KItemModels
 import org.kde.kquickcontrols as KQC
 import org.kde.plasma.core as PlasmaCore
+import org.kde.plasma.private.systemtray as SystemTray
 import org.kde.plasma.plasmoid
 
 KCMUtils.ScrollViewKCM {
@@ -38,6 +39,9 @@ KCMUtils.ScrollViewKCM {
     property list<string> cfg_hiddenItems: []
     property list<string> cfg_extraItems: []
     property list<string> cfg_disabledStatusNotifiers: []
+    // The dialog loads and saves the draft order through this alias.
+    property alias cfg_iconOrder: configModel.order
+    property bool cfg_manualIconOrder
 
     // We can share one combobox model across all delegates, they all have the same options
     readonly property var comboBoxModel: {
@@ -63,6 +67,12 @@ KCMUtils.ScrollViewKCM {
 
     readonly property var changedShortcuts: new Map()
     readonly property var changedVisibility: new Map()
+
+    readonly property bool isGroupedByCategory: !cfg_manualIconOrder
+
+    QQC2.ActionGroup {
+        id: entryOrderGroup
+    }
 
     function saveConfig() {
         for (const [key, value] of changedVisibility.entries()) {
@@ -140,13 +150,13 @@ KCMUtils.ScrollViewKCM {
     }
 
     Connections {
-        target: Plasmoid.configSystemTrayModel
+        target: Plasmoid.systemTrayModel
         function onRowsRemoved() {
             // if the user closes an app with a SNI that has a visibility change queued, we need to remove it
             // from the queue as the change is no longer visible in the UI.
             let idsToRemove = [...iconsPage.changedVisibility.keys()];
-            for (let i = 0; i < Plasmoid.configSystemTrayModel.rowCount() && idsToRemove.length > 0; ++i) {
-                let itemId = Plasmoid.configSystemTrayModel.index(i, 0).data(Qt.UserRole + 2);
+            for (let i = 0; i < Plasmoid.systemTrayModel.rowCount() && idsToRemove.length > 0; ++i) {
+                let itemId = Plasmoid.systemTrayModel.index(i, 0).data(Qt.UserRole + 2);
                 idsToRemove = idsToRemove.filter(id => id !== itemId);
             }
             idsToRemove.forEach(id => {
@@ -347,21 +357,25 @@ KCMUtils.ScrollViewKCM {
 
         clip: true
 
-        model: KItemModels.KSortFilterProxyModel {
-            id: sortFilterProxyModel
-            filterCaseSensitivity: Qt.CaseInsensitive
-            Component.onCompleted: sourceModel = Plasmoid.configSystemTrayModel // avoid unnecessary binding, it causes loops
+        model: SystemTray.SystemTrayConfigModel {
+            id: configModel
+            sourceModel: Plasmoid.systemTraySourceModel
+            groupedByCategory: iconsPage.isGroupedByCategory
+            onRowsMoved: Qt.callLater(itemsList.restackDelegates)
         }
-        reuseItems: true
+        currentIndex: -1
+        // ListView would handle Up/Down itself and take focus away from the drag handle
+        keyNavigationEnabled: false
 
         headerPositioning: ListView.OverlayHeader
         header: Kirigami.InlineViewHeader {
             width: itemsList.width
-            text: i18nc("@title:column", "Entries")
+            text: i18nc("@title:column", "Icons")
             actions: [
                 Kirigami.Action {
                     id: showAllCheckBox
-                    text: i18nc("@option:check, This is referring to system tray entries", "Always show all")
+                    checkable: true
+                    text: i18nc("@option:check, This is referring to system tray icons", "Always show all")
                     onToggled: iconsPage.cfg_showAllItems = checked
                     checked: iconsPage.cfg_showAllItems
                     displayComponent: QQC2.CheckBox {
@@ -372,22 +386,75 @@ KCMUtils.ScrollViewKCM {
                     }
                 },
                 Kirigami.Action {
-                    id: searchAction
-                    property string searchText: ""
+                    icon.name: "search"
+                    text: i18nc("@action:button", "Search")
+                    displayHint: Kirigami.DisplayHint.KeepVisible
                     displayComponent: Kirigami.SearchField {
-                        onTextChanged: {
-                            // reset currentIndex to avoid passing focus to the currentItem when
-                            // the model updates
-                            itemsList.currentIndex = -1
-                            sortFilterProxyModel.filterString = text
-                        }
+                        onTextChanged: configModel.filterText = text
                     }
+                },
+                Kirigami.Action {
+                    text: i18nc("@title:menu Submenu for choosing how System Tray icons are ordered", "Icon order")
+                    displayComponent: QQC2.ComboBox {
+                        model: [groupedAction.text, manualOrderAction.text]
+
+                        implicitContentWidthPolicy: QQC2.ComboBox.WidestText
+
+                        currentIndex: iconsPage.isGroupedByCategory ? 0 : 1
+
+                        onActivated: index => iconsPage.cfg_manualIconOrder = index === 1
+                    }
+
+                    Kirigami.Action {
+                        id: groupedAction
+                        QQC2.ActionGroup.group: entryOrderGroup
+                        checkable: true
+                        checked: iconsPage.isGroupedByCategory
+                        text: i18nc("@item:inlistbox Icons are grouped by category and sorted alphabetically within each category", "Alphabetical by category")
+                        onTriggered: iconsPage.cfg_manualIconOrder = false
+                    }
+                    Kirigami.Action {
+                        id: manualOrderAction
+                        QQC2.ActionGroup.group: entryOrderGroup
+                        checkable: true
+                        checked: !iconsPage.isGroupedByCategory
+                        text: i18nc("@item:inlistbox Icons are freely reordered by the user", "Custom order")
+                        onTriggered: iconsPage.cfg_manualIconOrder = true
+                    }
+                },
+                Kirigami.Action {
+                    enabled: !iconsPage.isGroupedByCategory && iconsPage.cfg_iconOrder.length > 0
+                    icon.name: "edit-reset-symbolic"
+                    text: i18nc("@action:button Restore the default order of System Tray icons", "Reset order")
+                    onTriggered: iconsPage.cfg_iconOrder = []
                 }
             ]
         }
 
+        function restackDelegates(): void {
+            const delegates = contentItem.children.filter(item => item.itemId !== undefined).sort((a, b) => a.index - b.index);
+            for (let i = 1; i < delegates.length; ++i) {
+                Plasmoid.stackItemAfter(delegates[i], delegates[i - 1]);
+            }
+        }
+
+        move: Transition {
+            NumberAnimation {
+                property: "y"
+                duration: Kirigami.Units.shortDuration
+                easing.type: Easing.InOutCubic
+            }
+        }
+        moveDisplaced: Transition {
+            NumberAnimation {
+                property: "y"
+                duration: Kirigami.Units.shortDuration
+                easing.type: Easing.InOutCubic
+            }
+        }
+
         section {
-            property: "category"
+            property: iconsPage.isGroupedByCategory ? "category" : ""
             delegate: Kirigami.ListSectionHeader {
                 required property string section
 
@@ -396,7 +463,32 @@ KCMUtils.ScrollViewKCM {
             }
         }
 
-        delegate: TrayItemDelegate {}
+        delegate: Item {
+            id: delegateRoot
+
+            required property int index
+            required property var applet
+            required property var decoration
+            required property string displayText
+            required property string itemId
+            required property string itemType
+
+            width: itemsList.width
+            implicitHeight: trayItemDelegate.implicitHeight
+
+            // Tab order follows the stacking order, and delegates are created out of order (scrolling, model changes)
+            Component.onCompleted: Qt.callLater(itemsList.restackDelegates)
+
+            TrayItemDelegate {
+                id: trayItemDelegate
+                applet: delegateRoot.applet
+                decoration: delegateRoot.decoration
+                displayText: delegateRoot.displayText
+                index: delegateRoot.index
+                itemId: delegateRoot.itemId
+                itemType: delegateRoot.itemType
+            }
+        }
     }
 
     // Re-add separator line between footer and list view
@@ -427,14 +519,48 @@ KCMUtils.ScrollViewKCM {
         readonly property bool isPlasmoid: itemType === "Plasmoid"
 
         contentItem: FocusScope {
-            implicitHeight: childrenRect.height
+            implicitHeight: entryLayout.height
 
             onActiveFocusChanged: if (activeFocus) {
-                listItem.ListView.view.positionViewAtIndex(listItem.index, ListView.Contain);
+                itemsList.positionViewAtIndex(listItem.index, ListView.Contain);
+            }
+
+            Item {
+                id: dragHandleSlot
+
+                anchors.left: parent.left
+                width: dragHandle.visible ? dragHandle.implicitWidth + entryLayout.spacing : 0
+                height: entryLayout.height
+                clip: true
+
+                Behavior on width {
+                    NumberAnimation {
+                        duration: Kirigami.Units.shortDuration
+                        easing.type: Easing.InOutCubic
+                    }
+                }
+
+                Kirigami.ListItemDragHandle {
+                    id: dragHandle
+
+                    anchors.left: parent.left
+                    anchors.verticalCenter: parent.verticalCenter
+                    listItem: listItem
+                    listView: itemsList
+                    visible: configModel.filterText.length === 0 && !iconsPage.isGroupedByCategory
+
+                    Accessible.name: i18nc("@info:whatsthis %1 is the name of the system tray icon", "Reorder %1", listItem.displayText)
+
+                    onMoveRequested: (oldIndex, newIndex) => configModel.move(oldIndex, newIndex)
+                }
             }
 
             RowLayout {
-                width: parent.width
+                id: entryLayout
+
+                anchors.left: dragHandleSlot.right
+                anchors.right: parent.right
+                height: Math.max(implicitHeight, dragHandle.visible ? dragHandle.implicitHeight : 0)
                 spacing: Kirigami.Units.smallSpacing
 
                 Kirigami.Icon {
