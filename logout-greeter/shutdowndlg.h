@@ -8,10 +8,6 @@
 
 #pragma once
 
-#ifdef PACKAGEKIT_OFFLINE_UPDATES
-#include <PackageKit/Offline>
-#endif
-
 #include <QQuickView>
 
 #include <sessionmanagement.h>
@@ -59,20 +55,11 @@ public Q_SLOTS:
     void slotRebootUpdate();
     void slotSuspend(int);
     void slotLockScreen();
-    void slotCancelSoftwareUpdate();
-
 Q_SIGNALS:
     void accepted();
     void rejected();
 
 private:
-#ifdef PACKAGEKIT_OFFLINE_UPDATES
-    void setTriggerAction(PackageKit::Offline::Action action);
-#endif
-    void cancelSoftwareUpdate();
-    bool updateTriggered() const;
-    bool upgradeTriggered() const;
-
     bool m_windowed = false;
     QString m_bootOption;
     QStringList rebootOptions;
