@@ -22,6 +22,7 @@
 #include "greeter.h"
 
 #include <sessionmanagement.h>
+#include "logoutinhibitionsmodel.h"
 
 using namespace Qt::StringLiterals;
 
