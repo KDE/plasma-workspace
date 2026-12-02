@@ -102,7 +102,6 @@ void Greeter::adoptScreen(QScreen *screen)
     }
     // TODO: last argument is the theme, maybe add command line option for it?
     auto *w = new KSMShutdownDlg(m_engine.get(), m_shutdownType, m_windowed, screen);
-    w->installEventFilter(this);
     m_dialogs << w;
 
     QObject::connect(screen, &QObject::destroyed, w, [w, this] {
@@ -119,24 +118,6 @@ void Greeter::quit()
     for (auto window : qApp->topLevelWindows()) {
         window->close();
     }
-}
-
-bool Greeter::eventFilter(QObject *watched, QEvent *event)
-{
-    if (qobject_cast<KSMShutdownDlg *>(watched)) {
-        if (event->type() == QEvent::MouseButtonPress) {
-            // check that the position is on no window
-            auto *me = static_cast<QMouseEvent *>(event);
-            if (std::ranges::any_of(m_dialogs, [me](KSMShutdownDlg *dialog) {
-                    return dialog->geometry().contains(me->globalPosition().toPoint());
-                })) {
-                return false;
-            }
-            // click outside, close
-            quit();
-        }
-    }
-    return false;
 }
 
 void Greeter::promptLogout()

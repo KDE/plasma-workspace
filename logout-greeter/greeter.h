@@ -29,8 +29,6 @@ public:
     void init();
     void enableWindowed();
 
-    bool eventFilter(QObject *watched, QEvent *event) override;
-
 public Q_SLOTS:
     void promptLogout();
     void promptShutDown();
