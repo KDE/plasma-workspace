@@ -24,10 +24,6 @@
 #include <QTimer>
 #include <limits>
 
-#ifdef PACKAGEKIT_OFFLINE_UPDATES
-#include <PackageKit/Daemon>
-#endif
-
 #include <KLocalizedString>
 #include <KUser>
 #include <KWindowEffects>
@@ -42,20 +38,6 @@ using namespace Qt::StringLiterals;
 
 namespace
 {
-constexpr auto PK_OFFLINE_PREPARED_FILENAME = "/var/lib/PackageKit/prepared-update"_L1;
-constexpr auto PK_OFFLINE_PREPARED_UPGRADE_FILENAME = "/var/lib/PackageKit/prepared-upgrade"_L1;
-constexpr auto PK_OFFLINE_TRIGGER_FILENAME = "/system-update"_L1;
-
-QFileInfo systemdUpdateTriggerFileInfo()
-{
-    QFileInfo info(PK_OFFLINE_TRIGGER_FILENAME);
-    if (info.exists() && info.isSymLink()) {
-        return info;
-    }
-    return {};
-}
-} // namespace
-
 static const QString s_login1Service = QStringLiteral("org.freedesktop.login1");
 static const QString s_login1Path = QStringLiteral("/org/freedesktop/login1");
 static const QString s_dbusPropertiesInterface = QStringLiteral("org.freedesktop.DBus.Properties");
@@ -63,6 +45,7 @@ static const QString s_login1ManagerInterface = QStringLiteral("org.freedesktop.
 static const QString s_login1RebootToFirmwareSetup = QStringLiteral("RebootToFirmwareSetup");
 static const QString s_login1RebootToBootLoaderMenu = QStringLiteral("RebootToBootLoaderMenu");
 static const QString s_login1RebootToBootLoaderEntry = QStringLiteral("RebootToBootLoaderEntry");
+} // namespace
 
 KSMShutdownDlg::KSMShutdownDlg(QQmlEngine *engine, ShutdownType sdtype, bool windowed, QScreen *screen)
     : QQuickView(engine, nullptr)
@@ -202,8 +185,6 @@ KSMShutdownDlg::KSMShutdownDlg(QQmlEngine *engine, ShutdownType sdtype, bool win
         });
     }
 
-    context->setContextProperty(u"softwareUpdatePending"_s, updateTriggered() || upgradeTriggered());
-
     // TODO KF6 remove, used to read "BootManager" from kdmrc
     context->setContextProperty(QStringLiteral("bootManager"), QStringLiteral("None"));
 
@@ -248,7 +229,6 @@ void KSMShutdownDlg::init(const KPackage::Package &package)
     connect(rootObject(), SIGNAL(rebootUpdateRequested()), SLOT(slotRebootUpdate()));
     connect(rootObject(), SIGNAL(cancelRequested()), SLOT(reject()));
     connect(rootObject(), SIGNAL(lockScreenRequested()), SLOT(slotLockScreen()));
-    connect(rootObject(), SIGNAL(cancelSoftwareUpdateRequested()), SLOT(slotCancelSoftwareUpdate()));
 
     KWindowEffects::enableBlurBehind(this, true);
     if (m_windowed) {
@@ -272,9 +252,6 @@ void KSMShutdownDlg::slotReboot()
 {
     // no boot option selected -> current
     m_bootOption.clear();
-    if (updateTriggered() || upgradeTriggered()) {
-        cancelSoftwareUpdate();
-    }
     m_session.requestReboot(SessionManagement::ConfirmationMode::Skip);
     accept();
 }
@@ -283,21 +260,15 @@ void KSMShutdownDlg::slotReboot(int opt)
 {
     if (static_cast<int>(rebootOptions.size()) > opt)
         m_bootOption = rebootOptions[opt];
-    if (updateTriggered() || upgradeTriggered()) {
-        cancelSoftwareUpdate();
-    }
     m_session.requestReboot(SessionManagement::ConfirmationMode::Skip);
     accept();
 }
 
 void KSMShutdownDlg::slotRebootUpdate()
 {
-#ifdef PACKAGEKIT_OFFLINE_UPDATES
     m_bootOption.clear();
-    setTriggerAction(PackageKit::Offline::Action::ActionReboot);
     m_session.requestReboot(SessionManagement::ConfirmationMode::Skip);
     accept();
-#endif
 }
 
 void KSMShutdownDlg::slotLockScreen()
@@ -310,21 +281,15 @@ void KSMShutdownDlg::slotLockScreen()
 void KSMShutdownDlg::slotHalt()
 {
     m_bootOption.clear();
-    if (updateTriggered() || upgradeTriggered()) {
-        cancelSoftwareUpdate();
-    }
     m_session.requestShutdown(SessionManagement::ConfirmationMode::Skip);
     accept();
 }
 
 void KSMShutdownDlg::slotHaltUpdate()
 {
-#ifdef PACKAGEKIT_OFFLINE_UPDATES
     m_bootOption.clear();
-    setTriggerAction(PackageKit::Offline::Action::ActionPowerOff);
     m_session.requestReboot(SessionManagement::ConfirmationMode::Skip);
     accept();
-#endif
 }
 
 void KSMShutdownDlg::slotSuspend(int spdMethod)
@@ -340,69 +305,6 @@ void KSMShutdownDlg::slotSuspend(int spdMethod)
         break;
     }
     reject();
-}
-
-#ifdef PACKAGEKIT_OFFLINE_UPDATES
-void KSMShutdownDlg::cancelSoftwareUpdate()
-{
-    QDBusPendingReply<> packageKitCall = PackageKit::Daemon::global()->offline()->cancel();
-    packageKitCall.waitForFinished();
-    if (packageKitCall.isError()) {
-        qCWarning(LOGOUT_GREETER) << "Failed to cancel pending software update" << packageKitCall.error().message();
-    } else {
-        rootContext()->setContextProperty(u"softwareUpdatePending"_s, false);
-    }
-}
-
-void KSMShutdownDlg::setTriggerAction(PackageKit::Offline::Action action)
-{
-    if (updateTriggered() || upgradeTriggered()) {
-        QDBusPendingReply packageKitCall;
-        if (updateTriggered()) {
-            packageKitCall = PackageKit::Daemon::global()->offline()->trigger(action);
-        } else if (upgradeTriggered()) {
-            packageKitCall = PackageKit::Daemon::global()->offline()->triggerUpgrade(action);
-        }
-        packageKitCall.waitForFinished();
-        if (packageKitCall.isError()) {
-            qCWarning(LOGOUT_GREETER) << "Failed to trigger action after update" << packageKitCall.error().message();
-        }
-    } else {
-        qCWarning(LOGOUT_GREETER) << "Update was attempted to be triggered without a pending update already existing";
-    }
-}
-
-bool KSMShutdownDlg::updateTriggered() const
-{
-    // This is part of a hot code path. Do not use blocking dbus calls here.
-    return systemdUpdateTriggerFileInfo().symLinkTarget() == PK_OFFLINE_PREPARED_FILENAME;
-}
-
-bool KSMShutdownDlg::upgradeTriggered() const
-{
-    // This is part of a hot code path. Do not use blocking dbus calls here.
-    return systemdUpdateTriggerFileInfo().symLinkTarget() == PK_OFFLINE_PREPARED_UPGRADE_FILENAME;
-}
-
-#else
-bool KSMShutdownDlg::updateTriggered() const
-{
-    return false;
-}
-
-bool KSMShutdownDlg::upgradeTriggered() const
-{
-    return false;
-}
-
-void KSMShutdownDlg::cancelSoftwareUpdate()
-{
-}
-#endif
-
-void KSMShutdownDlg::slotCancelSoftwareUpdate()
-{
-    cancelSoftwareUpdate();
 }
 
 void KSMShutdownDlg::accept()
