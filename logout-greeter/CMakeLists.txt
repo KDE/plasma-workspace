@@ -14,6 +14,8 @@ qt_add_qml_module(ksmserver-logout-greeter
     URI org.kde.plasma.private.logoutgreeter
     VERSION 1.0
     SOURCES
+        logind.cpp
+        logind.h
         packagekit.cpp
         packagekit.h
 )
