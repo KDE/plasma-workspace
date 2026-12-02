@@ -279,6 +279,14 @@ QString JobPrivate::text() const
         if (!destUrlString.isEmpty()) {
             const QString currentFileName = url.fileName().toHtmlEscaped();
             if (!currentFileName.isEmpty()) {
+                // Magic URL fragment that lets Dolphin highlight that file within the given folder.
+                QUrl highlightUrl = destUrl;
+                highlightUrl.setFragment(QStringLiteral("select=%1").arg(currentFileName));
+
+                // Use title attribute with original URL to avoid "#select=..." gibberish in the tooltip (Qt 6.13).
+                destUrlString = QStringLiteral("<a href=\"%1\" title=\"%2\">%3</a>")
+                                    .arg(highlightUrl.toString(QUrl::PrettyDecoded), destUrl.toString(QUrl::PrettyDecoded), prettyDestUrl);
+
                 return i18nc("Copying file to location", "%1 to %2", currentFileName, destUrlString);
             } else {
                 if (m_totalItems) {
