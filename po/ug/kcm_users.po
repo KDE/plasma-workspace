@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-02 08:58+0000\n"
+"POT-Creation-Date: 2026-12-01 11:44+0000\n"
 "PO-Revision-Date: 2026-09-24 20:30-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -67,7 +67,7 @@ msgstr "ئۈسكۈنە ئۈزۈلدى."
 msgid "An unknown error has occurred."
 msgstr "نامەلۇم خاتالىق كۆرۈلدى."
 
-#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:236
+#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:249
 #, kde-format
 msgid "Change Password"
 msgstr "ئىم ئۆزگەرت"
@@ -87,7 +87,7 @@ msgstr "ئىم"
 msgid "Confirm password"
 msgstr "ئىم جەزملە"
 
-#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:114
+#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:102
 #, kde-format
 msgid "Passwords must match"
 msgstr "ئىم چوقۇم ماس كېلىشى كېرەك"
@@ -142,17 +142,17 @@ msgstr "ئۆزگەرتمەي ئايرىل"
 msgid "Create User"
 msgstr "ئىشلەتكۈچى قۇر"
 
-#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:173
+#: src/ui/CreateUser.qml:38 src/ui/UserDetailsPage.qml:200
 #, kde-format
 msgid "Name:"
 msgstr "ئاتى:"
 
-#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:179
+#: src/ui/CreateUser.qml:43 src/ui/UserDetailsPage.qml:182
 #, kde-format
 msgid "Username:"
 msgstr "ئىشلەتكۈچى ئاتى:"
 
-#: src/ui/CreateUser.qml:82
+#: src/ui/CreateUser.qml:80
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -162,7 +162,7 @@ msgstr ""
 "پەقەت كىچىك ھەرپ، سان، سىزىقچە ۋە ئاستى سىزىقنى ئىشلىتىشكە يول قويىدۇ. "
 "ئىناۋەتسىز ھەرپ چىقىرىۋېتىلگەن."
 
-#: src/ui/CreateUser.qml:84
+#: src/ui/CreateUser.qml:82
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -172,38 +172,38 @@ msgstr ""
 "ئىشلەتكۈچى ئاتى چوقۇم كىچىك ھەرپ بولىدۇ. چوڭ ھەرپ كىچىك ھەرپكە "
 "ئايلاندۇرۇلغان."
 
-#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:211
-#, kde-format
-msgid "Standard"
-msgstr "ئۆلچەملىك"
-
-#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:212
-#, kde-format
-msgid "Administrator"
-msgstr "باشقۇرغۇچى"
-
-#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:201
-#, kde-format
-msgid "Account type:"
-msgstr "ھېساب تۈرى:"
-
-#: src/ui/CreateUser.qml:102
+#: src/ui/CreateUser.qml:88
 #, kde-format
 msgid "Password:"
 msgstr "ئىم:"
 
-#: src/ui/CreateUser.qml:107
+#: src/ui/CreateUser.qml:94
 #, kde-format
 msgid "Confirm password:"
 msgstr "ئىم جەزملە:"
 
-#: src/ui/CreateUser.qml:129
+#: src/ui/CreateUser.qml:112 src/ui/UserDetailsPage.qml:220
+#, kde-format
+msgid "Account type:"
+msgstr "ھېساب تۈرى:"
+
+#: src/ui/CreateUser.qml:119 src/ui/UserDetailsPage.qml:228
+#, kde-format
+msgid "Standard"
+msgstr "ئۆلچەملىك"
+
+#: src/ui/CreateUser.qml:123 src/ui/UserDetailsPage.qml:229
+#, kde-format
+msgid "Administrator"
+msgstr "باشقۇرغۇچى"
+
+#: src/ui/CreateUser.qml:132
 #, kde-format
 msgctxt "@action:button Create a new user"
 msgid "Create"
 msgstr "قۇر"
 
-#: src/ui/CreateUser.qml:152
+#: src/ui/CreateUser.qml:148
 #, kde-format
 msgctxt "@action:button Cancel creating new user"
 msgid "Cancel"
@@ -342,15 +342,29 @@ msgstr "بارماق ئىزى سەزگۈچتە سول باش بارمىقىڭى�
 msgid "Configure Fingerprints"
 msgstr "بارماق ئىزى سەپلە"
 
-#: src/ui/FingerprintDialog.qml:39
+#: src/ui/FingerprintDialog.qml:37
 #, kde-format
 msgid "Add"
 msgstr "قوش"
 
-#: src/ui/FingerprintDialog.qml:52
+#: src/ui/FingerprintDialog.qml:50
 #, kde-format
 msgid "Done"
 msgstr "تامام"
+
+#: src/ui/FingerprintDialog.qml:104
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Fingerprints can be used in place of a password when unlocking the screen "
+"and providing administrator permissions to applications and command-line "
+"programs that request them.<nl/><nl/>Logging into the system with your "
+"fingerprint is not yet supported."
+msgstr ""
+"ئېكران قۇلۇپىنى ئېچىشتا ئىم ئورنىغا بارماق ئىزى ئىشلىتىشكە بولىدۇ، "
+"پىروگرامما  ۋە بۇيرۇق قۇرى پىروگراممىسى باشقۇرغۇچى ئىجازىتىنى ئىلتىماس "
+"قىلغاندا كىملىك دەلىللەيدۇ.<nl/><nl/>نۆۋەتتە بارماق ئىزى بىلەن سىستېمىغا "
+"تىزىمغا كىرىشنى تېخى قوللىمايدۇ."
 
 #: src/ui/FingerprintList.qml:47
 #, kde-format
@@ -372,19 +386,19 @@ msgstr "ھېچقانداق بارماق ئىزى قوشۇلمىدى"
 msgid "Users"
 msgstr "ئىشلەتكۈچى"
 
-#: src/ui/main.qml:30
+#: src/ui/main.qml:34
 #, kde-format
 msgctxt "@action:button As in, 'add new user'"
 msgid "Add New…"
 msgstr "يېڭىدىن قوش…"
 
-#: src/ui/main.qml:31
+#: src/ui/main.qml:35
 #, kde-format
 msgctxt "@action:button"
 msgid "Add New User…"
 msgstr "يېڭى ئىشلەتكۈچى قوش…"
 
-#: src/ui/main.qml:136
+#: src/ui/main.qml:135
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Press Space to edit the user profile"
@@ -521,13 +535,13 @@ msgctxt "@action:button"
 msgid "Choose File…"
 msgstr "ھۆججەت تاللا……"
 
-#: src/ui/PicturesSheet.qml:140
+#: src/ui/PicturesSheet.qml:149
 #, kde-format
 msgctxt "@title"
 msgid "Choose a picture"
 msgstr "رەسىم تاللىنىدۇ"
 
-#: src/ui/PicturesSheet.qml:144
+#: src/ui/PicturesSheet.qml:153
 #, kde-format
 msgctxt ""
 "@option file type (mime type) for avif, bmp, gif, jp2, jpeg, jpg, pbm, pgm, "
@@ -541,13 +555,13 @@ msgstr ""
 "سۈرەت ھۆججەت (بارلىق ئاساسىي ھۆججەت تۈرى) (*.avif *.bmp *.gif *.jp2 *.jpeg *."
 "jpg *.pbm *.pgm *.png *.ppm *.tiff *.wbmp *.webp *.xbm *.xpm)"
 
-#: src/ui/PicturesSheet.qml:201
+#: src/ui/PicturesSheet.qml:202
 #, kde-format
 msgctxt "@action:button"
 msgid "Placeholder Icon"
 msgstr "ئورۇن بەلگە سىنبەلگىسى"
 
-#: src/ui/PicturesSheet.qml:290
+#: src/ui/PicturesSheet.qml:291
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "User avatar placeholder icon"
@@ -594,7 +608,7 @@ msgctxt "@action: button"
 msgid "Delete %1"
 msgstr "%1 ئۆچۈر"
 
-#: src/ui/UserDetailsPage.qml:143
+#: src/ui/UserDetailsPage.qml:160
 #, kde-format
 msgid "Change avatar"
 msgstr "سىما ئۆزگەرت"
@@ -620,7 +634,12 @@ msgstr ""
 "تىزىمغا كىرگەن ھېسابنىڭ ئىشلەتكۈچى ئاتىنى ئۆزگەرتەلمەيدۇ؛ ئالدى بىلەن بۇ "
 "ئىشلەتكۈچىنىڭ تىزىمدىن چىقىشىنى كۈتۈش كېرەك."
 
-#: src/ui/UserDetailsPage.qml:222
+#: src/ui/UserDetailsPage.qml:209
+#, kde-format
+msgid "Email address:"
+msgstr "ئېلخەت ئادرېسى:"
+
+#: src/ui/UserDetailsPage.qml:236
 #, kde-format
 msgid ""
 "Cannot change the account type to Standard unless there is at least one "
@@ -632,27 +651,27 @@ msgstr ""
 "بىرى بولمىسا، كىملىك دەلىللەش مۇمكىن بولمايدۇ ياكى غول يەنى ئالىي باشقۇرغۇچى "
 "ئىم ئارقىلىق كىملىك دەلىللەش زۆرۈر، بۇ بىخەتەر ئەمەس."
 
-#: src/ui/UserDetailsPage.qml:230
+#: src/ui/UserDetailsPage.qml:268
 #, kde-format
-msgid "Email address:"
-msgstr "ئېلخەت ئادرېسى:"
+msgid "Configure Fingerprint Authentication…"
+msgstr "بارماق ئىزى كىملىك دەلىللەش سەپلە…"
 
-#: src/ui/UserDetailsPage.qml:262
-#, kde-format
-msgid "Delete files"
-msgstr "ھۆججەت ئۆچۈر"
-
-#: src/ui/UserDetailsPage.qml:269
-#, kde-format
-msgid "Keep files"
-msgstr "ھۆججەتنى ساقلاپ قال"
-
-#: src/ui/UserDetailsPage.qml:276
+#: src/ui/UserDetailsPage.qml:290
 #, kde-format
 msgid "Delete User…"
 msgstr "ئىشلەتكۈچى ئۆچۈر…"
 
-#: src/ui/UserDetailsPage.qml:282
+#: src/ui/UserDetailsPage.qml:300
+#, kde-format
+msgid "Keep files"
+msgstr "ھۆججەتنى ساقلاپ قال"
+
+#: src/ui/UserDetailsPage.qml:307
+#, kde-format
+msgid "Delete files"
+msgstr "ھۆججەت ئۆچۈر"
+
+#: src/ui/UserDetailsPage.qml:315
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -661,25 +680,6 @@ msgid ""
 msgstr ""
 "ئۆزىنى ئۆچۈرەلمەيدۇ! بۇ ھېسابنى ئۆچۈرۈش ئۈچۈن تىزىمدىن چىقىپ ئاندىن باشقا "
 "ئىشلەتكۈچى سۈپىتىدە تىزىمغا كىرىش كېرەك."
-
-#: src/ui/UserDetailsPage.qml:294
-#, kde-format
-msgid "Configure Fingerprint Authentication…"
-msgstr "بارماق ئىزى كىملىك دەلىللەش سەپلە…"
-
-#: src/ui/UserDetailsPage.qml:326
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"Fingerprints can be used in place of a password when unlocking the screen "
-"and providing administrator permissions to applications and command-line "
-"programs that request them.<nl/><nl/>Logging into the system with your "
-"fingerprint is not yet supported."
-msgstr ""
-"ئېكران قۇلۇپىنى ئېچىشتا ئىم ئورنىغا بارماق ئىزى ئىشلىتىشكە بولىدۇ، "
-"پىروگرامما  ۋە بۇيرۇق قۇرى پىروگراممىسى باشقۇرغۇچى ئىجازىتىنى ئىلتىماس "
-"قىلغاندا كىملىك دەلىللەيدۇ.<nl/><nl/>نۆۋەتتە بارماق ئىزى بىلەن سىستېمىغا "
-"تىزىمغا كىرىشنى تېخى قوللىمايدۇ."
 
 #: src/user.cpp:141
 #, kde-format

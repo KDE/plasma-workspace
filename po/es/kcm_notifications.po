@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kcm_notifications\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 10:57+0000\n"
-"PO-Revision-Date: 2026-10-02 17:47+0100\n"
+"PO-Revision-Date: 2026-12-01 22:23+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: kcm.cpp:64
 #, kde-format
@@ -30,29 +30,25 @@ msgid "Other Applications"
 msgstr "Otras aplicaciones"
 
 #: ui/ApplicationConfiguration.qml:106
-#, fuzzy, kde-format
-#| msgid "Show popups"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show popups"
 msgstr "Mostrar ventanas emergentes"
 
 #: ui/ApplicationConfiguration.qml:120
-#, fuzzy, kde-format
-#| msgid "Show in do not disturb mode"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show in do not disturb mode"
 msgstr "Mostrar en el modo «No molestar»"
 
 #: ui/ApplicationConfiguration.qml:133
-#, fuzzy, kde-format
-#| msgid "Show in history"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show in history"
 msgstr "Mostrar en el historial"
 
 #: ui/ApplicationConfiguration.qml:145
-#, fuzzy, kde-format
-#| msgid "Show notification badges"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show notification badges"
 msgstr "Mostrar placas de notificaciones"
@@ -64,10 +60,7 @@ msgid "Configure Events"
 msgstr "Configurar eventos"
 
 #: ui/ApplicationConfiguration.qml:192
-#, fuzzy, kde-format
-#| msgid ""
-#| "This application does not support configuring notifications on a per-"
-#| "event basis"
+#, kde-format
 msgctxt "@info PlaceholderMessage if no events are registered"
 msgid ""
 "This application does not support configuring notifications on a per-event "
@@ -101,15 +94,13 @@ msgid "This notification will not play a sound"
 msgstr "Esta notificación no reproducirá un sonido"
 
 #: ui/ApplicationConfiguration.qml:310
-#, fuzzy, kde-format
-#| msgid "Show a message in a pop-up"
+#, kde-format
 msgctxt "option:check"
 msgid "Show a message in a pop-up"
 msgstr "Mostrar un mensaje en una ventana emergente"
 
 #: ui/ApplicationConfiguration.qml:319
-#, fuzzy, kde-format
-#| msgid "Play a sound"
+#, kde-format
 msgctxt "@option:check"
 msgid "Play a sound"
 msgstr "Reproducir un sonido"
@@ -127,11 +118,10 @@ msgid "Reset"
 msgstr "Reiniciar"
 
 #: ui/ApplicationConfiguration.qml:368
-#, fuzzy, kde-format
-#| msgid "Choose sound file"
+#, kde-format
 msgctxt "@action:button opens file dialog"
 msgid "Choose sound file…"
-msgstr "Escoger archivo de sonido"
+msgstr "Escoger archivo de sonido…"
 
 #: ui/main.qml:47
 #, kde-format
@@ -146,11 +136,7 @@ msgid "Configure for Applications…"
 msgstr "Configurar para las aplicaciones…"
 
 #: ui/main.qml:96
-#, fuzzy, kde-format
-#| msgid ""
-#| "Could not find a 'Notifications' widget, which is required for displaying "
-#| "notifications. Make sure that it is enabled either in your System Tray or "
-#| "as a standalone widget."
+#, kde-format
 msgctxt "@info:usagetip Inline message"
 msgid ""
 "Could not find a 'Notifications' widget, which is required for displaying "
@@ -170,8 +156,7 @@ msgstr ""
 "lugar de Plasma."
 
 #: ui/main.qml:112
-#, fuzzy, kde-format
-#| msgid "Notifications are currently not provided by Plasma."
+#, kde-format
 msgctxt ""
 "@info:status InlineMessage another notification provider is running but we "
 "don't have info which one"
@@ -223,36 +208,31 @@ msgid "Visibility conditions"
 msgstr "Condiciones de visibilidad"
 
 #: ui/main.qml:181
-#, fuzzy, kde-format
-#| msgid "Critical notifications:"
+#, kde-format
 msgctxt "@option:check prefix, completes … Show in Do Not Disturb mode"
 msgid "Critical notifications:"
 msgstr "Notificaciones críticas:"
 
 #: ui/main.qml:183
-#, fuzzy, kde-format
-#| msgid "Show in Do Not Disturb mode"
+#, kde-format
 msgctxt "@option:check for Critical notifications"
 msgid "Show in Do Not Disturb mode"
 msgstr "Mostrar en el modo «No molestar»"
 
 #: ui/main.qml:195
-#, fuzzy, kde-format
-#| msgid "Low priority notifications:"
+#, kde-format
 msgctxt "@title:group"
 msgid "Low priority notifications:"
 msgstr "Notificaciones de baja prioridad:"
 
 #: ui/main.qml:197
-#, fuzzy, kde-format
-#| msgid "Show popup"
+#, kde-format
 msgctxt "option:check for low priority notifications"
 msgid "Show popup"
 msgstr "Mostrar ventana emergente"
 
 #: ui/main.qml:210
-#, fuzzy, kde-format
-#| msgid "Show in history"
+#, kde-format
 msgctxt "option:check for low priority notifications"
 msgid "Show in history"
 msgstr "Mostrar en el historial"
@@ -308,39 +288,32 @@ msgid "Additional feedback"
 msgstr "Información adicional"
 
 #: ui/main.qml:323
-#, fuzzy, kde-format
-#| msgid "Application progress:"
+#, kde-format
 msgctxt "@title:group:"
 msgid "Application progress:"
 msgstr "Avance de la aplicación:"
 
 #: ui/main.qml:326
-#, fuzzy, kde-format
-#| msgctxt "Show application jobs in notification widget"
-#| msgid "Show in notifications"
+#, kde-format
 msgctxt "@option:check Show application jobs in notification widget"
 msgid "Show in notifications"
 msgstr "Mostrar en notificaciones"
 
 #: ui/main.qml:340
-#, fuzzy, kde-format
-#| msgctxt "Keep application job popup open for entire duration of job"
-#| msgid "Keep popup open during progress"
+#, kde-format
 msgctxt ""
 "@option:check Keep application job popup open for entire duration of job"
 msgid "Keep popup open during progress"
 msgstr "Mantener la ventana emergente abierta durante el avance"
 
 #: ui/main.qml:352
-#, fuzzy, kde-format
-#| msgid "Notification badges:"
+#, kde-format
 msgctxt "@option:check prefix, completes …Show in task manager"
 msgid "Notification badges:"
 msgstr "Placas de notificaciones:"
 
 #: ui/main.qml:354
-#, fuzzy, kde-format
-#| msgid "Show in task manager"
+#, kde-format
 msgctxt "@option:check completes Notification badges: …"
 msgid "Show in task manager"
 msgstr "Mostrar en el gestor de tareas"

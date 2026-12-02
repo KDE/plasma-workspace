@@ -121,13 +121,13 @@ msgstr "常用应用程序"
 #, kde-format
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
-msgstr ""
+msgstr "图标："
 
 #: qml/IconButton.qml:41
 #, kde-format
 msgctxt "@action:button %1 is widget name"
 msgid "Change %1's icon"
-msgstr ""
+msgstr "更改 %1 的图标"
 
 #: qml/IconButton.qml:42
 #, kde-format
@@ -135,37 +135,37 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Current icon is %1. Click to open menu to change the current icon or reset "
 "to the default icon."
-msgstr ""
+msgstr "当前图标是 %1。点击打开菜单以更改当前图标或重置为默认图标。"
 
 #: qml/IconButton.qml:46
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Icon name is \"%1\""
-msgstr ""
+msgstr "图标名称是“%1”"
 
 #: qml/IconButton.qml:113
 #, kde-format
 msgctxt "@item:inmenu Open icon chooser dialog"
 msgid "Choose…"
-msgstr ""
+msgstr "选择…"
 
 #: qml/IconButton.qml:115
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose an icon for %1"
-msgstr ""
+msgstr "选择 %1 的图标"
 
 #: qml/IconButton.qml:119
 #, kde-format
 msgctxt "@item:inmenu Reset icon to default"
 msgid "Reset to default icon"
-msgstr ""
+msgstr "重置为默认图标"
 
 #: qml/IconButton.qml:125
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove icon"
-msgstr ""
+msgstr "移除图标"
 
 #: recentusagemodel.cpp:143
 #, kde-format

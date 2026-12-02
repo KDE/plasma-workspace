@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-02 08:58+0000\n"
+"POT-Creation-Date: 2026-12-01 11:44+0000\n"
 "PO-Revision-Date: 2026-08-04 05:15+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -66,7 +66,7 @@ msgstr "მოწყობილობა გათიშულია."
 msgid "An unknown error has occurred."
 msgstr "უცნობი შეცდომა."
 
-#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:236
+#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:249
 #, kde-format
 msgid "Change Password"
 msgstr "პაროლის შეცვლა"
@@ -86,7 +86,7 @@ msgstr "პაროლი"
 msgid "Confirm password"
 msgstr "პაროლის დადასტურება"
 
-#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:114
+#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:102
 #, kde-format
 msgid "Passwords must match"
 msgstr "პაროლები არ ემთხვევა"
@@ -139,17 +139,17 @@ msgstr "შეუცვლელად დატოვება"
 msgid "Create User"
 msgstr "მომხმარებლის შექმნა"
 
-#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:173
+#: src/ui/CreateUser.qml:38 src/ui/UserDetailsPage.qml:200
 #, kde-format
 msgid "Name:"
 msgstr "სახელი:"
 
-#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:179
+#: src/ui/CreateUser.qml:43 src/ui/UserDetailsPage.qml:182
 #, kde-format
 msgid "Username:"
 msgstr "მომხმარებელი:"
 
-#: src/ui/CreateUser.qml:82
+#: src/ui/CreateUser.qml:80
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -159,7 +159,7 @@ msgstr ""
 "დაშვებულია, მხოლოდ, მხედრული ასოები, ციფრები, ტირეები და ქვედა ტირეები. "
 "არასწორი სიმბოლოები წაიშალა."
 
-#: src/ui/CreateUser.qml:84
+#: src/ui/CreateUser.qml:82
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -169,38 +169,38 @@ msgstr ""
 "მომხმარებლის სახელები უნდა შეიცავდეს, მხოლოდ, მხედრულ ასოებს. მთავრული "
 "ასოები გადაკეთდა მხედრულებად."
 
-#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:211
-#, kde-format
-msgid "Standard"
-msgstr "სტანდარტული"
-
-#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:212
-#, kde-format
-msgid "Administrator"
-msgstr "ადმინისტრატორი"
-
-#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:201
-#, kde-format
-msgid "Account type:"
-msgstr "ანგარიშის ტიპი:"
-
-#: src/ui/CreateUser.qml:102
+#: src/ui/CreateUser.qml:88
 #, kde-format
 msgid "Password:"
 msgstr "პაროლი:"
 
-#: src/ui/CreateUser.qml:107
+#: src/ui/CreateUser.qml:94
 #, kde-format
 msgid "Confirm password:"
 msgstr "პაროლის დადასტურება:"
 
-#: src/ui/CreateUser.qml:129
+#: src/ui/CreateUser.qml:112 src/ui/UserDetailsPage.qml:220
+#, kde-format
+msgid "Account type:"
+msgstr "ანგარიშის ტიპი:"
+
+#: src/ui/CreateUser.qml:119 src/ui/UserDetailsPage.qml:228
+#, kde-format
+msgid "Standard"
+msgstr "სტანდარტული"
+
+#: src/ui/CreateUser.qml:123 src/ui/UserDetailsPage.qml:229
+#, kde-format
+msgid "Administrator"
+msgstr "ადმინისტრატორი"
+
+#: src/ui/CreateUser.qml:132
 #, kde-format
 msgctxt "@action:button Create a new user"
 msgid "Create"
 msgstr "შექმნა"
 
-#: src/ui/CreateUser.qml:152
+#: src/ui/CreateUser.qml:148
 #, kde-format
 msgctxt "@action:button Cancel creating new user"
 msgid "Cancel"
@@ -343,15 +343,29 @@ msgstr "გთხოვთ ბევრჯერ გადაუსვათ თ
 msgid "Configure Fingerprints"
 msgstr "ანაბეჭდების მორგება"
 
-#: src/ui/FingerprintDialog.qml:39
+#: src/ui/FingerprintDialog.qml:37
 #, kde-format
 msgid "Add"
 msgstr "დამატება"
 
-#: src/ui/FingerprintDialog.qml:52
+#: src/ui/FingerprintDialog.qml:50
 #, kde-format
 msgid "Done"
 msgstr "დასრულებულია"
+
+#: src/ui/FingerprintDialog.qml:104
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Fingerprints can be used in place of a password when unlocking the screen "
+"and providing administrator permissions to applications and command-line "
+"programs that request them.<nl/><nl/>Logging into the system with your "
+"fingerprint is not yet supported."
+msgstr ""
+"თითის ანაბეჭდების გამოყენება პაროლის მაგიერ ეკრანის განბლოკვისას, "
+"აპლიკაციებისთვის ადმინისტრატორის უფლებების მინიჭებისას და ბრძანების "
+"სტრიქონიდან ავტორიზაციის მომთხოვნი აპლიკაციებისთვის შეგიძლიათ.<nl/><nl/"
+">სისტემაში თითის ანაბეჭდით შესვლა ჯერჯერობით მხარდაუჭერელია."
 
 #: src/ui/FingerprintList.qml:47
 #, kde-format
@@ -373,19 +387,19 @@ msgstr "ანაბეჭდები დამატებული არა�
 msgid "Users"
 msgstr "მომხმარებლები"
 
-#: src/ui/main.qml:30
+#: src/ui/main.qml:34
 #, kde-format
 msgctxt "@action:button As in, 'add new user'"
 msgid "Add New…"
 msgstr "ახლის დამატება…"
 
-#: src/ui/main.qml:31
+#: src/ui/main.qml:35
 #, kde-format
 msgctxt "@action:button"
 msgid "Add New User…"
 msgstr "ახალი მომხმარებლის დამატება…"
 
-#: src/ui/main.qml:136
+#: src/ui/main.qml:135
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Press Space to edit the user profile"
@@ -522,13 +536,13 @@ msgctxt "@action:button"
 msgid "Choose File…"
 msgstr "აირჩიეთ ფაილი…"
 
-#: src/ui/PicturesSheet.qml:140
+#: src/ui/PicturesSheet.qml:149
 #, kde-format
 msgctxt "@title"
 msgid "Choose a picture"
 msgstr "აირჩიეთ სურათი"
 
-#: src/ui/PicturesSheet.qml:144
+#: src/ui/PicturesSheet.qml:153
 #, kde-format
 msgctxt ""
 "@option file type (mime type) for avif, bmp, gif, jp2, jpeg, jpg, pbm, pgm, "
@@ -542,13 +556,13 @@ msgstr ""
 "გამოსახულების ფაილები (ყველა ძირითიადი ფაილის ტიპი) (*.avif *.bmp *.gif *."
 "jp2 *.jpeg *.jpg *.pbm *.pgm *.png *.ppm *.tiff *.wbmp *.webp *.xbm *.xpm)"
 
-#: src/ui/PicturesSheet.qml:201
+#: src/ui/PicturesSheet.qml:202
 #, kde-format
 msgctxt "@action:button"
 msgid "Placeholder Icon"
 msgstr "ადგილმჭერის ხატულა"
 
-#: src/ui/PicturesSheet.qml:290
+#: src/ui/PicturesSheet.qml:291
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "User avatar placeholder icon"
@@ -595,7 +609,7 @@ msgctxt "@action: button"
 msgid "Delete %1"
 msgstr "%1-ის წაშლა"
 
-#: src/ui/UserDetailsPage.qml:143
+#: src/ui/UserDetailsPage.qml:160
 #, kde-format
 msgid "Change avatar"
 msgstr "აირჩიეთ ავატარი"
@@ -620,7 +634,12 @@ msgstr ""
 "შესული მომხმარებლის სახელს ვერ შეცვლით. დაელოდეთ, სანამ მომხმარებელი გავა და "
 "შემდეგ სცადეთ."
 
-#: src/ui/UserDetailsPage.qml:222
+#: src/ui/UserDetailsPage.qml:209
+#, kde-format
+msgid "Email address:"
+msgstr "ელფოსტის მისამართი:"
+
+#: src/ui/UserDetailsPage.qml:236
 #, kde-format
 msgid ""
 "Cannot change the account type to Standard unless there is at least one "
@@ -631,27 +650,27 @@ msgstr ""
 "ადმინისტრატორი მაინც არ არსებობს. მის გარეშე ავთენტიკაციას ვერ "
 "განახორციელებთ ან მოითხოვს root მომხმარებლის პაროლის დაუცველ გამოყენებას."
 
-#: src/ui/UserDetailsPage.qml:230
+#: src/ui/UserDetailsPage.qml:268
 #, kde-format
-msgid "Email address:"
-msgstr "ელფოსტის მისამართი:"
+msgid "Configure Fingerprint Authentication…"
+msgstr "ანაბეჭდებით ავთენტიკაციის მორგება…"
 
-#: src/ui/UserDetailsPage.qml:262
-#, kde-format
-msgid "Delete files"
-msgstr "ფაილების წაშლა"
-
-#: src/ui/UserDetailsPage.qml:269
-#, kde-format
-msgid "Keep files"
-msgstr "ფაილების დატოვება"
-
-#: src/ui/UserDetailsPage.qml:276
+#: src/ui/UserDetailsPage.qml:290
 #, kde-format
 msgid "Delete User…"
 msgstr "მომხმარებლის წაშლა…"
 
-#: src/ui/UserDetailsPage.qml:282
+#: src/ui/UserDetailsPage.qml:300
+#, kde-format
+msgid "Keep files"
+msgstr "ფაილების დატოვება"
+
+#: src/ui/UserDetailsPage.qml:307
+#, kde-format
+msgid "Delete files"
+msgstr "ფაილების წაშლა"
+
+#: src/ui/UserDetailsPage.qml:315
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -660,25 +679,6 @@ msgid ""
 msgstr ""
 "საკუთარ თავს ვერ წაშლით! გადით ამ მომხმარებლიდან, შედით სხვით და შემდეგ "
 "სცადეთ ამ ანგარიშის წაშლა."
-
-#: src/ui/UserDetailsPage.qml:294
-#, kde-format
-msgid "Configure Fingerprint Authentication…"
-msgstr "ანაბეჭდებით ავთენტიკაციის მორგება…"
-
-#: src/ui/UserDetailsPage.qml:326
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"Fingerprints can be used in place of a password when unlocking the screen "
-"and providing administrator permissions to applications and command-line "
-"programs that request them.<nl/><nl/>Logging into the system with your "
-"fingerprint is not yet supported."
-msgstr ""
-"თითის ანაბეჭდების გამოყენება პაროლის მაგიერ ეკრანის განბლოკვისას, "
-"აპლიკაციებისთვის ადმინისტრატორის უფლებების მინიჭებისას და ბრძანების "
-"სტრიქონიდან ავტორიზაციის მომთხოვნი აპლიკაციებისთვის შეგიძლიათ.<nl/><nl/"
-">სისტემაში თითის ანაბეჭდით შესვლა ჯერჯერობით მხარდაუჭერელია."
 
 #: src/user.cpp:141
 #, kde-format

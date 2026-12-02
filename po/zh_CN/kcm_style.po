@@ -244,7 +244,7 @@ msgstr "菜单项显示图标"
 #: stylesettings.kcfg:25 ui/GtkStylePage.qml:137
 #, kde-format
 msgid "Colorize Adwaita apps"
-msgstr ""
+msgstr "为 Adwaita 样式应用着色"
 
 #. i18n: ectx: label, entry (toolButtonStyle), group (Toolbar style)
 #: stylesettings.kcfg:31
@@ -335,7 +335,7 @@ msgstr "GTK 应用程序外观样式："
 #, kde-format
 msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
 msgid "GTK %1"
-msgstr ""
+msgstr "GTK %1"
 
 #: ui/GtkStylePage.qml:112
 #, kde-format
@@ -345,7 +345,7 @@ msgstr "预览…"
 #: ui/GtkStylePage.qml:118
 #, kde-format
 msgid "Preview supports GTK4 themes only"
-msgstr ""
+msgstr "预览仅支持 GTK4 主题"
 
 #: ui/GtkStylePage.qml:131
 #, kde-format
@@ -353,12 +353,12 @@ msgctxt "@info %1 is a list of GTK versions"
 msgid ""
 "This theme does not support GTK %1. Applications built with those versions "
 "will fall back to GTK defaults."
-msgstr ""
+msgstr "此主题不支持 GTK %1。用这些版本构建的应用程序将回退到 GTK 默认主题。"
 
 #: ui/GtkStylePage.qml:143
 #, kde-format
 msgid "Apply the Plasma color-scheme to Adwaita styled GTK 4 apps."
-msgstr ""
+msgstr "将 Plasma 配色方案应用到 Adwaita 样式的 GTK 4 应用中。"
 
 #: ui/GtkStylePage.qml:160
 #, kde-format

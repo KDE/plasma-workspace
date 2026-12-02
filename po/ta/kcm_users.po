@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-02 08:58+0000\n"
+"POT-Creation-Date: 2026-12-01 11:44+0000\n"
 "PO-Revision-Date: 2026-08-17 14:23+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -64,7 +64,7 @@ msgstr "சாதனம் கழற்றப்பட்டது."
 msgid "An unknown error has occurred."
 msgstr "தெரியாத சிக்கல் நேர்ந்துள்ளது."
 
-#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:236
+#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:249
 #, kde-format
 msgid "Change Password"
 msgstr "கடவுச்சொல்லை மாற்று"
@@ -84,7 +84,7 @@ msgstr "கடவுச்சொல்"
 msgid "Confirm password"
 msgstr "கடவுச்சொல்லை உறுதிப்படுத்துங்கள்"
 
-#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:114
+#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:102
 #, kde-format
 msgid "Passwords must match"
 msgstr "கடவுச்சொற்கள் ஒன்றாயிருக்க வேண்டும்"
@@ -138,17 +138,17 @@ msgstr "மாற்றாமல் விடு"
 msgid "Create User"
 msgstr "பயனரை உருவாக்கு"
 
-#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:173
+#: src/ui/CreateUser.qml:38 src/ui/UserDetailsPage.qml:200
 #, kde-format
 msgid "Name:"
 msgstr "உண்மையான பெயர்:"
 
-#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:179
+#: src/ui/CreateUser.qml:43 src/ui/UserDetailsPage.qml:182
 #, kde-format
 msgid "Username:"
 msgstr "கணக்குப்பெயர்:"
 
-#: src/ui/CreateUser.qml:82
+#: src/ui/CreateUser.qml:80
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -158,7 +158,7 @@ msgstr ""
 "சிறியவகை எழுத்துகள், எண்கள், இணைப்புக்கோடு, மற்றும் அடிக்கோடு ஆகியவற்றை மட்டும் பயன்படுத்த "
 "முடியும். செல்லுபடியாகாத எழுத்துகள் நீக்கப்பட்டுள்ளன."
 
-#: src/ui/CreateUser.qml:84
+#: src/ui/CreateUser.qml:82
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -168,38 +168,38 @@ msgstr ""
 "பயனர்பெயரில் சிறியவகை எழுத்துகளை மட்டும்தான் பயன்படுத்த முடியும். பெரிய எழுத்துகள் "
 "சிறியவையாக மாற்றப்பட்டுள்ளன."
 
-#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:211
-#, kde-format
-msgid "Standard"
-msgstr "சாதாரணமானது"
-
-#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:212
-#, kde-format
-msgid "Administrator"
-msgstr "நிர்வாகி"
-
-#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:201
-#, kde-format
-msgid "Account type:"
-msgstr "கணக்கின் வகை:"
-
-#: src/ui/CreateUser.qml:102
+#: src/ui/CreateUser.qml:88
 #, kde-format
 msgid "Password:"
 msgstr "கடவுச்சொல்:"
 
-#: src/ui/CreateUser.qml:107
+#: src/ui/CreateUser.qml:94
 #, kde-format
 msgid "Confirm password:"
 msgstr "கடவுச்சொல்லை உறுதிப்படுத்துங்கள்:"
 
-#: src/ui/CreateUser.qml:129
+#: src/ui/CreateUser.qml:112 src/ui/UserDetailsPage.qml:220
+#, kde-format
+msgid "Account type:"
+msgstr "கணக்கின் வகை:"
+
+#: src/ui/CreateUser.qml:119 src/ui/UserDetailsPage.qml:228
+#, kde-format
+msgid "Standard"
+msgstr "சாதாரணமானது"
+
+#: src/ui/CreateUser.qml:123 src/ui/UserDetailsPage.qml:229
+#, kde-format
+msgid "Administrator"
+msgstr "நிர்வாகி"
+
+#: src/ui/CreateUser.qml:132
 #, kde-format
 msgctxt "@action:button Create a new user"
 msgid "Create"
 msgstr "உருவாக்கு"
 
-#: src/ui/CreateUser.qml:152
+#: src/ui/CreateUser.qml:148
 #, kde-format
 msgctxt "@action:button Cancel creating new user"
 msgid "Cancel"
@@ -338,15 +338,28 @@ msgstr "உங்கள் இடது பெருவிரலை கைரே
 msgid "Configure Fingerprints"
 msgstr "கைரேகைகளை அமை"
 
-#: src/ui/FingerprintDialog.qml:39
+#: src/ui/FingerprintDialog.qml:37
 #, kde-format
 msgid "Add"
 msgstr "சேர்"
 
-#: src/ui/FingerprintDialog.qml:52
+#: src/ui/FingerprintDialog.qml:50
 #, kde-format
 msgid "Done"
 msgstr "முடிந்தது"
+
+#: src/ui/FingerprintDialog.qml:104
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Fingerprints can be used in place of a password when unlocking the screen "
+"and providing administrator permissions to applications and command-line "
+"programs that request them.<nl/><nl/>Logging into the system with your "
+"fingerprint is not yet supported."
+msgstr ""
+"திரைப்பூட்டைத் திறக்கும்போதும், செயலிகளுக்கு ரூட் உரிமை வழங்கும்போதும், கடவுச்சொல்லுக்கு "
+"பதிலாக கைரேகையைப் பயன்படுத்தலாம்.<nl/><nl/> கைரேகையின் மூலம் புதிய அமர்வைத் "
+"துவக்குவது இப்போதைக்கு ஆதரிக்கப்படாது."
 
 #: src/ui/FingerprintList.qml:47
 #, kde-format
@@ -368,19 +381,19 @@ msgstr "எந்த கைரேகையும் சேர்க்கப்�
 msgid "Users"
 msgstr "பயனர்கள்"
 
-#: src/ui/main.qml:30
+#: src/ui/main.qml:34
 #, kde-format
 msgctxt "@action:button As in, 'add new user'"
 msgid "Add New…"
 msgstr "புதியவரை சேர்…"
 
-#: src/ui/main.qml:31
+#: src/ui/main.qml:35
 #, kde-format
 msgctxt "@action:button"
 msgid "Add New User…"
 msgstr "புதிய பயனரை சேர்…"
 
-#: src/ui/main.qml:136
+#: src/ui/main.qml:135
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Press Space to edit the user profile"
@@ -517,13 +530,13 @@ msgctxt "@action:button"
 msgid "Choose File…"
 msgstr "கோப்பை தேர்ந்தெடு…"
 
-#: src/ui/PicturesSheet.qml:140
+#: src/ui/PicturesSheet.qml:149
 #, kde-format
 msgctxt "@title"
 msgid "Choose a picture"
 msgstr "படத்தை தேர்ந்தெடுப்பது"
 
-#: src/ui/PicturesSheet.qml:144
+#: src/ui/PicturesSheet.qml:153
 #, kde-format
 msgctxt ""
 "@option file type (mime type) for avif, bmp, gif, jp2, jpeg, jpg, pbm, pgm, "
@@ -537,13 +550,13 @@ msgstr ""
 "படக் கோப்புகள் (வழக்கமான அனைத்தும்) (*.avif *.bmp *.gif *.jp2 *.jpeg *.jpg *.pbm *."
 "pgm *.png *.ppm *.tiff *.wbmp *.webp *.xbm *.xpm)"
 
-#: src/ui/PicturesSheet.qml:201
+#: src/ui/PicturesSheet.qml:202
 #, kde-format
 msgctxt "@action:button"
 msgid "Placeholder Icon"
 msgstr "கொள்ளிட சின்னம்"
 
-#: src/ui/PicturesSheet.qml:290
+#: src/ui/PicturesSheet.qml:291
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "User avatar placeholder icon"
@@ -589,7 +602,7 @@ msgctxt "@action: button"
 msgid "Delete %1"
 msgstr "%1 தனை நீக்கு"
 
-#: src/ui/UserDetailsPage.qml:143
+#: src/ui/UserDetailsPage.qml:160
 #, kde-format
 msgid "Change avatar"
 msgstr "சின்னத்தை மாற்று"
@@ -614,7 +627,12 @@ msgstr ""
 "ஒர் பயனரின் அமர்வு செயலிலுள்ளபோது அவருடைய பயனர் பெயரை மாற்ற முடியாது. அப்பயனர் "
 "வெளியேறும் வரை காத்திருந்து மீண்டும் முயற்சிக்கவும்."
 
-#: src/ui/UserDetailsPage.qml:222
+#: src/ui/UserDetailsPage.qml:209
+#, kde-format
+msgid "Email address:"
+msgstr "மின்னஞ்சல் முகவரி:"
+
+#: src/ui/UserDetailsPage.qml:236
 #, kde-format
 msgid ""
 "Cannot change the account type to Standard unless there is at least one "
@@ -625,27 +643,27 @@ msgstr ""
 "கணக்கும் இல்லையேல், நிர்வாகப் பணிகளுக்கு நேரடியாக ரூட்டின் கடவுச்சொல்லைப் பயன்படுத்த "
 "வேண்டியிருக்கும்; இது பாதுகாப்பற்றது."
 
-#: src/ui/UserDetailsPage.qml:230
+#: src/ui/UserDetailsPage.qml:268
 #, kde-format
-msgid "Email address:"
-msgstr "மின்னஞ்சல் முகவரி:"
+msgid "Configure Fingerprint Authentication…"
+msgstr "கைரேகை உறுதிப்பாட்டை அமை..."
 
-#: src/ui/UserDetailsPage.qml:262
-#, kde-format
-msgid "Delete files"
-msgstr "கோப்புகளை நீக்கு"
-
-#: src/ui/UserDetailsPage.qml:269
-#, kde-format
-msgid "Keep files"
-msgstr "கோப்புகளை வைத்திரு"
-
-#: src/ui/UserDetailsPage.qml:276
+#: src/ui/UserDetailsPage.qml:290
 #, kde-format
 msgid "Delete User…"
 msgstr "பயனரை நீக்கு…"
 
-#: src/ui/UserDetailsPage.qml:282
+#: src/ui/UserDetailsPage.qml:300
+#, kde-format
+msgid "Keep files"
+msgstr "கோப்புகளை வைத்திரு"
+
+#: src/ui/UserDetailsPage.qml:307
+#, kde-format
+msgid "Delete files"
+msgstr "கோப்புகளை நீக்கு"
+
+#: src/ui/UserDetailsPage.qml:315
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -653,24 +671,6 @@ msgid ""
 "this user account."
 msgstr ""
 "சொந்தக் கணக்கை நீக்க முடியாது. வெளியேறி, வேறு பயனராக நுழைந்து, இக்கணக்கை நீக்கலாம்."
-
-#: src/ui/UserDetailsPage.qml:294
-#, kde-format
-msgid "Configure Fingerprint Authentication…"
-msgstr "கைரேகை உறுதிப்பாட்டை அமை..."
-
-#: src/ui/UserDetailsPage.qml:326
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"Fingerprints can be used in place of a password when unlocking the screen "
-"and providing administrator permissions to applications and command-line "
-"programs that request them.<nl/><nl/>Logging into the system with your "
-"fingerprint is not yet supported."
-msgstr ""
-"திரைப்பூட்டைத் திறக்கும்போதும், செயலிகளுக்கு ரூட் உரிமை வழங்கும்போதும், கடவுச்சொல்லுக்கு "
-"பதிலாக கைரேகையைப் பயன்படுத்தலாம்.<nl/><nl/> கைரேகையின் மூலம் புதிய அமர்வைத் "
-"துவக்குவது இப்போதைக்கு ஆதரிக்கப்படாது."
 
 #: src/user.cpp:141
 #, kde-format

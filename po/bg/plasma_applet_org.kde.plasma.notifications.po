@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-09 07:32+0000\n"
+"POT-Creation-Date: 2026-12-01 14:43+0000\n"
 "PO-Revision-Date: 2026-04-03 02:46+0200\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -194,12 +194,12 @@ msgstr "Отказ"
 msgid "More Options…"
 msgstr "Повече опции…"
 
-#: components/JobItem.qml:154
+#: components/JobItem.qml:155
 #, kde-format
 msgid "Open"
 msgstr "Отваряне"
 
-#: components/JobItem.qml:161 filemenu.cpp:117
+#: components/JobItem.qml:162 filemenu.cpp:117
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "Отваряне на съдържащата папка"

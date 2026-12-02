@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-09 07:32+0000\n"
+"POT-Creation-Date: 2026-12-01 14:43+0000\n"
 "PO-Revision-Date: 2019-09-30 16:21+0500\n"
 "Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: English <kde-i18n-doc@kde.org>\n"
@@ -209,12 +209,12 @@ msgstr "Бекор кардан"
 msgid "More Options…"
 msgstr "Имконоти бештар..."
 
-#: components/JobItem.qml:154
+#: components/JobItem.qml:155
 #, kde-format
 msgid "Open"
 msgstr "Кушодан"
 
-#: components/JobItem.qml:161 filemenu.cpp:117
+#: components/JobItem.qml:162 filemenu.cpp:117
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "Кушодани ҷузвадони марбут"

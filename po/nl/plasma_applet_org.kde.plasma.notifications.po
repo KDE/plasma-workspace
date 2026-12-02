@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-09 07:32+0000\n"
+"POT-Creation-Date: 2026-12-01 14:43+0000\n"
 "PO-Revision-Date: 2026-03-05 12:40+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -194,12 +194,12 @@ msgstr "Annuleren"
 msgid "More Options…"
 msgstr "Meer opties…"
 
-#: components/JobItem.qml:154
+#: components/JobItem.qml:155
 #, kde-format
 msgid "Open"
 msgstr "Openen"
 
-#: components/JobItem.qml:161 filemenu.cpp:117
+#: components/JobItem.qml:162 filemenu.cpp:117
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "Map openen waarin het zich bevindt"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-02 08:58+0000\n"
+"POT-Creation-Date: 2026-12-01 11:44+0000\n"
 "PO-Revision-Date: 2023-01-11 09:35+0000\n"
 "Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-pt@kde.org>\n"
@@ -68,7 +68,7 @@ msgstr "O dispositivo foi desligado."
 msgid "An unknown error has occurred."
 msgstr "Ocorreu um erro desconhecido."
 
-#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:236
+#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:249
 #, kde-format
 msgid "Change Password"
 msgstr "Mudar a Senha"
@@ -88,7 +88,7 @@ msgstr "Senha"
 msgid "Confirm password"
 msgstr "Confirmar a senha"
 
-#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:114
+#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:102
 #, kde-format
 msgid "Passwords must match"
 msgstr "As senhas devem ser iguais"
@@ -147,17 +147,17 @@ msgstr "Deixar Inalterado"
 msgid "Create User"
 msgstr "Criar um Utilizador"
 
-#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:173
+#: src/ui/CreateUser.qml:38 src/ui/UserDetailsPage.qml:200
 #, kde-format
 msgid "Name:"
 msgstr "Nome:"
 
-#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:179
+#: src/ui/CreateUser.qml:43 src/ui/UserDetailsPage.qml:182
 #, kde-format
 msgid "Username:"
 msgstr "Utilizador:"
 
-#: src/ui/CreateUser.qml:82
+#: src/ui/CreateUser.qml:80
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -165,7 +165,7 @@ msgid ""
 "characters were removed."
 msgstr ""
 
-#: src/ui/CreateUser.qml:84
+#: src/ui/CreateUser.qml:82
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -173,39 +173,39 @@ msgid ""
 "lowercase."
 msgstr ""
 
-#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:211
-#, kde-format
-msgid "Standard"
-msgstr "Normal"
-
-#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:212
-#, kde-format
-msgid "Administrator"
-msgstr "Administrador"
-
-#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:201
-#, kde-format
-msgid "Account type:"
-msgstr "Tipo de conta:"
-
-#: src/ui/CreateUser.qml:102
+#: src/ui/CreateUser.qml:88
 #, kde-format
 msgid "Password:"
 msgstr "Senha:"
 
-#: src/ui/CreateUser.qml:107
+#: src/ui/CreateUser.qml:94
 #, kde-format
 msgid "Confirm password:"
 msgstr "Confirmar a senha:"
 
-#: src/ui/CreateUser.qml:129
+#: src/ui/CreateUser.qml:112 src/ui/UserDetailsPage.qml:220
+#, kde-format
+msgid "Account type:"
+msgstr "Tipo de conta:"
+
+#: src/ui/CreateUser.qml:119 src/ui/UserDetailsPage.qml:228
+#, kde-format
+msgid "Standard"
+msgstr "Normal"
+
+#: src/ui/CreateUser.qml:123 src/ui/UserDetailsPage.qml:229
+#, kde-format
+msgid "Administrator"
+msgstr "Administrador"
+
+#: src/ui/CreateUser.qml:132
 #, fuzzy, kde-format
 #| msgid "Create"
 msgctxt "@action:button Create a new user"
 msgid "Create"
 msgstr "Criar"
 
-#: src/ui/CreateUser.qml:152
+#: src/ui/CreateUser.qml:148
 #, fuzzy, kde-format
 #| msgid "Cancel"
 msgctxt "@action:button Cancel creating new user"
@@ -386,15 +386,29 @@ msgstr ""
 msgid "Configure Fingerprints"
 msgstr "Configurar as Impressões Digitais"
 
-#: src/ui/FingerprintDialog.qml:39
+#: src/ui/FingerprintDialog.qml:37
 #, kde-format
 msgid "Add"
 msgstr "Adicionar"
 
-#: src/ui/FingerprintDialog.qml:52
+#: src/ui/FingerprintDialog.qml:50
 #, kde-format
 msgid "Done"
 msgstr "Concluído"
+
+#: src/ui/FingerprintDialog.qml:104
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Fingerprints can be used in place of a password when unlocking the screen "
+"and providing administrator permissions to applications and command-line "
+"programs that request them.<nl/><nl/>Logging into the system with your "
+"fingerprint is not yet supported."
+msgstr ""
+"Poderá usar as suas impressões digitais em vez de uma senha ao desbloquear o "
+"ecrã ou ao dar permissões de administração às aplicações e programas da "
+"linha de comandos que as solicitem.<nl/><nl/>A autenticação no sistema com a "
+"sua impressão digital ainda não é suportada."
 
 #: src/ui/FingerprintList.qml:47
 #, kde-format
@@ -416,21 +430,21 @@ msgstr "Sem impressões digitais adicionadas"
 msgid "Users"
 msgstr ""
 
-#: src/ui/main.qml:30
+#: src/ui/main.qml:34
 #, fuzzy, kde-format
 #| msgid "Add New User"
 msgctxt "@action:button As in, 'add new user'"
 msgid "Add New…"
 msgstr "Adicionar um Novo Utilizador"
 
-#: src/ui/main.qml:31
+#: src/ui/main.qml:35
 #, fuzzy, kde-format
 #| msgid "Add New User"
 msgctxt "@action:button"
 msgid "Add New User…"
 msgstr "Adicionar um Novo Utilizador"
 
-#: src/ui/main.qml:136
+#: src/ui/main.qml:135
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Press Space to edit the user profile"
@@ -567,13 +581,13 @@ msgctxt "@action:button"
 msgid "Choose File…"
 msgstr "Escolher o Ficheiro…"
 
-#: src/ui/PicturesSheet.qml:140
+#: src/ui/PicturesSheet.qml:149
 #, kde-format
 msgctxt "@title"
 msgid "Choose a picture"
 msgstr "Escolher uma imagem"
 
-#: src/ui/PicturesSheet.qml:144
+#: src/ui/PicturesSheet.qml:153
 #, kde-format
 msgctxt ""
 "@option file type (mime type) for avif, bmp, gif, jp2, jpeg, jpg, pbm, pgm, "
@@ -585,13 +599,13 @@ msgid ""
 "pbm *.pgm *.png *.ppm *.tiff *.wbmp *.webp *.xbm *.xpm)"
 msgstr ""
 
-#: src/ui/PicturesSheet.qml:201
+#: src/ui/PicturesSheet.qml:202
 #, kde-format
 msgctxt "@action:button"
 msgid "Placeholder Icon"
 msgstr ""
 
-#: src/ui/PicturesSheet.qml:290
+#: src/ui/PicturesSheet.qml:291
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "User avatar placeholder icon"
@@ -634,7 +648,7 @@ msgctxt "@action: button"
 msgid "Delete %1"
 msgstr "Apagar os ficheiros"
 
-#: src/ui/UserDetailsPage.qml:143
+#: src/ui/UserDetailsPage.qml:160
 #, kde-format
 msgid "Change avatar"
 msgstr "Mudar o avatar"
@@ -655,7 +669,12 @@ msgid ""
 "out first."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:222
+#: src/ui/UserDetailsPage.qml:209
+#, kde-format
+msgid "Email address:"
+msgstr "Endereço de e-mail:"
+
+#: src/ui/UserDetailsPage.qml:236
 #, kde-format
 msgid ""
 "Cannot change the account type to Standard unless there is at least one "
@@ -663,52 +682,33 @@ msgid ""
 "become impossible or require the insecure use of the root password."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:230
+#: src/ui/UserDetailsPage.qml:268
 #, kde-format
-msgid "Email address:"
-msgstr "Endereço de e-mail:"
+msgid "Configure Fingerprint Authentication…"
+msgstr "Configurar a Autenticação por Impressão Digital…"
 
-#: src/ui/UserDetailsPage.qml:262
-#, kde-format
-msgid "Delete files"
-msgstr "Apagar os ficheiros"
-
-#: src/ui/UserDetailsPage.qml:269
-#, kde-format
-msgid "Keep files"
-msgstr "Manter os ficheiros"
-
-#: src/ui/UserDetailsPage.qml:276
+#: src/ui/UserDetailsPage.qml:290
 #, kde-format
 msgid "Delete User…"
 msgstr "Apagar o Utilizador…"
 
-#: src/ui/UserDetailsPage.qml:282
+#: src/ui/UserDetailsPage.qml:300
+#, kde-format
+msgid "Keep files"
+msgstr "Manter os ficheiros"
+
+#: src/ui/UserDetailsPage.qml:307
+#, kde-format
+msgid "Delete files"
+msgstr "Apagar os ficheiros"
+
+#: src/ui/UserDetailsPage.qml:315
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
 "Cannot delete yourself! Log out and then log in as another user to delete "
 "this user account."
 msgstr ""
-
-#: src/ui/UserDetailsPage.qml:294
-#, kde-format
-msgid "Configure Fingerprint Authentication…"
-msgstr "Configurar a Autenticação por Impressão Digital…"
-
-#: src/ui/UserDetailsPage.qml:326
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"Fingerprints can be used in place of a password when unlocking the screen "
-"and providing administrator permissions to applications and command-line "
-"programs that request them.<nl/><nl/>Logging into the system with your "
-"fingerprint is not yet supported."
-msgstr ""
-"Poderá usar as suas impressões digitais em vez de uma senha ao desbloquear o "
-"ecrã ou ao dar permissões de administração às aplicações e programas da "
-"linha de comandos que as solicitem.<nl/><nl/>A autenticação no sistema com a "
-"sua impressão digital ainda não é suportada."
 
 #: src/user.cpp:141
 #, kde-format

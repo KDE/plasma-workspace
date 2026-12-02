@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-02 08:58+0000\n"
+"POT-Creation-Date: 2026-12-01 11:44+0000\n"
 "PO-Revision-Date: 2026-08-04 09:02+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -65,7 +65,7 @@ msgstr "המכשיר היה מנותק."
 msgid "An unknown error has occurred."
 msgstr "אירעה שגיאה בלתי ידועה."
 
-#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:236
+#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:249
 #, kde-format
 msgid "Change Password"
 msgstr "החלפת סיסמה"
@@ -85,7 +85,7 @@ msgstr "סיסמה"
 msgid "Confirm password"
 msgstr "אישור סיסמה"
 
-#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:114
+#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:102
 #, kde-format
 msgid "Passwords must match"
 msgstr "הסיסמאות חייבות להיות זהות"
@@ -139,17 +139,17 @@ msgstr "להשאיר ללא שינוי"
 msgid "Create User"
 msgstr "יצירת משתמש"
 
-#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:173
+#: src/ui/CreateUser.qml:38 src/ui/UserDetailsPage.qml:200
 #, kde-format
 msgid "Name:"
 msgstr "שם:"
 
-#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:179
+#: src/ui/CreateUser.qml:43 src/ui/UserDetailsPage.qml:182
 #, kde-format
 msgid "Username:"
 msgstr "שם משתמש:"
 
-#: src/ui/CreateUser.qml:82
+#: src/ui/CreateUser.qml:80
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -158,7 +158,7 @@ msgid ""
 msgstr ""
 "מותר רק אותיות לטיניות קטנות, מינוסים וקווים תחתיים. תווים אסורים הוסרו."
 
-#: src/ui/CreateUser.qml:84
+#: src/ui/CreateUser.qml:82
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -167,38 +167,38 @@ msgid ""
 msgstr ""
 "שמות משתמשים חייבים להיות באותיות לטיניות קטנות. אותיות גדולות הומרו לקטנות."
 
-#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:211
-#, kde-format
-msgid "Standard"
-msgstr "רגיל"
-
-#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:212
-#, kde-format
-msgid "Administrator"
-msgstr "ניהול"
-
-#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:201
-#, kde-format
-msgid "Account type:"
-msgstr "סוג חשבון:"
-
-#: src/ui/CreateUser.qml:102
+#: src/ui/CreateUser.qml:88
 #, kde-format
 msgid "Password:"
 msgstr "סיסמה:"
 
-#: src/ui/CreateUser.qml:107
+#: src/ui/CreateUser.qml:94
 #, kde-format
 msgid "Confirm password:"
 msgstr "אישור סיסמה:"
 
-#: src/ui/CreateUser.qml:129
+#: src/ui/CreateUser.qml:112 src/ui/UserDetailsPage.qml:220
+#, kde-format
+msgid "Account type:"
+msgstr "סוג חשבון:"
+
+#: src/ui/CreateUser.qml:119 src/ui/UserDetailsPage.qml:228
+#, kde-format
+msgid "Standard"
+msgstr "רגיל"
+
+#: src/ui/CreateUser.qml:123 src/ui/UserDetailsPage.qml:229
+#, kde-format
+msgid "Administrator"
+msgstr "ניהול"
+
+#: src/ui/CreateUser.qml:132
 #, kde-format
 msgctxt "@action:button Create a new user"
 msgid "Create"
 msgstr "יצירה"
 
-#: src/ui/CreateUser.qml:152
+#: src/ui/CreateUser.qml:148
 #, kde-format
 msgctxt "@action:button Cancel creating new user"
 msgid "Cancel"
@@ -337,15 +337,28 @@ msgstr "נא להעביר את האגודל השמאלית על קורא טבי�
 msgid "Configure Fingerprints"
 msgstr "הגדרת טביעות אצבע"
 
-#: src/ui/FingerprintDialog.qml:39
+#: src/ui/FingerprintDialog.qml:37
 #, kde-format
 msgid "Add"
 msgstr "הוספה"
 
-#: src/ui/FingerprintDialog.qml:52
+#: src/ui/FingerprintDialog.qml:50
 #, kde-format
 msgid "Done"
 msgstr "בוצע"
+
+#: src/ui/FingerprintDialog.qml:104
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Fingerprints can be used in place of a password when unlocking the screen "
+"and providing administrator permissions to applications and command-line "
+"programs that request them.<nl/><nl/>Logging into the system with your "
+"fingerprint is not yet supported."
+msgstr ""
+"אפשר להשתמש בטביעות אצבע במקום בסיסמאות בשחרור המסך ואספקת הרשאות ניהול "
+"ליישומים ותוכניות מסוף שדורשות אותן.<nl/><nl/>עדיין אין תמיכה בכניסה למערכת "
+"עם טביעת האצבע שלך."
 
 #: src/ui/FingerprintList.qml:47
 #, kde-format
@@ -367,19 +380,19 @@ msgstr "לא נוספו טביעות אצבע"
 msgid "Users"
 msgstr "משתמשים"
 
-#: src/ui/main.qml:30
+#: src/ui/main.qml:34
 #, kde-format
 msgctxt "@action:button As in, 'add new user'"
 msgid "Add New…"
 msgstr "הוספת חדש…"
 
-#: src/ui/main.qml:31
+#: src/ui/main.qml:35
 #, kde-format
 msgctxt "@action:button"
 msgid "Add New User…"
 msgstr "הוספת משתמש חדש…"
 
-#: src/ui/main.qml:136
+#: src/ui/main.qml:135
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Press Space to edit the user profile"
@@ -516,13 +529,13 @@ msgctxt "@action:button"
 msgid "Choose File…"
 msgstr "בחירת קובץ…"
 
-#: src/ui/PicturesSheet.qml:140
+#: src/ui/PicturesSheet.qml:149
 #, kde-format
 msgctxt "@title"
 msgid "Choose a picture"
 msgstr "בחירת תמונה"
 
-#: src/ui/PicturesSheet.qml:144
+#: src/ui/PicturesSheet.qml:153
 #, kde-format
 msgctxt ""
 "@option file type (mime type) for avif, bmp, gif, jp2, jpeg, jpg, pbm, pgm, "
@@ -536,13 +549,13 @@ msgstr ""
 "קובצי תמונה (כל הסוגים העיקריים) (‎*.avif‏ ‎*.bmp‏ ‎*.gif‏ ‎*.jp2‏ ‎*.jpeg‏ ‎*.jpg ‏‎*.pbm"
 " ‏‎*.pgm‏ ‎*.png‏ ‎*.ppm ‎*.tiff‏ ‎*.wbmp‏ ‎*.webp‏ ‎*.xbm‏ ‎*.xpm)"
 
-#: src/ui/PicturesSheet.qml:201
+#: src/ui/PicturesSheet.qml:202
 #, kde-format
 msgctxt "@action:button"
 msgid "Placeholder Icon"
 msgstr "סמל ממלא מקום"
 
-#: src/ui/PicturesSheet.qml:290
+#: src/ui/PicturesSheet.qml:291
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "User avatar placeholder icon"
@@ -588,7 +601,7 @@ msgctxt "@action: button"
 msgid "Delete %1"
 msgstr "למחוק את %1"
 
-#: src/ui/UserDetailsPage.qml:143
+#: src/ui/UserDetailsPage.qml:160
 #, kde-format
 msgid "Change avatar"
 msgstr "החלפת תמונה ייצוגית"
@@ -612,7 +625,12 @@ msgid ""
 msgstr ""
 "אי אפשר לשנות את שם המשתמש של חשבון בשימוש, יש להמתין עד ליציאת המשתמש הזה."
 
-#: src/ui/UserDetailsPage.qml:222
+#: src/ui/UserDetailsPage.qml:209
+#, kde-format
+msgid "Email address:"
+msgstr "כתובת דוא״ל:"
+
+#: src/ui/UserDetailsPage.qml:236
 #, kde-format
 msgid ""
 "Cannot change the account type to Standard unless there is at least one "
@@ -623,27 +641,27 @@ msgstr ""
 "בלי חשבון ניהול, לא תהיה אפשרות לבצע אימות או לדרוש שימוש לא מאובטח של סיסמת "
 "העל (root)."
 
-#: src/ui/UserDetailsPage.qml:230
+#: src/ui/UserDetailsPage.qml:268
 #, kde-format
-msgid "Email address:"
-msgstr "כתובת דוא״ל:"
+msgid "Configure Fingerprint Authentication…"
+msgstr "הגדרת אימות בטביעות אצבע…"
 
-#: src/ui/UserDetailsPage.qml:262
-#, kde-format
-msgid "Delete files"
-msgstr "מחיקת קבצים"
-
-#: src/ui/UserDetailsPage.qml:269
-#, kde-format
-msgid "Keep files"
-msgstr "שמירה על קבצים"
-
-#: src/ui/UserDetailsPage.qml:276
+#: src/ui/UserDetailsPage.qml:290
 #, kde-format
 msgid "Delete User…"
 msgstr "מחיקת משתמש…"
 
-#: src/ui/UserDetailsPage.qml:282
+#: src/ui/UserDetailsPage.qml:300
+#, kde-format
+msgid "Keep files"
+msgstr "שמירה על קבצים"
+
+#: src/ui/UserDetailsPage.qml:307
+#, kde-format
+msgid "Delete files"
+msgstr "מחיקת קבצים"
+
+#: src/ui/UserDetailsPage.qml:315
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -652,24 +670,6 @@ msgid ""
 msgstr ""
 "אין לך איך למחוק את עצמך! יש קודם כל לצאת ולהיכנס בתור משתמש אחר כדי למחוק "
 "את חשבון המשתמש הזה."
-
-#: src/ui/UserDetailsPage.qml:294
-#, kde-format
-msgid "Configure Fingerprint Authentication…"
-msgstr "הגדרת אימות בטביעות אצבע…"
-
-#: src/ui/UserDetailsPage.qml:326
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"Fingerprints can be used in place of a password when unlocking the screen "
-"and providing administrator permissions to applications and command-line "
-"programs that request them.<nl/><nl/>Logging into the system with your "
-"fingerprint is not yet supported."
-msgstr ""
-"אפשר להשתמש בטביעות אצבע במקום בסיסמאות בשחרור המסך ואספקת הרשאות ניהול "
-"ליישומים ותוכניות מסוף שדורשות אותן.<nl/><nl/>עדיין אין תמיכה בכניסה למערכת "
-"עם טביעת האצבע שלך."
 
 #: src/user.cpp:141
 #, kde-format

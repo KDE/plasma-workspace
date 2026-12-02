@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.digitalclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 17:46+0000\n"
-"PO-Revision-Date: 2026-11-21 00:38+0100\n"
+"PO-Revision-Date: 2026-12-01 22:25+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -40,13 +40,13 @@ msgstr "Añadir un nuevo evento"
 #, kde-format
 msgctxt "@action:button"
 msgid "Collapse"
-msgstr ""
+msgstr "Contraer"
 
 #: CalendarView.qml:421
 #, kde-format
 msgctxt "@action:button"
 msgid "Expand"
-msgstr ""
+msgstr "Expandir"
 
 #: CalendarView.qml:442
 #, kde-format

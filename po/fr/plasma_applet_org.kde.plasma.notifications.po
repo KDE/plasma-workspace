@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_notifications\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-09 07:32+0000\n"
+"POT-Creation-Date: 2026-12-01 14:43+0000\n"
 "PO-Revision-Date: 2026-05-21 14:22+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -205,12 +205,12 @@ msgstr "Annuler"
 msgid "More Options…"
 msgstr "Plus d'options..."
 
-#: components/JobItem.qml:154
+#: components/JobItem.qml:155
 #, kde-format
 msgid "Open"
 msgstr "Ouvrir"
 
-#: components/JobItem.qml:161 filemenu.cpp:117
+#: components/JobItem.qml:162 filemenu.cpp:117
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "Ouvrir le dossier contenant"

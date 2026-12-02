@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 06:59+0000\n"
-"PO-Revision-Date: 2026-04-23 06:29+0200\n"
+"PO-Revision-Date: 2026-12-01 06:22+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: actionlist.cpp:93
 #, kde-format
@@ -122,13 +122,13 @@ msgstr "რჩეულები"
 #, kde-format
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
-msgstr ""
+msgstr "ხატულა:"
 
 #: qml/IconButton.qml:41
 #, kde-format
 msgctxt "@action:button %1 is widget name"
 msgid "Change %1's icon"
-msgstr ""
+msgstr "'%1'-ის ხატულას შეცვლა"
 
 #: qml/IconButton.qml:42
 #, kde-format
@@ -137,36 +137,38 @@ msgid ""
 "Current icon is %1. Click to open menu to change the current icon or reset "
 "to the default icon."
 msgstr ""
+"მიმდინარე ხატულაა %1. მიმდინარე ხატულის შესაცვლელად ან ნაგულისხმევზე "
+"დასაბრუნებლად მენიუ გახსენით."
 
 #: qml/IconButton.qml:46
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Icon name is \"%1\""
-msgstr ""
+msgstr "ხატულის სახელია \"%1\""
 
 #: qml/IconButton.qml:113
 #, kde-format
 msgctxt "@item:inmenu Open icon chooser dialog"
 msgid "Choose…"
-msgstr ""
+msgstr "არჩევა…"
 
 #: qml/IconButton.qml:115
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose an icon for %1"
-msgstr ""
+msgstr "ხატულას არჩევა %1-სთვის"
 
 #: qml/IconButton.qml:119
 #, kde-format
 msgctxt "@item:inmenu Reset icon to default"
 msgid "Reset to default icon"
-msgstr ""
+msgstr "ნაგულისხმევ ხატულაზე დაბრუნება"
 
 #: qml/IconButton.qml:125
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove icon"
-msgstr ""
+msgstr "ხატულას წაშლა"
 
 #: recentusagemodel.cpp:143
 #, kde-format

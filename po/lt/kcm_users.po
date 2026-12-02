@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-02 08:58+0000\n"
+"POT-Creation-Date: 2026-12-01 11:44+0000\n"
 "PO-Revision-Date: 2026-08-17 19:21+0300\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: none\n"
@@ -68,7 +68,7 @@ msgstr "Įrenginys buvo atjungtas."
 msgid "An unknown error has occurred."
 msgstr "Įvyko nežinoma klaida."
 
-#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:236
+#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:249
 #, kde-format
 msgid "Change Password"
 msgstr "Keisti slaptažodį"
@@ -88,7 +88,7 @@ msgstr "Slaptažodis"
 msgid "Confirm password"
 msgstr "Pakartokite slaptažodį"
 
-#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:114
+#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:102
 #, kde-format
 msgid "Passwords must match"
 msgstr "Slaptažodžiai turi sutapti"
@@ -143,17 +143,17 @@ msgstr "Palikti nekeistą"
 msgid "Create User"
 msgstr "Sukurti naudotoją"
 
-#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:173
+#: src/ui/CreateUser.qml:38 src/ui/UserDetailsPage.qml:200
 #, kde-format
 msgid "Name:"
 msgstr "Vardas:"
 
-#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:179
+#: src/ui/CreateUser.qml:43 src/ui/UserDetailsPage.qml:182
 #, kde-format
 msgid "Username:"
 msgstr "Naudotojo vardas:"
 
-#: src/ui/CreateUser.qml:82
+#: src/ui/CreateUser.qml:80
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -163,7 +163,7 @@ msgstr ""
 "Leidžiamos tik mažosios raidės, skaitmenys, brūkšniai ir pabraukimai. "
 "Netinkami simboliai buvo pašalinti."
 
-#: src/ui/CreateUser.qml:84
+#: src/ui/CreateUser.qml:82
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -173,38 +173,38 @@ msgstr ""
 "Naudotojų vardai privalo būti parašyti mažosiomis raidėmis. Didžiosios "
 "raidės buvo pakeistos į mažąsias."
 
-#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:211
-#, kde-format
-msgid "Standard"
-msgstr "Standartinis"
-
-#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:212
-#, kde-format
-msgid "Administrator"
-msgstr "Administratorius"
-
-#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:201
-#, kde-format
-msgid "Account type:"
-msgstr "Paskyros tipas:"
-
-#: src/ui/CreateUser.qml:102
+#: src/ui/CreateUser.qml:88
 #, kde-format
 msgid "Password:"
 msgstr "Slaptažodis:"
 
-#: src/ui/CreateUser.qml:107
+#: src/ui/CreateUser.qml:94
 #, kde-format
 msgid "Confirm password:"
 msgstr "Pakartokite slaptažodį:"
 
-#: src/ui/CreateUser.qml:129
+#: src/ui/CreateUser.qml:112 src/ui/UserDetailsPage.qml:220
+#, kde-format
+msgid "Account type:"
+msgstr "Paskyros tipas:"
+
+#: src/ui/CreateUser.qml:119 src/ui/UserDetailsPage.qml:228
+#, kde-format
+msgid "Standard"
+msgstr "Standartinis"
+
+#: src/ui/CreateUser.qml:123 src/ui/UserDetailsPage.qml:229
+#, kde-format
+msgid "Administrator"
+msgstr "Administratorius"
+
+#: src/ui/CreateUser.qml:132
 #, kde-format
 msgctxt "@action:button Create a new user"
 msgid "Create"
 msgstr "Sukurti"
 
-#: src/ui/CreateUser.qml:152
+#: src/ui/CreateUser.qml:148
 #, kde-format
 msgctxt "@action:button Cancel creating new user"
 msgid "Cancel"
@@ -375,15 +375,29 @@ msgstr ""
 msgid "Configure Fingerprints"
 msgstr "Konfigūruoti piršto atspaudus"
 
-#: src/ui/FingerprintDialog.qml:39
+#: src/ui/FingerprintDialog.qml:37
 #, kde-format
 msgid "Add"
 msgstr "Pridėti"
 
-#: src/ui/FingerprintDialog.qml:52
+#: src/ui/FingerprintDialog.qml:50
 #, kde-format
 msgid "Done"
 msgstr "Atlikta"
+
+#: src/ui/FingerprintDialog.qml:104
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Fingerprints can be used in place of a password when unlocking the screen "
+"and providing administrator permissions to applications and command-line "
+"programs that request them.<nl/><nl/>Logging into the system with your "
+"fingerprint is not yet supported."
+msgstr ""
+"Piršto atspaudai gali būti naudojami vietoje slaptažodžio, atrakinant ekraną "
+"ir suteikiant administratoriaus leidimus jų prašančioms įprastoms ar komandų "
+"eilutės programoms.<nl/><nl/>Prisijungimas prie sistemos naudojant piršto "
+"atspaudą kol kas yra nepalaikomas."
 
 #: src/ui/FingerprintList.qml:47
 #, kde-format
@@ -405,19 +419,19 @@ msgstr "Nepridėta jokių piršto atspaudų"
 msgid "Users"
 msgstr "Naudotojai"
 
-#: src/ui/main.qml:30
+#: src/ui/main.qml:34
 #, kde-format
 msgctxt "@action:button As in, 'add new user'"
 msgid "Add New…"
 msgstr "Pridėti naują…"
 
-#: src/ui/main.qml:31
+#: src/ui/main.qml:35
 #, kde-format
 msgctxt "@action:button"
 msgid "Add New User…"
 msgstr "Pridėti naują naudotoją…"
 
-#: src/ui/main.qml:136
+#: src/ui/main.qml:135
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Press Space to edit the user profile"
@@ -554,13 +568,13 @@ msgctxt "@action:button"
 msgid "Choose File…"
 msgstr "Pasirinkti failą…"
 
-#: src/ui/PicturesSheet.qml:140
+#: src/ui/PicturesSheet.qml:149
 #, kde-format
 msgctxt "@title"
 msgid "Choose a picture"
 msgstr "Pasirinkti paveikslą"
 
-#: src/ui/PicturesSheet.qml:144
+#: src/ui/PicturesSheet.qml:153
 #, kde-format
 msgctxt ""
 "@option file type (mime type) for avif, bmp, gif, jp2, jpeg, jpg, pbm, pgm, "
@@ -574,13 +588,13 @@ msgstr ""
 "Paveikslo failai (Visi pagrindiniai failo tipai) (*.avif *.bmp *.gif *.jp2 *."
 "jpeg *.jpg *.pbm *.pgm *.png *.ppm *.tiff *.wbmp *.webp *.xbm *.xpm)"
 
-#: src/ui/PicturesSheet.qml:201
+#: src/ui/PicturesSheet.qml:202
 #, kde-format
 msgctxt "@action:button"
 msgid "Placeholder Icon"
 msgstr "Vietaženklio piktograma"
 
-#: src/ui/PicturesSheet.qml:290
+#: src/ui/PicturesSheet.qml:291
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "User avatar placeholder icon"
@@ -628,7 +642,7 @@ msgctxt "@action: button"
 msgid "Delete %1"
 msgstr "Ištrinti %1"
 
-#: src/ui/UserDetailsPage.qml:143
+#: src/ui/UserDetailsPage.qml:160
 #, kde-format
 msgid "Change avatar"
 msgstr "Keisti avatarą"
@@ -654,7 +668,12 @@ msgstr ""
 "Negalite pakeisti prisijungusio naudotojo vardo; iš pradžių, palaukite, kol "
 "šis naudotojas atsijungs."
 
-#: src/ui/UserDetailsPage.qml:222
+#: src/ui/UserDetailsPage.qml:209
+#, kde-format
+msgid "Email address:"
+msgstr "El. pašto adresas:"
+
+#: src/ui/UserDetailsPage.qml:236
 #, kde-format
 msgid ""
 "Cannot change the account type to Standard unless there is at least one "
@@ -665,27 +684,27 @@ msgstr ""
 "viena administratoriaus paskyra. Be jos, būtų neįmanoma nustatyti tapatybės "
 "arba tektų naudoti nesaugų pagrindinio naudotojo slaptažodį."
 
-#: src/ui/UserDetailsPage.qml:230
+#: src/ui/UserDetailsPage.qml:268
 #, kde-format
-msgid "Email address:"
-msgstr "El. pašto adresas:"
+msgid "Configure Fingerprint Authentication…"
+msgstr "Konfigūruoti tapatybės nustatymą piršto atspaudu…"
 
-#: src/ui/UserDetailsPage.qml:262
-#, kde-format
-msgid "Delete files"
-msgstr "Ištrinti failus"
-
-#: src/ui/UserDetailsPage.qml:269
-#, kde-format
-msgid "Keep files"
-msgstr "Palikti failus"
-
-#: src/ui/UserDetailsPage.qml:276
+#: src/ui/UserDetailsPage.qml:290
 #, kde-format
 msgid "Delete User…"
 msgstr "Ištrinti naudotoją…"
 
-#: src/ui/UserDetailsPage.qml:282
+#: src/ui/UserDetailsPage.qml:300
+#, kde-format
+msgid "Keep files"
+msgstr "Palikti failus"
+
+#: src/ui/UserDetailsPage.qml:307
+#, kde-format
+msgid "Delete files"
+msgstr "Ištrinti failus"
+
+#: src/ui/UserDetailsPage.qml:315
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -694,25 +713,6 @@ msgid ""
 msgstr ""
 "Negalite ištrinti savęs! Atsijunkite, o tada prisijunkite kaip kitas "
 "naudotojas, kad ištrintumėte šią naudotojo paskyrą."
-
-#: src/ui/UserDetailsPage.qml:294
-#, kde-format
-msgid "Configure Fingerprint Authentication…"
-msgstr "Konfigūruoti tapatybės nustatymą piršto atspaudu…"
-
-#: src/ui/UserDetailsPage.qml:326
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"Fingerprints can be used in place of a password when unlocking the screen "
-"and providing administrator permissions to applications and command-line "
-"programs that request them.<nl/><nl/>Logging into the system with your "
-"fingerprint is not yet supported."
-msgstr ""
-"Piršto atspaudai gali būti naudojami vietoje slaptažodžio, atrakinant ekraną "
-"ir suteikiant administratoriaus leidimus jų prašančioms įprastoms ar komandų "
-"eilutės programoms.<nl/><nl/>Prisijungimas prie sistemos naudojant piršto "
-"atspaudą kol kas yra nepalaikomas."
 
 #: src/user.cpp:141
 #, kde-format

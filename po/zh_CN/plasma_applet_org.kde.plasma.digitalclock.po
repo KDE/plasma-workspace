@@ -39,13 +39,13 @@ msgstr "添加一个新事件"
 #, kde-format
 msgctxt "@action:button"
 msgid "Collapse"
-msgstr ""
+msgstr "折叠"
 
 #: CalendarView.qml:421
 #, kde-format
 msgctxt "@action:button"
 msgid "Expand"
-msgstr ""
+msgstr "展开"
 
 #: CalendarView.qml:442
 #, kde-format
