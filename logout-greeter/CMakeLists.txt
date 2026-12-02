@@ -16,6 +16,8 @@ qt_add_qml_module(ksmserver-logout-greeter
     SOURCES
         logind.cpp
         logind.h
+        logoutinhibitionsmodel.cpp
+        logoutinhibitionsmodel.h
         packagekit.cpp
         packagekit.h
 )
@@ -28,6 +30,7 @@ target_link_libraries(ksmserver-logout-greeter PRIVATE
     KF6::I18nQml
     Plasma::PlasmaQuick
     KF6::Package
+    KF6::Service
     KF6::WindowSystem
     KF6::ConfigCore
     X11::X11
