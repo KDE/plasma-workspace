@@ -94,7 +94,7 @@ NotificationsApplet.NotificationWindow {
             property bool containsAcceptableDrag: false
             property point lastPosition: Qt.point(-1, -1)
 
-            onEntered: (event) => {
+            onEntered: (drag) => {
                 if (notificationItem.modelInterface.hasDefaultAction && !notificationItem.dragging) {
                     dragActivationTimer.restart();
                     containsAcceptableDrag = true;
@@ -103,7 +103,7 @@ NotificationsApplet.NotificationWindow {
                     drag.accepted = false;
                 }
             }
-            onPositionChanged: {
+            onPositionChanged: (drag) => {
                 if (containsAcceptableDrag) {
                     const manhattanLength = Math.abs((drag.x - lastPosition.x) + (drag.y - lastPosition.y));
                     if (manhattanLength > Application.styleHints.startDragDistance) {
