@@ -44,21 +44,6 @@ public:
     void init(const KPackage::Package &package);
     bool result() const;
 
-public Q_SLOTS:
-    void accept();
-    void reject();
-    void slotLogout();
-    void slotHalt();
-    void slotHaltUpdate();
-    void slotReboot();
-    void slotReboot(int);
-    void slotRebootUpdate();
-    void slotSuspend(int);
-    void slotLockScreen();
-Q_SIGNALS:
-    void accepted();
-    void rejected();
-
 private:
     bool m_windowed = false;
     QString m_bootOption;
