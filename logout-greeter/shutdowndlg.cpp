@@ -31,7 +31,6 @@ using namespace Qt::StringLiterals;
 
 KSMShutdownDlg::KSMShutdownDlg(QQmlEngine *engine, ShutdownType sdtype, bool windowed, QScreen *screen)
     : QQuickView(engine, nullptr)
-    , m_result(false)
     , m_windowed(windowed)
 {
     // window stuff
@@ -52,22 +51,7 @@ KSMShutdownDlg::KSMShutdownDlg(QQmlEngine *engine, ShutdownType sdtype, bool win
     // QQuickView *windowContainer = QQuickView::createWindowContainer(m_view, this);
     // windowContainer->setSizePolicy(QSizePolicy::Preferred, QSizePolicy::Preferred);
     QQmlContext *context = rootContext();
-    context->setContextProperty(QStringLiteral("maysd"), m_session.canShutdown());
     context->setContextProperty(QStringLiteral("sdtype"), sdtype);
-
-    auto *mapShutdownType = new QQmlPropertyMap(this);
-    mapShutdownType->insert(QStringLiteral("ShutdownTypeDefault"), QVariant::fromValue<int>(ShutdownTypeDefault));
-    mapShutdownType->insert(QStringLiteral("ShutdownTypeNone"), QVariant::fromValue<int>(ShutdownTypeNone));
-    mapShutdownType->insert(QStringLiteral("ShutdownTypeReboot"), QVariant::fromValue<int>(ShutdownTypeReboot));
-    mapShutdownType->insert(QStringLiteral("ShutdownTypeHalt"), QVariant::fromValue<int>(ShutdownTypeHalt));
-    context->setContextProperty(QStringLiteral("ShutdownType"), mapShutdownType);
-
-    auto *mapSpdMethods = new QQmlPropertyMap(this);
-    mapSpdMethods->insert(QStringLiteral("StandbyState"), m_session.canSuspend());
-    mapSpdMethods->insert(QStringLiteral("SuspendState"), m_session.canSuspend());
-    mapSpdMethods->insert(QStringLiteral("HibernateState"), m_session.canHibernate());
-    context->setContextProperty(QStringLiteral("spdMethods"), mapSpdMethods);
-    context->setContextProperty(QStringLiteral("canLogout"), m_session.canLogout());
 
     const auto updateShutdownInhibitors = [this, context]() {
         const auto inhibitors = m_session.shutdownInhibitors();
@@ -112,16 +96,6 @@ void KSMShutdownDlg::init(const KPackage::Package &package)
         return;
     }
 
-    connect(rootObject(), SIGNAL(logoutRequested()), SLOT(slotLogout()));
-    connect(rootObject(), SIGNAL(haltRequested()), SLOT(slotHalt()));
-    connect(rootObject(), SIGNAL(haltUpdateRequested()), SLOT(slotHaltUpdate()));
-    connect(rootObject(), SIGNAL(suspendRequested(int)), SLOT(slotSuspend(int)));
-    connect(rootObject(), SIGNAL(rebootRequested()), SLOT(slotReboot()));
-    connect(rootObject(), SIGNAL(rebootRequested2(int)), SLOT(slotReboot(int)));
-    connect(rootObject(), SIGNAL(rebootUpdateRequested()), SLOT(slotRebootUpdate()));
-    connect(rootObject(), SIGNAL(cancelRequested()), SLOT(reject()));
-    connect(rootObject(), SIGNAL(lockScreenRequested()), SLOT(slotLockScreen()));
-
     KWindowEffects::enableBlurBehind(this, true);
     if (m_windowed) {
         show();
@@ -132,81 +106,6 @@ void KSMShutdownDlg::init(const KPackage::Package &package)
     requestActivate();
 
     setKeyboardGrabEnabled(true);
-}
-
-void KSMShutdownDlg::slotLogout()
-{
-    m_session.requestLogout(SessionManagement::ConfirmationMode::Skip);
-    accept();
-}
-
-void KSMShutdownDlg::slotReboot()
-{
-    // no boot option selected -> current
-    m_bootOption.clear();
-    m_session.requestReboot(SessionManagement::ConfirmationMode::Skip);
-    accept();
-}
-
-void KSMShutdownDlg::slotReboot(int opt)
-{
-    if (static_cast<int>(rebootOptions.size()) > opt)
-        m_bootOption = rebootOptions[opt];
-    m_session.requestReboot(SessionManagement::ConfirmationMode::Skip);
-    accept();
-}
-
-void KSMShutdownDlg::slotRebootUpdate()
-{
-    m_bootOption.clear();
-    m_session.requestReboot(SessionManagement::ConfirmationMode::Skip);
-    accept();
-}
-
-void KSMShutdownDlg::slotLockScreen()
-{
-    m_bootOption.clear();
-    m_session.lock();
-    reject();
-}
-
-void KSMShutdownDlg::slotHalt()
-{
-    m_bootOption.clear();
-    m_session.requestShutdown(SessionManagement::ConfirmationMode::Skip);
-    accept();
-}
-
-void KSMShutdownDlg::slotHaltUpdate()
-{
-    m_bootOption.clear();
-    m_session.requestReboot(SessionManagement::ConfirmationMode::Skip);
-    accept();
-}
-
-void KSMShutdownDlg::slotSuspend(int spdMethod)
-{
-    m_bootOption.clear();
-    switch (spdMethod) {
-    case 1: // Solid::PowerManagement::StandbyState:
-    case 2: // Solid::PowerManagement::SuspendState:
-        m_session.suspend();
-        break;
-    case 4: // Solid::PowerManagement::HibernateState:
-        m_session.hibernate();
-        break;
-    }
-    reject();
-}
-
-void KSMShutdownDlg::accept()
-{
-    Q_EMIT accepted();
-}
-
-void KSMShutdownDlg::reject()
-{
-    Q_EMIT rejected();
 }
 
 #include "moc_shutdowndlg.cpp"

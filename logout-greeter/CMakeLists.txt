@@ -42,6 +42,17 @@ endif()
 install(TARGETS ksmserver-logout-greeter DESTINATION ${KDE_INSTALL_LIBEXECDIR})
 kdbusaddons_generate_dbus_service_file(ksmserver-logout-greeter org.kde.LogoutPrompt ${KDE_INSTALL_FULL_LIBEXECDIR})
 
+# Manually install type information for the executable-backed QML module so it
+# is available to IDEs in other repositories.
+qt6_query_qml_module(ksmserver-logout-greeter
+    TARGET_PATH logout_greeter_module_target_path
+    QMLDIR logout_greeter_module_qmldir
+    TYPEINFO logout_greeter_module_typeinfo
+)
+install(FILES "${logout_greeter_module_qmldir}" "${logout_greeter_module_typeinfo}"
+    DESTINATION ${KDE_INSTALL_QMLDIR}/${logout_greeter_module_target_path}
+)
+
 if(BUILD_TESTING)
   add_subdirectory(tests)
 endif()

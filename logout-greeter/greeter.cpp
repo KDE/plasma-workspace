@@ -35,6 +35,7 @@ Greeter::Greeter(const KPackage::Package &package)
     QDBusConnection::sessionBus().registerService(QStringLiteral("org.kde.LogoutPrompt"));
 
     KLocalization::setupLocalizedContext(m_engine.get());
+    connect(m_engine.get(), &QQmlEngine::quit, qApp, &QCoreApplication::quit);
 }
 
 Greeter::~Greeter()
@@ -108,8 +109,6 @@ void Greeter::adoptScreen(QScreen *screen)
         m_dialogs.removeOne(w);
         w->deleteLater();
     });
-    connect(w, &KSMShutdownDlg::accepted, this, &Greeter::quit);
-    connect(w, &KSMShutdownDlg::rejected, this, &Greeter::quit);
 
     w->setGeometry(screen->geometry());
     w->init(m_package);
