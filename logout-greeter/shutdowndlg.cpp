@@ -60,20 +60,6 @@ KSMShutdownDlg::KSMShutdownDlg(QQmlEngine *engine, ShutdownType sdtype, bool win
     };
     updateShutdownInhibitors();
     connect(&m_session, &SessionManagement::shutdownInhibitorsChanged, context, updateShutdownInhibitors);
-
-    // TODO KF6 remove, used to read "BootManager" from kdmrc
-    context->setContextProperty(QStringLiteral("bootManager"), QStringLiteral("None"));
-
-    // TODO KF6 remove. Unused
-    context->setContextProperty(QStringLiteral("choose"), false);
-
-    // TODO KF6 remove, used to call KDisplayManager::bootOptions
-    QStringList rebootOptions;
-    int def = 0;
-    auto *rebootOptionsMap = new QQmlPropertyMap(this);
-    rebootOptionsMap->insert(QStringLiteral("options"), QVariant::fromValue(rebootOptions));
-    rebootOptionsMap->insert(QStringLiteral("default"), QVariant::fromValue(def));
-    context->setContextProperty(QStringLiteral("rebootOptions"), rebootOptionsMap);
 }
 
 void KSMShutdownDlg::init(const KPackage::Package &package)
