@@ -164,14 +164,16 @@ TestSessionBackend::TestSessionBackend()
     qWarning() << "This backend is intended for gui autotesting only, it will not be operational";
 }
 
-void TestSessionBackend::shutdown()
+bool TestSessionBackend::shutdown()
 {
     std::cout << "shutdown" << std::endl;
+    return true;
 }
 
-void TestSessionBackend::reboot()
+bool TestSessionBackend::reboot()
 {
     std::cout << "reboot" << std::endl;
+    return true;
 }
 
 void TestSessionBackend::suspend()
@@ -400,16 +402,22 @@ SessionManagement::State LogindSessionBackend::state() const
     return m_state;
 }
 
-void LogindSessionBackend::shutdown()
+bool LogindSessionBackend::shutdown()
 {
     // logind will confirm credentials with the caller, if the app quits after sending this
     // this may fail
-    m_login1->PowerOff(true).waitForFinished();
+    QDBusPendingCall call = m_login1->PowerOff(true);
+    call.waitForFinished();
+    warnOnError(call, "Failed to power off");
+    return !call.isError();
 }
 
-void LogindSessionBackend::reboot()
+bool LogindSessionBackend::reboot()
 {
-    m_login1->Reboot(true).waitForFinished();
+    QDBusPendingCall call = m_login1->Reboot(true);
+    call.waitForFinished();
+    warnOnError(call, "Failed to reboot");
+    return !call.isError();
 }
 
 void LogindSessionBackend::suspend()

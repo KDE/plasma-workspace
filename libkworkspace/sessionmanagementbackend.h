@@ -39,8 +39,12 @@ public:
     static SessionBackend *self();
     virtual SessionManagement::State state() const = 0;
 
-    virtual void shutdown() = 0;
-    virtual void reboot() = 0;
+    /**
+     * Request a power off or reboot.
+     * Returns false if the request was refused or could not be made.
+     */
+    virtual bool shutdown() = 0;
+    virtual bool reboot() = 0;
     virtual void suspend() = 0;
     virtual void hybridSuspend() = 0;
     virtual void hibernate() = 0;
@@ -99,8 +103,8 @@ public:
     LogindSessionBackend();
 
     SessionManagement::State state() const override;
-    void shutdown() override;
-    void reboot() override;
+    bool shutdown() override;
+    bool reboot() override;
     void suspend() override;
     void hybridSuspend() override;
     void hibernate() override;
@@ -149,11 +153,13 @@ public:
     {
         return SessionManagement::State::Error;
     }
-    void shutdown() override
+    bool shutdown() override
     {
+        return false;
     }
-    void reboot() override
+    bool reboot() override
     {
+        return false;
     }
     void suspend() override
     {
@@ -203,8 +209,8 @@ public:
     {
         return SessionManagement::State::Ready;
     }
-    void shutdown() override;
-    void reboot() override;
+    bool shutdown() override;
+    bool reboot() override;
     void suspend() override;
     void hybridSuspend() override;
     void hibernate() override;
