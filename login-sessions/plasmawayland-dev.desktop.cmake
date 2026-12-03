@@ -95,5 +95,5 @@ Comment[ug]=KDE Plasma
 Comment[uk]=Плазма KDE
 Comment[vi]=Plasma, do KDE
 Comment[zh_CN]=KDE Plasma
-Comment[zh_TW]=Plasma by KDE
+Comment[zh_TW]=由 KDE 製作的 Plasma
 X-KDE-PluginInfo-Version=${PROJECT_VERSION}
