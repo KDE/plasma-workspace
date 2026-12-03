@@ -113,6 +113,7 @@ void JobPrivate::resolveMostLocalDestUrl()
     }
 
     const auto job = KIO::mostLocalUrl(destUrl, KIO::HideProgressInfo);
+    job->addMetaData(QStringLiteral("no-auth-prompt"), QStringLiteral("true"));
     connect(job, &KJob::result, this, [this, job, destUrl] {
         if (job->error() || m_destUrl != destUrl) {
             return;
