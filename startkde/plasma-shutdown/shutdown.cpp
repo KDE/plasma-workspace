@@ -3,6 +3,7 @@
 
 #include <QCoreApplication>
 #include <QDBusConnection>
+#include <QDBusReply>
 #include <QDir>
 #include <QProcess>
 #include <QStandardPaths>
@@ -243,6 +244,10 @@ bool Shutdown::usingSystemdManagedSession()
 
 void Shutdown::logoutComplete()
 {
+    if (m_shutdownType == ShutdownTypeHalt || m_shutdownType == ShutdownTypeReboot) {
+        inhibitLidSwitch();
+    }
+
     runShutdownScripts();
 
     if (usingSystemdManagedSession()) {
@@ -265,12 +270,43 @@ void Shutdown::logoutComplete()
     }
 
     if (m_shutdownType == ShutdownTypeHalt) {
-        SessionBackend::self()->shutdown();
+        if (!SessionBackend::self()->shutdown()) {
+            powerActionFailed();
+        }
     } else if (m_shutdownType == ShutdownTypeReboot) {
-        SessionBackend::self()->reboot();
+        if (!SessionBackend::self()->reboot()) {
+            powerActionFailed();
+        }
     } else { // logout
         qApp->quit();
     }
+}
+
+void Shutdown::inhibitLidSwitch()
+{
+    // Stopping the session also stops PowerDevil, which handles the lid switch while the session runs.
+    // From then on logind applies its own HandleLidSwitch= (suspend by default), regardless of the
+    // user's lid settings. Closing the lid now would suspend the system, and logind refuses to power
+    // off or reboot while a suspend is in progress. Hold the lid switch until we exit.
+    auto msg = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.login1"),
+                                              QStringLiteral("/org/freedesktop/login1"),
+                                              QStringLiteral("org.freedesktop.login1.Manager"),
+                                              QStringLiteral("Inhibit"));
+    msg << QStringLiteral("handle-lid-switch") << QStringLiteral("Plasma") << QStringLiteral("Shutting down") << QStringLiteral("block");
+    const QDBusReply<QDBusUnixFileDescriptor> reply = QDBusConnection::systemBus().call(msg);
+    if (!reply.isValid()) {
+        qCWarning(PLASMA_SESSION) << "Could not inhibit the lid switch:" << reply.error().name() << reply.error().message();
+        return;
+    }
+    m_lidSwitchInhibitor = reply.value();
+}
+
+void Shutdown::powerActionFailed()
+{
+    // The session is already closed. startplasma waits for us to exit before it ends the session,
+    // so staying around would leave the user with a black screen and no way back to the login screen.
+    qCWarning(PLASMA_SESSION) << "Power action failed, ending the session";
+    qApp->quit();
 }
 
 void Shutdown::runShutdownScripts()
