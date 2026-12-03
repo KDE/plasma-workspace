@@ -13,6 +13,7 @@ class NotificationWindow : public PlasmaQuick::PlasmaWindow
     QML_ELEMENT
     Q_PROPERTY(bool takeFocus READ takeFocus WRITE setTakeFocus NOTIFY takeFocusChanged)
     Q_PROPERTY(bool isCritical READ isCritical WRITE setIsCritical NOTIFY isCriticalChanged FINAL)
+    Q_PROPERTY(bool dragged READ isDragged NOTIFY draggedChanged FINAL)
 public:
     NotificationWindow();
     ~NotificationWindow() override;
@@ -23,14 +24,20 @@ public:
     bool isCritical() const;
     void setIsCritical(bool critical);
 
+    bool isDragged() const;
+
 protected:
     bool event(QEvent *e) override;
     void moveEvent(QMoveEvent *) override;
 Q_SIGNALS:
     void takeFocusChanged();
     void isCriticalChanged();
+    void draggedChanged();
 
 private:
+    void setDragged(bool dragged);
+
     bool m_takeFocus = false;
     bool m_critical = false;
+    bool m_dragged = false;
 };
