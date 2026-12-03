@@ -10,7 +10,6 @@ import QtQuick.Layouts
 import org.kde.kquickcontrolsaddons as KQuickAddons
 import org.kde.kirigami as Kirigami
 
-import org.kde.notificationmanager as NotificationManager
 import plasma.applet.org.kde.plasma.notifications as NotificationsApplet
 
 import "delegates" as Delegates
@@ -136,8 +135,8 @@ NotificationsApplet.NotificationWindow {
             leftPadding: 0
             rightPadding: 0
             hoverEnabled: true
-            draggable: notificationItem.modelInterface.notificationType != NotificationManager.Notifications.JobType
-            onDismissRequested: NotificationsApplet.Globals.popupNotificationsModel.close(NotificationsApplet.Globals.popupNotificationsModel.index(notificationItem.modelInterface.index, 0))
+            // Swiping popups away is handled by KWin's NotificationSwipe plugin
+            draggable: false
 
             TapHandler {
                 id: tapHandler
@@ -170,6 +169,9 @@ NotificationsApplet.NotificationWindow {
                         return false;
                     }
                     if (focusListener.containsMouse) {
+                        return false;
+                    }
+                    if (notificationPopup.dragged) {
                         return false;
                     }
                     if (interval <= 0) {

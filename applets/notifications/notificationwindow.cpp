@@ -12,6 +12,8 @@ NotificationWindow::NotificationWindow()
 {
     PlasmaShellWaylandIntegration::get(this)->setRole(QtWayland::org_kde_plasma_surface::role_notification);
     PlasmaShellWaylandIntegration::get(this)->setTakesFocus(false);
+
+    connect(PlasmaShellWaylandIntegration::get(this), &PlasmaShellWaylandIntegration::notificationDraggedChanged, this, &NotificationWindow::setDragged);
 }
 
 NotificationWindow::~NotificationWindow() = default;
@@ -50,6 +52,21 @@ void NotificationWindow::setIsCritical(bool critical)
     PlasmaShellWaylandIntegration::get(this)->setRole(role);
 
     Q_EMIT isCriticalChanged();
+}
+
+bool NotificationWindow::isDragged() const
+{
+    return m_dragged;
+}
+
+void NotificationWindow::setDragged(bool dragged)
+{
+    if (m_dragged == dragged) {
+        return;
+    }
+
+    m_dragged = dragged;
+    Q_EMIT draggedChanged();
 }
 
 bool NotificationWindow::event(QEvent *e)
