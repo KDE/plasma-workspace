@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmfonts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-13 00:48+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2026-10-02 15:10+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -120,7 +120,7 @@ msgctxt "full hinting"
 msgid "Full"
 msgstr "puno"
 
-#: ui/FontWidget.qml:32
+#: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
 "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
@@ -137,12 +137,18 @@ msgid "Display"
 msgstr "Display"
 
 #: ui/main.qml:44
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Adjust Global Scale…"
+msgctxt "@action:button"
 msgid "Adjust Global Scale…"
 msgstr "Podesi globalnu razmjeru…"
 
 #: ui/main.qml:59
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Very large fonts may produce odd-looking results. Instead of using a very "
+#| "large font size, consider adjusting the global screen scale."
+msgctxt "@info:usagetip InlineMessage"
 msgid ""
 "Very large fonts may produce odd-looking results. Instead of using a very "
 "large font size, consider adjusting the global screen scale."
@@ -182,82 +188,112 @@ msgstr ""
 "Vrlo mali fontovi mogu izgledati čudno. Umjesto vrlo male veličine fonta, "
 "razmislite o podešavanju globalne razmjere ekrana."
 
-#: ui/main.qml:137
-#, kde-format
-msgid "&Adjust All Fonts…"
-msgstr "Podesi &sve fontove…"
-
-#: ui/main.qml:150
-#, kde-format
+#: ui/main.qml:134
+#, fuzzy, kde-format
+#| msgid "General:"
+msgctxt "@title:group General system font"
 msgid "General:"
 msgstr "Opšti:"
 
-#: ui/main.qml:151
-#, kde-format
+#: ui/main.qml:135
+#, fuzzy, kde-format
+#| msgid "Select general font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select general font"
 msgstr "Izaberi opšti font"
 
-#: ui/main.qml:162
-#, kde-format
+#: ui/main.qml:147
+#, fuzzy, kde-format
+#| msgid "Fixed width:"
+msgctxt "@title:group Fixed width font"
 msgid "Fixed width:"
 msgstr "Fiksne širine:"
 
-#: ui/main.qml:163
-#, kde-format
+#: ui/main.qml:148
+#, fuzzy, kde-format
+#| msgid "Select fixed width font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select fixed width font"
 msgstr "Izaberi font fiksne širine"
 
-#: ui/main.qml:174
-#, kde-format
+#: ui/main.qml:160
+#, fuzzy, kde-format
+#| msgid "Small:"
+msgctxt "@title:group Small font"
 msgid "Small:"
 msgstr "Mali:"
 
-#: ui/main.qml:175
-#, kde-format
+#: ui/main.qml:161
+#, fuzzy, kde-format
+#| msgid "Select small font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select small font"
 msgstr "Izaberi mali font"
 
-#: ui/main.qml:186
-#, kde-format
+#: ui/main.qml:173
+#, fuzzy, kde-format
+#| msgid "Toolbar:"
+msgctxt "@title:group Toolbar font"
 msgid "Toolbar:"
 msgstr "Traka alatki:"
 
-#: ui/main.qml:187
-#, kde-format
+#: ui/main.qml:174
+#, fuzzy, kde-format
+#| msgid "Select toolbar font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select toolbar font"
 msgstr "Izaberi font trake alatki"
 
-#: ui/main.qml:198
-#, kde-format
+#: ui/main.qml:186
+#, fuzzy, kde-format
+#| msgid "Menu:"
+msgctxt "@title:group Menu font"
 msgid "Menu:"
 msgstr "Meni:"
 
-#: ui/main.qml:199
-#, kde-format
+#: ui/main.qml:187
+#, fuzzy, kde-format
+#| msgid "Select menu font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select menu font"
 msgstr "Izaberi font menija"
 
-#: ui/main.qml:209
-#, kde-format
+#: ui/main.qml:198
+#, fuzzy, kde-format
+#| msgid "Window title:"
+msgctxt "@title:group Window title font"
 msgid "Window title:"
 msgstr "Naslov prozora:"
 
-#: ui/main.qml:210
-#, kde-format
+#: ui/main.qml:199
+#, fuzzy, kde-format
+#| msgid "Select window title font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select window title font"
 msgstr "Izaberi font naslova prozora"
 
-#: ui/main.qml:225
-#, kde-format
+#: ui/main.qml:215
+#, fuzzy, kde-format
+#| msgid "&Adjust All Fonts…"
+msgctxt "@action:button opens dialog"
+msgid "&Adjust All Fonts…"
+msgstr "Podesi &sve fontove…"
+
+#: ui/main.qml:231
+#, fuzzy, kde-format
+#| msgid "Anti-Aliasing:"
+msgctxt "@title:group"
 msgid "Anti-Aliasing:"
 msgstr "Omekšavanje:"
 
-#: ui/main.qml:230
-#, kde-format
+#: ui/main.qml:236
+#, fuzzy, kde-format
+#| msgid "Enable"
+msgctxt "@option:check completes Anti-Aliasing: …"
 msgid "Enable"
 msgstr "Uključi"
 
-#: ui/main.qml:234
+#: ui/main.qml:246
 #, kde-kuit-format
 msgctxt "@info:tooltip Anti-Aliasing"
 msgid ""
@@ -272,18 +308,26 @@ msgstr ""
 "ne ublaži tehnikama <emphasis>omekšavanja</emphasis>. Ovu opciju obično "
 "treba držati uključenom, osim ako ne stvara probleme."
 
-#: ui/main.qml:248
-#, kde-format
-msgid "Exclude range from anti-aliasing"
+#: ui/main.qml:258
+#, fuzzy, kde-format
+#| msgid "Exclude range from anti-aliasing"
+msgctxt ""
+"@option:check followed by spinboxes; Exclude from x pt to y pt (from anti-"
+"aliasing)"
+msgid "Exclude range from"
 msgstr "Izuzmi opseg od omekšavanja"
 
-#: ui/main.qml:267 ui/main.qml:291
-#, kde-format
+#: ui/main.qml:272 ui/main.qml:297
+#, fuzzy, kde-format
+#| msgid "%1 pt"
+msgctxt "@label:valuesuffix, font point size"
 msgid "%1 pt"
 msgstr "%1 pt"
 
-#: ui/main.qml:282
-#, kde-format
+#: ui/main.qml:287
+#, fuzzy, kde-format
+#| msgid "to"
+msgctxt "@label:spinbox, part of Exclude from … to …"
 msgid "to"
 msgstr "do"
 
@@ -293,7 +337,7 @@ msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Sub-pixel rendering:"
 msgstr "Potpikselsko renderovanje:"
 
-#: ui/main.qml:352
+#: ui/main.qml:353
 #, kde-kuit-format
 msgctxt "@info:tooltip Sub-pixel rendering"
 msgid ""
@@ -315,13 +359,13 @@ msgstr ""
 "emphasis>, a neki egzotični rasporedi nisu podržani ovom mogućnošću.</"
 "para>Ovo ne radi sa CRT monitorima."
 
-#: ui/main.qml:357
+#: ui/main.qml:358
 #, kde-format
 msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Hinting:"
 msgstr "Navođenje:"
 
-#: ui/main.qml:394
+#: ui/main.qml:396
 #, kde-kuit-format
 msgctxt "@info:tooltip Hinting"
 msgid ""

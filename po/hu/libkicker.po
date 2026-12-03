@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 06:59+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2026-05-30 21:40+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -120,12 +120,94 @@ msgstr "Számítógép"
 msgid "Favorites"
 msgstr "Kedvencek"
 
-#: qml/IconButton.qml:30
+#: qml/FormEntries/AppNameFormatEntry.qml:20
+#, fuzzy, kde-format
+#| msgid "Show applications as:"
+msgctxt "@label:listbox"
+msgid "Show applications as:"
+msgstr "Alkalmazások megjelenítése mint:"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:25
+#, fuzzy, kde-format
+#| msgid "Name only"
+msgctxt "@item:inlistbox"
+msgid "Name only"
+msgstr "Csak név"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:26
+#, fuzzy, kde-format
+#| msgid "Description only"
+msgctxt "@item:inlistbox"
+msgid "Description only"
+msgstr "Csak leírás"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:27
+#, fuzzy, kde-format
+#| msgid "Name (Description)"
+msgctxt "@item:inlistbox"
+msgid "Name (Description)"
+msgstr "Név (leírás)"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:28
+#, fuzzy, kde-format
+#| msgid "Description (Name)"
+msgctxt "@item:inlistbox"
+msgid "Description (Name)"
+msgstr "Leírás (név)"
+
+#: qml/FormEntries/HighlightNewEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "All Installed Applications"
+msgctxt "@option:check"
+msgid "Highlight newly-installed applications"
+msgstr "Minden telepített alkalmazás"
+
+#: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
 #, fuzzy, kde-format
 #| msgid "Icon:"
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
 msgstr "Ikon:"
+
+#: qml/FormEntries/MenuLabelEntry.qml:24
+#, fuzzy, kde-format
+#| msgid "Text Color:"
+msgctxt "@label:textbox"
+msgid "Text label:"
+msgstr "Szövegszín:"
+
+#: qml/FormEntries/MenuLabelEntry.qml:29
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Type here to add a text label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:36
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset menu label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:43
+#, kde-format
+msgctxt "@info"
+msgid "A text label cannot be set when the Panel is vertical."
+msgstr ""
+
+#: qml/FormEntries/SortEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "Sort alphabetically"
+msgctxt "@option:check"
+msgid "Sort applications alphabetically"
+msgstr "Rendezés ABC sorrendben"
+
+#: qml/FormEntries/SortEntry.qml:27
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This doesn't affect how applications are sorted in either search results or "
+"the favorites page."
+msgstr ""
 
 #: qml/IconButton.qml:41
 #, kde-format
@@ -421,30 +503,10 @@ msgstr "Rendszerműveletek"
 #~ msgid "Clear Icon"
 #~ msgstr "Ikon visszaállítása"
 
-#~ msgid "Show applications as:"
-#~ msgstr "Alkalmazások megjelenítése mint:"
-
-#~ msgid "Name only"
-#~ msgstr "Csak név"
-
-#~ msgid "Description only"
-#~ msgstr "Csak leírás"
-
-#~ msgid "Name (Description)"
-#~ msgstr "Név (leírás)"
-
-#~ msgid "Description (Name)"
-#~ msgstr "Leírás (név)"
-
 #, fuzzy
 #~| msgid "Behavior"
 #~ msgid "Behavior:"
 #~ msgstr "Viselkedés"
-
-#, fuzzy
-#~| msgid "Sort alphabetically"
-#~ msgid "Sort applications alphabetically"
-#~ msgstr "Rendezés ABC sorrendben"
 
 #, fuzzy
 #~| msgid "Flatten menu to a single level"
@@ -600,9 +662,6 @@ msgstr "Rendszerműveletek"
 #~ msgid "Browse installed applications by categories"
 #~ msgstr "Telepített alkalmazások böngészése kategóriák szerint"
 
-#~ msgid "All Installed Applications"
-#~ msgstr "Minden telepített alkalmazás"
-
 #~ msgid "All Installed Applications With Filters"
 #~ msgstr "Minden telepített alkalmazás szűrőkkel"
 
@@ -673,9 +732,6 @@ msgstr "Rendszerműveletek"
 
 #~ msgid "Hello World"
 #~ msgstr "Helló, világ"
-
-#~ msgid "Text Color:"
-#~ msgstr "Szövegszín:"
 
 #~ msgid "Text Shadow:"
 #~ msgstr "Szövegárnyék:"

@@ -18,15 +18,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 00:59+0000\n"
-"PO-Revision-Date: 2026-11-03 21:01+0900\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"PO-Revision-Date: 2026-12-02 18:31+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.11.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: configdialog.cpp:86
@@ -415,7 +415,7 @@ msgctxt "@action:button"
 msgid "Cancel"
 msgstr "取消"
 
-#: declarative/qml/UrlItemDelegate.qml:99
+#: declarative/qml/UrlItemDelegate.qml:100
 #, kde-format
 msgctxt ""
 "Indicator that there are more urls in the clipboard than previews shown"
@@ -680,13 +680,13 @@ msgstr "顯示條碼(&S)…"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Rotate History Down"
-msgstr ""
+msgstr "向下旋轉歷史"
 
 #: klipper.cpp:133
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Rotate History Up"
-msgstr ""
+msgstr "向上旋轉歷史"
 
 #: klipper.cpp:140
 #, kde-format

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-13 00:48+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2026-11-24 19:49+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -121,7 +121,7 @@ msgctxt "full hinting"
 msgid "Full"
 msgstr "Completa"
 
-#: ui/FontWidget.qml:32
+#: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
 "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
@@ -138,12 +138,18 @@ msgid "Display"
 msgstr "Display"
 
 #: ui/main.qml:44
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Adjust Global Scale…"
+msgctxt "@action:button"
 msgid "Adjust Global Scale…"
 msgstr "Ajusta l'escala global…"
 
 #: ui/main.qml:59
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Very large fonts may produce odd-looking results. Instead of using a very "
+#| "large font size, consider adjusting the global screen scale."
+msgctxt "@info:usagetip InlineMessage"
 msgid ""
 "Very large fonts may produce odd-looking results. Instead of using a very "
 "large font size, consider adjusting the global screen scale."
@@ -185,82 +191,112 @@ msgstr ""
 "d'utilitzar una mida de lletra molt xicoteta, considereu ajustar l'escala "
 "global de la pantalla."
 
-#: ui/main.qml:137
-#, kde-format
-msgid "&Adjust All Fonts…"
-msgstr "&Ajusta totes les lletres…"
-
-#: ui/main.qml:150
-#, kde-format
+#: ui/main.qml:134
+#, fuzzy, kde-format
+#| msgid "General:"
+msgctxt "@title:group General system font"
 msgid "General:"
 msgstr "General:"
 
-#: ui/main.qml:151
-#, kde-format
+#: ui/main.qml:135
+#, fuzzy, kde-format
+#| msgid "Select general font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select general font"
 msgstr "Tria la lletra general"
 
-#: ui/main.qml:162
-#, kde-format
+#: ui/main.qml:147
+#, fuzzy, kde-format
+#| msgid "Fixed width:"
+msgctxt "@title:group Fixed width font"
 msgid "Fixed width:"
 msgstr "Amplària fixa:"
 
-#: ui/main.qml:163
-#, kde-format
+#: ui/main.qml:148
+#, fuzzy, kde-format
+#| msgid "Select fixed width font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select fixed width font"
 msgstr "Tria la lletra d'amplària fixa"
 
-#: ui/main.qml:174
-#, kde-format
+#: ui/main.qml:160
+#, fuzzy, kde-format
+#| msgid "Small:"
+msgctxt "@title:group Small font"
 msgid "Small:"
 msgstr "Xicoteta:"
 
-#: ui/main.qml:175
-#, kde-format
+#: ui/main.qml:161
+#, fuzzy, kde-format
+#| msgid "Select small font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select small font"
 msgstr "Tria la lletra xicoteta"
 
-#: ui/main.qml:186
-#, kde-format
+#: ui/main.qml:173
+#, fuzzy, kde-format
+#| msgid "Toolbar:"
+msgctxt "@title:group Toolbar font"
 msgid "Toolbar:"
 msgstr "Barra d'eines:"
 
-#: ui/main.qml:187
-#, kde-format
+#: ui/main.qml:174
+#, fuzzy, kde-format
+#| msgid "Select toolbar font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select toolbar font"
 msgstr "Tria la lletra de les barres d'eines"
 
-#: ui/main.qml:198
-#, kde-format
+#: ui/main.qml:186
+#, fuzzy, kde-format
+#| msgid "Menu:"
+msgctxt "@title:group Menu font"
 msgid "Menu:"
 msgstr "Menú:"
 
-#: ui/main.qml:199
-#, kde-format
+#: ui/main.qml:187
+#, fuzzy, kde-format
+#| msgid "Select menu font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select menu font"
 msgstr "Tria la lletra dels menús"
 
-#: ui/main.qml:209
-#, kde-format
+#: ui/main.qml:198
+#, fuzzy, kde-format
+#| msgid "Window title:"
+msgctxt "@title:group Window title font"
 msgid "Window title:"
 msgstr "Títol de la finestra:"
 
-#: ui/main.qml:210
-#, kde-format
+#: ui/main.qml:199
+#, fuzzy, kde-format
+#| msgid "Select window title font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select window title font"
 msgstr "Tria la lletra dels títols de finestra"
 
-#: ui/main.qml:225
-#, kde-format
+#: ui/main.qml:215
+#, fuzzy, kde-format
+#| msgid "&Adjust All Fonts…"
+msgctxt "@action:button opens dialog"
+msgid "&Adjust All Fonts…"
+msgstr "&Ajusta totes les lletres…"
+
+#: ui/main.qml:231
+#, fuzzy, kde-format
+#| msgid "Anti-Aliasing:"
+msgctxt "@title:group"
 msgid "Anti-Aliasing:"
 msgstr "Antialiàsing:"
 
-#: ui/main.qml:230
-#, kde-format
+#: ui/main.qml:236
+#, fuzzy, kde-format
+#| msgid "Enable"
+msgctxt "@option:check completes Anti-Aliasing: …"
 msgid "Enable"
 msgstr "Activa"
 
-#: ui/main.qml:234
+#: ui/main.qml:246
 #, kde-kuit-format
 msgctxt "@info:tooltip Anti-Aliasing"
 msgid ""
@@ -276,18 +312,26 @@ msgstr ""
 "d'<emphasis>antialiàsing</emphasis> per a reduir este efecte. En general, "
 "voldreu mantindre esta opció habilitada llevat que cause problemes."
 
-#: ui/main.qml:248
-#, kde-format
-msgid "Exclude range from anti-aliasing"
+#: ui/main.qml:258
+#, fuzzy, kde-format
+#| msgid "Exclude range from anti-aliasing"
+msgctxt ""
+"@option:check followed by spinboxes; Exclude from x pt to y pt (from anti-"
+"aliasing)"
+msgid "Exclude range from"
 msgstr "Exclou l'interval de l'antialiàsing"
 
-#: ui/main.qml:267 ui/main.qml:291
-#, kde-format
+#: ui/main.qml:272 ui/main.qml:297
+#, fuzzy, kde-format
+#| msgid "%1 pt"
+msgctxt "@label:valuesuffix, font point size"
 msgid "%1 pt"
 msgstr "%1 pt"
 
-#: ui/main.qml:282
-#, kde-format
+#: ui/main.qml:287
+#, fuzzy, kde-format
+#| msgid "to"
+msgctxt "@label:spinbox, part of Exclude from … to …"
 msgid "to"
 msgstr "a"
 
@@ -298,7 +342,7 @@ msgid "Sub-pixel rendering:"
 msgstr "Renderització dels subpíxels:"
 
 # skip-rule: tags-spaces-end
-#: ui/main.qml:352
+#: ui/main.qml:353
 #, kde-kuit-format
 msgctxt "@info:tooltip Sub-pixel rendering"
 msgid ""
@@ -321,13 +365,13 @@ msgstr ""
 "emphasis> i alguns ordenaments exòtics no estan admesos per esta "
 "característica.</para>Açò no funciona amb els monitors CRT."
 
-#: ui/main.qml:357
+#: ui/main.qml:358
 #, kde-format
 msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Hinting:"
 msgstr "Correcció de les lletres:"
 
-#: ui/main.qml:394
+#: ui/main.qml:396
 #, kde-kuit-format
 msgctxt "@info:tooltip Hinting"
 msgid ""

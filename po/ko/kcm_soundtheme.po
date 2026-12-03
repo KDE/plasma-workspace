@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-15 20:58+0000\n"
+"POT-Creation-Date: 2026-12-02 20:38+0000\n"
 "PO-Revision-Date: 2026-04-26 20:36+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -17,43 +17,43 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Lokalize 25.08.1\n"
 
-#: kcm_soundtheme.cpp:156
+#: kcm_soundtheme.cpp:158
 #, kde-format
 msgctxt "Name of the fallback \"freedesktop\" sound theme"
 msgid "FreeDesktop"
 msgstr "FreeDesktop"
 
-#: kcm_soundtheme.cpp:157
+#: kcm_soundtheme.cpp:159
 #, kde-format
 msgid "Fallback sound theme from freedesktop.org"
 msgstr "freedesktop.org의 폴백 소리 테마"
 
-#: kcm_soundtheme.cpp:250
+#: kcm_soundtheme.cpp:271
 #, kde-format
 msgctxt "@info:status"
 msgid "Unable to create a temporary file."
 msgstr "임시 파일을 만들 수 없습니다."
 
-#: kcm_soundtheme.cpp:260
+#: kcm_soundtheme.cpp:281
 #, kde-format
 msgctxt "@info:status"
 msgid "Unable to download the sound theme archive: %1"
 msgstr "소리 테마 압축 파일을 다운로드할 수 없음: %1"
 
-#: kcm_soundtheme.cpp:271
+#: kcm_soundtheme.cpp:292
 #, kde-format
 msgctxt "@info:status"
 msgid "The archive could not be opened."
 msgstr "압축 파일을 열 수 없습니다."
 
-#: kcm_soundtheme.cpp:276
+#: kcm_soundtheme.cpp:297
 #, kde-format
 msgctxt "@info:status"
 msgid "Theme installed successfully."
 msgid_plural "Themes installed successfully."
 msgstr[0] "테마를 설치했습니다."
 
-#: kcm_soundtheme.cpp:279
+#: kcm_soundtheme.cpp:300
 #, kde-format
 msgctxt "@info:status"
 msgid "The archive does not contain a valid sound theme."
@@ -71,7 +71,7 @@ msgctxt "@option:check"
 msgid "Enable notification sounds"
 msgstr "알림 소리 활성화"
 
-#: ui/main.qml:137
+#: ui/main.qml:141
 #, kde-format
 msgctxt ""
 "%2 is a theme name or a list of theme names that the current theme inherits "
@@ -80,7 +80,7 @@ msgid "Based on: %2"
 msgid_plural "Based on: %2"
 msgstr[0] "기반: %2"
 
-#: ui/main.qml:150
+#: ui/main.qml:154
 #, kde-format
 msgctxt ""
 "@label Precedes a list of buttons which can be clicked to preview the "
@@ -88,36 +88,62 @@ msgctxt ""
 msgid "Preview:"
 msgstr "미리 듣기:"
 
-#: ui/main.qml:169
+#: ui/main.qml:173
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound \"%1\""
 msgstr "\"%1\" 소리 미리 듣기"
 
-#: ui/main.qml:191
+#: ui/main.qml:195
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview the demo sound for the theme \"%1\""
 msgstr "\"%1\" 테마의 데모 소리 미리 듣기"
 
-#: ui/main.qml:228
+#: ui/main.qml:208
+#, fuzzy, kde-format
+#| msgctxt "@title:window"
+#| msgid "Choose Sound Theme"
+msgctxt "@info:tooltip"
+msgid "Remove sound theme"
+msgstr "소리 테마 선택"
+
+#: ui/main.qml:210
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cannot delete the active sound theme"
+msgstr ""
+
+#: ui/main.qml:212
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cannot delete system-installed sound themes"
+msgstr ""
+
+#: ui/main.qml:220
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Don’t delete this sound theme"
+msgstr ""
+
+#: ui/main.qml:254
 #, kde-format
 msgctxt "%1 is a sound theme name. %2 is a sound name"
 msgid "The %1 theme doesn't include the sound '%2'"
 msgstr "%1 테마에 '%2' 소리가 없음"
 
-#: ui/main.qml:233
+#: ui/main.qml:259
 #, kde-format
 msgid "Failed to preview sound: %1"
 msgstr "소리를 미리 들을 수 없음: %1"
 
-#: ui/main.qml:249
+#: ui/main.qml:275
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Sound Theme"
 msgstr "소리 테마 선택"
 
-#: ui/main.qml:251
+#: ui/main.qml:277
 #, kde-format
 msgid "Theme Files (*.tar.gz *.tar.bz2 *.tar.xz *.tar.lz *.zip)"
 msgstr "테마 파일 (*.tar.gz *.tar.bz2 *.tar.xz *.tar.lz *.zip)"

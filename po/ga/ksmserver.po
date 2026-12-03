@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-16 00:50+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2004-12-31 00:55+0000\n"
 "Last-Translator: Kevin Scannell <kscanne@gmail.com>\n"
 "Language-Team: Irish <gaeilge-gnulinux@lists.sourceforge.net>\n"
@@ -26,6 +26,24 @@ msgstr "Séamus Ó Ciardhuáin,Kevin Scannell"
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "seoc@iolfree.ie,kscanne@gmail.com"
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#, kde-format
+msgctxt "@title:notification"
+msgid "Cannot Restart"
+msgstr ""
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#, kde-format
+msgctxt "@title:notification"
+msgid "Cannot Shut Down"
+msgstr ""
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
+#, kde-format
+msgctxt "@info:status"
+msgid "An unknown application is currently preventing it."
+msgstr ""
 
 #: logout.cpp:260
 #, kde-format

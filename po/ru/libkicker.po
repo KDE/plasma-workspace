@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 06:59+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2026-11-30 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -122,11 +122,93 @@ msgstr "Компьютер"
 msgid "Favorites"
 msgstr "Избранное"
 
-#: qml/IconButton.qml:30
+#: qml/FormEntries/AppNameFormatEntry.qml:20
+#, fuzzy, kde-format
+#| msgid "Show applications as:"
+msgctxt "@label:listbox"
+msgid "Show applications as:"
+msgstr "Формат наименования программ:"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:25
+#, fuzzy, kde-format
+#| msgid "Name only"
+msgctxt "@item:inlistbox"
+msgid "Name only"
+msgstr "Только названия"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:26
+#, fuzzy, kde-format
+#| msgid "Description only"
+msgctxt "@item:inlistbox"
+msgid "Description only"
+msgstr "Только описания"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:27
+#, fuzzy, kde-format
+#| msgid "Name (Description)"
+msgctxt "@item:inlistbox"
+msgid "Name (Description)"
+msgstr "Название (Описание)"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:28
+#, fuzzy, kde-format
+#| msgid "Description (Name)"
+msgctxt "@item:inlistbox"
+msgid "Description (Name)"
+msgstr "Описание (Название)"
+
+#: qml/FormEntries/HighlightNewEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "All Installed Applications"
+msgctxt "@option:check"
+msgid "Highlight newly-installed applications"
+msgstr "Все установленные приложения"
+
+#: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
 #, kde-format
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
 msgstr "Значок:"
+
+#: qml/FormEntries/MenuLabelEntry.qml:24
+#, fuzzy, kde-format
+#| msgid "Tab Label:"
+msgctxt "@label:textbox"
+msgid "Text label:"
+msgstr "Название вкладки:"
+
+#: qml/FormEntries/MenuLabelEntry.qml:29
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Type here to add a text label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:36
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset menu label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:43
+#, kde-format
+msgctxt "@info"
+msgid "A text label cannot be set when the Panel is vertical."
+msgstr ""
+
+#: qml/FormEntries/SortEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "Sort applications alphabetically"
+msgctxt "@option:check"
+msgid "Sort applications alphabetically"
+msgstr "Сортировать приложения по алфавиту"
+
+#: qml/FormEntries/SortEntry.qml:27
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This doesn't affect how applications are sorted in either search results or "
+"the favorites page."
+msgstr ""
 
 #: qml/IconButton.qml:41
 #, kde-format
@@ -430,26 +512,8 @@ msgstr "Системные действия"
 #~ msgid "Clear Icon"
 #~ msgstr "Вернуть стандартный значок"
 
-#~ msgid "Show applications as:"
-#~ msgstr "Формат наименования программ:"
-
-#~ msgid "Name only"
-#~ msgstr "Только названия"
-
-#~ msgid "Description only"
-#~ msgstr "Только описания"
-
-#~ msgid "Name (Description)"
-#~ msgstr "Название (Описание)"
-
-#~ msgid "Description (Name)"
-#~ msgstr "Описание (Название)"
-
 #~ msgid "Behavior:"
 #~ msgstr "Поведение:"
-
-#~ msgid "Sort applications alphabetically"
-#~ msgstr "Сортировать приложения по алфавиту"
 
 #~ msgid "Flatten sub-menus to a single level"
 #~ msgstr "Упростить вложенные меню до одного уровня"
@@ -586,9 +650,6 @@ msgstr "Системные действия"
 
 #~ msgid "Browse installed applications by categories"
 #~ msgstr "Просмотр установленных приложений по категориям"
-
-#~ msgid "All Installed Applications"
-#~ msgstr "Все установленные приложения"
 
 #~ msgid ""
 #~ "List all installed applications in a flat list, grouped by categories"
@@ -791,9 +852,6 @@ msgstr "Системные действия"
 
 #~ msgid "Broken source '%1'"
 #~ msgstr "Повреждённый источник «%1»"
-
-#~ msgid "Tab Label:"
-#~ msgstr "Название вкладки:"
 
 #~ msgid ""
 #~ "<p><b>Sorry, Homerun failed to load</b></p><p>Do you want to report this "

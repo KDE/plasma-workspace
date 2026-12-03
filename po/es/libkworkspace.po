@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkworkspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-12-02 09:56+0000\n"
 "PO-Revision-Date: 2025-06-04 19:36+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -54,3 +54,36 @@ msgstr "%1: %2"
 msgctxt "session (location)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
+
+#: sessionmanagement.cpp:156
+#, kde-format
+msgctxt "@info:status %1 is an application name"
+msgid "%1 is currently blocking shutdown."
+msgstr ""
+
+#: sessionmanagement.cpp:159
+#, kde-format
+msgctxt ""
+"@info:status %1 is an application name, %2 is the reason it gives for "
+"blocking shutdown"
+msgid "%1 is currently blocking shutdown: %2"
+msgstr ""
+
+#: sessionmanagement.cpp:170
+#, fuzzy, kde-format
+#| msgctxt "user: session type"
+#| msgid "%1: %2"
+msgctxt ""
+"@item %1 is an application name, %2 is the reason it gives for blocking "
+"shutdown"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: sessionmanagement.cpp:175
+#, kde-format
+msgctxt ""
+"@info:status %1 is a list of applications and their reasons, one per line"
+msgid ""
+"The following applications are currently blocking shutdown:\n"
+"%1"
+msgstr ""

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmstyle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:10+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2026-11-29 10:12+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -257,7 +257,7 @@ msgid "Show icons in menus"
 msgstr "Mostra le icone nei menu"
 
 #. i18n: ectx: label, entry (colorizeAdwaita), group (KDE)
-#: stylesettings.kcfg:25 ui/GtkStylePage.qml:137
+#: stylesettings.kcfg:25
 #, kde-format
 msgid "Colorize Adwaita apps"
 msgstr "Colora le applicazioni Adwaita"
@@ -325,45 +325,14 @@ msgstr "Sotto l'icona"
 msgid "Secondary toolbar label:"
 msgstr "Etichetta della barra degli strumenti secondaria:"
 
-#: ui/GtkStylePage.qml:18
-#, kde-format
+#: ui/GtkStylePage.qml:19
+#, fuzzy, kde-format
+#| msgid "GNOME/GTK Application Style"
+msgctxt "@title:window page title"
 msgid "GNOME/GTK Application Style"
 msgstr "Stile delle applicazioni GNOME/GTK"
 
-#: ui/GtkStylePage.qml:39
-#, kde-format
-msgctxt "@action:button"
-msgid "Install from File…"
-msgstr "Installa da file…"
-
 #: ui/GtkStylePage.qml:44
-#, kde-format
-msgctxt "@action:button"
-msgid "Get New…"
-msgstr "Scarica nuovo…"
-
-#: ui/GtkStylePage.qml:61
-#, kde-format
-msgid "GTK theme:"
-msgstr "Tema GTK:"
-
-#: ui/GtkStylePage.qml:94
-#, kde-format
-msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
-msgid "GTK %1"
-msgstr "GTK %1"
-
-#: ui/GtkStylePage.qml:112
-#, kde-format
-msgid "Preview…"
-msgstr "Anteprima…"
-
-#: ui/GtkStylePage.qml:118
-#, kde-format
-msgid "Preview supports GTK4 themes only"
-msgstr "L'anteprima supporta solo i temi GTK4"
-
-#: ui/GtkStylePage.qml:131
 #, kde-format
 msgctxt "@info %1 is a list of GTK versions"
 msgid ""
@@ -373,19 +342,70 @@ msgstr ""
 "Questo tema non supporta GTK %1. Le applicazioni realizzate con quelle "
 "versioni utilizzeranno le impostazioni predefinite di GTK."
 
-#: ui/GtkStylePage.qml:143
+#: ui/GtkStylePage.qml:51
 #, kde-format
-msgid "Apply the Plasma color-scheme to Adwaita styled GTK 4 apps."
+msgctxt "@action:button"
+msgid "Install from File…"
+msgstr "Installa da file…"
+
+#: ui/GtkStylePage.qml:56
+#, kde-format
+msgctxt "@action:button"
+msgid "Get New…"
+msgstr "Scarica nuovo…"
+
+#: ui/GtkStylePage.qml:69
+#, fuzzy, kde-format
+#| msgid "GTK theme:"
+msgctxt "@label:listbox with trailing buttons"
+msgid "GTK theme:"
+msgstr "Tema GTK:"
+
+#: ui/GtkStylePage.qml:100
+#, kde-format
+msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
+msgid "GTK %1"
+msgstr "GTK %1"
+
+#: ui/GtkStylePage.qml:111
+#, kde-format
+msgctxt "@action:button icon only remove theme"
+msgid "Remove Theme"
+msgstr ""
+
+#: ui/GtkStylePage.qml:126
+#, fuzzy, kde-format
+#| msgid "Preview…"
+msgctxt "@action:button opens gtk preview window"
+msgid "Preview…"
+msgstr "Anteprima…"
+
+#: ui/GtkStylePage.qml:132
+#, fuzzy, kde-format
+#| msgid "Preview supports GTK4 themes only"
+msgctxt "@info:tooltip for disabled preview button"
+msgid "Preview supports GTK4 themes only"
+msgstr "L'anteprima supporta solo i temi GTK4"
+
+#: ui/GtkStylePage.qml:140
+#, fuzzy, kde-format
+#| msgid "Apply the Plasma color-scheme to Adwaita styled GTK 4 apps."
+msgctxt "@option:check"
+msgid "Apply Plasma color scheme to Adwaita applications"
 msgstr ""
 "Applica lo schema di colori Plasma alle applicazioni GTK 4 con tema Adwaita."
 
-#: ui/GtkStylePage.qml:160
-#, kde-format
+#: ui/GtkStylePage.qml:157
+#, fuzzy, kde-format
+#| msgid "Select GTK Theme Archive"
+msgctxt "@title:window dialog title"
 msgid "Select GTK Theme Archive"
 msgstr "Seleziona un archivio di temi GTK"
 
-#: ui/GtkStylePage.qml:162
-#, kde-format
+#: ui/GtkStylePage.qml:159
+#, fuzzy, kde-format
+#| msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
+msgctxt "@label file type filter, don't translate extensions"
 msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
 msgstr "Archivio di temi GTK (*.tar.xz *.tar.gz *.tar.bz2)"
 

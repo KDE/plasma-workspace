@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmfonts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-13 00:48+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2025-09-15 10:04-0500\n"
 "Last-Translator: A S Alam <aalam@punlinux.org>\n"
 "Language-Team: Punjabi <kde-i18n-doc@kde.org>\n"
@@ -116,7 +116,7 @@ msgctxt "full hinting"
 msgid "Full"
 msgstr "ਪੂਰਾ"
 
-#: ui/FontWidget.qml:32
+#: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
 "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
@@ -133,12 +133,15 @@ msgid "Display"
 msgstr "ਡਿਸਪਲੇਅ"
 
 #: ui/main.qml:44
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Adjust Global Scale…"
+msgctxt "@action:button"
 msgid "Adjust Global Scale…"
 msgstr "ਗਲੋਬਲ ਸਕੇਲ ਅਡਜੱਸਟ ਕਰੋ…"
 
 #: ui/main.qml:59
 #, kde-format
+msgctxt "@info:usagetip InlineMessage"
 msgid ""
 "Very large fonts may produce odd-looking results. Instead of using a very "
 "large font size, consider adjusting the global screen scale."
@@ -169,82 +172,112 @@ msgid ""
 "small font size, consider adjusting the global screen scale."
 msgstr ""
 
-#: ui/main.qml:137
-#, kde-format
-msgid "&Adjust All Fonts…"
-msgstr "…ਸਭ ਫੋਂਟ ਅਡਜੱਸਟ ਕਰੋ(&A)"
-
-#: ui/main.qml:150
-#, kde-format
+#: ui/main.qml:134
+#, fuzzy, kde-format
+#| msgid "General:"
+msgctxt "@title:group General system font"
 msgid "General:"
 msgstr "ਸਧਾਰਨ:"
 
-#: ui/main.qml:151
-#, kde-format
+#: ui/main.qml:135
+#, fuzzy, kde-format
+#| msgid "Select general font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select general font"
 msgstr "ਸਧਾਰਨ ਫ਼ੋਂਟ ਚੁਣੋ"
 
-#: ui/main.qml:162
-#, kde-format
+#: ui/main.qml:147
+#, fuzzy, kde-format
+#| msgid "Fixed width:"
+msgctxt "@title:group Fixed width font"
 msgid "Fixed width:"
 msgstr "ਸਥਿਰ ਚੌੜਾਈ:"
 
-#: ui/main.qml:163
-#, kde-format
+#: ui/main.qml:148
+#, fuzzy, kde-format
+#| msgid "Select fixed width font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select fixed width font"
 msgstr "ਸਥਿਰ ਚੌੜਾਈ ਫ਼ੋਂਟ ਚੁਣੋ"
 
-#: ui/main.qml:174
-#, kde-format
+#: ui/main.qml:160
+#, fuzzy, kde-format
+#| msgid "Small:"
+msgctxt "@title:group Small font"
 msgid "Small:"
 msgstr "ਛੋਟਾ:"
 
-#: ui/main.qml:175
-#, kde-format
+#: ui/main.qml:161
+#, fuzzy, kde-format
+#| msgid "Select small font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select small font"
 msgstr "ਛੋਟੇ ਫ਼ੋਂਟ ਚੁਣੋ"
 
-#: ui/main.qml:186
-#, kde-format
+#: ui/main.qml:173
+#, fuzzy, kde-format
+#| msgid "Toolbar:"
+msgctxt "@title:group Toolbar font"
 msgid "Toolbar:"
 msgstr "ਟੂਲਬਾਰ:"
 
-#: ui/main.qml:187
-#, kde-format
+#: ui/main.qml:174
+#, fuzzy, kde-format
+#| msgid "Select toolbar font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select toolbar font"
 msgstr "ਟੂਲਬਾਰ ਫ਼ੋਂਟ ਚੁਣੋ"
 
-#: ui/main.qml:198
-#, kde-format
+#: ui/main.qml:186
+#, fuzzy, kde-format
+#| msgid "Menu:"
+msgctxt "@title:group Menu font"
 msgid "Menu:"
 msgstr "ਮੇਨੂ:"
 
-#: ui/main.qml:199
-#, kde-format
+#: ui/main.qml:187
+#, fuzzy, kde-format
+#| msgid "Select menu font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select menu font"
 msgstr "ਮੇਨੂ ਫੋਂਟ ਚੁਣੋ"
 
-#: ui/main.qml:209
-#, kde-format
+#: ui/main.qml:198
+#, fuzzy, kde-format
+#| msgid "Window title:"
+msgctxt "@title:group Window title font"
 msgid "Window title:"
 msgstr "ਵਿੰਡੋ ਟਾਇਟਲ:"
 
-#: ui/main.qml:210
-#, kde-format
+#: ui/main.qml:199
+#, fuzzy, kde-format
+#| msgid "Select window title font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select window title font"
 msgstr "ਵਿੰਡੋ ਟਾਇਟਲ ਫ਼ੋਂਟ ਚੁਣੋ"
 
-#: ui/main.qml:225
-#, kde-format
+#: ui/main.qml:215
+#, fuzzy, kde-format
+#| msgid "&Adjust All Fonts…"
+msgctxt "@action:button opens dialog"
+msgid "&Adjust All Fonts…"
+msgstr "…ਸਭ ਫੋਂਟ ਅਡਜੱਸਟ ਕਰੋ(&A)"
+
+#: ui/main.qml:231
+#, fuzzy, kde-format
+#| msgid "Anti-Aliasing:"
+msgctxt "@title:group"
 msgid "Anti-Aliasing:"
 msgstr "ਐਂਟੀਲਾਇਸਿੰਗ:"
 
-#: ui/main.qml:230
-#, kde-format
+#: ui/main.qml:236
+#, fuzzy, kde-format
+#| msgid "Enable"
+msgctxt "@option:check completes Anti-Aliasing: …"
 msgid "Enable"
 msgstr "ਸਮਰੱਥ"
 
-#: ui/main.qml:234
+#: ui/main.qml:246
 #, kde-kuit-format
 msgctxt "@info:tooltip Anti-Aliasing"
 msgid ""
@@ -255,18 +288,26 @@ msgid ""
 "problems."
 msgstr ""
 
-#: ui/main.qml:248
-#, kde-format
-msgid "Exclude range from anti-aliasing"
-msgstr "ਐਂਟੀ-ਅਲਾਈਸਿੰਗ ਦੀ ਰੇਜ਼ ਤੋਂ ਅਲਹਿਦਾ"
+#: ui/main.qml:258
+#, fuzzy, kde-format
+#| msgid "E&xclude range:"
+msgctxt ""
+"@option:check followed by spinboxes; Exclude from x pt to y pt (from anti-"
+"aliasing)"
+msgid "Exclude range from"
+msgstr "ਬਾਹਰ ਰੱਖੀ ਰੇਜ਼(&x):"
 
-#: ui/main.qml:267 ui/main.qml:291
-#, kde-format
+#: ui/main.qml:272 ui/main.qml:297
+#, fuzzy, kde-format
+#| msgid "%1 pt"
+msgctxt "@label:valuesuffix, font point size"
 msgid "%1 pt"
 msgstr "%1 ਪੁਆਇੰਟ"
 
-#: ui/main.qml:282
-#, kde-format
+#: ui/main.qml:287
+#, fuzzy, kde-format
+#| msgid "to"
+msgctxt "@label:spinbox, part of Exclude from … to …"
 msgid "to"
 msgstr "ਤੋਂ"
 
@@ -276,7 +317,7 @@ msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Sub-pixel rendering:"
 msgstr "ਸਬ-ਪਿਕਸਲ ਰੈਂਡਰਿੰਗ:"
 
-#: ui/main.qml:352
+#: ui/main.qml:353
 #, kde-kuit-format
 msgctxt "@info:tooltip Sub-pixel rendering"
 msgid ""
@@ -290,13 +331,13 @@ msgid ""
 "this feature.</para>This does not work with CRT monitors."
 msgstr ""
 
-#: ui/main.qml:357
+#: ui/main.qml:358
 #, kde-format
 msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Hinting:"
 msgstr "ਹਿੰਟਿੰਗ:"
 
-#: ui/main.qml:394
+#: ui/main.qml:396
 #, kde-kuit-format
 msgctxt "@info:tooltip Hinting"
 msgid ""
@@ -305,6 +346,9 @@ msgid ""
 "leads to sharper edges but the small letters will less closely resemble "
 "their shape at big sizes."
 msgstr ""
+
+#~ msgid "Exclude range from anti-aliasing"
+#~ msgstr "ਐਂਟੀ-ਅਲਾਈਸਿੰਗ ਦੀ ਰੇਜ਼ ਤੋਂ ਅਲਹਿਦਾ"
 
 #~ msgid "Force font DPI on X11"
 #~ msgstr "ਫੋਂਟ DPI X11 ਲਈ ਮਜ਼ਬੂਰ"
@@ -371,9 +415,6 @@ msgstr ""
 
 #~ msgid "Configure Anti-Alias Settings"
 #~ msgstr "ਐਂਟੀਲਾਇਸ ਸੈਟਿੰਗ ਸੰਰਚਨਾ"
-
-#~ msgid "E&xclude range:"
-#~ msgstr "ਬਾਹਰ ਰੱਖੀ ਰੇਜ਼(&x):"
 
 #, fuzzy
 #~| msgid " pt"

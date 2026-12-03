@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 21:35+0000\n"
-"PO-Revision-Date: 2025-12-02 05:04+0100\n"
+"PO-Revision-Date: 2026-12-02 07:33+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 
 #: donationmessage.cpp:80
 #, kde-format
@@ -25,11 +25,7 @@ msgid "Donate to KDE"
 msgstr "შესწირეთ KDE-ს"
 
 #: donationmessage.cpp:82
-#, fuzzy, kde-format
-#| msgctxt "@info body text of a system notification"
-#| msgid ""
-#| "KDE needs your help! Donations fund development and infrastructure "
-#| "important for KDE's continued existence."
+#, kde-format
 msgctxt "@info body text of a system notification"
 msgid ""
 "KDE needs your help! Donations fund development and infrastructure important "

@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-16 00:50+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2024-12-13 21:20+0000\n"
 "Last-Translator: Gummi <gudmundure@gmail.com>\n"
 "Language-Team: Icelandic <kde-i18n-doc@kde.org>\n"
@@ -39,6 +39,25 @@ msgid "Your emails"
 msgstr ""
 "bre@mmedia.is, ra@ra.is, pjetur@hugbun.is, leosson@freesurf.no, sveinki@nett."
 "is"
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#, kde-format
+msgctxt "@title:notification"
+msgid "Cannot Restart"
+msgstr ""
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#, fuzzy, kde-format
+#| msgid "Shut Down"
+msgctxt "@title:notification"
+msgid "Cannot Shut Down"
+msgstr "Slökkva á tölvunni"
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
+#, kde-format
+msgctxt "@info:status"
+msgid "An unknown application is currently preventing it."
+msgstr ""
 
 #: logout.cpp:260
 #, kde-format
@@ -182,9 +201,6 @@ msgstr ""
 
 #~ msgid "Log Out"
 #~ msgstr "Skrá út"
-
-#~ msgid "Shut Down"
-#~ msgstr "Slökkva á tölvunni"
 
 #~ msgid "Reboot"
 #~ msgstr "Endurræsa"

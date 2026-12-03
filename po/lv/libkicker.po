@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 06:59+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2026-08-14 23:11+0300\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -119,12 +119,93 @@ msgstr "Dators"
 msgid "Favorites"
 msgstr "Iecienītās"
 
-#: qml/IconButton.qml:30
+#: qml/FormEntries/AppNameFormatEntry.qml:20
+#, fuzzy, kde-format
+#| msgid "Show applications as:"
+msgctxt "@label:listbox"
+msgid "Show applications as:"
+msgstr "Rādīt programmas kā:"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:25
+#, fuzzy, kde-format
+#| msgid "Name only"
+msgctxt "@item:inlistbox"
+msgid "Name only"
+msgstr "Tikai nosaukumu"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:26
+#, fuzzy, kde-format
+#| msgid "Description only"
+msgctxt "@item:inlistbox"
+msgid "Description only"
+msgstr "Tikai aprakstu"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:27
+#, fuzzy, kde-format
+#| msgid "Name (Description)"
+msgctxt "@item:inlistbox"
+msgid "Name (Description)"
+msgstr "Nosaukums (apraksts)"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:28
+#, fuzzy, kde-format
+#| msgid "Description (Name)"
+msgctxt "@item:inlistbox"
+msgid "Description (Name)"
+msgstr "Apraksts (nosaukums)"
+
+#: qml/FormEntries/HighlightNewEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "Often Used Applications"
+msgctxt "@option:check"
+msgid "Highlight newly-installed applications"
+msgstr "Biežāk lietotās programmas"
+
+#: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
 #, fuzzy, kde-format
 #| msgid "Icon:"
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
 msgstr "Ikona:"
+
+#: qml/FormEntries/MenuLabelEntry.qml:24
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Text label:"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:29
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Type here to add a text label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:36
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset menu label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:43
+#, kde-format
+msgctxt "@info"
+msgid "A text label cannot be set when the Panel is vertical."
+msgstr ""
+
+#: qml/FormEntries/SortEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "Sort alphabetically"
+msgctxt "@option:check"
+msgid "Sort applications alphabetically"
+msgstr "Kārtot pēc alfabēta"
+
+#: qml/FormEntries/SortEntry.qml:27
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This doesn't affect how applications are sorted in either search results or "
+"the favorites page."
+msgstr ""
 
 #: qml/IconButton.qml:41
 #, kde-format
@@ -421,30 +502,10 @@ msgstr "Sistēmas darbības"
 #~ msgid "Clear Icon"
 #~ msgstr "Notīrīt ikonu"
 
-#~ msgid "Show applications as:"
-#~ msgstr "Rādīt programmas kā:"
-
-#~ msgid "Name only"
-#~ msgstr "Tikai nosaukumu"
-
-#~ msgid "Description only"
-#~ msgstr "Tikai aprakstu"
-
-#~ msgid "Name (Description)"
-#~ msgstr "Nosaukums (apraksts)"
-
-#~ msgid "Description (Name)"
-#~ msgstr "Apraksts (nosaukums)"
-
 #, fuzzy
 #~| msgid "Behavior"
 #~ msgid "Behavior:"
 #~ msgstr "Izturēšanās"
-
-#, fuzzy
-#~| msgid "Sort alphabetically"
-#~ msgid "Sort applications alphabetically"
-#~ msgstr "Kārtot pēc alfabēta"
 
 #, fuzzy
 #~| msgid "Flatten menu to a single level"
@@ -460,11 +521,6 @@ msgstr "Sistēmas darbības"
 #~| msgid "Recent Applications"
 #~ msgid "Recent applications"
 #~ msgstr "Nesenās programmas"
-
-#, fuzzy
-#~| msgid "Often Used Applications"
-#~ msgid "Often used applications"
-#~ msgstr "Biežāk lietotās programmas"
 
 #, fuzzy
 #~| msgid "Recent Documents"

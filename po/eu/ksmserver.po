@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-16 00:50+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2024-09-28 13:30+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -31,6 +31,25 @@ msgstr "Iñigo Salvador Azurmendi,Marcos"
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "xalba@ni.eus,marcos@euskalgnu.org"
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#, kde-format
+msgctxt "@title:notification"
+msgid "Cannot Restart"
+msgstr ""
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#, fuzzy, kde-format
+#| msgid "Shut Down"
+msgctxt "@title:notification"
+msgid "Cannot Shut Down"
+msgstr "Itzali"
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
+#, kde-format
+msgctxt "@info:status"
+msgid "An unknown application is currently preventing it."
+msgstr ""
 
 #: logout.cpp:260
 #, kde-format
@@ -174,9 +193,6 @@ msgstr ""
 
 #~ msgid "Log Out"
 #~ msgstr "Amaitu saioa"
-
-#~ msgid "Shut Down"
-#~ msgstr "Itzali"
 
 #~ msgid "Reboot"
 #~ msgstr "Berrabiarazi"

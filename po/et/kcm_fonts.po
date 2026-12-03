@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmfonts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-13 00:48+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2020-10-25 19:45+0100\n"
 "Last-Translator: Mihkel Tõnnov <mihhkel@gmail.com>\n"
 "Language-Team: Estonian <>\n"
@@ -120,7 +120,7 @@ msgctxt "full hinting"
 msgid "Full"
 msgstr "Täielik"
 
-#: ui/FontWidget.qml:32
+#: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
 "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
@@ -139,6 +139,7 @@ msgstr ""
 #: ui/main.qml:44
 #, fuzzy, kde-format
 #| msgid "&Adjust All Fonts..."
+msgctxt "@action:button"
 msgid "Adjust Global Scale…"
 msgstr "&Säti kõiki fonte ..."
 
@@ -147,6 +148,7 @@ msgstr "&Säti kõiki fonte ..."
 #| msgid ""
 #| "Very large fonts may produce odd-looking results. Consider adjusting the "
 #| "global screen scale instead of using a very large font size."
+msgctxt "@info:usagetip InlineMessage"
 msgid ""
 "Very large fonts may produce odd-looking results. Instead of using a very "
 "large font size, consider adjusting the global screen scale."
@@ -184,83 +186,112 @@ msgstr ""
 "Väga suured fondid võivad näha välja üsna veidrad. Väga suure fondisuuruse "
 "kasutamise asemel tasuks kaaluda ekraani globaalset skaleerimist."
 
-#: ui/main.qml:137
+#: ui/main.qml:134
 #, fuzzy, kde-format
-#| msgid "&Adjust All Fonts..."
-msgid "&Adjust All Fonts…"
-msgstr "&Säti kõiki fonte ..."
-
-#: ui/main.qml:150
-#, kde-format
+#| msgid "General:"
+msgctxt "@title:group General system font"
 msgid "General:"
 msgstr "Üldine"
 
-#: ui/main.qml:151
-#, kde-format
+#: ui/main.qml:135
+#, fuzzy, kde-format
+#| msgid "Select general font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select general font"
 msgstr "Vali üldine font"
 
-#: ui/main.qml:162
-#, kde-format
+#: ui/main.qml:147
+#, fuzzy, kde-format
+#| msgid "Fixed width:"
+msgctxt "@title:group Fixed width font"
 msgid "Fixed width:"
 msgstr "Fikseeritud laiusega:"
 
-#: ui/main.qml:163
-#, kde-format
+#: ui/main.qml:148
+#, fuzzy, kde-format
+#| msgid "Select fixed width font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select fixed width font"
 msgstr "Vali fikseeritud laiusega font"
 
-#: ui/main.qml:174
-#, kde-format
+#: ui/main.qml:160
+#, fuzzy, kde-format
+#| msgid "Small:"
+msgctxt "@title:group Small font"
 msgid "Small:"
 msgstr "Väike:"
 
-#: ui/main.qml:175
-#, kde-format
+#: ui/main.qml:161
+#, fuzzy, kde-format
+#| msgid "Select small font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select small font"
 msgstr "Vali väike font"
 
-#: ui/main.qml:186
-#, kde-format
+#: ui/main.qml:173
+#, fuzzy, kde-format
+#| msgid "Toolbar:"
+msgctxt "@title:group Toolbar font"
 msgid "Toolbar:"
 msgstr "Tööriistariba:"
 
-#: ui/main.qml:187
-#, kde-format
+#: ui/main.qml:174
+#, fuzzy, kde-format
+#| msgid "Select toolbar font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select toolbar font"
 msgstr "Vali tööriistaribade font"
 
-#: ui/main.qml:198
-#, kde-format
+#: ui/main.qml:186
+#, fuzzy, kde-format
+#| msgid "Menu:"
+msgctxt "@title:group Menu font"
 msgid "Menu:"
 msgstr "Menüü:"
 
-#: ui/main.qml:199
-#, kde-format
+#: ui/main.qml:187
+#, fuzzy, kde-format
+#| msgid "Select menu font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select menu font"
 msgstr "Vali menüüde font"
 
-#: ui/main.qml:209
-#, kde-format
+#: ui/main.qml:198
+#, fuzzy, kde-format
+#| msgid "Window title:"
+msgctxt "@title:group Window title font"
 msgid "Window title:"
 msgstr "Akna tiitel:"
 
-#: ui/main.qml:210
-#, kde-format
+#: ui/main.qml:199
+#, fuzzy, kde-format
+#| msgid "Select window title font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select window title font"
 msgstr "Vali aknatiitlite font"
 
-#: ui/main.qml:225
-#, kde-format
+#: ui/main.qml:215
+#, fuzzy, kde-format
+#| msgid "&Adjust All Fonts..."
+msgctxt "@action:button opens dialog"
+msgid "&Adjust All Fonts…"
+msgstr "&Säti kõiki fonte ..."
+
+#: ui/main.qml:231
+#, fuzzy, kde-format
+#| msgid "Anti-Aliasing:"
+msgctxt "@title:group"
 msgid "Anti-Aliasing:"
 msgstr "Antialias:"
 
-#: ui/main.qml:230
-#, kde-format
+#: ui/main.qml:236
+#, fuzzy, kde-format
+#| msgid "Enable"
+msgctxt "@option:check completes Anti-Aliasing: …"
 msgid "Enable"
 msgstr "Lubatud"
 
-#: ui/main.qml:234
+#: ui/main.qml:246
 #, kde-kuit-format
 msgctxt "@info:tooltip Anti-Aliasing"
 msgid ""
@@ -276,18 +307,26 @@ msgstr ""
 "kasutamise korral. Üldiselt peaks see valik olema sisse lülitatud, kui see "
 "just probleeme ei tekita."
 
-#: ui/main.qml:248
-#, kde-format
-msgid "Exclude range from anti-aliasing"
-msgstr "Antialiast ei rakendata vahemikus"
+#: ui/main.qml:258
+#, fuzzy, kde-format
+#| msgid "E&xclude range:"
+msgctxt ""
+"@option:check followed by spinboxes; Exclude from x pt to y pt (from anti-"
+"aliasing)"
+msgid "Exclude range from"
+msgstr "&Välistatav vahemik:"
 
-#: ui/main.qml:267 ui/main.qml:291
-#, kde-format
+#: ui/main.qml:272 ui/main.qml:297
+#, fuzzy, kde-format
+#| msgid "%1 pt"
+msgctxt "@label:valuesuffix, font point size"
 msgid "%1 pt"
 msgstr "%1 pt"
 
-#: ui/main.qml:282
-#, kde-format
+#: ui/main.qml:287
+#, fuzzy, kde-format
+#| msgid "to"
+msgctxt "@label:spinbox, part of Exclude from … to …"
 msgid "to"
 msgstr " kuni "
 
@@ -297,7 +336,7 @@ msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Sub-pixel rendering:"
 msgstr "Pikslisisene varjundamine:"
 
-#: ui/main.qml:352
+#: ui/main.qml:353
 #, kde-kuit-format
 msgctxt "@info:tooltip Sub-pixel rendering"
 msgid ""
@@ -320,13 +359,13 @@ msgstr ""
 "Mõningaid eksootilisemaid järjestusi see funktsioon ei toeta.</para>CRT-"
 "monitoride puhul see funktsioon ei toimi."
 
-#: ui/main.qml:357
+#: ui/main.qml:358
 #, kde-format
 msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Hinting:"
 msgstr "Varjundamine:"
 
-#: ui/main.qml:394
+#: ui/main.qml:396
 #, kde-kuit-format
 msgctxt "@info:tooltip Hinting"
 msgid ""
@@ -339,6 +378,9 @@ msgstr ""
 "renderduskvaliteedi parandamiseks, eriti väikeste kirjasuuruste korral. "
 "Tugevama varjundamisega saab üldjuhul teravamad servad, aga suuremate "
 "kirjasuuruste puhul ka oma õigest kujust mõnevõrra hälbivad väikesed tähed."
+
+#~ msgid "Exclude range from anti-aliasing"
+#~ msgstr "Antialiast ei rakendata vahemikus"
 
 #, fuzzy
 #~| msgid "Force font DPI X11"
@@ -450,9 +492,6 @@ msgstr ""
 
 #~ msgid "Configure Anti-Alias Settings"
 #~ msgstr "Antialiase seadistused"
-
-#~ msgid "E&xclude range:"
-#~ msgstr "&Välistatav vahemik:"
 
 #, fuzzy
 #~| msgid " pt"

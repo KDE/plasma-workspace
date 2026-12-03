@@ -1,13 +1,13 @@
 # Copyright (C) 2024 This file is copyright:
 # This file is distributed under the same license as the plasma-workspace package.
-# SPDX-FileCopyrightText: 2024, 2025 Vincenzo Reale <smart2128vr@gmail.com>
+# SPDX-FileCopyrightText: 2024-2026 Vincenzo Reale <smart2128vr@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 21:35+0000\n"
-"PO-Revision-Date: 2025-12-04 18:04+0100\n"
+"PO-Revision-Date: 2026-12-02 15:17+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.08.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: donationmessage.cpp:80
 #, kde-format
@@ -24,18 +24,14 @@ msgid "Donate to KDE"
 msgstr "Fai una donazione a KDE"
 
 #: donationmessage.cpp:82
-#, fuzzy, kde-format
-#| msgctxt "@info body text of a system notification"
-#| msgid ""
-#| "KDE needs your help! Donations fund development and infrastructure "
-#| "important for KDE's continued existence."
+#, kde-format
 msgctxt "@info body text of a system notification"
 msgid ""
 "KDE needs your help! Donations fund development and infrastructure important "
 "for KDE’s continued existence."
 msgstr ""
 "KDE ha bisogno del tuo aiuto! Le donazioni finanziano lo sviluppo e le "
-"infrastrutture importanti per la continua esistenza di KDE."
+"infrastrutture fondamentali per la sopravvivenza di KDE."
 
 #: donationmessage.cpp:84
 #, kde-format

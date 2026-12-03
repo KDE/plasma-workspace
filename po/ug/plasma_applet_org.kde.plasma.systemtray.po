@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 12:09+0000\n"
+"POT-Creation-Date: 2026-12-02 22:55+0000\n"
 "PO-Revision-Date: 2026-09-24 20:37-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -29,66 +29,66 @@ msgstr "%1‎‏ دىن چېكىن"
 msgid "General"
 msgstr "ئادەتتىكى"
 
-#: qml/ConfigGeneral.qml:46
+#: qml/ConfigGeneral.qml:50
 #, kde-format
 msgctxt "@item:inlistbox Show this System Tray item when relevant"
 msgid "Show when relevant"
 msgstr "مۇناسىۋەتلىك بولغاندا كۆرسەت"
 
-#: qml/ConfigGeneral.qml:50
+#: qml/ConfigGeneral.qml:54
 #, kde-format
 msgctxt "@item:inlistbox Always show this System Tray item"
 msgid "Always show"
 msgstr "ھەمىشە كۆرسەت"
 
-#: qml/ConfigGeneral.qml:54
+#: qml/ConfigGeneral.qml:58
 #, kde-format
 msgctxt "@item:inlistbox Show this System Tray item only in the expanded popup"
 msgid "Show only in popup"
 msgstr "قاڭقىش كۆزنىكىدىلا كۆرسەت"
 
-#: qml/ConfigGeneral.qml:58
+#: qml/ConfigGeneral.qml:62
 #, kde-format
 msgctxt "@item:inlistbox Never show this System Tray item; disable it"
 msgid "Never show (disabled)"
 msgstr "ھەرگىز كۆرسەتمە (چەكلەنگەن)"
 
-#: qml/ConfigGeneral.qml:129
+#: qml/ConfigGeneral.qml:139
 #, fuzzy, kde-format
 #| msgid "Application Status"
 msgctxt "@title:group section title"
 msgid "Application Status"
 msgstr "پىروگرامما ھالىتى"
 
-#: qml/ConfigGeneral.qml:131
+#: qml/ConfigGeneral.qml:141
 #, fuzzy, kde-format
 #| msgid "Communications"
 msgctxt "@title:group section title"
 msgid "Communications"
 msgstr "ئالاقە"
 
-#: qml/ConfigGeneral.qml:133
+#: qml/ConfigGeneral.qml:143
 #, fuzzy, kde-format
 #| msgid "System Services"
 msgctxt "@title:group section title"
 msgid "System Services"
 msgstr "سىستېما مۇلازىمىتى"
 
-#: qml/ConfigGeneral.qml:135
+#: qml/ConfigGeneral.qml:145
 #, fuzzy, kde-format
 #| msgid "Hardware Control"
 msgctxt "@title:group section title"
 msgid "Hardware Control"
 msgstr "قاتتىق دېتال تىزگىنى"
 
-#: qml/ConfigGeneral.qml:138
+#: qml/ConfigGeneral.qml:148
 #, fuzzy, kde-format
 #| msgid "Miscellaneous"
 msgctxt "@title:group section title"
 msgid "Miscellaneous"
 msgstr "باشقا"
 
-#: qml/ConfigGeneral.qml:175
+#: qml/ConfigGeneral.qml:185
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -106,13 +106,13 @@ msgstr ""
 "ئىشلەتكەندىكى خەتەرنى ئۆزىڭىز ئۈستىڭىزگە ئالىسىز، مەسىلىنى KDE ياكى "
 "پىروگرامما يازغۇچىغا مەلۇم قىلماڭ."
 
-#: qml/ConfigGeneral.qml:178
+#: qml/ConfigGeneral.qml:188
 #, kde-format
 msgctxt "@action:button"
 msgid "I understand the risks"
 msgstr "خەتەرنى چۈشىنىمەن"
 
-#: qml/ConfigGeneral.qml:190
+#: qml/ConfigGeneral.qml:200
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -130,7 +130,7 @@ msgstr ""
 "ئىجرا قىلىڭ. ئۇنىڭدىن باشقا، چاپلاش تاختىسىنىڭ تارىخىنى ساقلىماسلىق ياكى بىر "
 "ۋاقىتتا بىرلا تۈرنى ئەستە تۇرۇشنى سەپلەشنى ئويلىشىڭ."
 
-#: qml/ConfigGeneral.qml:199
+#: qml/ConfigGeneral.qml:209
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -144,19 +144,19 @@ msgstr ""
 "قوشقان ياكى ئۈچىنچى تەرەپ ئۇقتۇرۇش باشقۇرغۇچنى مەقسەتلىك ئىشلەتكەن بولسىڭىز "
 "ئاندىن بۇ مەشغۇلاتنى ئىجرا قىلىڭ."
 
-#: qml/ConfigGeneral.qml:214
+#: qml/ConfigGeneral.qml:224
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Scale with Panel height"
 msgstr "كۆزنەكچە ئېگىزلىكى نىسبىتىدە چوڭايتىدۇ"
 
-#: qml/ConfigGeneral.qml:215
+#: qml/ConfigGeneral.qml:225
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Scale with Panel width"
 msgstr "كۆزنەكچە كەڭلىكى نىسبىتىدە چوڭايتىدۇ"
 
-#: qml/ConfigGeneral.qml:217
+#: qml/ConfigGeneral.qml:227
 #, kde-format
 msgctxt ""
 "@label:listbox Whether the system tray icons in the Panel always stay small "
@@ -164,43 +164,43 @@ msgctxt ""
 msgid "Panel icon size:"
 msgstr "كۆزنەكچە سىنبەلگە چوڭلۇقى:"
 
-#: qml/ConfigGeneral.qml:225
+#: qml/ConfigGeneral.qml:235
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Small"
 msgstr "كىچىك"
 
-#: qml/ConfigGeneral.qml:229
+#: qml/ConfigGeneral.qml:239
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Tiny"
 msgstr ""
 
-#: qml/ConfigGeneral.qml:268
+#: qml/ConfigGeneral.qml:278
 #, kde-format
 msgctxt "@label:listbox The spacing between system tray icons in the Panel"
 msgid "Spacing:"
 msgstr "ئارىلىق:"
 
-#: qml/ConfigGeneral.qml:272
+#: qml/ConfigGeneral.qml:282
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Small"
 msgstr "كىچىك"
 
-#: qml/ConfigGeneral.qml:276
+#: qml/ConfigGeneral.qml:286
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Normal"
 msgstr "ئادەتتىكى"
 
-#: qml/ConfigGeneral.qml:280
+#: qml/ConfigGeneral.qml:290
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Large"
 msgstr "چوڭ"
 
-#: qml/ConfigGeneral.qml:301
+#: qml/ConfigGeneral.qml:311
 #, kde-format
 msgctxt ""
 "@label:listbox Which direction system tray icons in the Panel emerge from "
@@ -208,51 +208,91 @@ msgctxt ""
 msgid "Direction:"
 msgstr "يۆنىلىش:"
 
-#: qml/ConfigGeneral.qml:315
+#: qml/ConfigGeneral.qml:325
 #, fuzzy, kde-format
 #| msgid "Bottom-to-top"
 msgctxt "@option:inlistbox tray orientation"
 msgid "Bottom-to-top"
 msgstr "ئاستىدىن ئۈستىگە"
 
-#: qml/ConfigGeneral.qml:316
+#: qml/ConfigGeneral.qml:326
 #, fuzzy, kde-format
 #| msgid "Top-to-bottom"
 msgctxt "@option:inlistbox tray orientation"
 msgid "Top-to-bottom"
 msgstr "ئۈستىدىن ئاستىغا"
 
-#: qml/ConfigGeneral.qml:321 qml/ConfigGeneral.qml:328
+#: qml/ConfigGeneral.qml:331 qml/ConfigGeneral.qml:338
 #, fuzzy, kde-format
 #| msgid "Left-to-right"
 msgctxt "@option:inlistbox tray orientation"
 msgid "Left-to-right"
 msgstr "سولدىن ئوڭغا"
 
-#: qml/ConfigGeneral.qml:322 qml/ConfigGeneral.qml:327
+#: qml/ConfigGeneral.qml:332 qml/ConfigGeneral.qml:337
 #, fuzzy, kde-format
 #| msgid "Right-to-left"
 msgctxt "@option:inlistbox tray orientation"
 msgid "Right-to-left"
 msgstr "ئوڭدىن سولغا"
 
-#: qml/ConfigGeneral.qml:336
+#: qml/ConfigGeneral.qml:346
 #, kde-format
 msgctxt "@info:usagetip under a combobox when Touch Mode is on"
 msgid "Automatically set to Large when in Touch Mode"
 msgstr "تەگكۈزۈش ھالىتىدە ئۆزلۈكىدىن چوڭ قىلىپ تەڭشەيدۇ"
 
-#: qml/ConfigGeneral.qml:360
+#: qml/ConfigGeneral.qml:373
 #, kde-format
 msgctxt "@title:column"
-msgid "Entries"
-msgstr "تۈر"
+msgid "Icons"
+msgstr ""
 
-#: qml/ConfigGeneral.qml:364
-#, kde-format
-msgctxt "@option:check, This is referring to system tray entries"
+#: qml/ConfigGeneral.qml:378
+#, fuzzy, kde-format
+#| msgctxt "@option:check, This is referring to system tray entries"
+#| msgid "Always show all"
+msgctxt "@option:check, This is referring to system tray icons"
 msgid "Always show all"
 msgstr "ھەممىنى ھەمىشە كۆرسەت"
+
+#: qml/ConfigGeneral.qml:390
+#, kde-format
+msgctxt "@action:button"
+msgid "Search"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:397
+#, kde-format
+msgctxt "@title:menu Submenu for choosing how System Tray icons are ordered"
+msgid "Icon order"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:413
+#, kde-format
+msgctxt ""
+"@item:inlistbox Icons are grouped by category and sorted alphabetically "
+"within each category"
+msgid "Alphabetical by category"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:421
+#, kde-format
+msgctxt "@item:inlistbox Icons are freely reordered by the user"
+msgid "Custom order"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:428
+#, kde-format
+msgctxt "@action:button Restore the default order of System Tray icons"
+msgid "Reset order"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:552
+#, kde-format
+msgctxt "@info:whatsthis %1 is the name of the system tray icon"
+msgid "Reorder %1"
+msgstr ""
 
 #: qml/ExpandedRepresentation.qml:60
 #, kde-format
@@ -301,3 +341,7 @@ msgstr "%2 رەتتە %1 تۈرنىڭ شادىسىنى كۆرسەت"
 msgctxt "Some letters with tall characters, ascenders, descenders, etc"
 msgid "AILlmyjgGJP"
 msgstr "AILlmyjgGJPئۇيغۇرڭې"
+
+#~ msgctxt "@title:column"
+#~ msgid "Entries"
+#~ msgstr "تۈر"

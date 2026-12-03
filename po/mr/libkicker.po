@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 06:59+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2013-04-13 16:15+0530\n"
 "Last-Translator: Chetan Khona <chetan@kompkin.com>\n"
 "Language-Team: Marathi <kde-i18n-doc@kde.org>\n"
@@ -118,12 +118,90 @@ msgstr ""
 msgid "Favorites"
 msgstr "पसंत जागा"
 
-#: qml/IconButton.qml:30
+#: qml/FormEntries/AppNameFormatEntry.qml:20
+#, fuzzy, kde-format
+#| msgid "Applications"
+msgctxt "@label:listbox"
+msgid "Show applications as:"
+msgstr "अनुप्रयोग"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:25
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Name only"
+msgstr ""
+
+#: qml/FormEntries/AppNameFormatEntry.qml:26
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Description only"
+msgstr ""
+
+#: qml/FormEntries/AppNameFormatEntry.qml:27
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Name (Description)"
+msgstr ""
+
+#: qml/FormEntries/AppNameFormatEntry.qml:28
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Description (Name)"
+msgstr ""
+
+#: qml/FormEntries/HighlightNewEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "All Installed Applications"
+msgctxt "@option:check"
+msgid "Highlight newly-installed applications"
+msgstr "प्रतिष्ठापीत केलेले अनुप्रयोग"
+
+#: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
 #, fuzzy, kde-format
 #| msgid "Icon:"
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
 msgstr "चिन्ह :"
+
+#: qml/FormEntries/MenuLabelEntry.qml:24
+#, fuzzy, kde-format
+#| msgid "Tab Label:"
+msgctxt "@label:textbox"
+msgid "Text label:"
+msgstr "टॅब लेबल :"
+
+#: qml/FormEntries/MenuLabelEntry.qml:29
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Type here to add a text label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:36
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset menu label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:43
+#, kde-format
+msgctxt "@info"
+msgid "A text label cannot be set when the Panel is vertical."
+msgstr ""
+
+#: qml/FormEntries/SortEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "Applications"
+msgctxt "@option:check"
+msgid "Sort applications alphabetically"
+msgstr "अनुप्रयोग"
+
+#: qml/FormEntries/SortEntry.qml:27
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This doesn't affect how applications are sorted in either search results or "
+"the favorites page."
+msgstr ""
 
 #: qml/IconButton.qml:41
 #, kde-format
@@ -427,16 +505,6 @@ msgstr ""
 #~ msgstr "टॅब चिन्ह :"
 
 #, fuzzy
-#~| msgid "Applications"
-#~ msgid "Show applications as:"
-#~ msgstr "अनुप्रयोग"
-
-#, fuzzy
-#~| msgid "Applications"
-#~ msgid "Sort applications alphabetically"
-#~ msgstr "अनुप्रयोग"
-
-#, fuzzy
 #~| msgid "Favorite Places"
 #~ msgid "Show categories:"
 #~ msgstr "पसंत जागा"
@@ -556,9 +624,6 @@ msgstr ""
 #~ msgid "Browse installed applications by categories"
 #~ msgstr "प्रतिष्ठापीत केलेले अनुप्रयोग विभागाप्रमाणे संचारण करा"
 
-#~ msgid "All Installed Applications"
-#~ msgstr "प्रतिष्ठापीत केलेले अनुप्रयोग"
-
 #~ msgid ""
 #~ "List all installed applications in a flat list, grouped by categories"
 #~ msgstr "प्रतिष्ठापीत केलेले अनुप्रयोग विभागाप्रमाणे समूहात यादी करा"
@@ -676,9 +741,6 @@ msgstr ""
 
 #~ msgid "Broken source '%1'"
 #~ msgstr "तुटलेला स्रोत '%1'"
-
-#~ msgid "Tab Label:"
-#~ msgstr "टॅब लेबल :"
 
 #~ msgid "Report Error"
 #~ msgstr "त्रुटी अहवाल दाखल करा"

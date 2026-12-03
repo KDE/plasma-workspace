@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmfonts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-13 00:48+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2021-09-09 12:59+0000\n"
 "Last-Translator: Subin Siby <subins2000@gmail.com>\n"
 "Language-Team: SMC <smc.org.in>\n"
@@ -118,7 +118,7 @@ msgctxt "full hinting"
 msgid "Full"
 msgstr "പൂർണ്ണമായി"
 
-#: ui/FontWidget.qml:32
+#: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
 "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
@@ -137,6 +137,7 @@ msgstr ""
 #: ui/main.qml:44
 #, fuzzy, kde-format
 #| msgid "&Adjust All Fonts…"
+msgctxt "@action:button"
 msgid "Adjust Global Scale…"
 msgstr "എല്ലാ അക്ഷരസഞ്ചയങ്ങളും ക്രമീകരിക്കുക… (&A)"
 
@@ -145,6 +146,7 @@ msgstr "എല്ലാ അക്ഷരസഞ്ചയങ്ങളും ക്�
 #| msgid ""
 #| "Very large fonts may produce odd-looking results. Consider adjusting the "
 #| "global screen scale instead of using a very large font size."
+msgctxt "@info:usagetip InlineMessage"
 msgid ""
 "Very large fonts may produce odd-looking results. Instead of using a very "
 "large font size, consider adjusting the global screen scale."
@@ -182,82 +184,112 @@ msgstr ""
 "വലിയ ഫോണ്ട് വിചിത്രമായ ഫലം തരും. വലിയ ഫോണ്ട് ഉപയോഗിക്കുന്നതിന് പകരമായി മൊത്തത്തിൽ സ്ക്രീൻ "
 "വലുപ്പം കൂട്ടാൻ നോക്കുക."
 
-#: ui/main.qml:137
-#, kde-format
-msgid "&Adjust All Fonts…"
-msgstr "എല്ലാ അക്ഷരസഞ്ചയങ്ങളും ക്രമീകരിക്കുക… (&A)"
-
-#: ui/main.qml:150
-#, kde-format
+#: ui/main.qml:134
+#, fuzzy, kde-format
+#| msgid "General:"
+msgctxt "@title:group General system font"
 msgid "General:"
 msgstr "പൊതുവായ:"
 
-#: ui/main.qml:151
-#, kde-format
+#: ui/main.qml:135
+#, fuzzy, kde-format
+#| msgid "Select general font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select general font"
 msgstr "പൊതുവായ അക്ഷരസഞ്ചയം തിരഞ്ഞെടുക്കുക"
 
-#: ui/main.qml:162
-#, kde-format
+#: ui/main.qml:147
+#, fuzzy, kde-format
+#| msgid "Fixed width:"
+msgctxt "@title:group Fixed width font"
 msgid "Fixed width:"
 msgstr "തുല്ല്യ വീതി:"
 
-#: ui/main.qml:163
-#, kde-format
+#: ui/main.qml:148
+#, fuzzy, kde-format
+#| msgid "Select fixed width font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select fixed width font"
 msgstr "തുല്ല്യ വീതിയുള്ള അക്ഷരസഞ്ചയം തിരഞ്ഞെടുക്കുക"
 
-#: ui/main.qml:174
-#, kde-format
+#: ui/main.qml:160
+#, fuzzy, kde-format
+#| msgid "Small:"
+msgctxt "@title:group Small font"
 msgid "Small:"
 msgstr "ചെറുത്:"
 
-#: ui/main.qml:175
-#, kde-format
+#: ui/main.qml:161
+#, fuzzy, kde-format
+#| msgid "Select small font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select small font"
 msgstr "ചെറിയ അക്ഷരസഞ്ചയം തിരഞ്ഞെടുക്കുക"
 
-#: ui/main.qml:186
-#, kde-format
+#: ui/main.qml:173
+#, fuzzy, kde-format
+#| msgid "Toolbar:"
+msgctxt "@title:group Toolbar font"
 msgid "Toolbar:"
 msgstr "ഉപകരണപട്ട:"
 
-#: ui/main.qml:187
-#, kde-format
+#: ui/main.qml:174
+#, fuzzy, kde-format
+#| msgid "Select toolbar font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select toolbar font"
 msgstr "ഉപകരണപട്ടയ്ക്കായിള്ള അക്ഷരസഞ്ചയം തിരഞ്ഞെടുക്കുക"
 
-#: ui/main.qml:198
-#, kde-format
+#: ui/main.qml:186
+#, fuzzy, kde-format
+#| msgid "Menu:"
+msgctxt "@title:group Menu font"
 msgid "Menu:"
 msgstr "മെനു:"
 
-#: ui/main.qml:199
-#, kde-format
+#: ui/main.qml:187
+#, fuzzy, kde-format
+#| msgid "Select menu font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select menu font"
 msgstr "മെനു അക്ഷരസഞ്ചയം തിരഞ്ഞെടുക്കുക"
 
-#: ui/main.qml:209
-#, kde-format
+#: ui/main.qml:198
+#, fuzzy, kde-format
+#| msgid "Window title:"
+msgctxt "@title:group Window title font"
 msgid "Window title:"
 msgstr "ജാലക തലക്കെട്ട്:"
 
-#: ui/main.qml:210
-#, kde-format
+#: ui/main.qml:199
+#, fuzzy, kde-format
+#| msgid "Select window title font"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select window title font"
 msgstr "ജാലക തലക്കെട്ടിനായുള്ള അക്ഷരസഞ്ചയം തിരഞ്ഞെടുക്കുക"
 
-#: ui/main.qml:225
-#, kde-format
+#: ui/main.qml:215
+#, fuzzy, kde-format
+#| msgid "&Adjust All Fonts…"
+msgctxt "@action:button opens dialog"
+msgid "&Adjust All Fonts…"
+msgstr "എല്ലാ അക്ഷരസഞ്ചയങ്ങളും ക്രമീകരിക്കുക… (&A)"
+
+#: ui/main.qml:231
+#, fuzzy, kde-format
+#| msgid "Anti-Aliasing:"
+msgctxt "@title:group"
 msgid "Anti-Aliasing:"
 msgstr "ആന്റി-ഏലിയാസിങ്:"
 
-#: ui/main.qml:230
-#, kde-format
+#: ui/main.qml:236
+#, fuzzy, kde-format
+#| msgid "Enable"
+msgctxt "@option:check completes Anti-Aliasing: …"
 msgid "Enable"
 msgstr "പ്രവർത്തനക്ഷമമാക്കുക"
 
-#: ui/main.qml:234
+#: ui/main.qml:246
 #, kde-kuit-format
 msgctxt "@info:tooltip Anti-Aliasing"
 msgid ""
@@ -273,18 +305,26 @@ msgstr ""
 "തെറ്റുകളും ആയി കാണപ്പെടും. പ്രശ്നങ്ങൾ ഉണ്ടാക്കുന്നില്ലെങ്കിൽ ഈ ഓപ്ഷൻ പ്രവർത്തനക്ഷമമായി "
 "നിലനിർത്തുന്നതാണ് നല്ലത്."
 
-#: ui/main.qml:248
-#, kde-format
-msgid "Exclude range from anti-aliasing"
-msgstr "ആന്റി-ഏലിയാസിംഗിൽ നിന്നുള്ള ശ്രേണി ഒഴിവാക്കുക"
+#: ui/main.qml:258
+#, fuzzy, kde-format
+#| msgid "E&xclude range:"
+msgctxt ""
+"@option:check followed by spinboxes; Exclude from x pt to y pt (from anti-"
+"aliasing)"
+msgid "Exclude range from"
+msgstr "ഒ&ഴിവാക്കേണ്ട പരിധി:"
 
-#: ui/main.qml:267 ui/main.qml:291
-#, kde-format
+#: ui/main.qml:272 ui/main.qml:297
+#, fuzzy, kde-format
+#| msgid "%1 pt"
+msgctxt "@label:valuesuffix, font point size"
 msgid "%1 pt"
 msgstr "%1 pt"
 
-#: ui/main.qml:282
-#, kde-format
+#: ui/main.qml:287
+#, fuzzy, kde-format
+#| msgid "to"
+msgctxt "@label:spinbox, part of Exclude from … to …"
 msgid "to"
 msgstr "മുതൽ"
 
@@ -294,7 +334,7 @@ msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Sub-pixel rendering:"
 msgstr "ഉപ പിക്സൽ റെൻഡറിംഗ്:"
 
-#: ui/main.qml:352
+#: ui/main.qml:353
 #, kde-kuit-format
 msgctxt "@info:tooltip Sub-pixel rendering"
 msgid ""
@@ -316,13 +356,13 @@ msgstr ""
 "<emphasis>ബിജിആർ</emphasis> ഉണ്ട്, കൂടാതെ ചില അസാധാരണ ഓർഡറുകൾക്ക് ഈ സവിശേഷത "
 "പിന്തുണയ്ക്കുന്നില്ല.</para>ഇത് സിആർടി മോണിറ്ററുകളിൽ പ്രവർത്തിക്കുന്നതല്ല."
 
-#: ui/main.qml:357
+#: ui/main.qml:358
 #, kde-format
 msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Hinting:"
 msgstr "ഹിന്റിങ് രീതി:"
 
-#: ui/main.qml:394
+#: ui/main.qml:396
 #, kde-kuit-format
 msgctxt "@info:tooltip Hinting"
 msgid ""
@@ -335,6 +375,9 @@ msgstr ""
 "ഹിന്റുകൾ ഉപയോഗിക്കുന്ന ഒരു സാങ്കേതികതയാണ് ഹിൻറ്റിംഗ്. ശക്തമായ ഹിൻറ്റിംഗ് സാധാരണയായി "
 "മൂർച്ചയുള്ള അരികുകളിലേക്ക് നയിക്കുന്നു, പക്ഷെ ചെറിയ അക്ഷരങ്ങൾ വലിയ വലുപ്പത്തിലെ അവയുടെ ആകൃതിയോട് "
 "സാമ്യം കുറവായിരിക്കും."
+
+#~ msgid "Exclude range from anti-aliasing"
+#~ msgstr "ആന്റി-ഏലിയാസിംഗിൽ നിന്നുള്ള ശ്രേണി ഒഴിവാക്കുക"
 
 #~ msgid "Force font DPI on X11"
 #~ msgstr "X11ൽ ഫോണ്ട് ഡിപിഐ നിർബന്ധിക്കുക"
@@ -429,9 +472,6 @@ msgstr ""
 
 #~ msgid "Configure Anti-Alias Settings"
 #~ msgstr "ആന്റി-അലിയാസ് സജ്ജീകരണങ്ങള്‍ ക്രമീകരിക്കുക"
-
-#~ msgid "E&xclude range:"
-#~ msgstr "ഒ&ഴിവാക്കേണ്ട പരിധി:"
 
 #, fuzzy
 #~ msgctxt "abbreviation for unit of points"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 06:59+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2026-05-16 12:38+0200\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -118,12 +118,93 @@ msgstr "Komputer"
 msgid "Favorites"
 msgstr "Ulubione"
 
-#: qml/IconButton.qml:30
+#: qml/FormEntries/AppNameFormatEntry.qml:20
+#, fuzzy, kde-format
+#| msgid "Show applications as:"
+msgctxt "@label:listbox"
+msgid "Show applications as:"
+msgstr "Pokazuj programy jako:"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:25
+#, fuzzy, kde-format
+#| msgid "Name only"
+msgctxt "@item:inlistbox"
+msgid "Name only"
+msgstr "Tylko nazwy"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:26
+#, fuzzy, kde-format
+#| msgid "Description only"
+msgctxt "@item:inlistbox"
+msgid "Description only"
+msgstr "Tylko opisy"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:27
+#, fuzzy, kde-format
+#| msgid "Name (Description)"
+msgctxt "@item:inlistbox"
+msgid "Name (Description)"
+msgstr "Nazwa (opis)"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:28
+#, fuzzy, kde-format
+#| msgid "Description (Name)"
+msgctxt "@item:inlistbox"
+msgid "Description (Name)"
+msgstr "Opis (nazwa)"
+
+#: qml/FormEntries/HighlightNewEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "Often used applications"
+msgctxt "@option:check"
+msgid "Highlight newly-installed applications"
+msgstr "Najczęściej używane programy"
+
+#: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
 #, fuzzy, kde-format
 #| msgid "Icon:"
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
 msgstr "Ikona:"
+
+#: qml/FormEntries/MenuLabelEntry.qml:24
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Text label:"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:29
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Type here to add a text label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:36
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset menu label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:43
+#, kde-format
+msgctxt "@info"
+msgid "A text label cannot be set when the Panel is vertical."
+msgstr ""
+
+#: qml/FormEntries/SortEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "Sort applications alphabetically"
+msgctxt "@option:check"
+msgid "Sort applications alphabetically"
+msgstr "Uszereguj aplikacje alfabetycznie"
+
+#: qml/FormEntries/SortEntry.qml:27
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This doesn't affect how applications are sorted in either search results or "
+"the favorites page."
+msgstr ""
 
 #: qml/IconButton.qml:41
 #, kde-format
@@ -419,26 +500,8 @@ msgstr "Działania systemowe"
 #~ msgid "Clear Icon"
 #~ msgstr "Wyczyść ikonę"
 
-#~ msgid "Show applications as:"
-#~ msgstr "Pokazuj programy jako:"
-
-#~ msgid "Name only"
-#~ msgstr "Tylko nazwy"
-
-#~ msgid "Description only"
-#~ msgstr "Tylko opisy"
-
-#~ msgid "Name (Description)"
-#~ msgstr "Nazwa (opis)"
-
-#~ msgid "Description (Name)"
-#~ msgstr "Opis (nazwa)"
-
 #~ msgid "Behavior:"
 #~ msgstr "Zachowanie:"
-
-#~ msgid "Sort applications alphabetically"
-#~ msgstr "Uszereguj aplikacje alfabetycznie"
 
 #~ msgid "Flatten sub-menus to a single level"
 #~ msgstr "Spłaszcz podmenu do jednego poziomu"
@@ -448,9 +511,6 @@ msgstr "Działania systemowe"
 
 #~ msgid "Recent applications"
 #~ msgstr "Ostatnie programy"
-
-#~ msgid "Often used applications"
-#~ msgstr "Najczęściej używane programy"
 
 #~ msgid "Recent documents"
 #~ msgstr "Ostatnie dokumenty"

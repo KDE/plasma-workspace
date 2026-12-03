@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdebase-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-13 00:48+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2015-02-04 14:21+0000\n"
 "Last-Translator: Samir Ribić <Unknown>\n"
 "Language-Team: Bosnian <bs@li.org>\n"
@@ -132,7 +132,7 @@ msgctxt "full hinting"
 msgid "Full"
 msgstr "Puno"
 
-#: ui/FontWidget.qml:32
+#: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
 "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
@@ -151,11 +151,13 @@ msgstr ""
 #: ui/main.qml:44
 #, fuzzy, kde-format
 #| msgid "Ad&just All Fonts..."
+msgctxt "@action:button"
 msgid "Adjust Global Scale…"
 msgstr "Pri&lagodi sve fontove..."
 
 #: ui/main.qml:59
 #, kde-format
+msgctxt "@info:usagetip InlineMessage"
 msgid ""
 "Very large fonts may produce odd-looking results. Instead of using a very "
 "large font size, consider adjusting the global screen scale."
@@ -186,108 +188,125 @@ msgid ""
 "small font size, consider adjusting the global screen scale."
 msgstr ""
 
-#: ui/main.qml:137
-#, fuzzy, kde-format
-#| msgid "Ad&just All Fonts..."
-msgid "&Adjust All Fonts…"
-msgstr "Pri&lagodi sve fontove..."
-
-#: ui/main.qml:150
+#: ui/main.qml:134
 #, fuzzy, kde-format
 #| msgctxt "font usage"
 #| msgid "General"
+msgctxt "@title:group General system font"
 msgid "General:"
 msgstr "Opšte"
 
-#: ui/main.qml:151
+#: ui/main.qml:135
 #, fuzzy, kde-format
 #| msgctxt "font usage"
 #| msgid "General"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select general font"
 msgstr "Opšte"
 
-#: ui/main.qml:162
+#: ui/main.qml:147
 #, fuzzy, kde-format
 #| msgctxt "font usage"
 #| msgid "Fixed width"
+msgctxt "@title:group Fixed width font"
 msgid "Fixed width:"
 msgstr "Fiksna širina"
 
-#: ui/main.qml:163
+#: ui/main.qml:148
 #, fuzzy, kde-format
 #| msgctxt "font usage"
 #| msgid "Fixed width"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select fixed width font"
 msgstr "Fiksna širina"
+
+#: ui/main.qml:160
+#, fuzzy, kde-format
+#| msgctxt "font usage"
+#| msgid "Small"
+msgctxt "@title:group Small font"
+msgid "Small:"
+msgstr "Malo"
+
+#: ui/main.qml:161
+#, fuzzy, kde-format
+#| msgctxt "font usage"
+#| msgid "Small"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
+msgid "Select small font"
+msgstr "Malo"
+
+#: ui/main.qml:173
+#, fuzzy, kde-format
+#| msgctxt "font usage"
+#| msgid "Toolbar"
+msgctxt "@title:group Toolbar font"
+msgid "Toolbar:"
+msgstr "Alatna traka"
 
 #: ui/main.qml:174
 #, fuzzy, kde-format
 #| msgctxt "font usage"
-#| msgid "Small"
-msgid "Small:"
-msgstr "Malo"
-
-#: ui/main.qml:175
-#, fuzzy, kde-format
-#| msgctxt "font usage"
-#| msgid "Small"
-msgid "Select small font"
-msgstr "Malo"
+#| msgid "Toolbar"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
+msgid "Select toolbar font"
+msgstr "Alatna traka"
 
 #: ui/main.qml:186
 #, fuzzy, kde-format
 #| msgctxt "font usage"
-#| msgid "Toolbar"
-msgid "Toolbar:"
-msgstr "Alatna traka"
+#| msgid "Menu"
+msgctxt "@title:group Menu font"
+msgid "Menu:"
+msgstr "Meni"
 
 #: ui/main.qml:187
 #, fuzzy, kde-format
 #| msgctxt "font usage"
-#| msgid "Toolbar"
-msgid "Select toolbar font"
-msgstr "Alatna traka"
+#| msgid "General"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
+msgid "Select menu font"
+msgstr "Opšte"
 
 #: ui/main.qml:198
 #, fuzzy, kde-format
 #| msgctxt "font usage"
-#| msgid "Menu"
-msgid "Menu:"
-msgstr "Meni"
-
-#: ui/main.qml:199
-#, kde-format
-msgid "Select menu font"
-msgstr ""
-
-#: ui/main.qml:209
-#, fuzzy, kde-format
-#| msgctxt "font usage"
 #| msgid "Window title"
+msgctxt "@title:group Window title font"
 msgid "Window title:"
 msgstr "Naslov prozora"
 
-#: ui/main.qml:210
+#: ui/main.qml:199
 #, fuzzy, kde-format
 #| msgctxt "font usage"
 #| msgid "Window title"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select window title font"
 msgstr "Naslov prozora"
 
-#: ui/main.qml:225
+#: ui/main.qml:215
+#, fuzzy, kde-format
+#| msgid "Ad&just All Fonts..."
+msgctxt "@action:button opens dialog"
+msgid "&Adjust All Fonts…"
+msgstr "Pri&lagodi sve fontove..."
+
+#: ui/main.qml:231
 #, fuzzy, kde-format
 #| msgid "Use a&nti-aliasing:"
+msgctxt "@title:group"
 msgid "Anti-Aliasing:"
 msgstr "Koristi &omekšavanje:"
 
-#: ui/main.qml:230
+#: ui/main.qml:236
 #, fuzzy, kde-format
 #| msgctxt "Use anti-aliasing"
 #| msgid "Enabled"
+msgctxt "@option:check completes Anti-Aliasing: …"
 msgid "Enable"
 msgstr "Omogućen"
 
-#: ui/main.qml:234
+#: ui/main.qml:246
 #, kde-kuit-format
 msgctxt "@info:tooltip Anti-Aliasing"
 msgid ""
@@ -298,19 +317,25 @@ msgid ""
 "problems."
 msgstr ""
 
-#: ui/main.qml:248
-#, kde-format
-msgid "Exclude range from anti-aliasing"
-msgstr ""
+#: ui/main.qml:258
+#, fuzzy, kde-format
+#| msgid "E&xclude range:"
+msgctxt ""
+"@option:check followed by spinboxes; Exclude from x pt to y pt (from anti-"
+"aliasing)"
+msgid "Exclude range from"
+msgstr "I&sključi raspon:"
 
-#: ui/main.qml:267 ui/main.qml:291
+#: ui/main.qml:272 ui/main.qml:297
 #, kde-format
+msgctxt "@label:valuesuffix, font point size"
 msgid "%1 pt"
 msgstr ""
 
-#: ui/main.qml:282
+#: ui/main.qml:287
 #, fuzzy, kde-format
 #| msgid " to "
+msgctxt "@label:spinbox, part of Exclude from … to …"
 msgid "to"
 msgstr " do "
 
@@ -321,7 +346,7 @@ msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Sub-pixel rendering:"
 msgstr "Iscrtavanje podpiksela: "
 
-#: ui/main.qml:352
+#: ui/main.qml:353
 #, kde-kuit-format
 msgctxt "@info:tooltip Sub-pixel rendering"
 msgid ""
@@ -335,14 +360,14 @@ msgid ""
 "this feature.</para>This does not work with CRT monitors."
 msgstr ""
 
-#: ui/main.qml:357
+#: ui/main.qml:358
 #, fuzzy, kde-format
 #| msgid "Hinting style: "
 msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Hinting:"
 msgstr "Stil nagovještavanja: "
 
-#: ui/main.qml:394
+#: ui/main.qml:396
 #, kde-kuit-format
 msgctxt "@info:tooltip Hinting"
 msgid ""
@@ -444,9 +469,6 @@ msgstr ""
 
 #~ msgid "Configure Anti-Alias Settings"
 #~ msgstr "Podesi Anti-Alias postavke"
-
-#~ msgid "E&xclude range:"
-#~ msgstr "I&sključi raspon:"
 
 #, fuzzy
 #~| msgid " pt"
