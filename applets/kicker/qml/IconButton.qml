@@ -27,7 +27,7 @@ QQC2.Button {
     required property string widgetName
     required property bool hasLabelText
 
-    Kirigami.FormData.label: i18nc("@label prefix for icon-only button", "Icon:")
+    Kirigami.FormData.label: i18ndc("libkicker", "@label prefix for icon-only button", "Icon:")
 
     implicitWidth: previewFrame.width + Kirigami.Units.smallSpacing * 2
     implicitHeight: previewFrame.height + Kirigami.Units.smallSpacing * 2
@@ -38,12 +38,12 @@ QQC2.Button {
     checkable: true
     checked: dropArea.containsAcceptableDrag
 
-    Accessible.name: i18nc("@action:button %1 is widget name", "Change %1's icon", iconButton.widgetName)
-    Accessible.description: i18nc("@info:whatsthis", "Current icon is %1. Click to open menu to change the current icon or reset to the default icon.", iconButton.iconName)
+    Accessible.name: i18ndc("libkicker", "@action:button %1 is widget name", "Change %1's icon", iconButton.widgetName)
+    Accessible.description: i18ndc("libkicker", "@info:whatsthis", "Current icon is %1. Click to open menu to change the current icon or reset to the default icon.", iconButton.iconName)
     Accessible.role: Accessible.ButtonMenu
 
     QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
-    QQC2.ToolTip.text: i18nc("@info:tooltip", "Icon name is \"%1\"", iconButton.iconName)
+    QQC2.ToolTip.text: i18ndc("libkicker", "@info:tooltip", "Icon name is \"%1\"", iconButton.iconName)
     QQC2.ToolTip.visible: (hovered || visualFocus) && iconButton.iconName.length > 0
 
     KIconThemes.IconDialog {
@@ -110,19 +110,19 @@ QQC2.Button {
         y: parent.height
 
         QQC2.MenuItem {
-            text: i18nc("@item:inmenu Open icon chooser dialog", "Choose…")
+            text: i18ndc("libkicker", "@item:inmenu Open icon chooser dialog", "Choose…")
             icon.name: "document-open-folder"
-            Accessible.description: i18nc("@info:whatsthis", "Choose an icon for %1", iconButton.widgetName)
+            Accessible.description: i18ndc("libkicker", "@info:whatsthis", "Choose an icon for %1", iconButton.widgetName)
             onClicked: iconDialog.open()
         }
         QQC2.MenuItem {
-            text: i18nc("@item:inmenu Reset icon to default", "Reset to default icon")
+            text: i18ndc("libkicker", "@item:inmenu Reset icon to default", "Reset to default icon")
             icon.name: "edit-clear"
             enabled: iconButton.iconName !== Tools.defaultIconName
             onClicked: iconButton.iconName = Tools.defaultIconName
         }
         QQC2.MenuItem {
-            text: i18nc("@action:inmenu", "Remove icon")
+            text: i18ndc("libkicker", "@action:inmenu", "Remove icon")
             icon.name: "delete"
             enabled: iconButton.iconName !== "" && iconButton.hasLabelText && Plasmoid.formFactor !== PlasmaCore.Types.Vertical
             onClicked: iconButton.iconName = ""

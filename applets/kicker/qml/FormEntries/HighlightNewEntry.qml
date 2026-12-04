@@ -19,6 +19,6 @@ Kirigami.FormEntry {
     property alias highlight: highlightNewlyInstalledAppsCheckbox.checked
     contentItem: QQC2.CheckBox {
         id: highlightNewlyInstalledAppsCheckbox
-        text: i18nc("@option:check", "Highlight newly-installed applications")
+        text: i18ndc("libkicker", "@option:check", "Highlight newly-installed applications")
     }
 }

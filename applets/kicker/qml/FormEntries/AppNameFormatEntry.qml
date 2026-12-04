@@ -17,15 +17,15 @@ import org.kde.kirigami as Kirigami
 
 Kirigami.FormEntry {
     property alias format: appNameFormat.currentIndex
-    title: i18nc("@label:listbox", "Show applications as:")
+    title: i18ndc("libkicker", "@label:listbox", "Show applications as:")
     contentItem: QQC2.ComboBox {
         id: appNameFormat
 
         model: [
-            i18nc("@item:inlistbox", "Name only"),
-            i18nc("@item:inlistbox", "Description only"),
-            i18nc("@item:inlistbox", "Name (Description)"),
-            i18nc("@item:inlistbox", "Description (Name)")
+            i18ndc("libkicker", "@item:inlistbox", "Name only"),
+            i18ndc("libkicker", "@item:inlistbox", "Description only"),
+            i18ndc("libkicker", "@item:inlistbox", "Name (Description)"),
+            i18ndc("libkicker", "@item:inlistbox", "Description (Name)")
         ]
     }
 }
