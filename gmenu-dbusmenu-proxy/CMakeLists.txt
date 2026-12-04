@@ -5,13 +5,7 @@ add_definitions(-DQT_NO_CAST_TO_ASCII
 -DQT_NO_CAST_FROM_ASCII
 -DQT_NO_CAST_FROM_BYTEARRAY)
 
-find_package(XCB
-    REQUIRED COMPONENTS
-        XCB
-)
-
 set(GMENU_DBUSMENU_PROXY_SRCS
-    menuproxy.cpp menuproxy.h
     window.cpp
     menu.cpp
     actions.cpp actions.h
@@ -43,18 +37,29 @@ ecm_qt_declare_logging_category(GMENU_DBUSMENU_PROXY_SRCS HEADER debug.h
                                                EXPORT PLASMAWORKSPACE
                                            )
 
-kcoreaddons_add_plugin(gmenudbusmenuproxy SOURCES ${GMENU_DBUSMENU_PROXY_SRCS} INSTALL_NAMESPACE "kf6/kded-x11")
+add_library(gmenudbusmenuconversion STATIC ${GMENU_DBUSMENU_PROXY_SRCS})
+set_target_properties(gmenudbusmenuconversion PROPERTIES POSITION_INDEPENDENT_CODE ON)
+target_link_libraries(gmenudbusmenuconversion PUBLIC Qt::Core Qt::DBus Qt::Gui)
 
-set_package_properties(XCB PROPERTIES TYPE REQUIRED)
-
-target_link_libraries(gmenudbusmenuproxy
-    Qt::Core
-    Qt::DBus
-    KF6::CoreAddons
-    KF6::ConfigCore
-    KF6::DBusAddons
-    KF6::WindowSystem
-    KF6::Crash
-    XCB::XCB
+add_executable(gmenudbusmenuproxy-wayland waylandproxy.cpp)
+target_link_libraries(gmenudbusmenuproxy-wayland PRIVATE gmenudbusmenuconversion)
+install(TARGETS gmenudbusmenuproxy-wayland DESTINATION ${KDE_INSTALL_LIBEXECDIR})
+ecm_install_configured_files(
+    INPUT org.kde.GMenuDBusMenuProxy.service.in
+    @ONLY DESTINATION ${KDE_INSTALL_DBUSSERVICEDIR}
 )
-target_link_libraries(gmenudbusmenuproxy Qt::GuiPrivate)
+
+if (WITH_X11)
+    find_package(XCB REQUIRED COMPONENTS XCB)
+    kcoreaddons_add_plugin(gmenudbusmenuproxy SOURCES menuproxy.cpp menuproxy.h INSTALL_NAMESPACE "kf6/kded-x11")
+    target_link_libraries(gmenudbusmenuproxy PRIVATE
+        gmenudbusmenuconversion
+        Qt::GuiPrivate
+        KF6::CoreAddons
+        KF6::ConfigCore
+        KF6::DBusAddons
+        KF6::WindowSystem
+        KF6::Crash
+        XCB::XCB
+    )
+endif()

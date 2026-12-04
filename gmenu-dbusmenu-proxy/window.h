@@ -36,6 +36,7 @@ public:
     ~Window() override;
 
     void init();
+    bool registerDBusObject();
 
     WId winId() const;
     void setWinId(WId winId);
@@ -84,7 +85,6 @@ Q_SIGNALS:
 private:
     void initMenu();
 
-    bool registerDBusObject();
     void updateWindowProperties();
 
     bool getAction(const QString &name, GMenuAction &action) const;

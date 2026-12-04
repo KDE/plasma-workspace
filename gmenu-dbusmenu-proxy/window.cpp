@@ -42,7 +42,16 @@ Window::Window(const QString &serviceName)
     DBusMenuTypes_register();
 }
 
-Window::~Window() = default;
+Window::~Window()
+{
+    if (!m_proxyObjectPath.isEmpty()) {
+        auto bus = QDBusConnection::sessionBus();
+        bus.unregisterObject(m_proxyObjectPath);
+        for (const auto &request : std::as_const(m_pendingGetLayouts)) {
+            bus.send(request.createErrorReply(QDBusError::UnknownObject, QStringLiteral("Menu was removed")));
+        }
+    }
+}
 
 void Window::init()
 {
@@ -197,7 +206,7 @@ void Window::initMenu()
         return;
     }
 
-    if (!registerDBusObject()) {
+    if (m_proxyObjectPath.isEmpty() && !registerDBusObject()) {
         return;
     }
 

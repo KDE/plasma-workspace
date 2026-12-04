@@ -454,10 +454,7 @@ endif()
 
 ecm_optional_add_subdirectory(xembed-sni-proxy)
 
-if (WITH_X11)
-    #TODO port away from X11
-    ecm_optional_add_subdirectory(gmenu-dbusmenu-proxy)
-endif()
+ecm_optional_add_subdirectory(gmenu-dbusmenu-proxy)
 
 add_subdirectory(soliduiserver)
 
