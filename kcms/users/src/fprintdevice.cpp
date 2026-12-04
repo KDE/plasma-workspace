@@ -111,7 +111,7 @@ bool FprintDevice::fingerPresent()
     QDBusReply<QDBusVariant> reply = m_properiesInterface->Get(u"net.reactivated.Fprint.Device"_s, u"finger-present"_s);
     if (!reply.isValid()) {
         qDebug() << "error fetching finger-present:" << reply.error();
-        return "";
+        return false;
     }
     return reply.value().variant().toBool();
 }
@@ -121,7 +121,7 @@ bool FprintDevice::fingerNeeded()
     QDBusReply<QDBusVariant> reply = m_properiesInterface->Get(u"net.reactivated.Fprint.Device"_s, u"finger-needed"_s);
     if (!reply.isValid()) {
         qDebug() << "error fetching finger-needed:" << reply.error();
-        return "";
+        return false;
     }
     return reply.value().variant().toBool();
 }
