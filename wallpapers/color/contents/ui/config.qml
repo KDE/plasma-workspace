@@ -9,16 +9,26 @@ import QtQuick
 import org.kde.kquickcontrols as KQuickControls
 import org.kde.kirigami as Kirigami
 
-Kirigami.FormLayout {
+Kirigami.Form {
     id: root
-    twinFormLayouts: parentLayout
 
     property alias cfg_Color: colorButton.color
-    property alias formLayout: root
+    // wallpaper configuration API properties, should be defined even if unused
+    property Kirigami.FormAlignmentGroup formAlignmentGroup: null
+    property var configDialog
+    property var wallpaperConfiguration
 
-    KQuickControls.ColorButton {
-        id: colorButton
-        Kirigami.FormData.label: i18nd("plasma_wallpaper_org.kde.color", "Color:")
-        dialogTitle: i18nd("plasma_wallpaper_org.kde.color", "Select Background Color")
+    Kirigami.FormAlignmentGroup.group: formAlignmentGroup
+
+    Kirigami.FormGroup {
+        Kirigami.FormEntry {
+            title: i18ndc("plasma_wallpaper_org.kde.color", "@action:button prefix for colorButton", "Color:")
+            contentItem: KQuickControls.ColorButton {
+                id: colorButton
+                dialogTitle: i18ndc("plasma_wallpaper_org.kde.color", "@title:window dialog title", "Select Background Color")
+                Accessible.name: i18ndc("plasma_wallpaper_org.kde.color", "@action:button accessible", "Select Color")
+                Accessible.description: i18ndc("plasma_wallpaper_org.kde.color", "@info accessible", "Currently selected: %1", colorButton.color)
+            }
+        }
     }
 }
