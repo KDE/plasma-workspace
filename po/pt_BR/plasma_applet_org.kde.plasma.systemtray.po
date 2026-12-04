@@ -12,8 +12,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 22:55+0000\n"
-"PO-Revision-Date: 2026-11-18 05:34-0300\n"
+"POT-Creation-Date: 2026-12-03 12:13+0000\n"
+"PO-Revision-Date: 2026-12-03 09:03-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: qml/BackgroundAppItem.qml:84
 #, kde-format
@@ -242,14 +242,14 @@ msgstr "Definir automaticamente para grande quando no modo de toque"
 #: qml/ConfigGeneral.qml:373
 #, kde-format
 msgctxt "@title:column"
-msgid "Icons"
-msgstr ""
+msgid "Entries"
+msgstr "Entradas"
 
 #: qml/ConfigGeneral.qml:378
 #, fuzzy, kde-format
-#| msgctxt "@option:check, This is referring to system tray entries"
+#| msgctxt "@option:check, This is referring to system tray icons"
 #| msgid "Always show all"
-msgctxt "@option:check, This is referring to system tray icons"
+msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
 msgstr "Sempre mostrar todas"
 
@@ -257,13 +257,13 @@ msgstr "Sempre mostrar todas"
 #, kde-format
 msgctxt "@action:button"
 msgid "Search"
-msgstr ""
+msgstr "Pesquisar"
 
 #: qml/ConfigGeneral.qml:397
 #, kde-format
 msgctxt "@title:menu Submenu for choosing how System Tray icons are ordered"
 msgid "Icon order"
-msgstr ""
+msgstr "Ordem dos ícones"
 
 #: qml/ConfigGeneral.qml:413
 #, kde-format
@@ -271,25 +271,29 @@ msgctxt ""
 "@item:inlistbox Icons are grouped by category and sorted alphabetically "
 "within each category"
 msgid "Alphabetical by category"
-msgstr ""
+msgstr "Alfabética por categoria"
 
 #: qml/ConfigGeneral.qml:421
 #, kde-format
 msgctxt "@item:inlistbox Icons are freely reordered by the user"
 msgid "Custom order"
-msgstr ""
+msgstr "Ordem personalizada"
 
 #: qml/ConfigGeneral.qml:428
-#, kde-format
-msgctxt "@action:button Restore the default order of System Tray icons"
-msgid "Reset order"
-msgstr ""
+#, fuzzy, kde-format
+#| msgctxt "@item:inlistbox Icons are freely reordered by the user"
+#| msgid "Custom order"
+msgctxt "@action:button Clear the user-defined order of System Tray icons"
+msgid "Clear custom order"
+msgstr "Ordem personalizada"
 
 #: qml/ConfigGeneral.qml:552
-#, kde-format
-msgctxt "@info:whatsthis %1 is the name of the system tray icon"
+#, fuzzy, kde-format
+#| msgctxt "@info:whatsthis %1 is the name of the system tray icon"
+#| msgid "Reorder %1"
+msgctxt "@info:whatsthis %1 is the name of the system tray entry"
 msgid "Reorder %1"
-msgstr ""
+msgstr "Reordenar %1"
 
 #: qml/ExpandedRepresentation.qml:60
 #, kde-format
@@ -340,8 +344,12 @@ msgid "AILlmyjgGJP"
 msgstr "AILlmyjgGJP"
 
 #~ msgctxt "@title:column"
-#~ msgid "Entries"
-#~ msgstr "Entradas"
+#~ msgid "Icons"
+#~ msgstr "Ícones"
+
+#~ msgctxt "@action:button Restore the default order of System Tray icons"
+#~ msgid "Reset order"
+#~ msgstr "Redefinir ordem"
 
 #~ msgid "Automatically enabled when in Touch Mode"
 #~ msgstr "Habilitado automaticamente quando no modo de toque"

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 20:38+0000\n"
-"PO-Revision-Date: 2026-04-28 05:54+0200\n"
+"PO-Revision-Date: 2026-12-03 05:35+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kcm_soundtheme.cpp:158
 #, kde-format
@@ -27,7 +27,7 @@ msgstr "FreeDesktop"
 #: kcm_soundtheme.cpp:159
 #, kde-format
 msgid "Fallback sound theme from freedesktop.org"
-msgstr "გადასართველი ხმის თემა freedesktop.org-სგან"
+msgstr "გადასართველი ხმების თემა freedesktop.org-სგან"
 
 #: kcm_soundtheme.cpp:271
 #, kde-format
@@ -59,7 +59,7 @@ msgstr[1] "თემები წარმატებით დადგა."
 #, kde-format
 msgctxt "@info:status"
 msgid "The archive does not contain a valid sound theme."
-msgstr "არქივი სწორ ხმის თემას არ შეიცავს."
+msgstr "არქივი სწორ ხმების თემას არ შეიცავს."
 
 #: ui/main.qml:35
 #, kde-format
@@ -104,30 +104,28 @@ msgid "Preview the demo sound for the theme \"%1\""
 msgstr "დემო ხმის მინიატურა თემისთვის \"%1\""
 
 #: ui/main.qml:208
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Choose Sound Theme"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove sound theme"
-msgstr "ხმის თემის არჩევა"
+msgstr "ხმების თემის წაშლა"
 
 #: ui/main.qml:210
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete the active sound theme"
-msgstr ""
+msgstr "ხმების აქტიური თემის წაშლა შეუძლებელია"
 
 #: ui/main.qml:212
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete system-installed sound themes"
-msgstr ""
+msgstr "სისტემასთან ერთად დაყენებული ხმების თემის წაშლა შეუძლებელია"
 
 #: ui/main.qml:220
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Don’t delete this sound theme"
-msgstr ""
+msgstr "არ წაშალოთ ეს ხმების თემა"
 
 #: ui/main.qml:254
 #, kde-format
@@ -144,7 +142,7 @@ msgstr "მინიატურის ხმა ჩავარდა: \"%1\""
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Sound Theme"
-msgstr "ხმის თემის არჩევა"
+msgstr "ხმების თემის არჩევა"
 
 #: ui/main.qml:277
 #, kde-format

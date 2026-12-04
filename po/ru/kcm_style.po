@@ -22,7 +22,7 @@ msgstr ""
 "Project-Id-Version: kcmstyle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2026-11-29 07:49+0200\n"
+"PO-Revision-Date: 2026-12-03 07:47+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -339,8 +339,7 @@ msgid "Secondary toolbar label:"
 msgstr "Положение текста на дополнительной панели инструментов:"
 
 #: ui/GtkStylePage.qml:19
-#, fuzzy, kde-format
-#| msgid "GNOME/GTK Application Style"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "GNOME/GTK Application Style"
 msgstr "Оформление приложений GNOME/GTK"
@@ -368,11 +367,10 @@ msgid "Get New…"
 msgstr "Загрузить…"
 
 #: ui/GtkStylePage.qml:69
-#, fuzzy, kde-format
-#| msgid "GTK theme:"
+#, kde-format
 msgctxt "@label:listbox with trailing buttons"
 msgid "GTK theme:"
-msgstr "Стиль программ GTK:"
+msgstr "Оформление программ GTK:"
 
 #: ui/GtkStylePage.qml:100
 #, kde-format
@@ -384,39 +382,34 @@ msgstr "GTK %1"
 #, kde-format
 msgctxt "@action:button icon only remove theme"
 msgid "Remove Theme"
-msgstr ""
+msgstr "Удалить оформление"
 
 #: ui/GtkStylePage.qml:126
-#, fuzzy, kde-format
-#| msgid "Preview…"
+#, kde-format
 msgctxt "@action:button opens gtk preview window"
 msgid "Preview…"
-msgstr "Просмотр..."
+msgstr "Просмотр…"
 
 #: ui/GtkStylePage.qml:132
-#, fuzzy, kde-format
-#| msgid "Preview supports GTK4 themes only"
+#, kde-format
 msgctxt "@info:tooltip for disabled preview button"
 msgid "Preview supports GTK4 themes only"
-msgstr "Предварительный просмотр поддерживает только темы GTK4"
+msgstr "Предварительный просмотр поддерживает только оформления GTK 4"
 
 #: ui/GtkStylePage.qml:140
-#, fuzzy, kde-format
-#| msgid "Apply the Plasma color-scheme to Adwaita styled GTK 4 apps."
+#, kde-format
 msgctxt "@option:check"
 msgid "Apply Plasma color scheme to Adwaita applications"
-msgstr "Применять цветовую схему Plasma к приложениям GTK 4 в стиле Adwaita."
+msgstr "Применять цветовую схему Plasma к приложениям в стиле Adwaita"
 
 #: ui/GtkStylePage.qml:157
-#, fuzzy, kde-format
-#| msgid "Select GTK Theme Archive"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Select GTK Theme Archive"
 msgstr "Выбор файла оформления программ GTK"
 
 #: ui/GtkStylePage.qml:159
-#, fuzzy, kde-format
-#| msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
+#, kde-format
 msgctxt "@label file type filter, don't translate extensions"
 msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
 msgstr "Архивы оформления программ GTK (*.tar.xz *.tar.gz *.tar.bz2)"

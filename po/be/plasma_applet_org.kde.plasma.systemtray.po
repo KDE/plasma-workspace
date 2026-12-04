@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fc57ad16a28d02dea100ceb1c60de14e\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 22:55+0000\n"
+"POT-Creation-Date: 2026-12-03 12:13+0000\n"
 "PO-Revision-Date: 2024-11-06 22:00\n"
 "Last-Translator: Zmicier <zmicerturok@gmail.com>\n"
 "Language-Team: Belarusian\n"
@@ -234,15 +234,16 @@ msgid "Automatically set to Large when in Touch Mode"
 msgstr "Аўтаматычнае павелічэнне ў сэнсарным рэжыме"
 
 #: qml/ConfigGeneral.qml:373
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Entries"
 msgctxt "@title:column"
-msgid "Icons"
-msgstr ""
+msgid "Entries"
+msgstr "Запісы"
 
 #: qml/ConfigGeneral.qml:378
 #, fuzzy, kde-format
 #| msgid "Always shown"
-msgctxt "@option:check, This is referring to system tray icons"
+msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
 msgstr "Паказваецца заўсёды"
 
@@ -274,13 +275,13 @@ msgstr ""
 
 #: qml/ConfigGeneral.qml:428
 #, kde-format
-msgctxt "@action:button Restore the default order of System Tray icons"
-msgid "Reset order"
+msgctxt "@action:button Clear the user-defined order of System Tray icons"
+msgid "Clear custom order"
 msgstr ""
 
 #: qml/ConfigGeneral.qml:552
 #, kde-format
-msgctxt "@info:whatsthis %1 is the name of the system tray icon"
+msgctxt "@info:whatsthis %1 is the name of the system tray entry"
 msgid "Reorder %1"
 msgstr ""
 
@@ -331,12 +332,6 @@ msgstr ""
 msgctxt "Some letters with tall characters, ascenders, descenders, etc"
 msgid "AILlmyjgGJP"
 msgstr "AILlmyjgGJP"
-
-#, fuzzy
-#~| msgid "Entries"
-#~ msgctxt "@title:column"
-#~ msgid "Entries"
-#~ msgstr "Запісы"
 
 #~ msgid "Automatically enabled when in Touch Mode"
 #~ msgstr "Аўтаматычна ўключаецца ў сэнсарным рэжыме"

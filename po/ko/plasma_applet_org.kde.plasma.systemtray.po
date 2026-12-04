@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 22:55+0000\n"
+"POT-Creation-Date: 2026-12-03 12:13+0000\n"
 "PO-Revision-Date: 2026-11-21 22:09+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -232,14 +232,14 @@ msgstr "터치 모드에서 자동으로 크게 설정"
 #: qml/ConfigGeneral.qml:373
 #, kde-format
 msgctxt "@title:column"
-msgid "Icons"
-msgstr ""
+msgid "Entries"
+msgstr "항목"
 
 #: qml/ConfigGeneral.qml:378
 #, fuzzy, kde-format
 #| msgctxt "@option:check, This is referring to system tray entries"
 #| msgid "Always show all"
-msgctxt "@option:check, This is referring to system tray icons"
+msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
 msgstr "항상 모두 표시"
 
@@ -271,13 +271,13 @@ msgstr ""
 
 #: qml/ConfigGeneral.qml:428
 #, kde-format
-msgctxt "@action:button Restore the default order of System Tray icons"
-msgid "Reset order"
+msgctxt "@action:button Clear the user-defined order of System Tray icons"
+msgid "Clear custom order"
 msgstr ""
 
 #: qml/ConfigGeneral.qml:552
 #, kde-format
-msgctxt "@info:whatsthis %1 is the name of the system tray icon"
+msgctxt "@info:whatsthis %1 is the name of the system tray entry"
 msgid "Reorder %1"
 msgstr ""
 
@@ -328,10 +328,6 @@ msgstr "항목 %1개가 %2칸으로 표시된 격자"
 msgctxt "Some letters with tall characters, ascenders, descenders, etc"
 msgid "AILlmyjgGJP"
 msgstr "AILlmyjgGJP가힣"
-
-#~ msgctxt "@title:column"
-#~ msgid "Entries"
-#~ msgstr "항목"
 
 #~ msgid "Automatically enabled when in Touch Mode"
 #~ msgstr "터치 모드에서 자동으로 활성화"

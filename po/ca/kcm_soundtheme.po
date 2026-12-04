@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 20:38+0000\n"
-"PO-Revision-Date: 2026-03-11 11:50+0100\n"
+"PO-Revision-Date: 2026-12-03 13:00+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #: kcm_soundtheme.cpp:158
 #, kde-format
@@ -105,30 +105,28 @@ msgid "Preview the demo sound for the theme \"%1\""
 msgstr "Presentació preliminar del so de mostra per al tema «%1»"
 
 #: ui/main.qml:208
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Choose Sound Theme"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove sound theme"
-msgstr "Escolliu un tema de so"
+msgstr "Elimina un tema de so"
 
 #: ui/main.qml:210
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete the active sound theme"
-msgstr ""
+msgstr "No s'ha pogut suprimir el tema de so actiu"
 
 #: ui/main.qml:212
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete system-installed sound themes"
-msgstr ""
+msgstr "No es poden suprimir els temes de so instal·lats al sistema"
 
 #: ui/main.qml:220
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Don’t delete this sound theme"
-msgstr ""
+msgstr "No suprimiu aquest tema de so"
 
 #: ui/main.qml:254
 #, kde-format

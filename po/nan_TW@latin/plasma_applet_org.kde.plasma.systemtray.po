@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 22:55+0000\n"
+"POT-Creation-Date: 2026-12-03 12:13+0000\n"
 "PO-Revision-Date: 2026-07-23 02:31+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Min Nan Chinese Latin <zh-l10n@lists.slat.org>\n"
@@ -223,12 +223,12 @@ msgstr ""
 #: qml/ConfigGeneral.qml:373
 #, kde-format
 msgctxt "@title:column"
-msgid "Icons"
+msgid "Entries"
 msgstr ""
 
 #: qml/ConfigGeneral.qml:378
 #, kde-format
-msgctxt "@option:check, This is referring to system tray icons"
+msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
 msgstr ""
 
@@ -260,13 +260,13 @@ msgstr ""
 
 #: qml/ConfigGeneral.qml:428
 #, kde-format
-msgctxt "@action:button Restore the default order of System Tray icons"
-msgid "Reset order"
+msgctxt "@action:button Clear the user-defined order of System Tray icons"
+msgid "Clear custom order"
 msgstr ""
 
 #: qml/ConfigGeneral.qml:552
 #, kde-format
-msgctxt "@info:whatsthis %1 is the name of the system tray icon"
+msgctxt "@info:whatsthis %1 is the name of the system tray entry"
 msgid "Reorder %1"
 msgstr ""
 

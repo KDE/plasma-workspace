@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 11:08+0000\n"
-"PO-Revision-Date: 2026-12-01 06:22+0100\n"
+"POT-Creation-Date: 2026-12-03 14:06+0000\n"
+"PO-Revision-Date: 2026-12-03 05:37+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -58,7 +58,7 @@ msgstr "ბოლო ფაილების დავიწყება"
 msgid "Edit Application…"
 msgstr "აპლიკაციის ჩასწორება…"
 
-#: actionlist.cpp:425
+#: actionlist.cpp:466
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
@@ -119,41 +119,40 @@ msgid "Favorites"
 msgstr "რჩეულები"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:20
-#, fuzzy, kde-format
-#| msgid "Applications"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Show applications as:"
-msgstr "აპლიკაციები"
+msgstr "აპლიკაციის ჩვენება, როგორც:"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:25
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name only"
-msgstr ""
+msgstr "მხოლოდ სახელი"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:26
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description only"
-msgstr ""
+msgstr "მხოლოდ აღწერა"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:27
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
-msgstr ""
+msgstr "სახელი (აღწერა)"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:28
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
-msgstr ""
+msgstr "აღწერა (სახელი)"
 
 #: qml/FormEntries/HighlightNewEntry.qml:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
-msgstr ""
+msgstr "ახლად დაყენებული აპლიკაციების გამოკვეთა"
 
 #: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
 #, kde-format
@@ -165,31 +164,31 @@ msgstr "ხატულა:"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
-msgstr ""
+msgstr "ტექსტური ჭდე:"
 
 #: qml/FormEntries/MenuLabelEntry.qml:29
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
-msgstr ""
+msgstr "ტექსტური ჭდის დასამატებლად აკრიფეთ აქ"
 
 #: qml/FormEntries/MenuLabelEntry.qml:36
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
-msgstr ""
+msgstr "მენიუს ჭდის საწყის მნიშვნელობაზე დაბრუნება"
 
 #: qml/FormEntries/MenuLabelEntry.qml:43
 #, kde-format
 msgctxt "@info"
 msgid "A text label cannot be set when the Panel is vertical."
-msgstr ""
+msgstr "ტექსტური ჭდის დაყენება მაშინ, როცა პანელი ვერტიკალურია, შეუძლებელია."
 
 #: qml/FormEntries/SortEntry.qml:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
-msgstr ""
+msgstr "აპლიკაციების დალაგება ანბანის მიხედვით"
 
 #: qml/FormEntries/SortEntry.qml:27
 #, kde-format
@@ -198,6 +197,8 @@ msgid ""
 "This doesn't affect how applications are sorted in either search results or "
 "the favorites page."
 msgstr ""
+"ეს არ ეხება იმას, როგორ ლაგდება აპლიკაციები ძებნის შედეგების ან რჩეულების "
+"გვერდზე."
 
 #: qml/IconButton.qml:41
 #, kde-format

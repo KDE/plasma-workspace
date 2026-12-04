@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2024-09-25 05:40+0200\n"
+"PO-Revision-Date: 2026-12-03 05:37+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -32,20 +32,19 @@ msgstr "Temuri.doghonadze@gmail.com"
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Restart"
-msgstr ""
+msgstr "გადატვირთვა შეუძლებელია"
 
 #: ../startkde/plasma-shutdown/shutdown.cpp:120
-#, fuzzy, kde-format
-#| msgid "Shut Down"
+#, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Shut Down"
-msgstr "გამორთვა"
+msgstr "გამორთვა შეუძლებელია"
 
 #: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@info:status"
 msgid "An unknown application is currently preventing it."
-msgstr ""
+msgstr "ამას ხელს უცნობი აპლიკაცია უშლის."
 
 #: logout.cpp:260
 #, kde-format

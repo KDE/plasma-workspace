@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: kcm_cursortheme\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2026-06-13 05:22-0300\n"
+"PO-Revision-Date: 2026-12-03 09:05-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.04.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #. i18n: ectx: label, entry (cursorTheme), group (Mouse)
 #: cursorthemesettings.kcfg:9
@@ -236,7 +236,7 @@ msgstr "Saltitante"
 msgctxt ""
 "@option:radio a spinning busy indicator graphic from the pointer theme"
 msgid "Busy spinner"
-msgstr ""
+msgstr "Indicador de atividade"
 
 #: ui/LaunchFeedbackDialog.qml:109
 #, kde-format

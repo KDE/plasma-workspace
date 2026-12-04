@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 22:55+0000\n"
-"PO-Revision-Date: 2026-11-19 09:27+0200\n"
+"POT-Creation-Date: 2026-12-03 12:13+0000\n"
+"PO-Revision-Date: 2026-12-03 09:37+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -234,14 +234,14 @@ msgstr "У режимі сенсорного керування буде авт�
 #: qml/ConfigGeneral.qml:373
 #, kde-format
 msgctxt "@title:column"
-msgid "Icons"
-msgstr ""
+msgid "Entries"
+msgstr "Записи"
 
 #: qml/ConfigGeneral.qml:378
 #, fuzzy, kde-format
-#| msgctxt "@option:check, This is referring to system tray entries"
+#| msgctxt "@option:check, This is referring to system tray icons"
 #| msgid "Always show all"
-msgctxt "@option:check, This is referring to system tray icons"
+msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
 msgstr "Завжди показувати усе"
 
@@ -249,13 +249,13 @@ msgstr "Завжди показувати усе"
 #, kde-format
 msgctxt "@action:button"
 msgid "Search"
-msgstr ""
+msgstr "Шукати"
 
 #: qml/ConfigGeneral.qml:397
 #, kde-format
 msgctxt "@title:menu Submenu for choosing how System Tray icons are ordered"
 msgid "Icon order"
-msgstr ""
+msgstr "Порядок піктограм"
 
 #: qml/ConfigGeneral.qml:413
 #, kde-format
@@ -263,25 +263,29 @@ msgctxt ""
 "@item:inlistbox Icons are grouped by category and sorted alphabetically "
 "within each category"
 msgid "Alphabetical by category"
-msgstr ""
+msgstr "За абеткою за категоріями"
 
 #: qml/ConfigGeneral.qml:421
 #, kde-format
 msgctxt "@item:inlistbox Icons are freely reordered by the user"
 msgid "Custom order"
-msgstr ""
+msgstr "Нетиповий порядок"
 
 #: qml/ConfigGeneral.qml:428
-#, kde-format
-msgctxt "@action:button Restore the default order of System Tray icons"
-msgid "Reset order"
-msgstr ""
+#, fuzzy, kde-format
+#| msgctxt "@item:inlistbox Icons are freely reordered by the user"
+#| msgid "Custom order"
+msgctxt "@action:button Clear the user-defined order of System Tray icons"
+msgid "Clear custom order"
+msgstr "Нетиповий порядок"
 
 #: qml/ConfigGeneral.qml:552
-#, kde-format
-msgctxt "@info:whatsthis %1 is the name of the system tray icon"
+#, fuzzy, kde-format
+#| msgctxt "@info:whatsthis %1 is the name of the system tray icon"
+#| msgid "Reorder %1"
+msgctxt "@info:whatsthis %1 is the name of the system tray entry"
 msgid "Reorder %1"
-msgstr ""
+msgstr "Перевпорядкувати %1"
 
 #: qml/ExpandedRepresentation.qml:60
 #, kde-format
@@ -332,8 +336,12 @@ msgid "AILlmyjgGJP"
 msgstr "ОДЛВдлоадбаА"
 
 #~ msgctxt "@title:column"
-#~ msgid "Entries"
-#~ msgstr "Записи"
+#~ msgid "Icons"
+#~ msgstr "Піктограми"
+
+#~ msgctxt "@action:button Restore the default order of System Tray icons"
+#~ msgid "Reset order"
+#~ msgstr "Скинути порядок"
 
 #~ msgid "Automatically enabled when in Touch Mode"
 #~ msgstr "Автоматично вмикається у режимі сенсорного керування"

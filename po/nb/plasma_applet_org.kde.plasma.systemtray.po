@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 22:55+0000\n"
+"POT-Creation-Date: 2026-12-03 12:13+0000\n"
 "PO-Revision-Date: 2026-01-18 20:46+0100\n"
 "Last-Translator: Martin Hansen <mh306602@gmail.com>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -246,14 +246,14 @@ msgstr "Automatisk satt til «stor» i trykkskjerm-modus"
 #: qml/ConfigGeneral.qml:373
 #, kde-format
 msgctxt "@title:column"
-msgid "Icons"
+msgid "Entries"
 msgstr ""
 
 #: qml/ConfigGeneral.qml:378
 #, fuzzy, kde-format
 #| msgctxt "@option:check, This is referring to system tray entries"
 #| msgid "Always show all"
-msgctxt "@option:check, This is referring to system tray icons"
+msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
 msgstr "Vis alltid alle"
 
@@ -285,13 +285,13 @@ msgstr ""
 
 #: qml/ConfigGeneral.qml:428
 #, kde-format
-msgctxt "@action:button Restore the default order of System Tray icons"
-msgid "Reset order"
+msgctxt "@action:button Clear the user-defined order of System Tray icons"
+msgid "Clear custom order"
 msgstr ""
 
 #: qml/ConfigGeneral.qml:552
 #, kde-format
-msgctxt "@info:whatsthis %1 is the name of the system tray icon"
+msgctxt "@info:whatsthis %1 is the name of the system tray entry"
 msgid "Reorder %1"
 msgstr ""
 
@@ -342,7 +342,3 @@ msgstr "Rutenett med %1 ikoner og %2 kolonner"
 msgctxt "Some letters with tall characters, ascenders, descenders, etc"
 msgid "AILlmyjgGJP"
 msgstr "AÅILlmyjgGJP"
-
-#~ msgctxt "@title:column"
-#~ msgid "Entries"
-#~ msgstr "Oppføringer"

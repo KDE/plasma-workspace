@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 22:55+0000\n"
-"PO-Revision-Date: 2026-11-25 13:42+0100\n"
+"POT-Creation-Date: 2026-12-03 12:13+0000\n"
+"PO-Revision-Date: 2026-12-03 05:39+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -236,28 +236,28 @@ msgstr "შეხების რეჟიმში ავტომატურ�
 #: qml/ConfigGeneral.qml:373
 #, kde-format
 msgctxt "@title:column"
-msgid "Icons"
-msgstr ""
+msgid "Entries"
+msgstr "ჩანაწერები"
 
 #: qml/ConfigGeneral.qml:378
 #, fuzzy, kde-format
-#| msgctxt "@option:check, This is referring to system tray entries"
+#| msgctxt "@option:check, This is referring to system tray icons"
 #| msgid "Always show all"
-msgctxt "@option:check, This is referring to system tray icons"
+msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
-msgstr "ყოველთვის ყველაფრის ჩვენება"
+msgstr "ყოველთვის ყველას ჩვენება"
 
 #: qml/ConfigGeneral.qml:390
 #, kde-format
 msgctxt "@action:button"
 msgid "Search"
-msgstr ""
+msgstr "ძებნა"
 
 #: qml/ConfigGeneral.qml:397
 #, kde-format
 msgctxt "@title:menu Submenu for choosing how System Tray icons are ordered"
 msgid "Icon order"
-msgstr ""
+msgstr "ხატულების მიმდევრობა"
 
 #: qml/ConfigGeneral.qml:413
 #, kde-format
@@ -265,25 +265,29 @@ msgctxt ""
 "@item:inlistbox Icons are grouped by category and sorted alphabetically "
 "within each category"
 msgid "Alphabetical by category"
-msgstr ""
+msgstr "ანბანით კატეგორიების მიხედვით"
 
 #: qml/ConfigGeneral.qml:421
 #, kde-format
 msgctxt "@item:inlistbox Icons are freely reordered by the user"
 msgid "Custom order"
-msgstr ""
+msgstr "მორგებული დალაგება"
 
 #: qml/ConfigGeneral.qml:428
-#, kde-format
-msgctxt "@action:button Restore the default order of System Tray icons"
-msgid "Reset order"
-msgstr ""
+#, fuzzy, kde-format
+#| msgctxt "@item:inlistbox Icons are freely reordered by the user"
+#| msgid "Custom order"
+msgctxt "@action:button Clear the user-defined order of System Tray icons"
+msgid "Clear custom order"
+msgstr "მორგებული დალაგება"
 
 #: qml/ConfigGeneral.qml:552
-#, kde-format
-msgctxt "@info:whatsthis %1 is the name of the system tray icon"
+#, fuzzy, kde-format
+#| msgctxt "@info:whatsthis %1 is the name of the system tray icon"
+#| msgid "Reorder %1"
+msgctxt "@info:whatsthis %1 is the name of the system tray entry"
 msgid "Reorder %1"
-msgstr ""
+msgstr "%1-ის თავიდან დალაგება"
 
 #: qml/ExpandedRepresentation.qml:60
 #, kde-format
@@ -334,8 +338,12 @@ msgid "AILlmyjgGJP"
 msgstr "AILlmyjgGJP"
 
 #~ msgctxt "@title:column"
-#~ msgid "Entries"
-#~ msgstr "ჩანაწერები"
+#~ msgid "Icons"
+#~ msgstr "ხატულები"
+
+#~ msgctxt "@action:button Restore the default order of System Tray icons"
+#~ msgid "Reset order"
+#~ msgstr "დალაგების ჩამოყრა"
 
 #~ msgid "Automatically enabled when in Touch Mode"
 #~ msgstr "შეხების რეჟიმში ავტომატურადაა ჩართული"

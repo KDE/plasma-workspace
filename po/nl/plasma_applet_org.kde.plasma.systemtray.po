@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 22:55+0000\n"
-"PO-Revision-Date: 2026-11-18 13:46+0100\n"
+"POT-Creation-Date: 2026-12-03 12:13+0000\n"
+"PO-Revision-Date: 2026-12-03 17:53+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -236,14 +236,14 @@ msgstr "Automatisch instellen op groot wanneer in aanraakmodus"
 #: qml/ConfigGeneral.qml:373
 #, kde-format
 msgctxt "@title:column"
-msgid "Icons"
-msgstr ""
+msgid "Entries"
+msgstr "Items"
 
 #: qml/ConfigGeneral.qml:378
 #, fuzzy, kde-format
-#| msgctxt "@option:check, This is referring to system tray entries"
+#| msgctxt "@option:check, This is referring to system tray icons"
 #| msgid "Always show all"
-msgctxt "@option:check, This is referring to system tray icons"
+msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
 msgstr "Altijd alles tonen"
 
@@ -251,13 +251,13 @@ msgstr "Altijd alles tonen"
 #, kde-format
 msgctxt "@action:button"
 msgid "Search"
-msgstr ""
+msgstr "Zoeken"
 
 #: qml/ConfigGeneral.qml:397
 #, kde-format
 msgctxt "@title:menu Submenu for choosing how System Tray icons are ordered"
 msgid "Icon order"
-msgstr ""
+msgstr "Volgorde van pictogrammen"
 
 #: qml/ConfigGeneral.qml:413
 #, kde-format
@@ -265,25 +265,29 @@ msgctxt ""
 "@item:inlistbox Icons are grouped by category and sorted alphabetically "
 "within each category"
 msgid "Alphabetical by category"
-msgstr ""
+msgstr "Alfabetisch op categorie"
 
 #: qml/ConfigGeneral.qml:421
 #, kde-format
 msgctxt "@item:inlistbox Icons are freely reordered by the user"
 msgid "Custom order"
-msgstr ""
+msgstr "Op aangepaste volgorde"
 
 #: qml/ConfigGeneral.qml:428
-#, kde-format
-msgctxt "@action:button Restore the default order of System Tray icons"
-msgid "Reset order"
-msgstr ""
+#, fuzzy, kde-format
+#| msgctxt "@item:inlistbox Icons are freely reordered by the user"
+#| msgid "Custom order"
+msgctxt "@action:button Clear the user-defined order of System Tray icons"
+msgid "Clear custom order"
+msgstr "Op aangepaste volgorde"
 
 #: qml/ConfigGeneral.qml:552
-#, kde-format
-msgctxt "@info:whatsthis %1 is the name of the system tray icon"
+#, fuzzy, kde-format
+#| msgctxt "@info:whatsthis %1 is the name of the system tray icon"
+#| msgid "Reorder %1"
+msgctxt "@info:whatsthis %1 is the name of the system tray entry"
 msgid "Reorder %1"
-msgstr ""
+msgstr "%1 opnieuw ordenen"
 
 #: qml/ExpandedRepresentation.qml:60
 #, kde-format
@@ -334,8 +338,12 @@ msgid "AILlmyjgGJP"
 msgstr "AILlmyjgGJP"
 
 #~ msgctxt "@title:column"
-#~ msgid "Entries"
-#~ msgstr "Items"
+#~ msgid "Icons"
+#~ msgstr "Pictogrammen"
+
+#~ msgctxt "@action:button Restore the default order of System Tray icons"
+#~ msgid "Reset order"
+#~ msgstr "Volgorde resetten"
 
 #~ msgid "Automatically enabled when in Touch Mode"
 #~ msgstr "Automatisch inschakelen wanneer in aanraakmodus"

@@ -2,133 +2,137 @@
 # Copyright (C) 2003, 2004, 2005, 2006 Free Software Foundation, Inc.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
 #
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
-"Project-Id-Version: kcmstyle\n"
+"Project-Id-Version: kcm_style\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2006-03-05 12:04+0100\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-20 15:25+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.10.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: gtkpage.cpp:83
 #, kde-format
 msgid "%1 is not a valid GTK Theme archive."
-msgstr ""
+msgstr "%1 yaroqli GTK mavzusi arxivi emas."
 
 #: kcmstyle.cpp:117
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: Cannot install a style from a remote location."
 msgstr ""
+"Örnatiş muvaffaqiyatsiz tugadi: Masofaviy joylaşuvdan uslubni örnatib "
+"bölmaydi."
 
 #: kcmstyle.cpp:123
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: The style file could not be read."
-msgstr ""
+msgstr "Örnatiş muvaffaqiyatsiz tugadi: Uslub faylini öqib bölmadi."
 
 #: kcmstyle.cpp:128
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: The style file does not contain any data."
-msgstr ""
+msgstr "Örnatiş muvaffaqiyatsiz tugadi: Uslub faylida heç qanday maʼlumot yöq."
 
 #: kcmstyle.cpp:134
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: The style file could not be unpacked."
 msgstr ""
+"Örnatiş muvaffaqiyatsiz tugadi: Uslub faylini arxivdan çiqarib bölmadi."
 
 #: kcmstyle.cpp:144
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: The style could not be found."
-msgstr ""
+msgstr "Örnatiş muvaffaqiyatsiz tugadi: Uslub topilmadi."
 
 #: kcmstyle.cpp:148
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: The selected file is not a valid Union style."
 msgstr ""
+"Örnatiş muvaffaqiyatsiz tugadi: Tanlangan fayl yaroqli Union uslubi emas."
 
 #: kcmstyle.cpp:151
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: The selected style is not supported."
-msgstr ""
+msgstr "Örnatiş muvaffaqiyatsiz tugadi: Tanlangan uslub qöllab-quvvatlanmaydi."
 
 #: kcmstyle.cpp:165
 #, kde-format
 msgctxt "@info:status"
 msgid "Installing “%1” failed: The style is already installed."
-msgstr ""
+msgstr "“%1” ni örnatiş muvaffaqiyatsiz tugadi: Uslub allaqaçon örnatilgan."
 
 #: kcmstyle.cpp:170
 #, kde-format
 msgctxt "@info:status"
 msgid "Installing “%1” failed: Permission was denied."
-msgstr ""
+msgstr "“%1” ni örnatiş muvaffaqiyatsiz tugadi: Ruxsat berilmadi."
 
 #: kcmstyle.cpp:174
 #, kde-format
 msgctxt "@info:status"
 msgid "Installing “%1” failed: %2"
-msgstr ""
+msgstr "“%1” ni örnatiş muvaffaqiyatsiz tugadi: %2"
 
 #: kcmstyle.cpp:179
 #, kde-format
 msgctxt "@info:status"
 msgid "Successfully installed “%1”."
-msgstr ""
+msgstr "“%1” muvaffaqiyatli örnatildi."
 
 #: kcmstyle.cpp:192
 #, kde-format
 msgctxt "@info:status"
 msgid "Uninstall failed: The style with ID “%1” could not be found."
-msgstr ""
+msgstr "Öçiriş muvaffaqiyatsiz tugadi: “%1” identifikatorli uslub topilmadi."
 
 #: kcmstyle.cpp:202
 #, kde-format
 msgctxt "@info:status"
 msgid "Uninstalling “%1” failed: Permission was denied."
-msgstr ""
+msgstr "“%1” ni öçiriş muvaffaqiyatsiz tugadi: Ruxsat berilmadi."
 
 #: kcmstyle.cpp:204
 #, kde-format
 msgctxt "@info:status"
 msgid "Uninstalling “%1” failed: The style is not installed."
-msgstr ""
+msgstr "“%1” ni öçiriş muvaffaqiyatsiz tugadi: Uslub örnatilmagan."
 
 #: kcmstyle.cpp:206
 #, kde-format
 msgctxt "@info:status"
 msgid "Uninstalling “%1” failed: The style is in use."
-msgstr ""
+msgstr "“%1” ni öçiriş muvaffaqiyatsiz tugadi: Uslub ayni paytda işlatilmoqda."
 
 #: kcmstyle.cpp:208
 #, kde-format
 msgctxt "@info:status"
 msgid "Uninstalling “%1” failed: %2"
-msgstr ""
+msgstr "“%1” ni öçiriş muvaffaqiyatsiz tugadi: %2"
 
 #: kcmstyle.cpp:223
 #, kde-format
 msgctxt "@info:status"
 msgid "Could not uninstall styles:\n"
-msgstr ""
+msgstr "Uslublarni öçirib bölmadi:\n"
 
 #: kcmstyle.cpp:226
 #, kde-format
 msgctxt "@info:status"
 msgid "Successfully uninstalled “%1” but could not uninstall others:\n"
-msgstr ""
+msgstr "“%1” muvaffaqiyatli öçirildi, ammo boşqalarini öçirib bölmadi:\n"
 
 #: kcmstyle.cpp:229
 #, kde-format
@@ -137,194 +141,187 @@ msgid "Successfully uninstalled %1 style but could not uninstall others:\n"
 msgid_plural ""
 "Successfully uninstalled %1 styles but could not uninstall others:\n"
 msgstr[0] ""
+"%1 ta uslub muvaffaqiyatli öçirildi, ammo boşqalarini öçirib bölmadi:\n"
+msgstr[1] ""
+"%1 ta uslub muvaffaqiyatli öçirildi, ammo boşqalarini öçirib bölmadi:\n"
 
 #: kcmstyle.cpp:240
 #, kde-format
 msgctxt "@info:status"
 msgid "Successfully uninstalled “%1”."
-msgstr ""
+msgstr "“%1” muvaffaqiyatli öçirildi."
 
 #: kcmstyle.cpp:242
 #, kde-format
 msgctxt "@info:status"
 msgid "Successfully uninstalled %1 style"
 msgid_plural "Successfully uninstalled %1 styles."
-msgstr[0] ""
+msgstr[0] "%1 ta uslub muvaffaqiyatli öçirildi"
+msgstr[1] "%1 ta uslub muvaffaqiyatli öçirildi."
 
 #: kcmstyle.cpp:306 kcmstyle.cpp:313
 #, kde-format
 msgid "There was an error loading the configuration dialog for this style."
-msgstr "Ushbu uslub uchun moslash oynasini yuklashda xato roʻy berdi."
+msgstr "Uşbu uslubning sozlamalar oynasini yuklaşda xato röy berdi."
 
 #: kcmstyle.cpp:420
 #, kde-format
 msgid "Failed to apply selected style '%1'."
-msgstr ""
+msgstr "Tanlangan '%1' uslubini qöllab bölmadi."
 
 #: styleconfdialog.cpp:21
 #, kde-format
 msgid "Configure %1"
-msgstr "%1 moslamasi"
+msgstr "%1 ni sozlaş"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_1)
 #: stylepreview.ui:33
 #, kde-format
 msgid "Tab 1"
-msgstr "Tab 1"
+msgstr "Varaq 1"
 
 #. i18n: ectx: property (format), widget (QProgressBar, progressBar)
 #: stylepreview.ui:65
 #, no-c-format, kde-format
 msgid "%p%"
-msgstr ""
+msgstr "%p%"
 
 #. i18n: ectx: property (text), widget (QPushButton, pushButton)
 #: stylepreview.ui:85
-#, fuzzy, kde-format
-#| msgid "Button"
+#, kde-format
 msgid "Button"
 msgstr "Tugma"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBox)
 #: stylepreview.ui:99
-#, fuzzy, kde-format
-#| msgid "Combobox"
+#, kde-format
 msgid "Combo box"
-msgstr "Tanlash roʻyxati"
+msgstr "Oçiluvçi röyxat"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox)
 #: stylepreview.ui:109
 #, kde-format
 msgid "Checkbox"
-msgstr "Belgilash katagi"
+msgstr "Belgilaş katagi"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton_2)
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton_1)
 #: stylepreview.ui:119 stylepreview.ui:129
 #, kde-format
 msgid "Radio button"
-msgstr "Tanlash tugmasi"
+msgstr "Tanlaş tugmasi"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, lineEdit)
 #: stylepreview.ui:138
-#, fuzzy, kde-format
-#| msgid "Text Only"
+#, kde-format
 msgid "Text Field"
-msgstr "Faqat matn"
+msgstr "Matn maydoni"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_2)
 #: stylepreview.ui:146
 #, kde-format
 msgid "Tab 2"
-msgstr "Tab 2"
+msgstr "Varaq 2"
 
 #. i18n: ectx: label, entry (widgetStyle), group (KDE)
 #: stylesettings.kcfg:9
-#, fuzzy, kde-format
-#| msgid "Application Level"
+#, kde-format
 msgid "Application style"
-msgstr "Dastur darajasi"
+msgstr "Ilova uslubi"
 
 #. i18n: ectx: label, entry (unionStyle), group (KDE)
 #: stylesettings.kcfg:13
 #, kde-format
 msgid "Union Style ID"
-msgstr ""
+msgstr "Union uslubi ID si"
 
 #. i18n: ectx: label, entry (iconsOnButtons), group (KDE)
 #: stylesettings.kcfg:17
-#, fuzzy, kde-format
-#| msgid "Sho&w icons on buttons"
+#, kde-format
 msgid "Show icons on buttons"
-msgstr "&Tugmalarda nishonchalarni koʻrsatish"
+msgstr "Tugmalarda belgilarni körsatiş"
 
 #. i18n: ectx: label, entry (iconsInMenus), group (KDE)
 #: stylesettings.kcfg:21
-#, fuzzy, kde-format
-#| msgid "Sho&w icons on buttons"
+#, kde-format
 msgid "Show icons in menus"
-msgstr "&Tugmalarda nishonchalarni koʻrsatish"
+msgstr "Menyularda belgilarni körsatiş"
 
 #. i18n: ectx: label, entry (colorizeAdwaita), group (KDE)
 #: stylesettings.kcfg:25
 #, kde-format
 msgid "Colorize Adwaita apps"
-msgstr ""
+msgstr "Adwaita ilovalarini ranglaş"
 
 #. i18n: ectx: label, entry (toolButtonStyle), group (Toolbar style)
 #: stylesettings.kcfg:31
 #, kde-format
 msgid "Main toolbar label"
-msgstr ""
+msgstr "Asosiy asboblar paneli yorliği"
 
 #. i18n: ectx: label, entry (toolButtonStyleOtherToolbars), group (Toolbar style)
 #: stylesettings.kcfg:35
 #, kde-format
 msgid "Secondary toolbar label"
-msgstr ""
+msgstr "Ikkilamçi asboblar paneli yorliği"
 
 #: ui/EffectSettingsPopup.qml:19
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Icons and Toolbars"
-msgstr ""
+msgstr "Belgilar va asboblar panellarini sozlaş"
 
 #: ui/EffectSettingsPopup.qml:36
-#, fuzzy, kde-format
-#| msgid "Sho&w icons on buttons"
+#, kde-format
 msgid "Show icons:"
-msgstr "&Tugmalarda nishonchalarni koʻrsatish"
+msgstr "Belgilarni körsatiş:"
 
 #: ui/EffectSettingsPopup.qml:37
-#, fuzzy, kde-format
-#| msgid "Radio button"
+#, kde-format
 msgid "On buttons"
-msgstr "Tanlash tugmasi"
+msgstr "Tugmalarda"
 
 #: ui/EffectSettingsPopup.qml:48
 #, kde-format
 msgid "In menus"
-msgstr ""
+msgstr "Menyularda"
 
 #: ui/EffectSettingsPopup.qml:60
 #, kde-format
 msgid "Main toolbar label:"
-msgstr ""
+msgstr "Asosiy asboblar paneli yorliği:"
 
 #: ui/EffectSettingsPopup.qml:62
 #, kde-format
 msgid "None"
-msgstr ""
+msgstr "Yöq"
 
 #: ui/EffectSettingsPopup.qml:63
-#, fuzzy, kde-format
-#| msgid "Text Only"
+#, kde-format
 msgid "Text only"
 msgstr "Faqat matn"
 
 #: ui/EffectSettingsPopup.qml:64
-#, fuzzy, kde-format
-#| msgid "Text Alongside Icons"
+#, kde-format
 msgid "Beside icons"
-msgstr "Matn nishonchalar yonida"
+msgstr "Belgilar yonida"
 
 #: ui/EffectSettingsPopup.qml:65
-#, fuzzy, kde-format
-#| msgid "Text Under Icons"
+#, kde-format
 msgid "Below icon"
-msgstr "Matn nishonchalar pastida"
+msgstr "Belgi ostida"
 
 #: ui/EffectSettingsPopup.qml:80
 #, kde-format
 msgid "Secondary toolbar label:"
-msgstr ""
+msgstr "Ikkilamçi asboblar paneli yorliği:"
 
 #: ui/GtkStylePage.qml:19
 #, fuzzy, kde-format
-#| msgid "Application Level"
+#| msgid "GNOME/GTK Application Style"
 msgctxt "@title:window page title"
 msgid "GNOME/GTK Application Style"
-msgstr "Dastur darajasi"
+msgstr "GNOME/GTK ilova uslubi"
 
 #: ui/GtkStylePage.qml:44
 #, kde-format
@@ -333,30 +330,33 @@ msgid ""
 "This theme does not support GTK %1. Applications built with those versions "
 "will fall back to GTK defaults."
 msgstr ""
+"Uşbu mavzu GTK %1 ni qöllab-quvvatlamaydi. Öşa versiyalarda yaratilgan "
+"ilovalar GTK ning andoza körinişiga qaytadi."
 
 #: ui/GtkStylePage.qml:51
 #, kde-format
 msgctxt "@action:button"
 msgid "Install from File…"
-msgstr ""
+msgstr "Fayldan örnatiş…"
 
 #: ui/GtkStylePage.qml:56
 #, kde-format
 msgctxt "@action:button"
 msgid "Get New…"
-msgstr ""
+msgstr "Yangilarini oliş…"
 
 #: ui/GtkStylePage.qml:69
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "GTK theme:"
 msgctxt "@label:listbox with trailing buttons"
 msgid "GTK theme:"
-msgstr ""
+msgstr "GTK mavzusi:"
 
 #: ui/GtkStylePage.qml:100
 #, kde-format
 msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
 msgid "GTK %1"
-msgstr ""
+msgstr "GTK %1"
 
 #: ui/GtkStylePage.qml:111
 #, kde-format
@@ -366,51 +366,54 @@ msgstr ""
 
 #: ui/GtkStylePage.qml:126
 #, fuzzy, kde-format
-#| msgid "Preview"
+#| msgid "Preview…"
 msgctxt "@action:button opens gtk preview window"
 msgid "Preview…"
-msgstr "Koʻrib chiqish"
+msgstr "Oldindan köriş…"
 
 #: ui/GtkStylePage.qml:132
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Preview supports GTK4 themes only"
 msgctxt "@info:tooltip for disabled preview button"
 msgid "Preview supports GTK4 themes only"
-msgstr ""
+msgstr "Oldindan köriş faqat GTK4 mavzularini qöllab-quvvatlaydi"
 
 #: ui/GtkStylePage.qml:140
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Apply the Plasma color-scheme to Adwaita styled GTK 4 apps."
 msgctxt "@option:check"
 msgid "Apply Plasma color scheme to Adwaita applications"
-msgstr ""
+msgstr "Adwaita uslubidagi GTK 4 ilovalariga Plasma rang sxemasini qöllaş."
 
 #: ui/GtkStylePage.qml:157
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Select GTK Theme Archive"
 msgctxt "@title:window dialog title"
 msgid "Select GTK Theme Archive"
-msgstr ""
+msgstr "GTK mavzusi arxivini tanlang"
 
 #: ui/GtkStylePage.qml:159
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
 msgctxt "@label file type filter, don't translate extensions"
 msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
-msgstr ""
+msgstr "GTK mavzusi arxivi (*.tar.xz *.tar.gz *.tar.bz2)"
 
 #: ui/main.qml:85
 #, kde-format
 msgctxt "@action:button"
 msgid "Install From File…"
-msgstr ""
+msgstr "Fayldan örnatiş…"
 
 #: ui/main.qml:90
 #, kde-format
 msgid "Configure Icons and Toolbars…"
-msgstr ""
+msgstr "Belgilar va asboblar panellarini sozlaş…"
 
 #: ui/main.qml:108
-#, fuzzy, kde-format
-#| msgid "Con&figure..."
+#, kde-format
 msgid "Configure GNOME/GTK Application Style…"
-msgstr "&Moslash..."
+msgstr "GNOME/GTK ilova uslubini sozlaş…"
 
 #: ui/main.qml:170
 #, kde-format
@@ -419,348 +422,100 @@ msgid ""
 "This style is using the Union style engine which is still under development. "
 "Some things may look or behave incorrectly when using this style."
 msgstr ""
+"Uşbu uslub hali işlab çiqilayotgan Union uslub mexanizmidan foydalanadi. "
+"Uşbu uslubdan foydalanganda baʼzi narsalar notöğri körinişi yoki notöğri "
+"işlaşi mumkin."
 
 #: ui/main.qml:174
-#, fuzzy, kde-format
-#| msgid "Con&figure..."
+#, kde-format
 msgid "Configure Style…"
-msgstr "&Moslash..."
+msgstr "Uslubni sozlaş…"
 
 #: ui/main.qml:182
 #, kde-format
 msgctxt "@action:button"
 msgid "Uninstall…"
-msgstr ""
+msgstr "Öçiriş…"
 
 #: ui/main.qml:184
 #, kde-format
 msgctxt "@action:button"
 msgid "Cannot uninstall system-installed styles."
-msgstr ""
+msgstr "Tizim tomonidan örnatilgan uslublarni öçirib bölmaydi."
 
 #: ui/main.qml:186
 #, kde-format
 msgctxt "@action:button"
 msgid "Can only uninstall Union styles."
-msgstr ""
+msgstr "Faqat Union uslublarini öçiriş mumkin."
 
 #: ui/main.qml:199
 #, kde-format
 msgid "Do not uninstall this style."
-msgstr ""
+msgstr "Uşbu uslubni öçirmaslik."
 
 #: ui/main.qml:245
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Choose Union Style to Install"
-msgstr ""
+msgstr "Örnatiş uçun Union uslubini tanlang"
 
 #: ui/main.qml:246
 #, kde-format
 msgctxt "@action:button"
 msgid "Install"
-msgstr ""
+msgstr "Örnatiş"
 
 #: ui/UnionThumbnailItem.qml:25
-#, fuzzy, kde-format
-#| msgid "Tab 1"
+#, kde-format
 msgctxt "@title:tab"
 msgid "Tab 1"
-msgstr "Tab 1"
+msgstr "Varaq 1"
 
 #: ui/UnionThumbnailItem.qml:29
-#, fuzzy, kde-format
-#| msgid "Tab 2"
+#, kde-format
 msgctxt "@title:tab"
 msgid "Tab 2"
-msgstr "Tab 2"
+msgstr "Varaq 2"
 
 #: ui/UnionThumbnailItem.qml:50
-#, fuzzy, kde-format
-#| msgid "Checkbox"
+#, kde-format
 msgctxt "@option:check"
 msgid "Checkbox"
-msgstr "Belgilash katagi"
+msgstr "Belgilaş katagi"
 
 #: ui/UnionThumbnailItem.qml:56 ui/UnionThumbnailItem.qml:62
-#, fuzzy, kde-format
-#| msgid "Radio button"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Radio Button"
-msgstr "Tanlash tugmasi"
+msgstr "Radio tugma"
 
 #: ui/UnionThumbnailItem.qml:84
-#, fuzzy, kde-format
-#| msgid "Combobox"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Combo Box"
-msgstr "Tanlash roʻyxati"
+msgstr "Oçiluvçi röyxat"
 
 #: ui/UnionThumbnailItem.qml:85
-#, fuzzy, kde-format
-#| msgid "Combobox"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Combo Box Item"
-msgstr "Tanlash roʻyxati"
+msgstr "Oçiluvçi röyxat elementi"
 
 #: ui/UnionThumbnailItem.qml:94
-#, fuzzy, kde-format
-#| msgid "Button"
+#, kde-format
 msgctxt "@action:button"
 msgid "Button"
 msgstr "Tugma"
 
 #: ui/UnionThumbnailItem.qml:107
-#, fuzzy, kde-format
-#| msgid "Text Only"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Text Field"
-msgstr "Faqat matn"
+msgstr "Matn maydoni"
 
 #: ui/UnionThumbnailItem.qml:122
 #, kde-format
 msgctxt "@item:inrange Progress bar value"
 msgid "%1%"
-msgstr ""
-
-#, fuzzy
-#~| msgid "Application Level"
-#~ msgid "Get New GNOME/GTK Application Styles…"
-#~ msgstr "Dastur darajasi"
-
-#, fuzzy
-#~| msgid ""
-#~| "<h1>Style</h1>This module allows you to modify the visual appearance of "
-#~| "user interface elements, such as the widget style and effects."
-#~ msgid ""
-#~ "This module allows you to modify the visual appearance of applications' "
-#~ "user interface elements."
-#~ msgstr ""
-#~ "<h1>Uslub</h1>Ushbu modul yordamida vidjet uslubi va effektlarga "
-#~ "oʻxshagan foydalanuvchi interfeysining tashqi koʻrinishini moslash mumkin."
-
-#~ msgctxt "NAME OF TRANSLATORS"
-#~ msgid "Your names"
-#~ msgstr "Mashrab Quvatov"
-
-#~ msgctxt "EMAIL OF TRANSLATORS"
-#~ msgid "Your emails"
-#~ msgstr "kmashrab@uni-bremen.de"
-
-#, fuzzy
-#~| msgid "Application Level"
-#~ msgid "Application Style"
-#~ msgstr "Dastur darajasi"
-
-#, fuzzy
-#~| msgid "(c) 2002 Karol Szwed, Daniel Molkentin"
-#~ msgid "(c) 2002 Karol Szwed, Daniel Molkentin, (c) 2019 Kai Uwe Broulik "
-#~ msgstr ""
-#~ "(c) 2002 Karol Ssved (Karol Szwed), Daniel Molkentin (Daniel Molkentin)"
-
-#, fuzzy
-#~| msgid "Application Level"
-#~ msgid "Download New GNOME/GTK2 Application Styles..."
-#~ msgstr "Dastur darajasi"
-
-#, fuzzy
-#~| msgid "Application Level"
-#~ msgid "GNOME/GTK2 Application Styles"
-#~ msgstr "Dastur darajasi"
-
-#, fuzzy
-#~| msgid "Application Level"
-#~ msgid "Download New GNOME/GTK3 Application Styles..."
-#~ msgstr "Dastur darajasi"
-
-#, fuzzy
-#~| msgid "Application Level"
-#~ msgid "GNOME/GTK3 Application Styles"
-#~ msgstr "Dastur darajasi"
-
-#~ msgid "Unable to Load Dialog"
-#~ msgstr "Oynani yuklab boʻlmadi"
-
-#~ msgid "No description available."
-#~ msgstr "Hech qanday taʼrif yoʻq."
-
-#~ msgid ""
-#~ "This area shows a preview of the currently selected style without having "
-#~ "to apply it to the whole desktop."
-#~ msgstr ""
-#~ "Bu yerda tanlangan ulubni qoʻllamasdan uning tashqi koʻrinishini koʻrish "
-#~ "mumkin."
-
-#, fuzzy
-#~| msgid ""
-#~| "If you enable this option, KDE Applications will show small icons "
-#~| "alongside some important buttons."
-#~ msgid ""
-#~ "If you enable this option, applications will show small icons alongside "
-#~ "some important buttons."
-#~ msgstr ""
-#~ "Agar belgilansa, KDE dasturlari baʼzi muhim tugmalarda nishonchalarni "
-#~ "koʻrsatadi."
-
-#, fuzzy
-#~| msgid ""
-#~| "If you enable this option, KDE Applications will show small icons "
-#~| "alongside some important buttons."
-#~ msgid ""
-#~ "If you enable this option, applications will show small icons alongside "
-#~ "most menu items."
-#~ msgstr ""
-#~ "Agar belgilansa, KDE dasturlari baʼzi muhim tugmalarda nishonchalarni "
-#~ "koʻrsatadi."
-
-#, fuzzy
-#~| msgid "&Toolbar"
-#~ msgid "Toolbars"
-#~ msgstr "&Asboblar paneli"
-
-#, fuzzy
-#~| msgid "Widget Style"
-#~ msgid "Widget Style"
-#~ msgstr "Vidjetning uslubi"
-
-#, fuzzy
-#~| msgid "Widget Style"
-#~ msgid "Widget style:"
-#~ msgstr "Vidjetning uslubi"
-
-#~ msgid "Description: %1"
-#~ msgstr "Taʼrifi: %1"
-
-#~ msgid "KDE Style Module"
-#~ msgstr "KDE uslub moduli"
-
-#, fuzzy
-#~| msgid "Application Level"
-#~ msgid "In application"
-#~ msgstr "Dastur darajasi"
-
-#, fuzzy
-#~| msgid "Application Level"
-#~ msgid "Global Menu widget"
-#~ msgstr "Dastur darajasi"
-
-#, fuzzy
-#~| msgid ""
-#~| "If you enable this option, KDE Applications will show small icons "
-#~| "alongside some important buttons."
-#~ msgid ""
-#~ "If you enable this option, KDE Applications will run internal animations."
-#~ msgstr ""
-#~ "Agar belgilansa, KDE dasturlari baʼzi muhim tugmalarda nishonchalarni "
-#~ "koʻrsatadi."
-
-#~ msgid "kcmstyle"
-#~ msgstr "kcmstyle"
-
-#~ msgid "Icons Only"
-#~ msgstr "Faqat nishonchalar"
-
-#, fuzzy
-#~| msgid "Text pos&ition:"
-#~ msgctxt "@label:listbox"
-#~ msgid "Text pos&ition of toolbar elements:"
-#~ msgstr "Matnning &joyi:"
-
-#, fuzzy
-#~| msgid "&Style"
-#~ msgctxt "@title:tab"
-#~ msgid "&Style"
-#~ msgstr "&Uslub"
-
-#~ msgid ""
-#~ "This page allows you to enable various widget style effects. For best "
-#~ "performance, it is advisable to disable all effects."
-#~ msgstr ""
-#~ "Bu yerda turli effektlarni moslash mumkin. Unumdorlikni oshirish uchun, "
-#~ "ularni hammasini oʻchirish tavsiya qilinadi."
-
-#, fuzzy
-#~| msgid "E&nable tooltips"
-#~ msgctxt "@option:check"
-#~ msgid "E&nable tooltips"
-#~ msgstr "E&slatmalarni yoqish"
-
-#~ msgid ""
-#~ "If this option is selected, toolbar buttons will change their color when "
-#~ "the mouse cursor is moved over them."
-#~ msgstr ""
-#~ "Agar belgilansa, asboblar panelidagi nishonchalarning rangi sichqoncha "
-#~ "ularni ustidan oʻtganda oʻzgaradi."
-
-#~ msgid "&Effects"
-#~ msgstr "&Effektlar"
-
-#~ msgid "&Enable GUI effects"
-#~ msgstr "GUI effekt&larini yoqish"
-
-#~ msgid "Disable"
-#~ msgstr "Oʻchirish"
-
-#~ msgid "Animate"
-#~ msgstr "Animatsiya"
-
-#~ msgid "Fade"
-#~ msgstr "Soʻnish"
-
-#~ msgid "&Menu effect:"
-#~ msgstr "&Menyu effekti:"
-
-#~ msgid "Menu &drop shadow"
-#~ msgstr "Menyu &soya bilan"
-
-#~ msgid "0%"
-#~ msgstr "0%"
-
-#~ msgid "50%"
-#~ msgstr "50%"
-
-#~ msgid "100%"
-#~ msgstr "100%"
-
-#~ msgid "Menu &opacity:"
-#~ msgstr "Menyu &shaffofligi:"
-
-#~ msgid "Transparent tool&bars when moving"
-#~ msgstr "Koʻchirganda &asbob panellari shaffof"
-
-#, fuzzy
-#~| msgid ""
-#~| "<qt>Selected style: <b>%1</b><br><br>One or more effects that you have "
-#~| "chosen could not be applied because the selected style does not support "
-#~| "them; they have therefore been disabled.<br><br>"
-#~ msgid ""
-#~ "<qt>Selected style: <b>%1</b><br /><br />One or more effects that you "
-#~ "have chosen could not be applied because the selected style does not "
-#~ "support them; they have therefore been disabled.<br /><br /></qt>"
-#~ msgstr ""
-#~ "<qt>Tanlangan uslub: <b>%1</b><br><br>Siz tanlagan bitta yoki bir qancha "
-#~ "effektlarni qoʻllab boʻlmaydi, chunki tanlangan uslub ularni qoʻllamaydi. "
-#~ "Shuning uchun, ular ishlamaydi.<br><br>"
-
-#~ msgid ""
-#~ "When enabled, all popup menus will have a drop-shadow, otherwise drop-"
-#~ "shadows will not be displayed. At present, only KDE styles can have this "
-#~ "effect enabled."
-#~ msgstr ""
-#~ "Agar belgilansa, hamma menyular soya bilan koʻrinadi aks holda, soyasiz. "
-#~ "Hozircha bunday imkoniyat faqat KDE uslublarida mavjud."
-
-#~ msgid "By adjusting this slider you can control the menu effect opacity."
-#~ msgstr "Ushbu vosita yordamida menyu shaffofligini moslash mumkin."
-
-#~ msgid ""
-#~ "If you check this box, the toolbars will be transparent when moving them "
-#~ "around."
-#~ msgstr ""
-#~ "Agar belgilansa, asboblar panelini koʻchirayotganda u shaffof boʻladi."
-
-#~ msgid "%"
-#~ msgstr "%"
-
-#~ msgid "Button Group"
-#~ msgstr "Tugmalar guruhi"
+msgstr "%1%"

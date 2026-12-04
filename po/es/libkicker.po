@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkicker\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 11:08+0000\n"
-"PO-Revision-Date: 2026-12-01 22:25+0100\n"
+"POT-Creation-Date: 2026-12-03 14:06+0000\n"
+"PO-Revision-Date: 2026-12-03 23:53+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -59,7 +59,7 @@ msgstr "Olvidar archivos recientes"
 msgid "Edit Application…"
 msgstr "Editar aplicación…"
 
-#: actionlist.cpp:425
+#: actionlist.cpp:466
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
@@ -120,41 +120,40 @@ msgid "Favorites"
 msgstr "Favoritos"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:20
-#, fuzzy, kde-format
-#| msgid "Applications"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Show applications as:"
-msgstr "Aplicaciones"
+msgstr "Mostrar aplicaciones como:"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:25
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name only"
-msgstr ""
+msgstr "Solo el nombre"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:26
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description only"
-msgstr ""
+msgstr "Solo la descripción"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:27
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
-msgstr ""
+msgstr "Nombre (Descripción)"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:28
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
-msgstr ""
+msgstr "Descripción (Nombre)"
 
 #: qml/FormEntries/HighlightNewEntry.qml:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
-msgstr ""
+msgstr "Resaltar aplicaciones instaladas recientemente"
 
 #: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
 #, kde-format
@@ -166,31 +165,31 @@ msgstr "Icono:"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
-msgstr ""
+msgstr "Etiqueta de texto:"
 
 #: qml/FormEntries/MenuLabelEntry.qml:29
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
-msgstr ""
+msgstr "Escriba aquí para añadir una etiqueta de texto"
 
 #: qml/FormEntries/MenuLabelEntry.qml:36
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
-msgstr ""
+msgstr "Reiniciar etiqueta del menú"
 
 #: qml/FormEntries/MenuLabelEntry.qml:43
 #, kde-format
 msgctxt "@info"
 msgid "A text label cannot be set when the Panel is vertical."
-msgstr ""
+msgstr "No se puede definir una etiqueta de texto cuando el panel es vertical."
 
 #: qml/FormEntries/SortEntry.qml:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
-msgstr ""
+msgstr "Ordenar aplicaciones alfabéticamente"
 
 #: qml/FormEntries/SortEntry.qml:27
 #, kde-format
@@ -199,6 +198,8 @@ msgid ""
 "This doesn't affect how applications are sorted in either search results or "
 "the favorites page."
 msgstr ""
+"Esto no afecta a cómo se ordenan las aplicaciones en los resultados de "
+"búsqueda ni en la página de favoritos."
 
 #: qml/IconButton.qml:41
 #, kde-format

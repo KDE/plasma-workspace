@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 11:08+0000\n"
-"PO-Revision-Date: 2026-11-30 09:33+0100\n"
+"POT-Creation-Date: 2026-12-03 14:06+0000\n"
+"PO-Revision-Date: 2026-12-03 09:42+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -60,7 +60,7 @@ msgstr "Pozabi nedavne datoteke"
 msgid "Edit Application…"
 msgstr "Uredi program…"
 
-#: actionlist.cpp:425
+#: actionlist.cpp:466
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
@@ -121,46 +121,40 @@ msgid "Favorites"
 msgstr "Priljubljene"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:20
-#, fuzzy, kde-format
-#| msgid "Show applications as:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Show applications as:"
-msgstr "Pokaži programe kot:"
+msgstr "Pokaži aplikacije kot:"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:25
-#, fuzzy, kde-format
-#| msgid "Name only"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name only"
 msgstr "Samo ime"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:26
-#, fuzzy, kde-format
-#| msgid "Description only"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description only"
 msgstr "Samo opis"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:27
-#, fuzzy, kde-format
-#| msgid "Name (Description)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
 msgstr "Ime (Opis)"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:28
-#, fuzzy, kde-format
-#| msgid "Description (Name)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
 msgstr "Opis (Ime)"
 
 #: qml/FormEntries/HighlightNewEntry.qml:22
-#, fuzzy, kde-format
-#| msgid "Often Used Applications"
+#, kde-format
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
-msgstr "Pogosto uporabljeni programi"
+msgstr "Označi na novo nameščene aplikacije"
 
 #: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
 #, kde-format
@@ -172,32 +166,32 @@ msgstr "Ikona:"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
-msgstr ""
+msgstr "Besedilna oznaka:"
 
 #: qml/FormEntries/MenuLabelEntry.qml:29
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
-msgstr ""
+msgstr "Tukaj vnesite besedilo za oznako"
 
 #: qml/FormEntries/MenuLabelEntry.qml:36
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
-msgstr ""
+msgstr "Ponastavi oznako menija"
 
 #: qml/FormEntries/MenuLabelEntry.qml:43
 #, kde-format
 msgctxt "@info"
 msgid "A text label cannot be set when the Panel is vertical."
 msgstr ""
+"Besedilne oznake ni mogoče nastaviti, ko je plošča postavljena navpično."
 
 #: qml/FormEntries/SortEntry.qml:22
-#, fuzzy, kde-format
-#| msgid "Sort alphabetically"
+#, kde-format
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
-msgstr "Razvrsti po abecedi"
+msgstr "Razvrsti aplikacije po abecedi"
 
 #: qml/FormEntries/SortEntry.qml:27
 #, kde-format
@@ -206,6 +200,8 @@ msgid ""
 "This doesn't affect how applications are sorted in either search results or "
 "the favorites page."
 msgstr ""
+"To ne vpliva na razvrščanje aplikacij, bodisi v rezultatih iskanja bodisi na "
+"strani s priljubljenimi vsebinami."
 
 #: qml/IconButton.qml:41
 #, kde-format

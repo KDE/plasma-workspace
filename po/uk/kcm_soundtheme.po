@@ -1,13 +1,13 @@
-# Copyright (C) YEAR This file is copyright:
+# Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the plasma-workspace package.
 #
-# Yuri Chornoivan <yurchor@ukr.net>, 2023, 2024, 2026.
+# SPDX-FileCopyrightText: 2023, 2024, 2026 Yuri Chornoivan <yurchor@ukr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 20:38+0000\n"
-"PO-Revision-Date: 2026-03-11 14:00+0200\n"
+"PO-Revision-Date: 2026-12-03 09:11+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Lokalize 23.04.3\n"
+"X-Generator: Lokalize 25.12.1\n"
 
 #: kcm_soundtheme.cpp:158
 #, kde-format
@@ -108,30 +108,28 @@ msgid "Preview the demo sound for the theme \"%1\""
 msgstr "Прослухати демонстраційний звук для теми «%1»"
 
 #: ui/main.qml:208
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Choose Sound Theme"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove sound theme"
-msgstr "Вибір звукової теми"
+msgstr "Вилучити звукову тему"
 
 #: ui/main.qml:210
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete the active sound theme"
-msgstr ""
+msgstr "Не можна вилучати активну звукову тему"
 
 #: ui/main.qml:212
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete system-installed sound themes"
-msgstr ""
+msgstr "Не можна вилучати встановлені на рівні системи звукові теми"
 
 #: ui/main.qml:220
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Don’t delete this sound theme"
-msgstr ""
+msgstr "Не вилучайте цю звукову тему"
 
 #: ui/main.qml:254
 #, kde-format

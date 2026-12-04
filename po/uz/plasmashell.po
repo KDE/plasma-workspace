@@ -1,0 +1,437 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: plasmashell\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-20 01:14+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: currentcontainmentactionsmodel.cpp:201
+#, kde-format
+msgid "Configure Mouse Actions Plugin"
+msgstr "Siçqonça amallari plaginini sozlaş"
+
+#: desktopview.cpp:206
+#, kde-format
+msgctxt "@label %1 is the Plasma version"
+msgid "KDE Plasma 6.0 Dev"
+msgstr "KDE Plasma 6.0 Dev"
+
+#: desktopview.cpp:209
+#, kde-format
+msgctxt "@label %1 is the Plasma version"
+msgid "KDE Plasma 6.0 Alpha"
+msgstr "KDE Plasma 6.0 Alpha"
+
+#: desktopview.cpp:212
+#, kde-format
+msgctxt "@label %1 is the Plasma version"
+msgid "KDE Plasma 6.0 Beta 1"
+msgstr "KDE Plasma 6.0 Beta 1"
+
+#: desktopview.cpp:215
+#, kde-format
+msgctxt "@label %1 is the Plasma version"
+msgid "KDE Plasma 6.0 Beta 2"
+msgstr "KDE Plasma 6.0 Beta 2"
+
+#: desktopview.cpp:218
+#, kde-format
+msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
+msgid "KDE Plasma 6.0 RC1"
+msgstr "KDE Plasma 6.0 RC1"
+
+#: desktopview.cpp:221
+#, kde-format
+msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
+msgid "KDE Plasma 6.0 RC2"
+msgstr "KDE Plasma 6.0 RC2"
+
+#: desktopview.cpp:247
+#, kde-format
+msgctxt "@label %1 is the Plasma version"
+msgid "KDE Plasma %1 Dev"
+msgstr "KDE Plasma %1 Dev"
+
+#: desktopview.cpp:251
+#, kde-format
+msgctxt "@label %1 is the Plasma version"
+msgid "KDE Plasma %1 Beta"
+msgstr "KDE Plasma %1 Beta"
+
+#: desktopview.cpp:254
+#, kde-format
+msgctxt "@label %1 is the Plasma version, %2 is the beta release number"
+msgid "KDE Plasma %1 Beta %2"
+msgstr "KDE Plasma %1 Beta %2"
+
+#: desktopview.cpp:258
+#, kde-format
+msgctxt "@label %1 is the Plasma version"
+msgid "KDE Plasma %1"
+msgstr "KDE Plasma %1"
+
+#: desktopview.cpp:264
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Visit bugs.kde.org to report issues"
+msgstr "Xatolar haqida xabar beriş uçun bugs.kde.org saytiga kiring"
+
+#: desktopview.cpp:272
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy Plasma Version"
+msgstr "Plasma talqinidan nusxa oliş"
+
+#: desktopview.cpp:278
+#, kde-format
+msgctxt "@action:button"
+msgid "Report a Bug…"
+msgstr "Xato haqida xabar beriş…"
+
+#: desktopview.cpp:288
+#, kde-format
+msgctxt "@title:menu"
+msgid "Hide Preview Banner"
+msgstr "Oldindan köriş bannerini yaşiriş"
+
+#: desktopview.cpp:290
+#, kde-format
+msgctxt "@action:button Hide the preview banner until the system is restarted"
+msgid "Hide Until Restart"
+msgstr "Qayta işga tuşirilgunça yaşiriş"
+
+#: desktopview.cpp:297
+#, kde-format
+msgctxt "@action:button Hide the preview banner permanently"
+msgid "Hide Permanently…"
+msgstr "Butunlay yaşiriş…"
+
+#: desktopview.cpp:303
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Are you sure you want to permanently hide the preview banner?<nl/><nl/>This "
+"action can only be undone by removing the line beginning with "
+"<icode>ShowDesktopPreviewBanner</icode> in the <filename>kdeglobals</"
+"filename> config file."
+msgstr ""
+"Haqiqatan ham oldindan köriş bannerini butunlay yaşirmoqçimisiz?<nl/><nl/>Bu "
+"amalni faqat <filename>kdeglobals</filename> sozlaş faylidagi "
+"<icode>ShowDesktopPreviewBanner</icode> bilan boşlanadigan qatorni olib "
+"taşlaş orqali bekor qiliş mumkin."
+
+#: desktopview.cpp:305
+#, kde-format
+msgctxt "@title:window"
+msgid "Hide Preview Banner?"
+msgstr "Oldindan köriş banneri yaşirilsinmi?"
+
+#: desktopview.cpp:522 desktopview.cpp:538
+#, kde-format
+msgid "Enter Edit Mode"
+msgstr "Tahrirlaş rejimiga kiriş"
+
+#: desktopview.cpp:536
+#, kde-format
+msgid "Exit Edit Mode"
+msgstr "Tahrirlaş rejimidan çiqiş"
+
+#: main.cpp:132
+#, kde-format
+msgid "Plasma Shell"
+msgstr "Plasma qobiği"
+
+#: main.cpp:145
+#, kde-format
+msgid "Enable QML Javascript debugger"
+msgstr "QML Javascript nosozlik tuzatuvçisini yoqiş"
+
+#: main.cpp:148
+#, kde-format
+msgid "Do not restart plasma-shell automatically after a crash"
+msgstr ""
+"Avariyaviy töxtaşdan keyin plasma-shell ni avtomatik qayta işga tuşirmaslik"
+
+#: main.cpp:151
+#, kde-format
+msgid "Force loading the given shell plugin"
+msgstr "Berilgan qobiq plaginini majburan yuklaş"
+
+#: main.cpp:155
+#, kde-format
+msgid "Replace an existing instance"
+msgstr "Mavjud nusxani almaştiriş"
+
+#: main.cpp:158
+#, kde-format
+msgid "Lists the available options for user feedback"
+msgstr "Foydalanuvçi fikr-mulohazasi uçun mavjud parametrlarni röyxatlaydi"
+
+#: main.cpp:214
+#, kde-format
+msgid "Plasma Failed To Start"
+msgstr "Plasma işga tuşmadi"
+
+#: main.cpp:215
+#, kde-format
+msgid ""
+"Plasma is unable to start as it could not correctly use OpenGL 2 or software "
+"fallback\n"
+"Please check that your graphic drivers are set up correctly."
+msgstr ""
+"Plasma işga tuşa olmayapti, çunki u OpenGL 2 yoki dasturiy renderdan töğri "
+"foydalana olmadi\n"
+"Iltimos, grafik drayverlaringiz töğri sozlanganligini tekşiring."
+
+#: osd.cpp:70
+#, kde-format
+msgctxt "Brightness OSD: display name and brightness percentage"
+msgid "%1: %2%"
+msgstr "%1: %2%"
+
+#: osd.cpp:98
+#, kde-format
+msgctxt "OSD informing that the system is muted, keep short"
+msgid "Audio Muted"
+msgstr "Ovoz öçirildi"
+
+#: osd.cpp:121
+#, kde-format
+msgctxt "OSD informing that the microphone is muted, keep short"
+msgid "Microphone Muted"
+msgstr "Mikrofon öçirildi"
+
+#: osd.cpp:137
+#, kde-format
+msgctxt "OSD informing that some media app is muted, eg. Amarok Muted"
+msgid "%1 Muted"
+msgstr "%1 ovozsiz qilindi"
+
+#: osd.cpp:159
+#, kde-format
+msgctxt "touchpad was enabled, keep short"
+msgid "Touchpad On"
+msgstr "Taçpad yoqildi"
+
+#: osd.cpp:161
+#, kde-format
+msgctxt "touchpad was disabled, keep short"
+msgid "Touchpad Off"
+msgstr "Taçpad öçirildi"
+
+#: osd.cpp:168
+#, kde-format
+msgctxt "wireless lan was enabled, keep short"
+msgid "Wifi On"
+msgstr "Wi-Fi yoqildi"
+
+#: osd.cpp:170
+#, kde-format
+msgctxt "wireless lan was disabled, keep short"
+msgid "Wifi Off"
+msgstr "Wi-Fi öçirildi"
+
+#: osd.cpp:177
+#, kde-format
+msgctxt "Bluetooth was enabled, keep short"
+msgid "Bluetooth On"
+msgstr "Bluetooth yoqildi"
+
+#: osd.cpp:179
+#, kde-format
+msgctxt "Bluetooth was disabled, keep short"
+msgid "Bluetooth Off"
+msgstr "Bluetooth öçirildi"
+
+#: osd.cpp:186
+#, kde-format
+msgctxt "mobile internet was enabled, keep short"
+msgid "Mobile Internet On"
+msgstr "Mobil internet yoqildi"
+
+#: osd.cpp:188
+#, kde-format
+msgctxt "mobile internet was disabled, keep short"
+msgid "Mobile Internet Off"
+msgstr "Mobil internet öçirildi"
+
+#: osd.cpp:196
+#, kde-format
+msgctxt ""
+"on screen keyboard was enabled because physical keyboard got unplugged, keep "
+"short"
+msgid "On-Screen Keyboard Activated"
+msgstr "Ekrandagi klaviatura faollaştirildi"
+
+#: osd.cpp:199
+#, kde-format
+msgctxt ""
+"on screen keyboard was disabled because physical keyboard was plugged in, "
+"keep short"
+msgid "On-Screen Keyboard Deactivated"
+msgstr "Ekrandagi klaviatura öçirildi"
+
+#: osd.cpp:206
+#, kde-format
+msgctxt "power management was inhibited, keep short"
+msgid "Sleep and Screen Locking Blocked"
+msgstr "Kutiş rejimi va ekranni qulflaş bloklandi"
+
+#: osd.cpp:208
+#, kde-format
+msgctxt "power management was uninhibited, keep short"
+msgid "Sleep and Screen Locking Unblocked"
+msgstr "Kutiş rejimi va ekranni qulflaş blokdan çiqarildi"
+
+#: osd.cpp:218
+#, kde-format
+msgctxt "Power profile was changed to power save mode, keep short"
+msgid "Power Save Mode"
+msgstr "Quvvatni tejaş rejimi"
+
+#: osd.cpp:221
+#, kde-format
+msgctxt "Power profile was changed to balanced mode, keep short"
+msgid "Balanced Power Mode"
+msgstr "Muvozanatli quvvat rejimi"
+
+#: osd.cpp:224
+#, kde-format
+msgctxt "Power profile was changed to performance mode, keep short"
+msgid "Performance Mode"
+msgstr "Yuqori unumdorlik rejimi"
+
+#: panelview.cpp:1075
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Hide Panel Configuration"
+msgstr "Panel sozlamalarini yaşiriş"
+
+#: panelview.cpp:1077
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Panel Configuration"
+msgstr "Panel sozlamalarini körsatiş"
+
+#: qml/OsdItem.qml:34
+#, kde-format
+msgctxt "Percentage value"
+msgid "%1%"
+msgstr "%1%"
+
+#: shellcontainmentconfig.cpp:109
+#, kde-format
+msgid "Built-in Screen"
+msgstr "Örnatilgan ekran"
+
+#: shellcontainmentconfig.cpp:138
+#, kde-format
+msgid "Disconnected Screen %1"
+msgstr "Uzilgan ekran %1"
+
+#: shellcorona.cpp:182 shellcorona.cpp:184
+#, kde-format
+msgid "Show Desktop"
+msgstr "Iş stolini körsatiş"
+
+#: shellcorona.cpp:184
+#, kde-format
+msgid "Hide Desktop"
+msgstr "Iş stolini yaşiriş"
+
+#: shellcorona.cpp:200
+#, kde-format
+msgid "Activate Application Launcher"
+msgstr "Ilovalarni işga tuşirgiçni faollaştiriş"
+
+#: shellcorona.cpp:208
+#, kde-format
+msgid "Show Activity Switcher"
+msgstr "Faoliyatlarni almaştirgiçni körsatiş"
+
+#: shellcorona.cpp:217
+#, kde-format
+msgid "Switch to Previous Activity"
+msgstr "Oldingi faoliyatga ötiş"
+
+#: shellcorona.cpp:225
+#, kde-format
+msgid "Switch to Next Activity"
+msgstr "Keyingi faoliyatga ötiş"
+
+#: shellcorona.cpp:261
+#, kde-format
+msgctxt "@action:button"
+msgid "Manage Desktops and Panels…"
+msgstr "Iş stollari va panellarni boşqariş…"
+
+#: shellcorona.cpp:283
+#, kde-format
+msgid "Move keyboard focus between panels"
+msgstr "Klaviatura fokusini panellar örtasida köçiriş"
+
+#: shellcorona.cpp:2299
+#, kde-format
+msgid "Add Panel"
+msgstr "Panel qöşiş"
+
+#: shellcorona.cpp:2386
+#, kde-format
+msgctxt "Creates an empty containment (%1 is the containment name)"
+msgid "Empty %1"
+msgstr "Böş %1"
+
+#: softwarerendernotifier.cpp:34
+#, kde-format
+msgid "Software Renderer In Use"
+msgstr "Dasturiy renderdan foydalanilmoqda"
+
+#: softwarerendernotifier.cpp:35
+#, kde-format
+msgctxt "Tooltip telling user their GL drivers are broken"
+msgid "Software Renderer In Use"
+msgstr "Dasturiy renderdan foydalanilmoqda"
+
+#: softwarerendernotifier.cpp:36
+#, kde-format
+msgctxt "Tooltip telling user their GL drivers are broken"
+msgid "Rendering may be degraded"
+msgstr "Renderlaş sifati pasayişi mumkin"
+
+#: softwarerendernotifier.cpp:46
+#, kde-format
+msgid "Never show again"
+msgstr "Boşqa heç qaçon körsatilmasin"
+
+#: userfeedback.cpp:36
+#, kde-format
+msgid "Panel Count"
+msgstr "Panellar soni"
+
+#: userfeedback.cpp:40
+#, kde-format
+msgid "Counts the panels"
+msgstr "Panellarni hisoblaydi"

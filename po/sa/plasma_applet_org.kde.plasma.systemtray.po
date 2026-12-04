@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 22:55+0000\n"
+"POT-Creation-Date: 2026-12-03 12:13+0000\n"
 "PO-Revision-Date: 2024-12-20 21:54+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -231,15 +231,16 @@ msgid "Automatically set to Large when in Touch Mode"
 msgstr "स्पर्शविधौ स्थित्वा स्वयमेव Large इति सेट् भवति"
 
 #: qml/ConfigGeneral.qml:373
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Entries"
 msgctxt "@title:column"
-msgid "Icons"
-msgstr ""
+msgid "Entries"
+msgstr "प्रविष्टयः"
 
 #: qml/ConfigGeneral.qml:378
 #, fuzzy, kde-format
 #| msgid "Always shown"
-msgctxt "@option:check, This is referring to system tray icons"
+msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
 msgstr "सदा दर्शितम्"
 
@@ -271,13 +272,13 @@ msgstr ""
 
 #: qml/ConfigGeneral.qml:428
 #, kde-format
-msgctxt "@action:button Restore the default order of System Tray icons"
-msgid "Reset order"
+msgctxt "@action:button Clear the user-defined order of System Tray icons"
+msgid "Clear custom order"
 msgstr ""
 
 #: qml/ConfigGeneral.qml:552
 #, kde-format
-msgctxt "@info:whatsthis %1 is the name of the system tray icon"
+msgctxt "@info:whatsthis %1 is the name of the system tray entry"
 msgid "Reorder %1"
 msgstr ""
 
@@ -328,12 +329,6 @@ msgstr ""
 msgctxt "Some letters with tall characters, ascenders, descenders, etc"
 msgid "AILlmyjgGJP"
 msgstr "AILlmyjgGJP"
-
-#, fuzzy
-#~| msgid "Entries"
-#~ msgctxt "@title:column"
-#~ msgid "Entries"
-#~ msgstr "प्रविष्टयः"
 
 #~ msgid "Automatically enabled when in Touch Mode"
 #~ msgstr "टच मोड् मध्ये स्थित्वा स्वयमेव सक्षमम्"

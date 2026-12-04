@@ -1,0 +1,118 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: freespacenotifier\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-13 00:48+0000\n"
+"PO-Revision-Date: 2026-11-20 15:25+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: freespacenotifier.cpp:121
+#, kde-format
+msgid "Open in Filelight"
+msgstr "Filelight dasturida oçiş"
+
+#: freespacenotifier.cpp:127
+#, kde-format
+msgid "Open in File Manager"
+msgstr "Fayl boşqaruvçisida oçiş"
+
+#: freespacenotifier.cpp:134
+#, kde-format
+msgid "Configure Warning…"
+msgstr "Ogohlantirişni sozlaş…"
+
+#. i18n: ectx: label, entry (minimumSpace), group (General)
+#: freespacenotifier.kcfg:9
+#, kde-format
+msgid "Minimum free space before user starts being notified."
+msgstr "Foydalanuvçi ogohlantirilişidan oldingi minimal böş joy."
+
+#. i18n: ectx: label, entry (minimumSpacePercentage), group (General)
+#: freespacenotifier.kcfg:15
+#, kde-format
+msgid "Minimum percentage free space before user starts being notified."
+msgstr "Foydalanuvçi ogohlantirilişidan oldingi minimal böş joy foizi."
+
+#. i18n: ectx: label, entry (enableNotification), group (General)
+#: freespacenotifier.kcfg:21
+#, kde-format
+msgid "Is the free space notification enabled."
+msgstr "Böş joy haqidagi bildirişnoma yoqilganmi?"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_enableNotification)
+#: freespacenotifier_prefs_base.ui:17
+#, kde-format
+msgid "Enable low disk space warning"
+msgstr "Diskda böş joy kamligi haqidagi ogohlantirişni yoqiş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_minimumSpace)
+#: freespacenotifier_prefs_base.ui:27
+#, kde-format
+msgid "Warn when free space is below:"
+msgstr "Böş joy bundan kam bölganda ogohlantiriş:"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_minimumSpace)
+#: freespacenotifier_prefs_base.ui:37
+#, kde-format
+msgid " MiB"
+msgstr " MiB"
+
+#. i18n: ectx: property (text), widget (QLabel, label_minimumSpacePercentage)
+#: freespacenotifier_prefs_base.ui:44
+#, kde-format
+msgid "And when free space is under:"
+msgstr "Va böş joy bundan kam bölganda:"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_minimumSpacePercentage)
+#: freespacenotifier_prefs_base.ui:54
+#, no-c-format, kde-format
+msgid "%"
+msgstr "%"
+
+#. i18n: ectx: property (text), widget (QLabel, label_info)
+#: freespacenotifier_prefs_base.ui:67
+#, kde-format
+msgid ""
+"The system will notify you if the free space drops below the specified MiB "
+"and the specified percentage of available space."
+msgstr ""
+"Agar böş joy körsatilgan MiB va mavjud böş joyning körsatilgan foizidan "
+"kamaysa, tizim sizni ogohlantiradi."
+
+#: module.cpp:122
+#, kde-format
+msgid ""
+"Your %1 partition is running out of disk space; %2 MiB of space remaining "
+"(%3%)."
+msgstr "Sizning %1 bölimingizda disk joyi tugamoqda; %2 MiB joy qoldi (%3%)."
+
+#: module.cpp:124
+#, kde-format
+msgid ""
+"Your Root partition is running out of disk space; %1 MiB of space remaining "
+"(%2%)."
+msgstr "Ildiz bölimida joy kamayib qoldi. %1 MiB böş joy qoldi (%2%)."
+
+#: module.cpp:126
+#, kde-format
+msgid ""
+"Your Home folder is running out of disk space; %1 MiB of space remaining "
+"(%2%)."
+msgstr ""
+"Sizning Uy (Home) jildingizda disk joyi tugamoqda; %1 MiB joy qoldi (%2%)."
+
+#: module.cpp:152
+#, kde-format
+msgctxt "The settings dialog main page name, as in 'general settings'"
+msgid "General"
+msgstr "Umumiy"

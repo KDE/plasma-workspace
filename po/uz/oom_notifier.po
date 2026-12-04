@@ -1,0 +1,53 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: oom_notifier\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-18 00:47+0000\n"
+"PO-Revision-Date: 2026-11-20 15:25+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: module.cpp:68
+#, kde-format
+msgctxt "@title"
+msgid "Memory Shortage Avoided"
+msgstr "Xotira yetişmovçiligining oldi olindi"
+
+#: module.cpp:71
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<command>%1</command> has been terminated by the Linux kernel because the "
+"system is low on memory. Consider closing unused applications or browser "
+"tabs."
+msgstr ""
+"Tizimda xotira kam bölganligi sababli Linux yadrosi tomonidan <command>%1</"
+"command> töxtatildi. Foydalanilmayotgan ilovalarni yoki brauzer varaqlarini "
+"yopişni körib çiqing."
+
+#: module.cpp:77
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The background service <command>%1</command> has been terminated by the "
+"Linux kernel because the system is low on memory. Consider closing unused "
+"applications or browser tabs."
+msgstr ""
+"Tizimda xotira kam bölganligi sababli Linux yadrosi tomonidan fon xizmati "
+"<command>%1</command> töxtatildi. Foydalanilmayotgan ilovalarni yoki brauzer "
+"varaqlarini yopişni körib çiqing."
+
+#: module.cpp:85
+#, kde-format
+msgctxt "@action"
+msgid "Restart Application"
+msgstr "Ilovani qayta işga tuşiriş"

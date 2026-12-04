@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: kfontinst\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-17 01:10+0000\n"
-"PO-Revision-Date: 2026-11-18 19:01+0300\n"
+"PO-Revision-Date: 2026-12-03 21:02+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -455,7 +455,7 @@ msgstr "Aynısı olan yazı tipi bulunamadı."
 #: manager/DuplicatesDialog.cpp:106
 #, kde-format
 msgid "Delete Marked Files"
-msgstr "İmlenmiş Dosyaları Sil"
+msgstr "İmlenen Dosyaları Sil"
 
 #: manager/DuplicatesDialog.cpp:108
 #, kde-format
@@ -553,7 +553,7 @@ msgstr "FontConfig Eşleşmesi"
 #: manager/FontFilter.cpp:114
 #, kde-format
 msgid "File Type"
-msgstr "Dosya Tipi"
+msgstr "Dosya Türü"
 
 #: manager/FontFilter.cpp:116
 #, kde-format
@@ -583,7 +583,7 @@ msgstr "Sembol/Diğer"
 #: manager/FontFilter.cpp:268 manager/FontFilter.cpp:336
 #, kde-format
 msgid "Filter by %1…"
-msgstr "Şuna göre süz: %1…"
+msgstr "%1 ile süz…"
 
 #: manager/FontList.cpp:548
 #, kde-format
@@ -620,7 +620,7 @@ msgstr ""
 #: manager/FontList.cpp:950 manager/FontList.cpp:974
 #, kde-format
 msgid "…plus %1 more"
-msgstr "…%1 daha fazla"
+msgstr "… %1 daha fazla"
 
 #: manager/FontList.cpp:1001
 #, kde-format
@@ -657,7 +657,7 @@ msgstr "Yeniden Yükle"
 #: manager/FontList.cpp:1690
 #, kde-format
 msgid "Open all %1 fonts in font viewer?"
-msgstr "%1 yazı tipi, görüntüleyicide açılsın mı?"
+msgstr "Tüm %1 yazı tipi, görüntüleyicide açılsın mı?"
 
 #: manager/FontManager.cpp:196
 #, kde-format
@@ -712,7 +712,7 @@ msgstr "Yeni Yazı Tipleri Al…"
 #: manager/FontManager.cpp:247
 #, kde-format
 msgid "Download new fonts"
-msgstr "Yazı tiplerini indir"
+msgstr "Yeni Yazı Tipleri İndir"
 
 #: manager/FontManager.cpp:249
 #, kde-format
@@ -1595,12 +1595,12 @@ msgstr "Yazı tipi okunamadı."
 #: viewpart/FontViewPart.cpp:395
 #, kde-format
 msgid "Preview String"
-msgstr "Diziyi Ön İzle"
+msgstr "Ön İzleme Dizgesi"
 
 #: viewpart/FontViewPart.cpp:395
 #, kde-format
 msgid "Please enter new string:"
-msgstr "Lütfen yeni ifade girin:"
+msgstr "Lütfen yeni dizge girin:"
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: viewpart/kfontviewpart.rc:4
@@ -2235,7 +2235,7 @@ msgstr "CJK Uyumluluk İdeogram Ekleri"
 
 #: viewpart/UnicodeBlocks.h:167
 msgid "Tags"
-msgstr "Etiketler"
+msgstr "Künyeler"
 
 #: viewpart/UnicodeBlocks.h:168
 msgid "Variation Selectors Supplement"
@@ -2300,9 +2300,3 @@ msgstr "Phags Pa"
 #: viewpart/UnicodeScripts.h:80
 msgid "Yi"
 msgstr "Yi"
-
-#~ msgid "Font Installer"
-#~ msgstr "Yazıtipi Kurucu"
-
-#~ msgid "Simple font installer"
-#~ msgstr "Basit yazıtipi kurucu"

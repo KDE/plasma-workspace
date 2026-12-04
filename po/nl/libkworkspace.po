@@ -4,20 +4,20 @@
 #
 # Rinse de Vries <rinsedevries@kde.nl>, 2007.
 # Kristof Bal <kristof.bal@gmail.com>, 2008.
-# Freek de Kruijf <freekdekruijf@kde.nl>, 2021.
+# SPDX-FileCopyrightText: 2021, 2026 Freek de Kruijf <freekdekruijf@kde.nl>
 msgid ""
 msgstr ""
 "Project-Id-Version: libkworkspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 09:56+0000\n"
-"PO-Revision-Date: 2021-05-26 14:58+0200\n"
-"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
-"Language-Team: Dutch <kde-i18n-nl@kde.org>\n"
+"PO-Revision-Date: 2026-12-03 17:52+0100\n"
+"Last-Translator: freek <freekdekruijf@kde.nl>\n"
+"Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 21.04.1\n"
+"X-Generator: Lokalize 26.04.1\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #: kdisplaymanager.cpp:767
@@ -59,7 +59,7 @@ msgstr "%1 (%2)"
 #, kde-format
 msgctxt "@info:status %1 is an application name"
 msgid "%1 is currently blocking shutdown."
-msgstr ""
+msgstr "%1 blokkeert nu het afsluiten van het systeem."
 
 #: sessionmanagement.cpp:159
 #, kde-format
@@ -67,12 +67,10 @@ msgctxt ""
 "@info:status %1 is an application name, %2 is the reason it gives for "
 "blocking shutdown"
 msgid "%1 is currently blocking shutdown: %2"
-msgstr ""
+msgstr "%1 blokkeert nu het afsluiten van het systeem: %2"
 
 #: sessionmanagement.cpp:170
-#, fuzzy, kde-format
-#| msgctxt "user: session type"
-#| msgid "%1: %2"
+#, kde-format
 msgctxt ""
 "@item %1 is an application name, %2 is the reason it gives for blocking "
 "shutdown"
@@ -87,6 +85,8 @@ msgid ""
 "The following applications are currently blocking shutdown:\n"
 "%1"
 msgstr ""
+"De volgende toepassingen blokkeren momenteel het afsluiten:\n"
+"%1"
 
 #~ msgctxt ""
 #~ "Action that reorganizes the windows to try to have them less cluttered"

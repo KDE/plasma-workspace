@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 09:56+0000\n"
-"PO-Revision-Date: 2022-09-02 07:01+0200\n"
+"PO-Revision-Date: 2026-12-03 05:38+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.1.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kdisplaymanager.cpp:767
 #, kde-format
@@ -57,7 +57,7 @@ msgstr "%1 (%2)"
 #, kde-format
 msgctxt "@info:status %1 is an application name"
 msgid "%1 is currently blocking shutdown."
-msgstr ""
+msgstr "გამორთვას ამჟამად ბლოკავს %1."
 
 #: sessionmanagement.cpp:159
 #, kde-format
@@ -65,12 +65,10 @@ msgctxt ""
 "@info:status %1 is an application name, %2 is the reason it gives for "
 "blocking shutdown"
 msgid "%1 is currently blocking shutdown: %2"
-msgstr ""
+msgstr "%1 ამჟამად ბლოკავს გამორთვას: %2"
 
 #: sessionmanagement.cpp:170
-#, fuzzy, kde-format
-#| msgctxt "user: session type"
-#| msgid "%1: %2"
+#, kde-format
 msgctxt ""
 "@item %1 is an application name, %2 is the reason it gives for blocking "
 "shutdown"
@@ -85,3 +83,5 @@ msgid ""
 "The following applications are currently blocking shutdown:\n"
 "%1"
 msgstr ""
+"გამორთვას, ამჟამად, შემდეგი აპლიკაციები ბლოკავენ:\n"
+"%1"

@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 11:08+0000\n"
-"PO-Revision-Date: 2026-11-30 07:49+0200\n"
+"POT-Creation-Date: 2026-12-03 14:06+0000\n"
+"PO-Revision-Date: 2026-12-03 07:47+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -62,7 +62,7 @@ msgstr "Очистить список последних файлов"
 msgid "Edit Application…"
 msgstr "Изменить приложение…"
 
-#: actionlist.cpp:425
+#: actionlist.cpp:466
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
@@ -123,46 +123,40 @@ msgid "Favorites"
 msgstr "Избранное"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:20
-#, fuzzy, kde-format
-#| msgid "Show applications as:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Show applications as:"
-msgstr "Формат наименования программ:"
+msgstr "Формат названий приложений:"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:25
-#, fuzzy, kde-format
-#| msgid "Name only"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name only"
 msgstr "Только названия"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:26
-#, fuzzy, kde-format
-#| msgid "Description only"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description only"
 msgstr "Только описания"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:27
-#, fuzzy, kde-format
-#| msgid "Name (Description)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
-msgstr "Название (Описание)"
+msgstr "Название (описание)"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:28
-#, fuzzy, kde-format
-#| msgid "Description (Name)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
-msgstr "Описание (Название)"
+msgstr "Описание (название)"
 
 #: qml/FormEntries/HighlightNewEntry.qml:22
-#, fuzzy, kde-format
-#| msgid "All Installed Applications"
+#, kde-format
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
-msgstr "Все установленные приложения"
+msgstr "Выделять недавно установленные приложения"
 
 #: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
 #, kde-format
@@ -171,33 +165,31 @@ msgid "Icon:"
 msgstr "Значок:"
 
 #: qml/FormEntries/MenuLabelEntry.qml:24
-#, fuzzy, kde-format
-#| msgid "Tab Label:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
-msgstr "Название вкладки:"
+msgstr "Подпись:"
 
 #: qml/FormEntries/MenuLabelEntry.qml:29
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
-msgstr ""
+msgstr "Введите текст подписи"
 
 #: qml/FormEntries/MenuLabelEntry.qml:36
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
-msgstr ""
+msgstr "Убрать подпись меню"
 
 #: qml/FormEntries/MenuLabelEntry.qml:43
 #, kde-format
 msgctxt "@info"
 msgid "A text label cannot be set when the Panel is vertical."
-msgstr ""
+msgstr "Подпись нельзя задать, если панель расположена вертикально."
 
 #: qml/FormEntries/SortEntry.qml:22
-#, fuzzy, kde-format
-#| msgid "Sort applications alphabetically"
+#, kde-format
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
 msgstr "Сортировать приложения по алфавиту"
@@ -209,6 +201,8 @@ msgid ""
 "This doesn't affect how applications are sorted in either search results or "
 "the favorites page."
 msgstr ""
+"Не влияет на порядок приложений в результатах поиска и на странице "
+"«Избранное»."
 
 #: qml/IconButton.qml:41
 #, kde-format

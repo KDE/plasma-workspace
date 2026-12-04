@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 14:04+0000\n"
+"POT-Creation-Date: 2026-12-03 16:36+0000\n"
 "PO-Revision-Date: 2026-10-02 15:10+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -23,7 +23,7 @@ msgctxt "@info %1 notification body %2 application name"
 msgid "%1 from %2"
 msgstr "%1, od programa %2"
 
-#: job_p.cpp:254
+#: job_p.cpp:255
 #, kde-format
 msgctxt "Copying n of m files to locaton"
 msgid "%2 of %1 file to %3"
@@ -33,7 +33,7 @@ msgstr[1] "%2 od %1 fajla u %3"
 msgstr[2] "%2 od %1 fajlova u %3"
 msgstr[3] "%2 od %1 fajla u %3"
 
-#: job_p.cpp:257 job_p.cpp:287 job_p.cpp:303
+#: job_p.cpp:258 job_p.cpp:296 job_p.cpp:312
 #, kde-format
 msgctxt "Copying n files to location"
 msgid "%1 file to %2"
@@ -43,7 +43,7 @@ msgstr[1] "%1 fajla u %2"
 msgstr[2] "%1 fajlova u %2"
 msgstr[3] "%1 fajl u %2"
 
-#: job_p.cpp:264
+#: job_p.cpp:265
 #, kde-format
 msgctxt "Copying n of m files"
 msgid "%2 of %1 file"
@@ -53,7 +53,7 @@ msgstr[1] "%2 od %1 fajla"
 msgstr[2] "%2 od %1 fajlova"
 msgstr[3] "%2 od %1 fajla"
 
-#: job_p.cpp:267 job_p.cpp:297 job_p.cpp:307
+#: job_p.cpp:268 job_p.cpp:306 job_p.cpp:316
 #, kde-format
 msgctxt "Copying n files"
 msgid "%1 file"
@@ -63,7 +63,7 @@ msgstr[1] "%1 fajla"
 msgstr[2] "%1 fajlova"
 msgstr[3] "%1 fajl"
 
-#: job_p.cpp:272
+#: job_p.cpp:273
 #, kde-format
 msgctxt "Copying n of m items"
 msgid "%2 of %1 item"
@@ -73,7 +73,7 @@ msgstr[1] "%2 od %1 stavke"
 msgstr[2] "%2 od %1 stavki"
 msgstr[3] "%2 od %1 stavke"
 
-#: job_p.cpp:275 job_p.cpp:295
+#: job_p.cpp:276 job_p.cpp:304
 #, kde-format
 msgctxt "Copying n items"
 msgid "%1 item"
@@ -83,13 +83,13 @@ msgstr[1] "%1 stavke"
 msgstr[2] "%1 stavki"
 msgstr[3] "%1 stavka"
 
-#: job_p.cpp:282
+#: job_p.cpp:291
 #, kde-format
 msgctxt "Copying file to location"
 msgid "%1 to %2"
 msgstr "%1 u %2"
 
-#: job_p.cpp:285
+#: job_p.cpp:294
 #, kde-format
 msgctxt "Copying n items to location"
 msgid "%1 file to %2"
@@ -99,7 +99,7 @@ msgstr[1] "%1 stavke u %2"
 msgstr[2] "%1 stavki u %2"
 msgstr[3] "%1 stavka u %2"
 
-#: job_p.cpp:305
+#: job_p.cpp:314
 #, kde-format
 msgctxt "Copying unknown amount of files to location"
 msgid "to %1"

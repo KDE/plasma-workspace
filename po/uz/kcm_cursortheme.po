@@ -2,85 +2,84 @@
 # Copyright (C) 2003, 2004, 2005 Free Software Foundation, Inc.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005.
 #
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
-"Project-Id-Version: kcminput\n"
+"Project-Id-Version: kcm_cursortheme\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2005-10-19 21:17+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-20 15:25+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.10.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. i18n: ectx: label, entry (cursorTheme), group (Mouse)
 #: cursorthemesettings.kcfg:9
 #, kde-format
 msgid "Name of the current pointer theme"
-msgstr ""
+msgstr "Joriy kursor mavzusining nomi"
 
 #. i18n: ectx: label, entry (cursorSize), group (Mouse)
 #: cursorthemesettings.kcfg:13
 #, kde-format
 msgid "Current pointer size"
-msgstr ""
+msgstr "Kursorning joriy ölçami"
 
 #: kcmcursortheme.cpp:372
 #, kde-format
 msgid "Unable to create a temporary file."
-msgstr ""
+msgstr "Vaqtinçalik fayl yaratib bölmadi."
 
 #: kcmcursortheme.cpp:383
-#, fuzzy, kde-format
-#| msgid "Unable to find the cursor theme archive %1."
+#, kde-format
 msgid "Unable to download the icon theme archive: %1"
-msgstr "Kursor mavzusining %1 arxivi topilmadi."
+msgstr "Belgilar mavzusi arxivini yuklab olib bölmadi: %1"
 
 #: kcmcursortheme.cpp:397
-#, fuzzy, kde-format
-#| msgid "Unable to find the cursor theme archive %1."
+#, kde-format
 msgctxt "@info"
 msgid "Unable to open the icon theme archive."
-msgstr "Kursor mavzusining %1 arxivi topilmadi."
+msgstr "Belgilar mavzusi arxivini oçib bölmadi."
 
 #: kcmcursortheme.cpp:417
-#, fuzzy, kde-format
-#| msgid "The file %1 does not appear to be a valid cursor theme archive."
+#, kde-format
 msgid "The file is not a valid icon theme archive."
-msgstr "%1 fayli haqiqiy kursor mavzusining arxiviga oʻxshamaydi."
+msgstr "Fayl yaroqli belgilar mavzusi arxivi emas."
 
 #: kcmcursortheme.cpp:424
 #, kde-format
 msgid "Failed to create 'icons' folder."
-msgstr ""
+msgstr "'icons' jildini yaratib bölmadi."
 
 #: kcmcursortheme.cpp:433
 #, kde-format
 msgid ""
 "A theme named %1 already exists in your icon theme folder. Do you want "
 "replace it with this one?"
-msgstr "%1 mavzusi allaqachon mavjud. Uni almashtirishni istaysizmi?"
+msgstr ""
+"Belgilar mavzusi jildingizda %1 nomli mavzu allaqaçon mavjud. Uni yangi "
+"mavzu bilan almaştirasizmi?"
 
 #: kcmcursortheme.cpp:437
 #, kde-format
 msgid "Overwrite Theme?"
-msgstr "Mavzuni almashtirish"
+msgstr "Mavzu ustiga yozilsinmi?"
 
 #: kcmcursortheme.cpp:461
 #, kde-format
 msgid "Theme installed successfully."
-msgstr ""
+msgstr "Mavzu muvaffaqiyatli örnatildi."
 
 #. i18n: ectx: label, entry (cursorTimeout), group (BusyCursorSettings)
 #. i18n: ectx: label, entry (taskbarTimeout), group (TaskbarButtonSettings)
 #: launchfeedbacksettings.kcfg:22 launchfeedbacksettings.kcfg:36
 #, kde-format
 msgid "Timeout in seconds"
-msgstr ""
+msgstr "Kutiş vaqti (soniyalarda)"
 
 #: plasma-apply-cursortheme.cpp:37
 #, kde-format
@@ -89,6 +88,9 @@ msgid ""
 "session, without accidentally setting it to one that is either not "
 "available, or which is already set."
 msgstr ""
+"Uşbu vosita joriy Plasma seansi uçun siçqonça kursori mavzusini tasodifan "
+"mavjud bölmagan yoki allaqaçon örnatilgan mavzuga örnatib qöymasdan belgilaş "
+"imkonini beradi."
 
 #: plasma-apply-cursortheme.cpp:41
 #, kde-format
@@ -96,17 +98,21 @@ msgid ""
 "The name of the pointer theme you wish to set for your current Plasma "
 "session (passing a full path will only use the last part of the path)"
 msgstr ""
+"Joriy Plasma seansi uçun örnatmoqçi bölgan kursor mavzusining nomi (töliq "
+"yöl uzatilganda yölning faqat oxirgi qismi işlatiladi)"
 
 #: plasma-apply-cursortheme.cpp:42
 #, kde-format
 msgid ""
 "Show all the themes available on the system (and which is the current theme)"
 msgstr ""
+"Tizimda mavjud bölgan barça mavzularni körsatiş (va ulardan qaysi biri joriy "
+"mavzu ekanligini)"
 
 #: plasma-apply-cursortheme.cpp:43
 #, kde-format
 msgid "Use a specific size, rather than the theme default size"
-msgstr ""
+msgstr "Mavzuning standart ölçami örniga muayyan ölçamdan foydalaniş"
 
 #: plasma-apply-cursortheme.cpp:64
 #, kde-format
@@ -114,6 +120,8 @@ msgid ""
 "The requested theme “%1” is already set as the theme for the current Plasma "
 "session."
 msgstr ""
+"Söralgan “%1” mavzusi allaqaçon joriy Plasma seansi uçun mavzu sifatida "
+"örnatilgan."
 
 #: plasma-apply-cursortheme.cpp:75
 #, kde-format
@@ -121,15 +129,17 @@ msgid ""
 "Successfully applied the mouse pointer theme %1 to your current Plasma "
 "session"
 msgstr ""
+"%1 siçqonça kursori mavzusi joriy Plasma seansingizga muvaffaqiyatli "
+"qöllanildi"
 
 #: plasma-apply-cursortheme.cpp:77
-#, fuzzy, kde-format
-#| msgid "You have to restart KDE for these changes to take effect."
+#, kde-format
 msgid ""
 "You have to restart the Plasma session for your newly applied mouse pointer "
 "theme to display correctly."
 msgstr ""
-"Oʻzgarishlar kuchga kirishi uchun KDE'ni qaytadan ishga tushirishingiz kerak."
+"Yangi qöllanilgan siçqonça kursori mavzusi töğri körinişi uçun Plasma "
+"seansini qayta işga tuşirişingiz kerak."
 
 #: plasma-apply-cursortheme.cpp:87
 #, kde-format
@@ -137,83 +147,82 @@ msgid ""
 "Could not find theme “%1”. The theme should be one of the following options: "
 "%2"
 msgstr ""
+"“%1” mavzusi topilmadi. Mavzu quyidagi variantlardan biri bölişi kerak: %2"
 
 #: plasma-apply-cursortheme.cpp:95
 #, kde-format
 msgid "You have the following mouse pointer themes on your system:"
-msgstr ""
+msgstr "Tizimingizda quyidagi siçqonça kursori mavzulari mavjud:"
 
 #: plasma-apply-cursortheme.cpp:100
 #, kde-format
 msgid "(Current theme for this Plasma session)"
-msgstr ""
+msgstr "(Uşbu Plasma seansi uçun joriy mavzu)"
 
 #: ui/Delegate.qml:51
-#, fuzzy, kde-format
-#| msgid "&Cursor Theme"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove pointer theme"
-msgstr "&Kursor mavzusi"
+msgstr "Kursor mavzusini olib taşlaş"
 
 #: ui/Delegate.qml:53
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete the active pointer theme"
-msgstr ""
+msgstr "Faol kursor mavzusini öçirib bölmaydi"
 
 #: ui/Delegate.qml:55
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete system-installed pointer themes"
-msgstr ""
+msgstr "Tizim tomonidan örnatilgan kursor mavzularini öçirib bölmaydi"
 
 #: ui/Delegate.qml:63
 #, kde-format
 msgid "Don’t delete this pointer theme"
-msgstr ""
+msgstr "Uşbu kursor mavzusini öçirmaslik"
 
 #: ui/LaunchFeedbackDialog.qml:16
 #, kde-format
 msgctxt "@title"
 msgid "Launch Feedback"
-msgstr ""
+msgstr "Işga tuşiriş indikatori"
 
 #: ui/LaunchFeedbackDialog.qml:27
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Configure the animations played while an application is launching."
-msgstr ""
+msgstr "Ilova işga tuşayotganda ijro etiladigan animatsiyalarni sozlaş."
 
 #: ui/LaunchFeedbackDialog.qml:50
-#, fuzzy, kde-format
-#| msgid "Pointer acceleration:"
+#, kde-format
 msgctxt "@label"
 msgid "Pointer feedback:"
-msgstr "Kursorning tezlanishi:"
+msgstr "Kursor indikatori:"
 
 #: ui/LaunchFeedbackDialog.qml:51
 #, kde-format
 msgctxt "@option:radio No pointer feedback when launching apps"
 msgid "None"
-msgstr ""
+msgstr "Yöq"
 
 #: ui/LaunchFeedbackDialog.qml:60
 #, kde-format
 msgctxt "@option:radio"
 msgid "Static"
-msgstr ""
+msgstr "Statik"
 
 #: ui/LaunchFeedbackDialog.qml:69
 #, kde-format
 msgctxt "@option:radio"
 msgid "Blinking"
-msgstr ""
+msgstr "Miltillovçi"
 
 #: ui/LaunchFeedbackDialog.qml:78
 #, kde-format
 msgctxt "@option:radio"
 msgid "Bouncing"
-msgstr ""
+msgstr "Sakrovçi"
 
 #: ui/LaunchFeedbackDialog.qml:93
 #, kde-format
@@ -226,59 +235,57 @@ msgstr ""
 #, kde-format
 msgctxt "@label"
 msgid "Task Manager feedback:"
-msgstr ""
+msgstr "Vazifalar menejeri indikatori:"
 
 #: ui/LaunchFeedbackDialog.qml:111
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable animation"
-msgstr ""
+msgstr "Animatsiyani yoqiş"
 
 #: ui/LaunchFeedbackDialog.qml:130
 #, kde-format
 msgctxt "@label"
 msgid "Stop animations after:"
-msgstr ""
+msgstr "Animatsiyani töxtatiş vaqti:"
 
 #: ui/LaunchFeedbackDialog.qml:144 ui/LaunchFeedbackDialog.qml:156
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"
-msgstr[0] ""
+msgstr[0] "%1 soniya"
+msgstr[1] "%1 soniya"
 
 #: ui/main.qml:106 ui/main.qml:144
 #, kde-format
 msgid "Size: %1"
-msgstr ""
+msgstr "Ölçami: %1"
 
 #: ui/main.qml:153
 #, kde-format
 msgctxt "@action:button"
 msgid "&Configure Launch Feedback…"
-msgstr ""
+msgstr "&Işga tuşiriş indikatorini sozlaş…"
 
 #: ui/main.qml:168
-#, fuzzy, kde-format
-#| msgid "Install New Theme..."
+#, kde-format
 msgid "&Install from File…"
-msgstr "Yangi mavzuni oʻrnatish"
+msgstr "&Fayldan örnatiş…"
 
 #: ui/main.qml:174
-#, fuzzy, kde-format
-#| msgid "Install New Theme..."
+#, kde-format
 msgid "&Get New…"
-msgstr "Yangi mavzuni oʻrnatish"
+msgstr "&Yangisini oliş…"
 
 #: ui/main.qml:188
-#, fuzzy, kde-format
-#| msgid "Remove Theme"
+#, kde-format
 msgid "Open Theme"
-msgstr "Mavzuni olib tashlash"
+msgstr "Mavzuni oçiş"
 
 #: ui/main.qml:190
 #, kde-format
 msgid "Pointer Theme Files (*.tar.gz *.tar.bz2)"
-msgstr ""
+msgstr "Kursor mavzusi fayllari (*.tar.gz *.tar.bz2)"
 
 #: xcursor/xcursortheme.cpp:56
 #, kde-format
@@ -286,230 +293,4 @@ msgctxt ""
 "@info The argument is the list of available sizes (in pixel). Example: "
 "'Available sizes: 24' or 'Available sizes: 24, 36, 48'"
 msgid "(Available sizes: %1)"
-msgstr ""
-
-#, fuzzy
-#~| msgid "You have to restart KDE for these changes to take effect."
-#~ msgid ""
-#~ "You have to restart the Plasma session for these changes to take effect."
-#~ msgstr ""
-#~ "Oʻzgarishlar kuchga kirishi uchun KDE'ni qaytadan ishga tushirishingiz "
-#~ "kerak."
-
-#~ msgid "Remove Theme"
-#~ msgstr "Mavzuni olib tashlash"
-
-#~ msgid "Name"
-#~ msgstr "Nomi"
-
-#~ msgid "Description"
-#~ msgstr "Taʼrifi"
-
-#~ msgctxt "NAME OF TRANSLATORS"
-#~ msgid "Your names"
-#~ msgstr "Mashrab Quvatov"
-
-#~ msgctxt "EMAIL OF TRANSLATORS"
-#~ msgid "Your emails"
-#~ msgstr "kmashrab@uni-bremen.de"
-
-#, fuzzy
-#~| msgid "&Cursor Theme"
-#~ msgid "Cursors"
-#~ msgstr "&Kursor mavzusi"
-
-#, fuzzy
-#~| msgid ""
-#~| "<qt>Are you sure you want to remove the <strong>%1</strong> cursor theme?"
-#~| "<br>This will delete all the files installed by this theme.</qt>"
-#~ msgid ""
-#~ "<qt>Are you sure you want to remove the <i>%1</i> cursor theme?<br />This "
-#~ "will delete all the files installed by this theme.</qt>"
-#~ msgstr ""
-#~ "<qt><strong>%1</strong> mavzusini olib tashlashga ishonchingiz komilmi?"
-#~ "<br>Bu mavzuga tegishli hamma fayllar oʻchiriladi.</qt>"
-
-#~ msgid "Confirmation"
-#~ msgstr "Tasdiqlash"
-
-#~ msgid "Cursor Settings Changed"
-#~ msgstr "Kursor moslamalari oʻzgardi"
-
-#~ msgid ""
-#~ "Unable to download the cursor theme archive; please check that the "
-#~ "address %1 is correct."
-#~ msgstr ""
-#~ "Kursor mavzusining arxivini yozib olib boʻlmadi. Iltimos %1 manzili "
-#~ "toʻgʻriligini tekshiring."
-
-#~ msgid ""
-#~ "Select the cursor theme you want to use (hover preview to test cursor):"
-#~ msgstr "Kursor mavzusini tanlang:"
-
-#~ msgid "Select the cursor theme you want to use:"
-#~ msgstr "Kursor mavzusini tanlang:"
-
-#~ msgid "Small black"
-#~ msgstr "Kichik qora"
-
-#~ msgid "Small black cursors"
-#~ msgstr "Kichik qora kursorlar"
-
-#~ msgid "Large black"
-#~ msgstr "Katta qora"
-
-#~ msgid "Large black cursors"
-#~ msgstr "Katta qora kursorlar"
-
-#~ msgid "Small white"
-#~ msgstr "Kichik oq"
-
-#~ msgid "Small white cursors"
-#~ msgstr "Kichik oq kursorlar"
-
-#~ msgid "Large white"
-#~ msgstr "Katta oq"
-
-#~ msgid "Large white cursors"
-#~ msgstr "Katta oq kursorlar"
-
-#~ msgid "Button Order"
-#~ msgstr "Tugmalar tartibi"
-
-#~ msgid "Righ&t handed"
-#~ msgstr "Oʻ&ng qoʻl uchun"
-
-#~ msgid "Le&ft handed"
-#~ msgstr "Cha&p qoʻl uchun"
-
-#~ msgid "Icons"
-#~ msgstr "Nishonchalar"
-
-#~ msgid ""
-#~ "Dou&ble-click to open files and folders (select icons on first click)"
-#~ msgstr ""
-#~ "&Ikki marta bosish fayl va jildlarni ochadi (bir marta - belgilaydi)"
-
-#~ msgid "&Single-click to open files and folders"
-#~ msgstr "&Bir marta bosish fayl va jildlarni ochadi"
-
-#~ msgid "Cha&nge pointer shape over icons"
-#~ msgstr "&Nishonchalar ustida kursorning shaklini oʻzgartirish"
-
-#~ msgid "A&utomatically select icons"
-#~ msgstr "Nishonchalarni &avto-tanlash"
-
-#, fuzzy
-#~| msgid "Dela&y:"
-#~ msgctxt "label. delay (on milliseconds) to automatically select icons"
-#~ msgid "Delay"
-#~ msgstr "K&echikish:"
-
-#, fuzzy
-#~| msgid " msec"
-#~ msgctxt "milliseconds. time to automatically select the items"
-#~ msgid " ms"
-#~ msgstr " ms"
-
-#~ msgid ""
-#~ "<h1>Mouse</h1> This module allows you to choose various options for the "
-#~ "way in which your pointing device works. Your pointing device may be a "
-#~ "mouse, trackball, or some other hardware that performs a similar function."
-#~ msgstr ""
-#~ "<h1>Sichqoncha</h1> Bu modul yordamida koʻrsatgich uskunasining turli "
-#~ "parametrlarini tanlashingiz mumkin. Koʻrsatgich uskunasi sichqoncha, "
-#~ "trekbol yoki shunga oʻxshgan ammallarni bajaruvchi boshqa uskuna boʻlishi "
-#~ "mumkin."
-
-#~ msgid "&General"
-#~ msgstr "&Umumiy"
-
-#~ msgid "Activates and opens a file or folder with a single click."
-#~ msgstr "Bir marta bosib fayl yoki jildni tanlash va opish."
-
-#~ msgid "Advanced"
-#~ msgstr "Qoʻshimcha"
-
-#~ msgid " msec"
-#~ msgstr " ms"
-
-#~ msgid "Double click interval:"
-#~ msgstr "Ikki marta bosish orasidagi vaqt:"
-
-#~ msgid "Mouse Navigation"
-#~ msgstr "Sichqonchani tugmalar bilan boshqarish"
-
-#~ msgid "&Move pointer with keyboard (using the num pad)"
-#~ msgstr "&Sichqonchani tugmatag bilan boshqarish"
-
-#~ msgid "&Acceleration delay:"
-#~ msgstr "&Tezlanish kechikishi:"
-
-#~ msgid "R&epeat interval:"
-#~ msgstr "&Qaytarish vaqti:"
-
-#~ msgid "Acceleration &time:"
-#~ msgstr "Tezlanish &vaqti:"
-
-#~ msgid " pixel/sec"
-#~ msgstr " piksel/sek"
-
-#~ msgid "Ma&ximum speed:"
-#~ msgstr "&Eng katta tezligi:"
-
-#~ msgid "Acceleration &profile:"
-#~ msgstr "Tezlanish &profili:"
-
-#~ msgid "Mouse"
-#~ msgstr "Sichqoncha"
-
-#~ msgid "(c) 1997 - 2005 Mouse developers"
-#~ msgstr "(C) 1997-2005, Mouse tuzuvchilari"
-
-#~ msgid "Mouse type: %1"
-#~ msgstr "Sichqonchaning turi: %1"
-
-#, fuzzy
-#~| msgid "none"
-#~ msgctxt "no cordless mouse"
-#~ msgid "none"
-#~ msgstr "yoʻq"
-
-#~ msgid "Cordless Mouse"
-#~ msgstr "Simsiz sichqoncha"
-
-#~ msgid "Cordless Wheel Mouse"
-#~ msgstr "Simsiz gʻildirakli sichqoncha"
-
-#~ msgid "Cordless Optical Mouse"
-#~ msgstr "Simsiz optik sichqoncha"
-
-#~ msgid "MX700 Cordless Optical Mouse"
-#~ msgstr "Simsiz optik sichqoncha MX700"
-
-#~ msgid "Unknown mouse"
-#~ msgstr "Nomaʼlum sichqoncha"
-
-#~ msgid "Channel 1"
-#~ msgstr "Kanal 1"
-
-#~ msgid "Channel 2"
-#~ msgstr "Kanal 2"
-
-#~ msgid "No description available"
-#~ msgstr "Hech qanday taʼrif mavjud emas"
-
-#~ msgid "Short"
-#~ msgstr "Qisqa"
-
-#~ msgid "Long"
-#~ msgstr "Uzun"
-
-#~ msgid "No theme"
-#~ msgstr "Hech qandan mavzu yoʻq"
-
-#~ msgid "The old classic X cursors"
-#~ msgstr "Eski klassik X kursorlari"
-
-#~ msgid "System theme"
-#~ msgstr "Tizim mavzusi"
+msgstr "(Mavjud ölçamlar: %1)"

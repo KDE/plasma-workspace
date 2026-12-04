@@ -2,30 +2,31 @@
 # Copyright (C) 2003, 2004, 2005 Free Software Foundation, Inc.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005.
 #
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2005-10-11 20:19+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.10.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Mashrab Quvatov"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kmashrab@uni-bremen.de"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 
 #: ../startkde/plasma-shutdown/shutdown.cpp:120
 #, kde-format
@@ -48,23 +49,23 @@ msgstr ""
 #: logout.cpp:260
 #, kde-format
 msgid "Logout canceled by '%1'"
-msgstr ""
+msgstr "Çiqiş '%1' tomonidan bekor qilindi"
 
 #: logout.cpp:354
 #, kde-format
 msgctxt "@info:status"
 msgid "Session is exiting"
-msgstr ""
+msgstr "Seans yakunlanmoqda"
 
 #: main.cpp:69 main.cpp:77
 #, kde-format
 msgid "No write access to '%1'."
-msgstr ""
+msgstr "'%1' ga yoziş huquqi yöq."
 
 #: main.cpp:71 main.cpp:79
 #, kde-format
 msgid "No read access to '%1'."
-msgstr ""
+msgstr "'%1' dan öqiş huquqi yöq."
 
 #: main.cpp:84
 #, kde-format
@@ -72,6 +73,8 @@ msgid ""
 "The following installation problem was detected\n"
 "while trying to start Plasma:"
 msgstr ""
+"Plasma ni işga tuşirişga urinişda quyidagi örnatiş\n"
+"muammosi aniqlandi:"
 
 #: main.cpp:87
 #, kde-format
@@ -80,6 +83,9 @@ msgid ""
 "\n"
 "Plasma is unable to start.\n"
 msgstr ""
+"\n"
+"\n"
+"Plasma işga tuşa olmayapti.\n"
 
 #: main.cpp:111
 #, kde-format
@@ -87,22 +93,24 @@ msgid ""
 "The reliable Plasma session manager that talks the standard X11R6 \n"
 "session management protocol (XSMP)."
 msgstr ""
+"Standart X11R6 seanslarni boşqariş protokoli (XSMP) orqali\n"
+"işlaydigan işonçli Plasma seans boşqaruvçisi."
 
 #: main.cpp:115
 #, kde-format
 msgid "Restores the saved user session if available"
-msgstr "Agar iloji boʻlsa foydalanuvchining saqlangan seansini qayta tiklaydi"
+msgstr "Foydalanuvçining saqlangan seansi mavjud bölsa, uni tiklaydi"
 
 #: main.cpp:118
 #, kde-format
 msgid "Also allow remote connections"
-msgstr "Masofadan ulanishga ham ruxsat berish"
+msgstr "Masofadan ulanişga ham ruxsat beriş"
 
 #: server.cpp:757
 #, kde-format
 msgctxt "@label an unknown executable is using resources"
 msgid "[unknown]"
-msgstr ""
+msgstr "[nomaʼlum]"
 
 #: server.cpp:780
 #, kde-kuit-format
@@ -112,6 +120,10 @@ msgid ""
 "are exhausted. Here are the top three consumers of session resources:\n"
 "%1"
 msgstr ""
+"Tizimning seanslarni boşqariş resurslari tugaganligi sababli baʼzi "
+"ilovalarni boşqarib bölmayapti. Seans resurslarini eng köp işlatgan uçta "
+"ilovasi:\n"
+"%1"
 
 #: server.cpp:1035
 #, kde-kuit-format
@@ -121,55 +133,6 @@ msgid ""
 "exhausted the system's session restoration resources. Please report this to "
 "the app's developers."
 msgstr ""
-
-#, fuzzy
-#~| msgid "The KDE Session Manager"
-#~ msgid "Session Management"
-#~ msgstr "KDE seans boshqaruvchisi"
-
-#, fuzzy
-#~ msgid "Sleeping in 1 second"
-#~ msgid_plural "Sleeping in %1 seconds"
-#~ msgstr[0] "&Kompyuterni oʻchirish"
-
-#, fuzzy
-#~ msgid "Logging out in 1 second."
-#~ msgid_plural "Logging out in %1 seconds."
-#~ msgstr[0] "&Kompyuterni oʻchirish"
-
-#, fuzzy
-#~ msgid "Turning off computer in 1 second."
-#~ msgid_plural "Turning off computer in %1 seconds."
-#~ msgstr[0] "&Kompyuterni oʻchirish"
-
-#, fuzzy
-#~ msgid "Restarting computer in 1 second."
-#~ msgid_plural "Restarting computer in %1 seconds."
-#~ msgstr[0] "&Kompyuterni oʻchirish"
-
-#, fuzzy
-#~ msgid "Turn Off Computer"
-#~ msgstr "&Kompyuterni oʻchirish"
-
-#, fuzzy
-#~ msgid "Restart Computer"
-#~ msgstr "K&ompyuterni oʻchirib-yoqish"
-
-#~ msgid "Maintainer"
-#~ msgstr "Taʼminlovchi"
-
-#~ msgctxt "current option in boot loader"
-#~ msgid " (current)"
-#~ msgstr " (amaldagi)"
-
-#, fuzzy
-#~ msgid "End Session for %1"
-#~ msgstr "Foydalanuvchi \"%1\" uchun seans yakuni"
-
-#, fuzzy
-#~ msgid "End Session for %1 (%2)"
-#~ msgstr "Foydalanuvchi \"%1\" uchun seans yakuni"
-
-#, fuzzy
-#~ msgid "End Current Session"
-#~ msgstr "&Joriy seansni tugatish"
+"<application>%1</application> ilovasini tiklab bölmadi, çunki u buzuq va "
+"tizimning seansni tiklaş resurslarini tugatib qöydi. Iltimos, bu haqda ilova "
+"tuzuvçilariga xabar bering."

@@ -2,124 +2,112 @@
 # Copyright (C) 2003, 2004, 2005, 2006 Free Software Foundation, Inc.
 #
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
-"Project-Id-Version: kcmcomponentchooser\n"
+"Project-Id-Version: kcm_componentchooser\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-19 01:10+0000\n"
-"PO-Revision-Date: 2006-03-29 22:24+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-20 15:25+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.1\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: applicationmodel.cpp:64
 #, kde-format
 msgid "Other…"
-msgstr ""
+msgstr "Boşqa…"
 
 #: components/componentchooserarchivemanager.cpp:15
-#, fuzzy, kde-format
-#| msgid "Select preferred email client:"
+#, kde-format
 msgid "Select default archive manager"
-msgstr "Afzal koʻrgan xat-xabar klientini tanlang"
+msgstr "Birlamçi arxiv boşqaruvçisini tanlang"
 
 #: components/componentchooserbrowser.cpp:13
 #, kde-format
 msgid "Select default browser"
-msgstr ""
+msgstr "Birlamçi brauzerni tanlang"
 
 #: components/componentchoosercalendar.cpp:10
-#, fuzzy, kde-format
-#| msgid "Select preferred terminal application:"
+#, kde-format
 msgid "Select default calendar application"
-msgstr "Afzal koʻrgan terminal dasturini tanlang"
+msgstr "Birlamçi taqvim ilovasini tanlang"
 
 #: components/componentchooseremail.cpp:20
-#, fuzzy, kde-format
-#| msgid "Use a different &email client:"
+#, kde-format
 msgid "Select default e-mail client"
-msgstr "&Boshqa xat-xabar klientidan foydalanish:"
+msgstr "Birlamçi e-poçta mijozini tanlang"
 
 #: components/componentchooserfilemanager.cpp:15
-#, fuzzy, kde-format
-#| msgid "Select preferred email client:"
+#, kde-format
 msgid "Select default file manager"
-msgstr "Afzal koʻrgan xat-xabar klientini tanlang"
+msgstr "Birlamçi fayl boşqaruvçisini tanlang"
 
 #: components/componentchoosergeo.cpp:13
-#, fuzzy, kde-format
-#| msgid "Select preferred email client:"
+#, kde-format
 msgid "Select default map"
-msgstr "Afzal koʻrgan xat-xabar klientini tanlang"
+msgstr "Birlamçi xarita ilovasini tanlang"
 
 #: components/componentchooserimageviewer.cpp:15
-#, fuzzy, kde-format
-#| msgid "Select preferred email client:"
+#, kde-format
 msgid "Select default image viewer"
-msgstr "Afzal koʻrgan xat-xabar klientini tanlang"
+msgstr "Birlamçi rasm köruvçini tanlang"
 
 #: components/componentchoosermusicplayer.cpp:15
-#, fuzzy, kde-format
-#| msgid "Select preferred email client:"
+#, kde-format
 msgid "Select default music player"
-msgstr "Afzal koʻrgan xat-xabar klientini tanlang"
+msgstr "Birlamçi musiqa pleyerini tanlang"
 
 #: components/componentchooserpdfviewer.cpp:11
-#, fuzzy, kde-format
-#| msgid "Select preferred email client:"
+#, kde-format
 msgid "Select default PDF viewer"
-msgstr "Afzal koʻrgan xat-xabar klientini tanlang"
+msgstr "Birlamçi PDF köruvçini tanlang"
 
 #: components/componentchoosertel.cpp:17
-#, fuzzy, kde-format
-#| msgid "Select preferred terminal application:"
+#, kde-format
 msgid "Select default dialer application"
-msgstr "Afzal koʻrgan terminal dasturini tanlang"
+msgstr "Birlamçi qönğiroq ilovasini tanlang"
 
 #: components/componentchooserterminal.cpp:25
-#, fuzzy, kde-format
-#| msgid "Select preferred terminal application:"
+#, kde-format
 msgid "Select default terminal emulator"
-msgstr "Afzal koʻrgan terminal dasturini tanlang"
+msgstr "Birlamçi terminal emulyatorini tanlang"
 
 #: components/componentchoosertexteditor.cpp:15
-#, fuzzy, kde-format
-#| msgid "Select preferred terminal application:"
+#, kde-format
 msgid "Select default text editor"
-msgstr "Afzal koʻrgan terminal dasturini tanlang"
+msgstr "Birlamçi matn tahrirlovçisini tanlang"
 
 #: components/componentchooservideoplayer.cpp:15
-#, fuzzy, kde-format
-#| msgid "Select preferred email client:"
+#, kde-format
 msgid "Select default video player"
-msgstr "Afzal koʻrgan xat-xabar klientini tanlang"
+msgstr "Birlamçi video pleyerni tanlang"
 
 #: ui/ComponentOverlay.qml:54
 #, kde-format
 msgid "Details"
-msgstr ""
+msgstr "Tafsilotlar"
 
 #: ui/ComponentOverlay.qml:84
 #, kde-format
 msgid "This application can also open these file types:"
-msgstr ""
+msgstr "Bu ilova quyidagi fayl turlarini ham oça oladi:"
 
 #: ui/ComponentOverlay.qml:98
 #, kde-format
 msgctxt "@label %1 is a MIME type and %2 is an application name"
 msgid "%1 (Currently opens in %2)"
-msgstr ""
+msgstr "%1 (Ayni paytda %2 dasturida oçiladi)"
 
 #: ui/ComponentOverlay.qml:111
 #, kde-format
 msgctxt "@action:button %1 is an application name"
 msgid "Open All in %1"
-msgstr ""
+msgstr "Hammasini %1 ilovasida oçiş"
 
 #: ui/ComponentOverlay.qml:130
 #, kde-format
@@ -127,17 +115,19 @@ msgid ""
 "This application does not advertise support for the following file types, "
 "but may be able to open them anyway:"
 msgstr ""
+"Uşbu ilova quyidagi fayl turlarini qöllab-quvvatlaşini eʼlon qilmaydi, lekin "
+"baribir ularni oçişi mumkin:"
 
 #: ui/ComponentOverlay.qml:147
 #, kde-format
 msgctxt "@action:button"
 msgid "Force All to Open in %1"
-msgstr ""
+msgstr "Hammasini %1 ilovasida oçişga majburlaş"
 
 #: ui/ComponentOverlay.qml:159
 #, kde-format
 msgid "Configure Manually…"
-msgstr ""
+msgstr "Qölda sozlaş…"
 
 #: ui/main.qml:19
 #, kde-format
@@ -145,222 +135,109 @@ msgid ""
 "’%1’ seems to not support the following mimetypes associated with this kind "
 "of application: %2"
 msgstr ""
+"’%1’ bunday ilova turi bilan boğliq bölgan quyidagi MIME turlarini qöllab-"
+"quvvatlamaydiganga öxşaydi: %2"
 
 #: ui/main.qml:55
 #, kde-format
 msgctxt "@info:status"
 msgid "This application may not be able to open all file types."
-msgstr ""
+msgstr "Uşbu ilova barça fayl turlarini oça olmasligi mumkin."
 
 #: ui/main.qml:57
 #, kde-format
 msgctxt "@action:button"
 msgid "View Details"
-msgstr ""
+msgstr "Tafsilotlarni köriş"
 
 #: ui/main.qml:71
 #, kde-format
 msgctxt "Internet related application’s category’s name"
 msgid "Internet"
-msgstr ""
+msgstr "Internet"
 
 #: ui/main.qml:74
 #, kde-format
 msgid "Web browser:"
-msgstr ""
+msgstr "Veb-brauzer:"
 
 #: ui/main.qml:79
 #, kde-format
 msgid "Email client:"
-msgstr ""
+msgstr "E-poçta mijozi:"
 
 #: ui/main.qml:84
 #, kde-format
 msgctxt "Default calendar application"
 msgid "Calendar:"
-msgstr ""
+msgstr "Taqvim:"
 
 #: ui/main.qml:89
 #, kde-format
 msgctxt "Default phone app"
 msgid "Phone Numbers:"
-msgstr ""
+msgstr "Telefon raqamlari:"
 
 #: ui/main.qml:95
 #, kde-format
 msgctxt "Multimedia related application’s category’s name"
 msgid "Multimedia"
-msgstr ""
+msgstr "Multimedia"
 
 #: ui/main.qml:98
 #, kde-format
 msgid "Image viewer:"
-msgstr ""
+msgstr "Rasm köruvçi:"
 
 #: ui/main.qml:103
 #, kde-format
 msgid "Music player:"
-msgstr ""
+msgstr "Musiqa pleyeri:"
 
 #: ui/main.qml:108
 #, kde-format
 msgid "Video player:"
-msgstr ""
+msgstr "Video pleyer:"
 
 #: ui/main.qml:114
 #, kde-format
 msgctxt "Documents related application’s category’s name"
 msgid "Documents"
-msgstr ""
+msgstr "Hujjatlar"
 
 #: ui/main.qml:117
 #, kde-format
 msgid "Text editor:"
-msgstr ""
+msgstr "Matn tahrirlovçisi:"
 
 #: ui/main.qml:123
 #, kde-format
 msgid "PDF viewer:"
-msgstr ""
+msgstr "PDF köruvçi:"
 
 #: ui/main.qml:129
 #, kde-format
 msgctxt "Utilities related application’s category’s name"
 msgid "Utilities"
-msgstr ""
+msgstr "Yordamçi dasturlar"
 
 #: ui/main.qml:132
 #, kde-format
 msgid "File manager:"
-msgstr ""
+msgstr "Fayl boşqaruvçisi:"
 
 #: ui/main.qml:137
-#, fuzzy, kde-format
-#| msgid "Select preferred terminal application:"
+#, kde-format
 msgid "Terminal emulator:"
-msgstr "Afzal koʻrgan terminal dasturini tanlang"
+msgstr "Terminal emulyatori:"
 
 #: ui/main.qml:142
 #, kde-format
 msgid "Archive manager:"
-msgstr ""
+msgstr "Arxiv boşqaruvçisi:"
 
 #: ui/main.qml:147
 #, kde-format
 msgctxt "Map related application’s category’s name"
 msgid "Map:"
-msgstr ""
-
-#~ msgctxt "NAME OF TRANSLATORS"
-#~ msgid "Your names"
-#~ msgstr "Mashrab Quvatov"
-
-#~ msgctxt "EMAIL OF TRANSLATORS"
-#~ msgid "Your emails"
-#~ msgstr "kmashrab@uni-bremen.de"
-
-#~ msgid "Component Chooser"
-#~ msgstr "Komponentlarni tanlagich"
-
-#, fuzzy
-#~| msgid "(c), 2002 Joseph Wenninger"
-#~ msgid "Joseph Wenninger"
-#~ msgstr "(C) 2002, Jozef Venninger (Joseph Wenninger)"
-
-#~ msgid "Unknown"
-#~ msgstr "Nomaʼlum"
-
-#~ msgid "(c), 2002 Joseph Wenninger"
-#~ msgstr "(C) 2002, Jozef Venninger (Joseph Wenninger)"
-
-#~ msgid ""
-#~ "Choose from the list below which component should be used by default for "
-#~ "the %1 service."
-#~ msgstr ""
-#~ "Quyidagi roʻyxatdan \"%1\" xizmati uchun andoza komponentni tanlang."
-
-#, fuzzy
-#~ msgid ""
-#~ "<qt>You changed the default component of your choice, do want to save "
-#~ "that change now ?</qt>"
-#~ msgstr ""
-#~ "<qt>Andoza komponentga oʻzgarish kiritildi. Oʻzgarishni saqlashni "
-#~ "istaysizmi?</qt>"
-
-#~ msgid "No description available"
-#~ msgstr "Hech qanday taʼrif yoʻq"
-
-#~ msgid "Default Component"
-#~ msgstr "Andoza komponent"
-
-#~ msgid "<qt>Open <b>http</b> and <b>https</b> URLs</qt>"
-#~ msgstr "<qt><b>HTTP</b> va <b>HTTPS</b> URL'larni ochish</qt>"
-
-#~ msgid "in an application based on the contents of the URL"
-#~ msgstr "mos keladigan dasturda"
-
-#, fuzzy
-#~| msgid "in the following browser:"
-#~ msgid "in the following application:"
-#~ msgstr "koʻrsatilgan brauzerda:"
-
-#, fuzzy
-#~| msgid "in the following browser:"
-#~ msgid "with the following command:"
-#~ msgstr "koʻrsatilgan brauzerda:"
-
-#~ msgid "..."
-#~ msgstr "Tanlash"
-
-#~ msgid "Select preferred Web browser application:"
-#~ msgstr "Afzal koʻrgan veb-brauzerni tanlang:"
-
-#, fuzzy
-#~| msgid "Kmail is the standard Mail program for the KDE desktop."
-#~ msgid "Kmail is the standard Mail program for the Plasma desktop."
-#~ msgstr "KMail - KDE uchun andoza xat-xabar dasturi."
-
-#~ msgid "&Use KMail as preferred email client"
-#~ msgstr "&Xat-xabar klienti sifatida KMail dasturidan foydalanish"
-
-#~ msgid "Select this option if you want to use any other mail program."
-#~ msgstr ""
-#~ "Boshqa xat-xabar dasturidan foydalanmoqchi boʻlsangiz, shuni tanlang."
-
-#~ msgid "Click here to browse for the mail program file."
-#~ msgstr "Xat-xabar dasturini tanlash uchun shu yerni bosing."
-
-#~ msgid ""
-#~ "Activate this option if you want the selected email client to be executed "
-#~ "in a terminal (e.g. <em>Konsole</em>)."
-#~ msgstr ""
-#~ "Tanlangan xat-xabar dasturini terminalda (m-n <em>Konsole</em>) ishga "
-#~ "tushirish uchun shuni tanlang."
-
-#~ msgid "&Run in terminal"
-#~ msgstr "&Terminalda bajarish"
-
-#~ msgid "&Use Konsole as terminal application"
-#~ msgstr "&Terminal sifatida Konsole dasturidan foydalanish"
-
-#~ msgid "Use a different &terminal program:"
-#~ msgstr "&Boshqa terminal dasturidan foydalanish:"
-
-#~ msgid "Click here to browse for terminal program."
-#~ msgstr "Terminal dasturini tanlash uchun shu yerni bosing."
-
-#, fuzzy
-#~| msgid "Use a different &terminal program:"
-#~ msgid "&Use the default KDE window manager (KWin)"
-#~ msgstr "&Boshqa terminal dasturidan foydalanish:"
-
-#, fuzzy
-#~| msgid "Use a different &terminal program:"
-#~ msgid "Use a different &window manager:"
-#~ msgstr "&Boshqa terminal dasturidan foydalanish:"
-
-#~ msgid "kcmcomponentchooser"
-#~ msgstr "kcmcomponentchooser"
-
-#~ msgid "Component Description"
-#~ msgstr "Komponentning taʼrifi"
+msgstr "Xarita:"
