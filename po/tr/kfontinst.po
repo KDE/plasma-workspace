@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: kfontinst\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:16+0000\n"
-"PO-Revision-Date: 2026-11-18 19:01+0300\n"
+"PO-Revision-Date: 2026-12-03 21:02+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1592,7 +1592,7 @@ msgstr "Yazı tipi okunamadı."
 #: viewpart/FontViewPart.cpp:395
 #, kde-format
 msgid "Preview String"
-msgstr "Diziyi Ön İzle"
+msgstr "Dizgeyi Ön İzle"
 
 #: viewpart/FontViewPart.cpp:395
 #, kde-format
