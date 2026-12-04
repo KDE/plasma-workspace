@@ -19,12 +19,12 @@ Kirigami.FormEntry {
     property alias sorted: alphaSort.checked
     contentItem: QQC2.CheckBox {
         id: alphaSort
-        text: i18nc("@option:check", "Sort applications alphabetically")
+        text: i18ndc("libkicker", "@option:check", "Sort applications alphabetically")
     }
 
     trailingItems: [
         Kirigami.ContextualHelpButton {
-            toolTipText: i18nc("@info:whatsthis", "This doesn't affect how applications are sorted in either search results or the favorites page.")
+            toolTipText: i18ndc("libkicker", "@info:whatsthis", "This doesn't affect how applications are sorted in either search results or the favorites page.")
         }
     ]
 }

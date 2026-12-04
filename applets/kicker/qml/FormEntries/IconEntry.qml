@@ -20,7 +20,7 @@ Kirigami.FormEntry {
     property alias hasLabelText: iconButton.hasLabelText
     property alias widgetName: iconButton.widgetName
 
-    title: i18nc("@label prefix for icon-only button", "Icon:")
+    title: i18ndc("libkicker", "@label prefix for icon-only button", "Icon:")
     contentItem: Kicker.IconButton {
         id: iconButton
     }
