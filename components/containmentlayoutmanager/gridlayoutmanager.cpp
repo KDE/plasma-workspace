@@ -104,7 +104,6 @@ void GridLayoutManager::layoutGeometryChanged(const QRectF &newGeometry, const Q
 {
     Q_UNUSED(newGeometry);
     Q_UNUSED(oldGeometry);
-
     m_grid.clear();
     m_pointsForItem.clear();
     for (auto *item : layout()->childItems()) {

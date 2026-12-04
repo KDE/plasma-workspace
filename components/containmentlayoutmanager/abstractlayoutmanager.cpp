@@ -35,6 +35,12 @@ QSizeF AbstractLayoutManager::cellAlignedContainingSize(const QSizeF &size) cons
 void AbstractLayoutManager::setCellSize(const QSizeF &size)
 {
     m_cellSize = size;
+    for (auto *item : layout()->childItems()) {
+        ItemContainer *container = qobject_cast<ItemContainer *>(item);
+        if (container) {
+            positionItemAndAssign(container);
+        }
+    }
 }
 
 QRectF AbstractLayoutManager::candidateGeometry(ItemContainer *item) const
