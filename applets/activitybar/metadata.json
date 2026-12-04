@@ -59,6 +59,7 @@
                 "Name[tr]": "Buşan Şah",
                 "Name[ug]": "Bhushan Shah",
                 "Name[uk]": "Bhushan Shah",
+                "Name[uz]": "Bhushan Shah",
                 "Name[vi]": "Bhushan Shah",
                 "Name[zh_CN]": "Bhushan Shah",
                 "Name[zh_TW]": "Bhushan Shah"
@@ -119,6 +120,7 @@
         "Description[tr]": "Etkinlikleri değiştirmek için sekme çubuğu",
         "Description[ug]": "پائالىيەت ئالماشتۇرىدىغان بەتكۈچ بالداق",
         "Description[uk]": "Панель з вкладками для перемикання дій",
+        "Description[uz]": "Faoliyatlarni almaştiriş uçun varaqlar paneli",
         "Description[vi]": "Thanh thẻ để chuyển Hoạt động",
         "Description[zh_CN]": "切换活动的标签页栏",
         "Description[zh_TW]": "切換活動的分頁列",
@@ -204,6 +206,7 @@
         "Name[tr]": "Etkinlik Çubuğu",
         "Name[ug]": "پائالىيەت بالدىقى",
         "Name[uk]": "Панель дій",
+        "Name[uz]": "Faoliyatlar paneli",
         "Name[vi]": "Thanh Hoạt động",
         "Name[wa]": "Bår d' activité",
         "Name[zh_CN]": "活动栏",

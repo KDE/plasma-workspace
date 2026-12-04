@@ -49,6 +49,7 @@
         "Description[tr]": "Global klavye kısayollarını kullanarak ortam oynatıcılarını denetler",
         "Description[ug]": "ئومۇمىيەت ھەرپتاختا تېزلەتمىسى ئارقىلىق ۋاسىتە ياڭراتقۇنى تىزگىنلەيدۇ",
         "Description[uk]": "Керування мультимедійними програвачами за допомогою загальних клавіатурних скорочень",
+        "Description[uz]": "Global klaviatura tezkor tugmalari yordamida media pleyerlarni boşqaradi",
         "Description[zh_CN]": "使用全局键盘快捷键控制媒体播放器",
         "Description[zh_TW]": "使用全域鍵盤快捷鍵控制媒體播放器",
         "Name": "Media Controller",
@@ -103,6 +104,7 @@
         "Name[tr]": "Ortam Denetimcisi",
         "Name[ug]": "ۋاسىتە تىزگىنى",
         "Name[uk]": "Керування мультимедійними можливостями",
+        "Name[uz]": "Media kontrolleri",
         "Name[zh_CN]": "媒体控制器",
         "Name[zh_TW]": "媒體播放器控制器"
     },

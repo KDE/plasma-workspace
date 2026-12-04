@@ -58,6 +58,7 @@
                 "Name[tr]": "Plasma Takımı",
                 "Name[ug]": "Plasma قوشۇنى",
                 "Name[uk]": "Команда розробників Плазми",
+                "Name[uz]": "Plasma jamoasi",
                 "Name[vi]": "Đội Plasma",
                 "Name[zh_CN]": "Plasma 开发团队",
                 "Name[zh_TW]": "Plasma 團隊"
@@ -117,6 +118,7 @@
         "Description[tr]": "Kabuk komutlarını yürütür",
         "Description[ug]": "shell بۇيرۇقنى ئىجرا قىلىدۇ",
         "Description[uk]": "Виконує команди оболонки",
+        "Description[uz]": "Qobiq buyruqlarini bajaradi",
         "Description[vi]": "Thực hiện các lệnh vỏ",
         "Description[zh_CN]": "执行 Shell 命令",
         "Description[zh_TW]": "執行 shell 命令",
@@ -203,6 +205,7 @@
         "Name[tr]": "Komut Satırı",
         "Name[ug]": "بۇيرۇق قۇرى",
         "Name[uk]": "Командний рядок",
+        "Name[uz]": "Buyruqlar satri",
         "Name[vi]": "Dòng lệnh",
         "Name[wa]": "Roye di cmande",
         "Name[zh_CN]": "命令行",

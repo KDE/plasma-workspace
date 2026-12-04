@@ -60,6 +60,7 @@
                 "Name[tr]": "Kai Uwe Broulik",
                 "Name[ug]": "Kai Uwe Broulik",
                 "Name[uk]": "Kai Uwe Broulik",
+                "Name[uz]": "Kai Uwe Broulik",
                 "Name[vi]": "Kai Uwe Broulik",
                 "Name[zh_CN]": "Kai Uwe Broulik",
                 "Name[zh_TW]": "Kai Uwe Broulik"
@@ -117,6 +118,7 @@
         "Description[tr]": "Tekil CPU çekirdeklerini gösteren sistem monitörü araç takımı",
         "Description[ug]": "يەككە CPU يادروسىنىڭ ئىشلىتىلىشىنى كۆرسىتىدىغان سىستېما كۆزەتكۈچ ئەپچە",
         "Description[uk]": "Віджет нагляду за системою, який показує використання окремих ядер процесора",
+        "Description[uz]": "Alohida protsessor yadrolaridan foydalanişni körsatuvçi tizim monitori vidjeti",
         "Description[zh_CN]": "显示单个 CPU 核心占用率的系统监视小部件",
         "Description[zh_TW]": "顯示個別 CPU 核心用量的系統監控元件",
         "EnabledByDefault": true,
@@ -182,6 +184,7 @@
         "Name[tr]": "Tekil Çekirdek Kullanımı",
         "Name[ug]": "يەككە يادرو ئىشلىتىلىشى",
         "Name[uk]": "Використання окремих ядер",
+        "Name[uz]": "Alohida yadrolardan foydalaniş",
         "Name[vi]": "Lượng dùng mỗi lõi riêng lẻ",
         "Name[zh_CN]": "单个核心使用率",
         "Name[zh_TW]": "獨立核心用量",

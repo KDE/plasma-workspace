@@ -58,6 +58,7 @@
                 "Name[tr]": "Plasma Takımı",
                 "Name[ug]": "Plasma قوشۇنى",
                 "Name[uk]": "Команда розробників Плазми",
+                "Name[uz]": "Plasma jamoasi",
                 "Name[vi]": "Đội Plasma",
                 "Name[zh_CN]": "Plasma 开发团队",
                 "Name[zh_TW]": "Plasma 團隊"
@@ -118,6 +119,7 @@
         "Description[tr]": "Panelde boş alanlar ayırın.",
         "Description[ug]": "كۆزنەكچە ئارىسىدا ئالدىن قالدۇرۇلغان بوشلۇق.",
         "Description[uk]": "Створює прогалини на панелі.",
+        "Description[uz]": "Panel içida böş joylarni ajratiş.",
         "Description[vi]": "Giữ các khoảng trống trong bảng.",
         "Description[zh_CN]": "在面板中预留空白。",
         "Description[zh_TW]": "在面板內保留空間。",
@@ -194,6 +196,7 @@
         "Name[tr]": "Panel Ayırıcısı",
         "Name[ug]": "كۆزنەكچە ئايرىغۇچ",
         "Name[uk]": "Розпірка панелі",
+        "Name[uz]": "Panel böşliği",
         "Name[vi]": "Khoảng trống bảng",
         "Name[wa]": "Separateu e scriftôr",
         "Name[zh_CN]": "面板间隙",

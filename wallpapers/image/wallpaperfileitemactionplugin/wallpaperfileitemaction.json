@@ -55,6 +55,7 @@
                 "Name[tr]": "Julius Zint",
                 "Name[ug]": "Julius Zint",
                 "Name[uk]": "Julius Zint",
+                "Name[uz]": "Julius Zint",
                 "Name[zh_CN]": "Julius Zint",
                 "Name[zh_TW]": "Julius Zint"
             }
@@ -112,6 +113,7 @@
         "Description[tr]": "Görseli, kilit ekranı duvar kâğıdı olarak ayarlayın",
         "Description[ug]": "سۈرەتنى (قۇلۇپ ئېكران) تام قەغەزگە تەڭشەيدۇ",
         "Description[uk]": "Встановити зображення як фонове (для вікна блокування)",
+        "Description[uz]": "Rasmni (qulflaş ekrani) fon rasmi sifatida örnatiş",
         "Description[zh_CN]": "设置图像为 (锁屏) 壁纸",
         "Description[zh_TW]": "設定影像為（鎖定螢幕）桌布",
         "License": "GPL",
@@ -180,6 +182,7 @@
         "Name[tr]": "Ayarla",
         "Name[ug]": "تەڭشىكى",
         "Name[uk]": "Встановити як",
+        "Name[uz]": "Sifatida örnatiş",
         "Name[zh_CN]": "设为",
         "Name[zh_TW]": "設為"
     }

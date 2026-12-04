@@ -60,6 +60,7 @@
                 "Name[tr]": "Marco Martin",
                 "Name[ug]": "Marco Martin",
                 "Name[uk]": "Marco Martin",
+                "Name[uz]": "Marco Martin",
                 "Name[vi]": "Marco Martin",
                 "Name[zh_CN]": "Marco Martin",
                 "Name[zh_TW]": "Marco Martin"
@@ -119,6 +120,7 @@
         "Description[tr]": "Slayt gösterisi duvar kâğıdı",
         "Description[ug]": "تام قەغەزنى تام تەسۋىردە كۆرسىتىدۇ",
         "Description[uk]": "Тло у форматі показу слайдів",
+        "Description[uz]": "Slayd-şou fon rasmi",
         "Description[vi]": "Phông nền dạng chuỗi trình chiếu",
         "Description[zh_CN]": "幻灯片壁纸",
         "Description[zh_TW]": "投影播放桌布",
@@ -209,6 +211,7 @@
         "Name[tr]": "Slayt Gösterisi",
         "Name[ug]": "تام تەسۋىر",
         "Name[uk]": "Показ слайдів",
+        "Name[uz]": "Slayd-şou",
         "Name[vi]": "Chuỗi trình chiếu",
         "Name[wa]": "Diaporama",
         "Name[zh_CN]": "幻灯片",

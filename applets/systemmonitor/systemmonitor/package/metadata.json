@@ -59,6 +59,7 @@
                 "Name[tr]": "Marco Martin",
                 "Name[ug]": "Marco Martin",
                 "Name[uk]": "Marco Martin",
+                "Name[uz]": "Marco Martin",
                 "Name[vi]": "Marco Martin",
                 "Name[zh_CN]": "Marco Martin",
                 "Name[zh_TW]": "Marco Martin"
@@ -119,6 +120,7 @@
         "Description[tr]": "Sistem monitörü algılayıcısının yapılandırılabilir bir grafiğini görüntüler",
         "Description[ug]": "سىستېما كۆزەتكۈچ سەزگۈچنىڭ سەپلەشچان جەدۋىلىنى كۆرسىتىدۇ",
         "Description[uk]": "Показує придатну до налаштовування діаграму на основі даних датчика нагляду за системою",
+        "Description[uz]": "Tizim monitori datçigining sozlanişi mumkin bölgan grafigini körsatadi",
         "Description[vi]": "Hiển thị một biểu đồ cấu hình được của một cảm biến giám sát hệ thống",
         "Description[zh_CN]": "显示系统监视器的可配置图表",
         "Description[zh_TW]": "顯示一個可自訂的系統監控偵測器圖表",
@@ -179,6 +181,7 @@
         "Name[tr]": "Sistem Monitörü Algılayıcısı",
         "Name[ug]": "سىستېما كۆزەتكۈچ سەزگۈچى",
         "Name[uk]": "Датчик нагляду за системою",
+        "Name[uz]": "Tizim monitori datçigi",
         "Name[zh_CN]": "系统监视传感器",
         "Name[zh_TW]": "系統監控感測器",
         "Website": "https://www.kde.org/plasma-desktop"

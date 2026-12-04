@@ -43,6 +43,7 @@
         "Description[tr]": "Fare işaretçisi teması seçin",
         "Description[ug]": "چاشقىنەك نىشانلىغۇچ تاللىنىدۇ",
         "Description[uk]": "Вибір теми вказівника миші",
+        "Description[uz]": "Siçqonça körsatkiçi mavzusini tanlaş",
         "Description[zh_CN]": "选择鼠标指针主题",
         "Description[zh_TW]": "選擇滑鼠游標主題",
         "Icon": "preferences-desktop-cursors",
@@ -88,6 +89,7 @@
         "Name[tr]": "İşaretçiler",
         "Name[ug]": "نىشانلىغۇچ",
         "Name[uk]": "Вказівники",
+        "Name[uz]": "Körsatkiçlar",
         "Name[zh_CN]": "指针",
         "Name[zh_TW]": "游標"
     },
@@ -132,6 +134,7 @@
     "X-KDE-Keywords[tr]": "fare,imleç,tema,mouse,imleç görünüşü,imleç rengi,imleç teması,fare teması,mouse teması,fare görünüşü,mouse görünüşü,işaretçi rengi,işaretçi renkleri,işaretçi görünüşü,imleç stili,imleç tarzı,imleç büyüklüğü,imleç boyutu,işaretçi,başlat,meşgûl,geri bildirim,zıpla,döndür,başlat,program,raporla,rapor et,bildir,görev çubuğu,animasyon,canlandırma,yükleniyor,işaretçi stili,fare büyüklüğü,fare boyutu,işaretçi büyüklüğü,işaretçi boyutu",
     "X-KDE-Keywords[ug]": "Mouse,pointer,Cursor,Theme,Mouse Appearance,Cursor Appearance,Pointer Appearance,Mouse Color,Pointer Color,Cursor Color,Mouse Theme,Pointer Theme,Cursor Theme,Mouse Skin,Pointer Skin,Cursor Skin,Mouse Style,Pointer Style,Cursor Style,Mouse Size,Pointer Size,Cursor Size,start,launch,busy,feedback,bounce,bouncing,rotating,spinning,startup,start-up,program,report,taskbar,animation,loadingr,چاشقىنەك,نىشانلىغۇچ,نۇر بەلگە,ئۆرنەك,قىياپەت,چاشقىنەك رەڭگى,نىشانلىغۇچ رەڭگى,نۇر بەلگە رەڭگى,چاشقىنەك ئۆرنىكى,نىشانلىغۇچ ئۆرنىكى,نۇر بەلگە ئۆرنىكى,چاشقىنەك ئۇسلۇبى,ئۇسلۇبى,چوڭلۇقى,باشلا,ئالدىراش,قايتۇرما ئىنكاس,ئايلاندۇر,پىروگرامما,دوكلات,ۋەزىپە بالداق,جانلاندۇرۇم,يۈكلەۋاتىدۇ",
     "X-KDE-Keywords[uk]": "миша,вказівник,курсор,тема,вигляд вказівника,вигляд миші,вигляд курсора,колір миші,колір вказівника,колір курсора,тема миші,тема вказівника,тема курсора,накладка миші,накладка вказівника,накладка курсора,стиль миші,стиль вказівника,стиль курсора,розмір миші,розмір вказівника,розмір курсора,початок,запуск,зайнятість,відгук,стрибунець,стрибання,обертання,крутіння,запуск,початок,програма,звіт,панель завдань,анімація,завантаження,Mouse,pointer,Cursor,Theme,Mouse Appearance,Cursor Appearance,Pointer Appearance,Mouse Color,Pointer Color,Cursor Color,Mouse Theme,Pointer Theme,Cursor Theme,Mouse Skin,Pointer Skin,Cursor Skin,Mouse Style,Pointer Style,Cursor Style,Mouse Size,Pointer Size,Cursor Size,start,launch,busy,feedback,bounce,bouncing,rotating,spinning,startup,start-up,program,report,taskbar,animation,loading",
+    "X-KDE-Keywords[uz]": "siçqonça,körsatkiç,kursor,mavzu,kursor mavzusi,kursor rangi,kursor hajmi,işga tuşiriş,band,animatsiya,yuklaniş",
     "X-KDE-Keywords[zh_CN]": "Mouse,pointer,Cursor,Theme,Mouse Appearance,Cursor Appearance,Pointer Appearance,Mouse Color,Pointer Color,Cursor Color,Mouse Theme,Pointer Theme,Cursor Theme,Mouse Skin,Pointer Skin,Cursor Skin,Mouse Style,Pointer Style,Cursor Style,Mouse Size,Pointer Size,Cursor Size,start,launch,busy,feedback,bounce,bouncing,rotating,spinning,startup,start-up,program,report,taskbar,animation,loading,shubiao,zhizhen,guangbiao,zhuti,shubiaowaiguan,guangbiaowaiguan,zhizhenwaiguan,shubiaoyanse,zhizhenyanse,guangbiaoyanse,shubiaozhuti,zhizhenzhuti,guangbiaozhuti,shubiaopifu,zhizhenpifu,guangbiaopifu,shubiaoyangshi,guangbiaoyangshi,zhizhenyangshi,shubiaodaxiao,zhizhendaxiao,guangbiaodaxiao,kaishi,qidong,manglu,fankui,dantiao,tiaodong,xuanzhuan,zhuanquan,qidongchengxu,chengxu,baogao,renwulan,donghua,dongxiao,jiazai,zhengzaijiazai,鼠标,指针,光标,主题,鼠标外观,光标外观,指针外观,鼠标颜色,指针颜色,光标颜色,鼠标主题,指针主题,光标主题,鼠标皮肤,指针皮肤,光标皮肤,鼠标样式,光标样式,指针样式,鼠标大小,指针大小,光标大小,开始,启动,忙碌,反馈,弹跳,跳动,旋转,转圈,启动程序,程序,报告,任务栏,动画,动效,加载,正在加载",
     "X-KDE-Keywords[zh_TW]": "滑鼠,游標,指標,主題,滑鼠外觀,游標外觀,指標外觀,滑鼠顏色,游標顏色,指標顏色,滑鼠色彩,游標色彩,指標色彩,滑鼠主題,游標主題,指標主題,滑鼠大小,游標大小,指標大小,滑鼠風格,指標風格,游標風格,啟動,回饋,彈跳,旋轉,程式,回報,工作列,動畫,載入中",
     "X-KDE-System-Settings-Parent-Category": "themes",

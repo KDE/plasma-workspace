@@ -60,6 +60,7 @@
                 "Name[tr]": "Marco Martin",
                 "Name[ug]": "Marco Martin",
                 "Name[uk]": "Marco Martin",
+                "Name[uz]": "Marco Martin",
                 "Name[vi]": "Marco Martin",
                 "Name[zh_CN]": "Marco Martin",
                 "Name[zh_TW]": "Marco Martin"
@@ -120,6 +121,7 @@
         "Description[tr]": "Görseller için duvar kâğıdı görünümü",
         "Description[ug]": "سۈرەتنىڭ تام قەغەز كۆرۈنۈشى",
         "Description[uk]": "Тло із зображень",
+        "Description[uz]": "Rasmlar uçun fon rasmi körinişi",
         "Description[vi]": "Khung xem phông nền cho các ảnh",
         "Description[zh_CN]": "图像壁纸视图",
         "Description[zh_TW]": "使用圖片的桌布檢視",
@@ -214,6 +216,7 @@
         "Name[tr]": "Görsel",
         "Name[ug]": "سۈرەت",
         "Name[uk]": "Зображення",
+        "Name[uz]": "Rasm",
         "Name[vi]": "Ảnh",
         "Name[wa]": "Imådje",
         "Name[zh_CN]": "图像",

@@ -60,6 +60,7 @@
                 "Name[tr]": "Kai Uwe Broulik",
                 "Name[ug]": "Kai Uwe Broulik",
                 "Name[uk]": "Kai Uwe Broulik",
+                "Name[uz]": "Kai Uwe Broulik",
                 "Name[vi]": "Kai Uwe Broulik",
                 "Name[zh_CN]": "Kai Uwe Broulik",
                 "Name[zh_TW]": "Kai Uwe Broulik"
@@ -117,6 +118,7 @@
         "Description[tr]": "Fiziksel bellek kullanımını gösteren sistem monitörü araç takımı",
         "Description[ug]": "فىزىكىلىق ئەسلەكنىڭ ئىشلىتىلىشىنى كۆرسىتىدىغان سىستېما كۆزەتكۈچ ئەپچە",
         "Description[uk]": "Віджет нагляду за системою, який показує використання фізичної пам'яті",
+        "Description[uz]": "Jismoniy xotiradan foydalanişni körsatuvçi tizim monitori vidjeti",
         "Description[zh_CN]": "显示物理内存占用率的系统监视小部件",
         "Description[zh_TW]": "顯示實體記憶體用量的系統監控元件",
         "EnabledByDefault": true,
@@ -185,6 +187,7 @@
         "Name[tr]": "Bellek Kullanımı",
         "Name[ug]": "ئەسلەك ئىشلىتىلىشى",
         "Name[uk]": "Використання пам'яті",
+        "Name[uz]": "Xotiradan foydalaniş",
         "Name[vi]": "Lượng dùng bộ nhớ",
         "Name[zh_CN]": "内存使用率",
         "Name[zh_TW]": "記憶體用量",

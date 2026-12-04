@@ -60,6 +60,7 @@
                 "Name[tr]": "Marco Martin",
                 "Name[ug]": "Marco Martin",
                 "Name[uk]": "Marco Martin",
+                "Name[uz]": "Marco Martin",
                 "Name[vi]": "Marco Martin",
                 "Name[zh_CN]": "Marco Martin",
                 "Name[zh_TW]": "Marco Martin"
@@ -119,6 +120,7 @@
         "Description[tr]": "Düz renk duvar kâğıdı",
         "Description[ug]": "ساپ رەڭدىكى تام قەغەز",
         "Description[uk]": "Звичайне одноколірне тло",
+        "Description[uz]": "Bir xil rangli fon rasmi",
         "Description[vi]": "Phông nền dạng màu trơn",
         "Description[zh_CN]": "纯色壁纸",
         "Description[zh_TW]": "純色桌布",
@@ -182,6 +184,7 @@
         "Name[tr]": "Düz Renk",
         "Name[ug]": "ساپ رەڭ",
         "Name[uk]": "Звичайний колір",
+        "Name[uz]": "Oddiy bir xil rang",
         "Name[vi]": "Màu trơn",
         "Name[zh_CN]": "纯色",
         "Name[zh_TW]": "純色",

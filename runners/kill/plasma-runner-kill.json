@@ -57,6 +57,7 @@
                 "Name[tr]": "Jan Gerrit Marker",
                 "Name[ug]": "Jan Gerrit Marker",
                 "Name[uk]": "Jan Gerrit Marker",
+                "Name[uz]": "Jan Gerrit Marker",
                 "Name[vi]": "Jan Gerrit Marker",
                 "Name[zh_CN]": "Jan Gerrit Marker",
                 "Name[zh_TW]": "Jan Gerrit Marker"
@@ -116,6 +117,7 @@
         "Description[tr]": "Şu anda çalışan uygulamaları durdurun",
         "Description[ug]": "نۆۋەتتە ئىجرا قىلىنىۋاتقان پىروگراممىنى توختىتىدۇ",
         "Description[uk]": "Завершує роботу запущених програм",
+        "Description[uz]": "Hozirda işlayotgan ilovalarni töxtatiş",
         "Description[vi]": "Dừng các ứng dụng đang chạy",
         "Description[zh_CN]": "停止正在运行的应用程序",
         "Description[zh_TW]": "停止目前執行中的應用程式",
@@ -194,6 +196,7 @@
         "Name[tr]": "Uygulamaları Sonlandır",
         "Name[ug]": "پىروگراممىنى توختات",
         "Name[uk]": "Переривання програм",
+        "Name[uz]": "Ilovalarni töxtatiş",
         "Name[vi]": "Kết thúc ứng dụng",
         "Name[wa]": "Fé fini des programes",
         "Name[zh_CN]": "终止程序",

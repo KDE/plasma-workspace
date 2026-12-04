@@ -59,6 +59,7 @@
                 "Name[tr]": "Aleix Pol Gonzalez",
                 "Name[ug]": "Aleix Pol Gonzalez",
                 "Name[uk]": "Aleix Pol Gonzalez",
+                "Name[uz]": "Aleix Pol Gonzalez",
                 "Name[vi]": "Aleix Pol Gonzalez",
                 "Name[zh_CN]": "Aleix Pol Gonzalez",
                 "Name[zh_TW]": "Aleix Pol Gonzalez"
@@ -117,6 +118,7 @@
         "Description[tr]": "Giriş yöntemlerinizi yönetin",
         "Description[ug]": "كىرگۈزگۈچنى باشقۇرىدۇ",
         "Description[uk]": "Керування вашими способами введення",
+        "Description[uz]": "Kiritiş usullarini boşqariş",
         "Description[zh_CN]": "管理输入法",
         "Description[zh_TW]": "管理您的輸入法",
         "EnabledByDefault": true,
@@ -185,6 +187,7 @@
         "Name[tr]": "Giriş Yöntemi",
         "Name[ug]": "كىرگۈزگۈچ",
         "Name[uk]": "Спосіб введення",
+        "Name[uz]": "Kiritiş usuli",
         "Name[vi]": "Phương thức nhập",
         "Name[zh_CN]": "输入法",
         "Name[zh_TW]": "輸入法",

@@ -53,6 +53,7 @@
         "Description[tr]": "Uygulamanın menüsünü masaüstüne aktarır",
         "Description[ug]": "پىروگراممىنىڭ تىزىملىكىنى ئۈستەلئۈستىگە يۆتكەيدۇ",
         "Description[uk]": "Передає меню програм на стільницю",
+        "Description[uz]": "Ilovaning menyusini iş stoliga ötkazadi",
         "Description[vi]": "Chuyển trình đơn của ứng dụng ra bàn làm việc",
         "Description[zh_CN]": "将应用程序的菜单转移到桌面上",
         "Description[zh_TW]": "將應用程式選單移動到桌面上",
@@ -118,6 +119,7 @@
         "Name[tr]": "Uygulama Menüleri Art Alan Süreci",
         "Name[ug]": "پىروگرامما تىزىملىك نازارەتچىسى",
         "Name[uk]": "Фонова служба меню програм",
+        "Name[uz]": "Ilova menyulari demoni",
         "Name[vi]": "Trình nền các trình đơn ứng dụng",
         "Name[zh_CN]": "应用程序菜单守护程序",
         "Name[zh_TW]": "應用程式選單伺服程式"

@@ -58,6 +58,7 @@
                 "Name[tr]": "David Edmundson",
                 "Name[ug]": "David Edmundson",
                 "Name[uk]": "David Edmundson",
+                "Name[uz]": "David Edmundson",
                 "Name[vi]": "David Edmundson",
                 "Name[zh_CN]": "David Edmundson",
                 "Name[zh_TW]": "David Edmundson"
@@ -117,6 +118,7 @@
         "Description[tr]": "Aygıt ve klasör yer imlerini açın",
         "Description[ug]": "ئۈسكۈنە ۋە قىسقۇچ خەتكۈچىنى ئاچىدۇ",
         "Description[uk]": "Відкриття пристроїв та закладок на теки",
+        "Description[uz]": "Qurilmalar va jild xatçöplarini oçiş",
         "Description[vi]": "Mở thiết bị và dấu nhớ thư mục",
         "Description[zh_CN]": "打开设备和文件夹书签",
         "Description[zh_TW]": "開啟裝置與資料夾書籤",
@@ -201,6 +203,7 @@
         "Name[tr]": "Yerler",
         "Name[ug]": "ئورۇن",
         "Name[uk]": "Місця",
+        "Name[uz]": "Joylar",
         "Name[vi]": "Địa điểm",
         "Name[wa]": "Plaeces",
         "Name[zh_CN]": "常用位置",

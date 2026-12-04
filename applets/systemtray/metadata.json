@@ -59,6 +59,7 @@
                 "Name[tr]": "Marco Martin",
                 "Name[ug]": "Marco Martin",
                 "Name[uk]": "Marco Martin",
+                "Name[uz]": "Marco Martin",
                 "Name[vi]": "Marco Martin",
                 "Name[zh_CN]": "Marco Martin",
                 "Name[zh_TW]": "Marco Martin"
@@ -109,6 +110,7 @@
         "Description[tr]": "Sistem özelliklerine ve uygulama durumu simgelerine tez erişin",
         "Description[ug]": "سىستېما ئىقتىدارى ۋە قوللىنىشچان پىروگرامما ھالەت سىنبەلگىسىنى تېز زىيارەت قىلىدۇ",
         "Description[uk]": "Швидкий доступ до можливостей системи та піктограм стану програми",
+        "Description[uz]": "Tizim imkoniyatlariga va ilovalar holati belgilariga tezda kiriş",
         "Description[zh_CN]": "快速访问系统功能和应用程序状态图标",
         "Description[zh_TW]": "快速存取系統功能與應用程式狀態圖示",
         "EnabledByDefault": true,
@@ -203,6 +205,7 @@
         "Name[tr]": "Sistem Tepsisi",
         "Name[ug]": "سىستېما قوندىقى",
         "Name[uk]": "Системний лоток",
+        "Name[uz]": "Tizim treyi",
         "Name[vi]": "Khay hệ thống",
         "Name[wa]": "Boesse ås imådjetes sistinme",
         "Name[xh]": "Itreyi Yendlela yokusebenza",

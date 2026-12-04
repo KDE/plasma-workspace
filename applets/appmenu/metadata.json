@@ -59,6 +59,7 @@
                 "Name[tr]": "Kai Uwe Broulik",
                 "Name[ug]": "Kai Uwe Broulik",
                 "Name[uk]": "Kai Uwe Broulik",
+                "Name[uz]": "Kai Uwe Broulik",
                 "Name[vi]": "Kai Uwe Broulik",
                 "Name[zh_CN]": "Kai Uwe Broulik",
                 "Name[zh_TW]": "Kai Uwe Broulik"
@@ -119,6 +120,7 @@
         "Description[tr]": "Plasma Masaüstü’nüzde global menü çubuğu",
         "Description[ug]": "Plasma ئۈستەلئۈستىدىكى ئومۇمىيەت تىزىملىك بالداق",
         "Description[uk]": "Загальна панель меню у вашій стільниці Плазми",
+        "Description[uz]": "Plasma iş stolingizdagi global menyu paneli",
         "Description[vi]": "Thanh trình đơn toàn cục ở bàn làm việc Plasma của bạn",
         "Description[zh_CN]": "Plasma 桌面上的全局菜单",
         "Description[zh_TW]": "您的 Plasma 桌面用的全域選單列",
@@ -186,6 +188,7 @@
         "Name[tr]": "Global Menü",
         "Name[ug]": "ئومۇمىيەت تىزىملىك",
         "Name[uk]": "Загальне меню",
+        "Name[uz]": "Global menyu",
         "Name[vi]": "Trình đơn toàn cục",
         "Name[zh_CN]": "全局菜单",
         "Name[zh_TW]": "全域選單",

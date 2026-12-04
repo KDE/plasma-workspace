@@ -45,6 +45,7 @@
                 "Name[tr]": "Niccolo Venerandi",
                 "Name[ug]": "Niccolo Venerandi",
                 "Name[uk]": "Niccolo Venerandi",
+                "Name[uz]": "Niccolo Venerandi",
                 "Name[zh_CN]": "Niccolo Venerandi",
                 "Name[zh_TW]": "Niccolo Venerandi"
             }
@@ -92,6 +93,7 @@
         "Description[tr]": "Destekleyen temalarda, kenar boşluğu alanları arasına bir ayırıcı ekleyin",
         "Description[ug]": "قوللايدىغان ئۆرنەكتە گىرۋەك رايونى ئارىسىدىكى ئايرىغۇچقا ئىشلىتىلىدۇ",
         "Description[uk]": "Буде використано як роздільник між областями полів у темах, де передбачено підтримку таких роздільників",
+        "Description[uz]": "Qöllab-quvvatlaydigan mavzularda hoşiya joylari örtasida ajratuvçi sifatida foydalaniş uçun",
         "Description[zh_CN]": "用于边距区域之间的分隔线，仅适用于支持的主题",
         "Description[zh_TW]": "於支援的佈景主題下用來當作邊際區域之間的分隔器",
         "Icon": "filename-divider",
@@ -137,6 +139,7 @@
         "Name[tr]": "Kenar Boşluğu Ayırıcısı",
         "Name[ug]": "گىرۋەك ئايرىغۇچ",
         "Name[uk]": "Роздільник полів",
+        "Name[uz]": "Hoşiyalar ajratuvçisi",
         "Name[zh_CN]": "边距分隔线",
         "Name[zh_TW]": "邊際分隔器",
         "Website": "https://www.kde.org/plasma-desktop"

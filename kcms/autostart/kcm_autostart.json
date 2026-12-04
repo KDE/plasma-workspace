@@ -55,6 +55,7 @@
         "Description[tr]": "Otomatik Başlatılan Uygulamalar",
         "Description[ug]": "ئۆزلۈكىدىن قوزغىلىدىغان پىروگرامما",
         "Description[uk]": "Програми, що запускаються автоматично",
+        "Description[uz]": "Avtomatik işga tuşadigan ilovalar",
         "Description[vi]": "Các ứng dụng được khởi động tự động",
         "Description[zh_CN]": "自动启动的应用程序",
         "Description[zh_TW]": "自動啟動的應用程式",
@@ -122,6 +123,7 @@
         "Name[tr]": "Kendiliğinden Başlatım",
         "Name[ug]": "ئۆزلۈكىدىن قوزغات",
         "Name[uk]": "Автозапуск",
+        "Name[uz]": "Avto-işga tuşiriş",
         "Name[vi]": "Khởi động tự động",
         "Name[zh_CN]": "自动启动",
         "Name[zh_TW]": "自動啟動"
@@ -176,6 +178,7 @@
     "X-KDE-Keywords[tr]": "otomatik başlat yöneticisi,kendiliğinden başlat yöneticisi,sistem başlangıcı,cron,oto,otomatik,kendiliğinden,önyükle,yükle,oturum,başlangıç,oturum aç,giriş yap",
     "X-KDE-Keywords[ug]": "Autostart Manager,system startup,plasma start,cron,auto,start,start up,boot,load,session,startup,launch,login,ئۆزلۈكىدىن قوزغىتىشنى باشقۇرغۇچ,سىستېما قوزغىتىش,ئاپتوماتىك,ئۆزلۈكىدىن,باشلا,قوزغىتىش,يېتەكلەش,يۈكلەش,جەريانچاق,قوزغىلىش,قوزغات,تىزىمغا كىرىش",
     "X-KDE-Keywords[uk]": "AAutostart Manager,system startup,plasma start,cron,auto,start,start up,boot,load,session,startup,launch,login,керування автозапуском,автозапуск,запуск,запуск системи,запуск плазми,завантаження,сеанс,запуск,вхід,логін,лоґін",
+    "X-KDE-Keywords[uz]": "avto-işga tuşiriş,tizim işga tuşişi,plasma,avto,boşlaş,yuklaş,seans,kiriş",
     "X-KDE-Keywords[vi]": "trình quản lí khởi động tự động,khởi động hệ thống,khởi động plasma,cron,khởi động,tự động,tải,phiên,đăng nhập",
     "X-KDE-Keywords[zh_CN]": "Autostart Manager,system startup,plasma start,cron,auto,start,start up,boot,load,session,startup,launch,login,zidongqidongguanliqi,xitongqidong,kaiji,plasma qidong,dingshirenwu,jihuarenwu,qidong,jiazai,huihua,denglu,自动启动管理器,系统启动,开机,plasma 启动,定时任务,计划任务,启动,加载,会话,登录",
     "X-KDE-Keywords[zh_TW]": "自動啟動管理器,系統啟動,cron,自動,啟動,開機,載入,工作階段,作業階段,開啟,登入",

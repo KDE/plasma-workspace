@@ -52,6 +52,7 @@
         "Description[tr]": "Duvar kâğıdını yapılandırın",
         "Description[ug]": "تام قەغەز سەپلىمىسى",
         "Description[uk]": "Налаштовування фонового зображення",
+        "Description[uz]": "Fon rasmini sozlaş",
         "Description[zh_CN]": "配置壁纸",
         "Description[zh_TW]": "設定桌布",
         "FormFactors": [
@@ -116,6 +117,7 @@
         "Name[tr]": "Duvar Kâğıdı",
         "Name[ug]": "تام قەغەز",
         "Name[uk]": "Зображення тла",
+        "Name[uz]": "Fon rasmi",
         "Name[vi]": "Phông nền",
         "Name[zh_CN]": "壁纸",
         "Name[zh_TW]": "桌布"
@@ -164,6 +166,7 @@
     "X-KDE-Keywords[tr]": "wallpaper,desktop,background,slideshow,haenau,hunyango,picture of the day,dynamic wallpaper,live wallpaper,animated wallpaper,duvar kağıdı,masaüstü,arka plan,slayt görüntüsü,günün resmi,devingen duvar kağıdı,dinamik duvar kağıdı,canlı duvar kağıdı,hareketli duvar kağıdı",
     "X-KDE-Keywords[ug]": "wallpaper,desktop,background,slideshow,haenau,hunyango,picture of the day,dynamic wallpaper,live wallpaper,animated wallpaper,تام قەغەز,ئۈستەلئۈستى,ئۈستەل يۈزى,تەگلىك,تام تەسۋىر,سۈرەت,رەسىم,ھەرىكەتچان تام قەغەز,شۇئان تام قەغەز,جانلاندۇرۇم تام قەغەز",
     "X-KDE-Keywords[uk]": "wallpaper,desktop,background,slideshow,haenau,hunyango,picture of the day,dynamic wallpaper,live wallpaper,animated wallpaper,шпалери,тло,стільниця,показ слайдів,слайди,зображення дня,динамічне тло,динамічні шпалери,анімоване тло,анімовані шпалери",
+    "X-KDE-Keywords[uz]": "fon rasmi,iş stoli,fon,slayd-şou,kun rasmi,dinamik fon rasmi,jonli fon rasmi,animatsiyali fon rasmi",
     "X-KDE-Keywords[zh_CN]": "wallpaper,desktop,background,slideshow,haenau,hunyango,picture of the day,dynamic wallpaper,live wallpaper,animated wallpaper,bizhi,zhuomian,beijing,huandengpian,bianselong,secaicengci,meiriyitu,dongtaibizhi,donghuabizhi,壁纸,桌面,背景,幻灯片,变色龙,色彩层次,每日一图,动态壁纸,动画壁纸",
     "X-KDE-Keywords[zh_TW]": "桌布,桌面,背景,幻燈片,投影片,每日圖片,動態桌布",
     "X-KDE-System-Settings-Parent-Category": "appearance",

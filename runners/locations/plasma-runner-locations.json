@@ -58,6 +58,7 @@
                 "Name[tr]": "Plasma Takımı",
                 "Name[ug]": "Plasma قوشۇنى",
                 "Name[uk]": "Команда розробників Плазми",
+                "Name[uz]": "Plasma jamoasi",
                 "Name[vi]": "Đội Plasma",
                 "Name[zh_CN]": "Plasma 开发团队",
                 "Name[zh_TW]": "Plasma 團隊"
@@ -117,6 +118,7 @@
         "Description[tr]": "Dosya ve URL açıcı",
         "Description[ug]": "ھۆججەت ۋە تور ئادرېس ئاچقۇچى",
         "Description[uk]": "Відкривання файлів і адрес URL",
+        "Description[uz]": "Fayl va URL oçuvçi",
         "Description[vi]": "Trình mở tệp và URL",
         "Description[zh_CN]": "文件和链接打开程序",
         "Description[zh_TW]": "檔案與網址開啟器",
@@ -202,6 +204,7 @@
         "Name[tr]": "Konumlar",
         "Name[ug]": "ئورنى",
         "Name[uk]": "Адреси",
+        "Name[uz]": "Manzillar",
         "Name[vi]": "Địa điểm",
         "Name[wa]": "Eplaeçmints",
         "Name[zh_CN]": "位置",

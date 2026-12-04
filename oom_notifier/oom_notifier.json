@@ -48,6 +48,7 @@
         "Description[tr]": "Uygulamalar var olan belleğin tükenmesinden ötürü sonlandırıldığında bildirir",
         "Description[ug]": "ئەسلەك يېتىشمەسلىكنىڭ ئالدىنى ئېلىش ئۈچۈن پىروگرامما ئاخىرلاشتۇرۇلغاندا ئىشلەتكۈچىگە ئۇقتۇرىدۇ",
         "Description[uk]": "Інформує про переривання роботи програм для запобігання нестачі пам'яті",
+        "Description[uz]": "Xotira yetişmovçiligining oldini oliş uçun ilovalar töxtatilganda xabar beradi",
         "Description[zh_CN]": "当应用程序被终止以防止内存不足时通知用户",
         "Description[zh_TW]": "在應用程式因為記憶體不足而被終止時告知",
         "Name": "Out of Memory Notifier",
@@ -98,6 +99,7 @@
         "Name[tr]": "Bellek Tükendi Bildiricisi",
         "Name[ug]": "ئەسلەك يېتىشمەسلىك ئۇقتۇرۇشى",
         "Name[uk]": "Сповіщувач про нестачу пам'яті",
+        "Name[uz]": "Xotira yetişmovçiligi haqida xabardor qilgiç",
         "Name[zh_CN]": "内存不足通知程序",
         "Name[zh_TW]": "記憶體不足狀態通知工具"
     },

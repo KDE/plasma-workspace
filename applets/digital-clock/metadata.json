@@ -57,6 +57,7 @@
                 "Name[tr]": "Martin Klapetek",
                 "Name[ug]": "Martin Klapetek",
                 "Name[uk]": "Martin Klapetek",
+                "Name[uz]": "Martin Klapetek",
                 "Name[vi]": "Martin Klapetek",
                 "Name[zh_CN]": "Martin Klapetek",
                 "Name[zh_TW]": "Martin Klapetek"
@@ -117,6 +118,7 @@
         "Description[tr]": "Sayısal biçimde gösterilen saat",
         "Description[ug]": "ۋاقىتنى رەقەم پىچىمىدا كۆرسىتىدۇ",
         "Description[uk]": "Час, показаний у цифровому форматі",
+        "Description[uz]": "Raqamli formatda körsatilgan vaqt",
         "Description[vi]": "Thời gian hiển thị ở dạng số",
         "Description[zh_CN]": "用数字格式显示时间的小程序",
         "Description[zh_TW]": "以數位格式顯示時間",

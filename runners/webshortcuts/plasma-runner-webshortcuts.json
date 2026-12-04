@@ -58,6 +58,7 @@
                 "Name[tr]": "Teemu Rytilahti",
                 "Name[ug]": "Teemu Rytilahti",
                 "Name[uk]": "Teemu Rytilahti",
+                "Name[uz]": "Teemu Rytilahti",
                 "Name[vi]": "Teemu Rytilahti",
                 "Name[zh_CN]": "Teemu Rytilahti",
                 "Name[zh_TW]": "Teemu Rytilahti"
@@ -116,6 +117,7 @@
         "Description[tr]": "Anahtar sözcükleri kullanarak Web’de arama yap",
         "Description[ug]": "ئاچقۇچلۇق سۆز ئارقىلىق تور مەزمۇنىنى ئىزدەيدۇ",
         "Description[uk]": "Пошук в інтернеті за допомогою ключових слів",
+        "Description[uz]": "Kalit sözlardan foydalanib internetdan qidiriş",
         "Description[vi]": "Tìm kiếm web dùng các từ khoá",
         "Description[zh_CN]": "使用关键字搜索网络内容",
         "Description[zh_TW]": "使用關鍵字在網路上進行搜尋",
@@ -177,6 +179,7 @@
         "Name[tr]": "Web Arama Anahtar Sözcükleri",
         "Name[ug]": "توردىن ئىزدەش ئاچقۇچلۇق سۆزى",
         "Name[uk]": "Ключові слова пошуку в інтернеті",
+        "Name[uz]": "Veb qidiruv kalit sözlari",
         "Name[vi]": "Từ khoá tìm kiếm web",
         "Name[zh_CN]": "网络搜索关键词",
         "Name[zh_TW]": "網路搜尋關鍵字"

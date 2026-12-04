@@ -60,6 +60,7 @@
                 "Name[tr]": "Sebastian Kügler",
                 "Name[ug]": "Sebastian Kügler",
                 "Name[uk]": "Sebastian Kügler",
+                "Name[uz]": "Sebastian Kügler",
                 "Name[vi]": "Sebastian Kügler",
                 "Name[zh_CN]": "Sebastian Kügler",
                 "Name[zh_TW]": "Sebastian Kügler"
@@ -118,6 +119,7 @@
         "Description[tr]": "Ortam oynatıcısı denetimleri",
         "Description[ug]": "ۋاسىتە قويغۇچ تىزگىنى",
         "Description[uk]": "Керування мультимедійним програвачем",
+        "Description[uz]": "Media pleyer boşqaruvi",
         "Description[zh_CN]": "媒体播放器控制",
         "Description[zh_TW]": "媒體播放器控制",
         "EnabledByDefault": true,
@@ -189,6 +191,7 @@
         "Name[tr]": "Ortam Oynatıcısı",
         "Name[ug]": "ۋاسىتە ياڭراتقۇچ",
         "Name[uk]": "Програвач",
+        "Name[uz]": "Media pleyer",
         "Name[vi]": "Trình phát phương tiện",
         "Name[zh_CN]": "媒体播放器",
         "Name[zh_TW]": "媒體播放器",

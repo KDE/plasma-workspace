@@ -52,6 +52,7 @@
         "Description[tr]": "İsteğe bağlı olarak, duvar kâğıdından çıkarılan vurgu rengini uygular",
         "Description[ug]": "ئىلتىماسقا ئاساسەن پىروگرامما تام قەغەزدىن ئاجرىتىدىغان روشەن رەڭ",
         "Description[uk]": "Застосовує видобутий з фонового зображення стільниці колір акценту у відповідь на запит",
+        "Description[uz]": "Söralganda fon rasmidan ajratib olingan urguli rangni qöllaydi",
         "Description[vi]": "Áp dụng màu chủ đạo trích xuất từ phông nền khi có yêu cầu",
         "Description[zh_CN]": "按照请求应用从壁纸中提取的强调色",
         "Description[zh_TW]": "要求時從桌布取出強調色並套用",
@@ -110,6 +111,7 @@
         "Name[tr]": "Vurgu Rengi",
         "Name[ug]": "روشەن رەڭ",
         "Name[uk]": "Колір акценту",
+        "Name[uz]": "Urguli rang",
         "Name[vi]": "Màu chủ đạo",
         "Name[zh_CN]": "强调色",
         "Name[zh_TW]": "強調色"

@@ -57,6 +57,7 @@
                 "Name[tr]": "Glenn Ergeerts, Marco Gulino",
                 "Name[ug]": "Glenn Ergeerts, Marco Gulino",
                 "Name[uk]": "Glenn Ergeerts, Marco Gulino",
+                "Name[uz]": "Glenn Ergeerts, Marco Gulino",
                 "Name[vi]": "Glenn Ergeerts, Marco Gulino",
                 "Name[zh_CN]": "Glenn Ergeerts, Marco Gulino",
                 "Name[zh_TW]": "Glenn Ergeerts, Marco Gulino"
@@ -116,6 +117,7 @@
         "Description[tr]": "Yer imlerini bul ve aç",
         "Description[ug]": "خەتكۈش ئىزدەپ ۋە ئاچىدۇ",
         "Description[uk]": "Знайти і відкрити закладки",
+        "Description[uz]": "Xatçöplarni topiş va oçiş",
         "Description[vi]": "Tìm và mở dấu nhớ",
         "Description[zh_CN]": "查找并打开书签",
         "Description[zh_TW]": "尋找並開啟書籤",
@@ -178,6 +180,7 @@
         "Name[tr]": "Yer İmleri",
         "Name[ug]": "خەتكۈش",
         "Name[uk]": "Закладки",
+        "Name[uz]": "Xatçöplar",
         "Name[vi]": "Dấu nhớ",
         "Name[zh_CN]": "书签",
         "Name[zh_TW]": "書籤"

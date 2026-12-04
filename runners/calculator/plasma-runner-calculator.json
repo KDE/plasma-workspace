@@ -58,6 +58,7 @@
                 "Name[tr]": "Plasma Takımı",
                 "Name[ug]": "Plasma قوشۇنى",
                 "Name[uk]": "Команда розробників Плазми",
+                "Name[uz]": "Plasma jamoasi",
                 "Name[vi]": "Đội Plasma",
                 "Name[zh_CN]": "Plasma 开发团队",
                 "Name[zh_TW]": "Plasma 團隊"
@@ -116,6 +117,7 @@
         "Description[tr]": "İfadeleri hesapla",
         "Description[ug]": "ئىپادىنى ھېسابلايدۇ",
         "Description[uk]": "Обчислення виразів",
+        "Description[uz]": "Iboralarni hisoblaş",
         "Description[vi]": "Tính biểu thức",
         "Description[zh_CN]": "计算表达式",
         "Description[zh_TW]": "進行算式的計算",

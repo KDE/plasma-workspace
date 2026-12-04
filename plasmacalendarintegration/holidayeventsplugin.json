@@ -57,6 +57,7 @@
                 "Name[tr]": "Martin Klapetek",
                 "Name[ug]": "Martin Klapetek",
                 "Name[uk]": "Martin Klapetek",
+                "Name[uz]": "Martin Klapetek",
                 "Name[vi]": "Martin Klapetek",
                 "Name[zh_CN]": "Martin Klapetek",
                 "Name[zh_TW]": "Martin Klapetek"
@@ -106,6 +107,7 @@
         "Description[tr]": "Çeşitli ülkelerdeki ve eyaletlerdeki tatil günlerini gösterin",
         "Description[ug]": "ھەر قايسى دۆلەت ۋە رايونلاردىكى ئاممىۋى دەم ئېلىش كۈنلىرىنى كۆرسىتىدۇ",
         "Description[uk]": "Показ громадських свят у різних країнах та штатах",
+        "Description[uz]": "Turli mamlakatlar yoki ştatlardagi rasmiy bayramlarni körsatiş",
         "Description[zh_CN]": "显示各个国家或地区的公众假期",
         "Description[zh_TW]": "顯示多個國家或地區的假日",
         "Icon": "view-calendar-holiday",
@@ -165,6 +167,7 @@
         "Name[tr]": "Tatiller",
         "Name[ug]": "دەم ئېلىش كۈنى",
         "Name[uk]": "Свята",
+        "Name[uz]": "Bayramlar",
         "Name[vi]": "Ngày lễ",
         "Name[zh_CN]": "节假日",
         "Name[zh_TW]": "假日"

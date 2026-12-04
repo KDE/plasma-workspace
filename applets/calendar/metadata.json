@@ -59,6 +59,7 @@
                 "Name[tr]": "Sebastian Kügler",
                 "Name[ug]": "Sebastian Kügler",
                 "Name[uk]": "Sebastian Kügler",
+                "Name[uz]": "Sebastian Kügler",
                 "Name[vi]": "Sebastian Kügler",
                 "Name[zh_CN]": "Sebastian Kügler",
                 "Name[zh_TW]": "Sebastian Kügler"
@@ -119,6 +120,7 @@
         "Description[tr]": "Randevularınız ve etkinliklerinizle birlikte ay görünümü",
         "Description[ug]": "ئۇچرىشىش ۋە پائالىيىتىڭىزنى ئاي بويىچە كۆرسىتىدۇ",
         "Description[uk]": "Показ розкладу місяця із вашими записами зустрічей і подій",
+        "Description[uz]": "Uçraşuvlar va voqealar bilan oylik taqvim",
         "Description[vi]": "Hiển thị tháng với các buổi hẹn và sự kiện của bạn",
         "Description[zh_CN]": "按月显示您的预约和事件",
         "Description[zh_TW]": "顯示您的約定與事件的月曆",
@@ -208,6 +210,7 @@
         "Name[tr]": "Takvim",
         "Name[ug]": "يىلنامە",
         "Name[uk]": "Календар",
+        "Name[uz]": "Taqvim",
         "Name[vi]": "Lịch",
         "Name[wa]": "Calindrî",
         "Name[zh_CN]": "日历",

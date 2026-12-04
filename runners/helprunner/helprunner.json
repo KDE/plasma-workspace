@@ -57,6 +57,7 @@
                 "Name[tr]": "Alexander Lohnau",
                 "Name[ug]": "Alexander Lohnau",
                 "Name[uk]": "Alexander Lohnau",
+                "Name[uz]": "Alexander Lohnau",
                 "Name[vi]": "Alexander Lohnau",
                 "Name[zh_CN]": "Alexander Lohnau",
                 "Name[zh_TW]": "Alexander Lohnau"
@@ -114,6 +115,7 @@
         "Description[tr]": "“?” ve “help” yazıldığında çalıştırıcılar hakkında yardım bilgisi gösterir",
         "Description[ug]": "«?» ياكى «help» كىرگۈزۈلگەندە ئىجرا قىلغۇچ ھەققىدىكى ياردەم ئۇچۇرىنى كۆرسىتىدۇ",
         "Description[uk]": "Показує довідкові відомості щодо засобів запуску при введенні «?» або «help»",
+        "Description[uz]": "\"?\" yoki \"help\" yozilganda buyruqlar haqida yordam maʼlumotlarini körsatadi",
         "Description[vi]": "Hiện thông tin trợ giúp về các trình chạy khi gõ \"?\" hoặc \"help\"",
         "Description[zh_CN]": "输入“?”或“help”时显示关于运行程序的帮助信息",
         "Description[zh_TW]": "輸入 \"?\" 或 \"help\" 時顯示 runner 的說明資訊",
@@ -172,6 +174,7 @@
         "Name[tr]": "Yardım Çalıştırıcısı",
         "Name[ug]": "ياردەم ئىجرا قىلغۇچ",
         "Name[uk]": "Засіб надання довідки",
+        "Name[uz]": "Yordam buyruği",
         "Name[vi]": "Trình chạy \"Trợ giúp\"",
         "Name[zh_CN]": "帮助运行程序",
         "Name[zh_TW]": "說明 Runner"

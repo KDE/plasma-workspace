@@ -60,6 +60,7 @@
                 "Name[tr]": "Marco Martin",
                 "Name[ug]": "Marco Martin",
                 "Name[uk]": "Marco Martin",
+                "Name[uz]": "Marco Martin",
                 "Name[vi]": "Marco Martin",
                 "Name[zh_CN]": "Marco Martin",
                 "Name[zh_TW]": "Marco Martin"
@@ -117,6 +118,7 @@
         "Description[tr]": "Kök bölüntünün kullanımını gösteren sistem monitörü araç takımı",
         "Description[ug]": "غول رايوننىڭ ئىشلىتىلىشىنى كۆرسىتىدىغان سىستېما كۆزەتكۈچ ئەپچە",
         "Description[uk]": "Віджет нагляду за системою, який показує використання кореневого розділу",
+        "Description[uz]": "Asosiy (root) bölimdan foydalanişni körsatuvçi tizim monitori vidjeti",
         "Description[zh_CN]": "显示根分区占用率的系统监视小部件",
         "Description[zh_TW]": "顯示 root 分割區用量的系統監控元件",
         "EnabledByDefault": true,
@@ -185,6 +187,7 @@
         "Name[tr]": "Disk Kullanımı",
         "Name[ug]": "دىسكا ئىشلىتىلىشى",
         "Name[uk]": "Використання диска",
+        "Name[uz]": "Diskdan foydalaniş",
         "Name[vi]": "Lượng dùng đĩa",
         "Name[zh_CN]": "磁盘使用率",
         "Name[zh_TW]": "磁碟用量",

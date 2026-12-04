@@ -60,6 +60,7 @@
                 "Name[tr]": "Kai Uwe Broulik",
                 "Name[ug]": "Kai Uwe Broulik",
                 "Name[uk]": "Kai Uwe Broulik",
+                "Name[uz]": "Kai Uwe Broulik",
                 "Name[vi]": "Kai Uwe Broulik",
                 "Name[zh_CN]": "Kai Uwe Broulik",
                 "Name[zh_TW]": "Kai Uwe Broulik"
@@ -117,6 +118,7 @@
         "Description[tr]": "Toplam CPU kullanımını gösteren sistem monitörü araç takımı",
         "Description[ug]": "ئومۇمىي CPU يادروسىنىڭ ئىشلىتىلىشىنى كۆرسىتىدىغان سىستېما كۆزەتكۈچ ئەپچە",
         "Description[uk]": "Віджет нагляду за системою, який показує загальне використання процесора",
+        "Description[uz]": "Umumiy protsessordan foydalanişni körsatuvçi tizim monitori vidjeti",
         "Description[zh_CN]": "显示总 CPU 占用率的系统监视小部件",
         "Description[zh_TW]": "顯示總 CPU 用量的系統監控元件",
         "EnabledByDefault": true,
@@ -182,6 +184,7 @@
         "Name[tr]": "Toplam CPU Kullanımı",
         "Name[ug]": "ئومۇمىي CPU ئىشلىتىلىشى",
         "Name[uk]": "Загальне використання процесора",
+        "Name[uz]": "Umumiy protsessor (CPU) dan foydalaniş",
         "Name[vi]": "Tổng lượng dùng CPU",
         "Name[zh_CN]": "总 CPU 使用率",
         "Name[zh_TW]": "總 CPU 用量",
