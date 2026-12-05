@@ -122,7 +122,7 @@ Item {
                 }
 
                 source: Charts.ChartAxisSource {
-                    chart: chart
+                    chart: lineChart
                     axis: Charts.ChartAxisSource.YAxis
                     itemCount: 5
                 }
@@ -164,7 +164,7 @@ Item {
                 clip: true
 
                 Charts.LineChart {
-                    id: chart
+                    id: lineChart
 
                     anchors {
                         left: parent.left
@@ -216,7 +216,7 @@ Item {
                     bottom: parent.bottom
                 }
 
-                chart: chart
+                chart: lineChart
 
                 spacing: Kirigami.Units.largeSpacing
                 delegate: RowLayout {

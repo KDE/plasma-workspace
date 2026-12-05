@@ -18,7 +18,7 @@ ColumnLayout {
     id: editPage
     spacing: 0
 
-    required property PlasmaExtras.Representation dialogItem
+    required property PlasmaExtras.Representation dialogRepresentation
     required property Private.HistoryModel historyModel
     required property string uuid
     property alias text: textArea.text
@@ -59,7 +59,7 @@ ColumnLayout {
             textFormat: TextEdit.PlainText
 
             Accessible.name: i18ndc("klipper", "@info:whatsthis", "Text edit area")
-            KeyNavigation.up: editPage.dialogItem.KeyNavigation.up
+            KeyNavigation.up: editPage.dialogRepresentation.KeyNavigation.up
             Keys.onPressed: event => {
                 if (textArea.canUndo && (event.key === Qt.Key_Return || event.key === Qt.Key_Enter) && !(event.modifiers & Qt.ShiftModifier)) {
                     editPage.saveAndExit();

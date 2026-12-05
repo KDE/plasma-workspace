@@ -77,7 +77,7 @@ PlasmaExtras.Representation {
         initialItem: Private.ClipboardMenu {
             id: clipboardMenu
             expanded: dialogItem.Window.window.visible
-            dialogItem: dialogItem
+            dialogRepresentation: dialogItem
             model: historyModel
             showsClearHistoryButton: true
             showsConfigureButton: true

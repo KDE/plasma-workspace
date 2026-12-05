@@ -145,7 +145,7 @@ Loader {
             }
 
             AlbumArtStackView {
-                id: albumArt
+                id: albumArtInstance
 
                 Layout.alignment: Qt.AlignVCenter
                 Layout.fillWidth: compactRepresentation.Layout.fillWidth
@@ -159,11 +159,11 @@ Loader {
                     target: root
 
                     function onAlbumArtChanged() {
-                        albumArt.loadAlbumArt();
+                        albumArtInstance.loadAlbumArt();
                     }
                 }
 
-                Component.onCompleted: albumArt.loadAlbumArt()
+                Component.onCompleted: albumArtInstance.loadAlbumArt()
             }
 
             ColumnLayout {
@@ -202,7 +202,7 @@ Loader {
                     id: songArtist
 
                     Layout.fillWidth: true
-                    visible: root.artist.length > 0 && compactRepresentation.height >= songTitle.contentHeight + contentHeight * 0.8 /* For CJK */ + (compactRepresentation.layoutForm === CompactRepresentation.LayoutType.VerticalDesktop ? albumArt.height + grid.rowSpacing : 0)
+                    visible: root.artist.length > 0 && compactRepresentation.height >= songTitle.contentHeight + contentHeight * 0.8 /* For CJK */ + (compactRepresentation.layoutForm === CompactRepresentation.LayoutType.VerticalDesktop ? albumArtInstance.height + grid.rowSpacing : 0)
 
                     elide: Text.ElideRight
                     font.pointSize: Kirigami.Theme.smallFont.pointSize

@@ -49,7 +49,7 @@ PlasmaCore.ToolTipArea {
     signal clicked(var mouse)
     signal pressed(var mouse)
     signal wheel(var wheel)
-    signal contextMenu(var mouse)
+    signal contextMenuRequested(var mouse)
 
     PulseAnimation {
         targetItem: iconContainer
@@ -87,7 +87,7 @@ PlasmaCore.ToolTipArea {
         }
         onPressAndHold: mouse => {
             if (mouse.button === Qt.LeftButton) {
-                abstractItem.contextMenu(mouse)
+                abstractItem.contextMenuRequested(mouse)
             }
         }
         onWheel: wheel => {
@@ -157,7 +157,7 @@ PlasmaCore.ToolTipArea {
                         abstractItem.activated(Qt.point(width/2, height/2));
                         break;
                     case Qt.Key_Menu:
-                        abstractItem.contextMenu(null);
+                        abstractItem.contextMenuRequested(null);
                         event.accepted = true;
                         break;
                 }

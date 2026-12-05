@@ -54,10 +54,11 @@ PlasmoidItem {
         }
 
         let formattedTime;
+        let compactRep = compactRepresentationItem.item as DigitalClock;
         if (showSeconds) {
-            formattedTime = Qt.locale().toString(dateTime, compactRepresentationItem.item.timeFormatWithSeconds);
+            formattedTime = Qt.locale().toString(dateTime,compactRep?.timeFormatWithSeconds);
         } else {
-            formattedTime = Qt.locale().toString(dateTime, compactRepresentationItem.item.timeFormat);
+            formattedTime = Qt.locale().toString(dateTime, compactRep?.timeFormat);
         }
 
         if (dateTime.getDay() !== currentClock.dateTime.getDay()) {

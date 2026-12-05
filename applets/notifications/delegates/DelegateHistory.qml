@@ -15,7 +15,7 @@ BaseDelegate {
     id: delegateRoot
 
     body: bodyLabel
-    icon: icon
+    icon: iconInstance
     footer: footerLoader.item as Item
     columns: 2
 
@@ -35,7 +35,7 @@ BaseDelegate {
     }
 
     Components.Icon {
-        id: icon
+        id: iconInstance
         Layout.row: 1
         Layout.column: 1
         Layout.rowSpan: 2
@@ -58,7 +58,7 @@ BaseDelegate {
         Layout.column: 0
         Layout.columnSpan: 2
         modelInterface: delegateRoot.modelInterface
-        iconContainerItem: icon
+        iconContainerItem: iconInstance
     }
 }
 

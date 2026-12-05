@@ -261,7 +261,7 @@ PlasmaComponents.ItemDelegate {
         }
         width: menuItem.shouldUseOverflowButton ? label.width + label.anchors.rightMargin - label.anchors.leftMargin : implicitWidth
         sourceComponent: DelegateToolButtons {
-            menuItem: menuItem
+            clipboardItem: menuItem
             shouldUseOverflowButton: menuItem.shouldUseOverflowButton
         }
         active: (menuItem.ListView.isCurrentItem && ((!menuItem.keyboardActivated && menuItem.hovered) || (menuItem.keyboardActivated && menuItem.ListView.view.activeFocus)) && !menuItem.shouldUseOverflowButton)

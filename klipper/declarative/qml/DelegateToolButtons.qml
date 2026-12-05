@@ -24,7 +24,7 @@ GridLayout {
         Remove
     }
 
-    required property PlasmaComponents3.ItemDelegate menuItem
+    required property ClipboardItemDelegate clipboardItem
     required property bool shouldUseOverflowButton
 
     // Constants for item types (from HistoryItemType enum in historyitem.h)
@@ -35,19 +35,19 @@ GridLayout {
             role: DelegateToolButtons.ButtonRole.InvokeAction,
             icon: "system-run",
             text: i18nd("klipper", "Invoke action"),
-            visible: menuItem.model?.hasAction ?? false
+            visible: clipboardItem.model?.hasAction ?? false
         },
         {
             role: DelegateToolButtons.ButtonRole.ShowQRCode,
             icon: "view-barcode-qr",
             text: i18nd("klipper", "Show QR code"),
-            visible: menuItem.type === toolButtonsLayout.textItemType
+            visible: clipboardItem.type === toolButtonsLayout.textItemType
         },
         {
             role: DelegateToolButtons.ButtonRole.Edit,
             icon: "document-edit",
             text: i18nd("klipper", "Edit contents"),
-            visible: menuItem.type === toolButtonsLayout.textItemType
+            visible: clipboardItem.type === toolButtonsLayout.textItemType
         },
         {
             role: DelegateToolButtons.ButtonRole.Remove,
@@ -56,9 +56,9 @@ GridLayout {
         },
         {
             role: DelegateToolButtons.ButtonRole.ToggleStar,
-            icon: (menuItem.model?.starred ?? false) ? "starred-symbolic" : "non-starred-symbolic",
-            text: (menuItem.model?.starred ?? false) ? i18nd("klipper", "Remove Star") : i18nd("klipper", "Star"),
-            enabled: !!menuItem.model
+            icon: (clipboardItem.model?.starred ?? false) ? "starred-symbolic" : "non-starred-symbolic",
+            text: (clipboardItem.model?.starred ?? false) ? i18nd("klipper", "Remove Star") : i18nd("klipper", "Star"),
+            enabled: !!clipboardItem.model
         }
     ]
 
@@ -84,24 +84,24 @@ GridLayout {
     function trigger(actionRole: int): void {
         switch (actionRole) {
         case DelegateToolButtons.ButtonRole.ToggleStar:
-            if (menuItem.model) {
+            if (clipboardItem.model) {
                 // Make sure highlight does not jump where pointer is when using a keyboard
-                menuItem.ListView.view.clipboardMenu.hoverBlock.reset();
-                menuItem.ListView.view.clipboardMenu.keyboardActivated = true;
-                menuItem.model.starred = !(menuItem.model?.starred ?? false);
+                clipboardItem.ListView.view.clipboardMenu.hoverBlocker.reset();
+                clipboardItem.ListView.view.clipboardMenu.keyboardActivated = true;
+                clipboardItem.model.starred = !(clipboardItem.model?.starred ?? false);
             }
             break;
         case DelegateToolButtons.ButtonRole.InvokeAction:
-            menuItem.triggerAction();
+            clipboardItem.triggerAction();
             break;
         case DelegateToolButtons.ButtonRole.ShowQRCode:
-            menuItem.barcode();
+            clipboardItem.barcode();
             break;
         case DelegateToolButtons.ButtonRole.Edit:
-            menuItem.edit();
+            clipboardItem.edit();
             break;
         case DelegateToolButtons.ButtonRole.Remove:
-            menuItem.remove();
+            clipboardItem.remove();
             break;
         }
     }
@@ -124,8 +124,8 @@ GridLayout {
             enabled: modelData.enabled ?? true
             visible: modelData.visible ?? true
 
-            KeyNavigation.right: (index === repeater.count - 1 ? toolButtonsLayout.menuItem.ListView.view : repeater.itemAt(index + 1))
-            KeyNavigation.left: (index === 0 ? toolButtonsLayout.menuItem : repeater.itemAt(index - 1))
+            KeyNavigation.right: (index === repeater.count - 1 ? toolButtonsLayout.clipboardItem.ListView.view : repeater.itemAt(index + 1))
+            KeyNavigation.left: (index === 0 ? toolButtonsLayout.clipboardItem : repeater.itemAt(index - 1))
             PlasmaComponents3.ToolTip.text: text
             PlasmaComponents3.ToolTip.delay: Kirigami.Units.toolTipDelay
             PlasmaComponents3.ToolTip.visible: hovered || (visualFocus && (focusReason === Qt.TabFocusReason || focusReason === Qt.BacktabFocusReason))

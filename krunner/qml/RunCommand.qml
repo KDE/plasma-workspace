@@ -56,20 +56,20 @@ ColumnLayout {
     }
 
     onQueryChanged: {
-        queryField.text = query;
+        searchField.text = query;
     }
 
     Connections {
         target: root.runnerWindow
         function onVisibleChanged() {
             if (root.runnerWindow.visible) {
-                queryField.forceActiveFocus();
+                searchField.forceActiveFocus();
                 listView.currentIndex = -1
                 if (root.runnerWindow.retainPriorSearch) {
                     // If we manually specified a query(D-Bus invocation) we don't want to retain the prior search
                     if (!root.query) {
-                        queryField.text = root.priorSearch
-                        queryField.select(root.query.length, 0)
+                        searchField.text = root.priorSearch
+                        searchField.select(root.query.length, 0)
                         fadedTextCompletion.text = ""
                     }
                 }
@@ -112,7 +112,7 @@ ColumnLayout {
             icon.name: "question"
             Accessible.name: i18n("Show Usage Help")
             Accessible.description: i18n("Show Usage Help")
-            KeyNavigation.down: queryField.activeListView
+            KeyNavigation.down: searchField.activeListView
             PlasmaComponents3.ToolTip {
                 text: i18n("Show Usage Help")
             }
@@ -124,7 +124,7 @@ ColumnLayout {
                 root.singleRunner = ""
                 root.query = ""
                 fadedTextCompletion.text = ""
-                queryField.forceActiveFocus();
+                searchField.forceActiveFocus();
             }
             checked: true
             Accessible.description: i18n("Showing only results from %1", results.singleRunnerMetaData.name)
@@ -133,7 +133,7 @@ ColumnLayout {
             }
         }
         PlasmaExtras.SearchField {
-            id: queryField
+            id: searchField
             property bool allowCompletion: false
             readonly property ListView activeListView: historyScrollView.visible ? listView : results
 
@@ -160,10 +160,10 @@ ColumnLayout {
                 width: parent.width
                 height: parent.height
                 elide: Text.ElideRight
-                visible: text !== queryField.text
-                    && queryField.implicitWidth < (queryField.width
-                                                - queryField.leftPadding
-                                                - queryField.rightPadding)
+                visible: text !== searchField.text
+                    && searchField.implicitWidth < (searchField.width
+                                                - searchField.leftPadding
+                                                - searchField.rightPadding)
                 opacity: 0.5
                 text: ""
                 textFormat: Text.PlainText
@@ -208,7 +208,7 @@ ColumnLayout {
             }
 
             onTextChanged: {
-                root.query = queryField.text
+                root.query = searchField.text
                 if (!allowCompletion || !root.query ) { // Clear suggestion in case it was disabled or the query is cleared
                     fadedTextCompletion.text = ""
                 } else if (root.runnerWindow.historyBehavior === RunnerWindow.CompletionSuggestion) {
@@ -236,7 +236,7 @@ ColumnLayout {
                     && cursorPosition === text.length
                     && event.key === Qt.Key_Right
                 ) {
-                    queryField.text = fadedTextCompletion.text
+                    searchField.text = fadedTextCompletion.text
                     fadedTextCompletion.text = ""
                     event.accepted = true
                 }
@@ -248,7 +248,7 @@ ColumnLayout {
                         }
                         activeListView.currentIndex = activeListView.count - 1
                         KeyNavigation.up.forceActiveFocus(Qt.BacktabFocusReason);
-                    } else if (queryField.text.length === 0 && !root.showHistory) {
+                    } else if (searchField.text.length === 0 && !root.showHistory) {
                         root.showHistory = true
                         focusCurrentListView()
                     } else {
@@ -260,8 +260,8 @@ ColumnLayout {
             }
             Keys.onTabPressed: event => {
                 if (root.runnerWindow.historyBehavior === RunnerWindow.CompletionSuggestion
-                    && fadedTextCompletion.text && queryField.text !== fadedTextCompletion.text) {
-                    queryField.text = fadedTextCompletion.text
+                    && fadedTextCompletion.text && searchField.text !== fadedTextCompletion.text) {
+                    searchField.text = fadedTextCompletion.text
                     fadedTextCompletion.text = ""
                 } else {
                     event.accepted = false
@@ -288,7 +288,7 @@ ColumnLayout {
                 width: Math.max(parent.height * 0.8, Kirigami.Units.iconSizes.small)
                 height: width
                 source: "expand"
-                visible: queryField.length === 0 && root.runnerManager.historyEnabled
+                visible: searchField.length === 0 && root.runnerManager.historyEnabled
                 enabled: root.runnerManager.history.length > 0
                 rotation: root.showHistory ? 180 : 0
                 Behavior on rotation {
@@ -303,7 +303,7 @@ ColumnLayout {
                         if (root.showHistory) {
                             listView.forceActiveFocus(); // is the history list
                         } else {
-                            queryField.forceActiveFocus();
+                            searchField.forceActiveFocus();
                         }
                     }
                 }
@@ -320,7 +320,7 @@ ColumnLayout {
             Accessible.description: i18n("Configure KRunner Behavior")
             visible: KAuthorized.authorizeControlModule("kcm_krunnersettings")
             KeyNavigation.right: pinButton
-            KeyNavigation.down: queryField.activeListView
+            KeyNavigation.down: searchField.activeListView
             PlasmaComponents3.ToolTip {
                 text: i18n("Configure KRunner…")
             }
@@ -333,7 +333,7 @@ ColumnLayout {
             icon.name: "window-pin"
             Accessible.name: i18n("Pin")
             Accessible.description: i18n("Pin Search")
-            KeyNavigation.down: queryField.activeListView
+            KeyNavigation.down: searchField.activeListView
             PlasmaComponents3.ToolTip {
                 text: i18n("Keep Open")
             }
@@ -353,7 +353,7 @@ ColumnLayout {
         // own Keys.onPressed handler
         Keys.onPressed: event => {
             if (event.modifiers & Qt.ControlModifier && (event.key == Qt.Key_J || event.key == Qt.Key_K)) {
-                queryField.forceActiveFocus(event.key == Qt.Key_J ? Qt.TabFocusReason : Qt.BacktabFocusReason)
+                searchField.forceActiveFocus(event.key == Qt.Key_J ? Qt.TabFocusReason : Qt.BacktabFocusReason)
                 event.accepted = true;
             }
         }
@@ -361,15 +361,15 @@ ColumnLayout {
         Milou.ResultsView {
             id: results
             queryString: root.query
-            queryField: queryField
+            queryField: searchField
             singleRunner: root.singleRunner
 
             keyNavigationWraps: false
             Keys.onEscapePressed: {
                 root.runnerWindow.visible = false
             }
-            KeyNavigation.up: queryField
-            KeyNavigation.down: queryField
+            KeyNavigation.up: searchField
+            KeyNavigation.down: searchField
 
             onActivated: {
                 if (!root.runnerWindow.pinned) {
@@ -378,9 +378,9 @@ ColumnLayout {
             }
 
             onUpdateQueryString: (text, cursorPosition) => {
-                queryField.text = text
-                queryField.select(cursorPosition, root.query.length)
-                queryField.focus = true;
+                searchField.text = text
+                searchField.select(cursorPosition, root.query.length)
+                searchField.focus = true;
             }
         }
     }
@@ -424,8 +424,8 @@ ColumnLayout {
                     currentIndex = 0;
                 }
             }
-            KeyNavigation.up: queryField
-            KeyNavigation.down: queryField
+            KeyNavigation.up: searchField
+            KeyNavigation.down: searchField
             Keys.onReturnPressed: runCurrentIndex(event)
             Keys.onEnterPressed: runCurrentIndex(event)
 
@@ -461,9 +461,9 @@ ColumnLayout {
                     if (event.key == Qt.Key_Escape) {
                         root.showHistory = false
                     } else if (!/[\x00-\x1F\x7F]/.test(event.text)) {
-                        queryField.text += event.text;
+                        searchField.text += event.text;
                     }
-                    queryField.focus = true;
+                    searchField.focus = true;
                 }
             }
 
@@ -478,8 +478,8 @@ ColumnLayout {
                         return
                     }
 
-                    queryField.text = entry
-                    queryField.forceActiveFocus();
+                    searchField.text = entry
+                    searchField.forceActiveFocus();
                 }
             }
 

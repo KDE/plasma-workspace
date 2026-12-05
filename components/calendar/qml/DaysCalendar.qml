@@ -22,6 +22,9 @@ Item {
 
     property int rows
     property int columns
+    property real swipeViewHeight
+    property real swipeViewWidth
+    property real headingHeight
 
     property bool showWeekNumbers
 
@@ -41,9 +44,9 @@ Item {
     property alias gridModel: gridRepeater.model
 
     // Take the calendar width, subtract the inner and outer spacings and divide by number of columns (==days in week)
-    readonly property int cellWidth: Math.floor((swipeView.width - (columns + 1) * borderWidth) / (columns + (showWeekNumbers ? 1 : 0)))
+    readonly property int cellWidth: Math.floor((swipeViewWidth - (columns + 1) * borderWidth) / (columns + (showWeekNumbers ? 1 : 0)))
     // Take the calendar height, subtract the inner spacings and divide by number of rows (root.weeks + one row for day names)
-    readonly property int cellHeight: Math.floor((swipeView.height - viewHeader.heading.height - calendarGrid.rows * borderWidth) / calendarGrid.rows)
+    readonly property int cellHeight: Math.floor((swipeViewHeight - headingHeight - calendarGrid.rows * borderWidth) / calendarGrid.rows)
 
     function indexOfFirstCurrentEntry() : int {
         const daysModel = gridModel as PlasmaCalendar.DaysModel

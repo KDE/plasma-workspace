@@ -33,7 +33,7 @@ AbstractItem {
         active: taskIcon.containsMouse
     }
 
-    onContextMenu: mouse => {
+    onContextMenuRequested: mouse => {
         if (mouse === null) {
             openContextMenu(Plasmoid.popupPosition(taskIcon, taskIcon.width / 2, taskIcon.height / 2));
         } else {

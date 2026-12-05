@@ -38,6 +38,8 @@ Item {
      */
     property PlasmaCalendar.EventPluginsManager eventPluginsManager
 
+    property alias monthViewHeader: viewHeader
+
     property date currentDate
     property string todayAuxilliaryText: ""
     // Bind to todayAuxilliaryText so sublabel can be visible on debut
@@ -71,7 +73,6 @@ Item {
     property bool showDigitalClockHeader: false
     property var digitalClock: null
     property var eventButton: null
-    property alias viewHeader: viewHeader
     // Optional secondary line below the header's heading, e.g. the date in an alternate calendar system
     property string headerSubtitle
 
@@ -260,7 +261,7 @@ Item {
 
         width: parent.width
         anchors.top: parent.top
-        swipeView: swipeView
+        parentSwipeView: swipeView
         monthViewRoot: root
         subtitle: root.headerSubtitle
         KeyNavigation.down: (swipeView?.currentItem as InfiniteList)?.currentItem ?? null
@@ -359,6 +360,9 @@ Item {
                 borderWidth: root.borderWidth
                 showWeekNumbers: root.showWeekNumbers
                 dayOfWeekHeaderModel: calendarBackend.days
+                headingHeight: viewHeader.height
+                swipeViewWidth: swipeView.width
+                swipeViewHeight: swipeView.height
 
                 backend: {
                     switch (index) {
@@ -420,6 +424,10 @@ Item {
                 borderWidth: root.borderWidth
                 gridModel: monthModel
 
+                headingHeight: viewHeader.height
+                swipeViewWidth: swipeView.width
+                swipeViewHeight: swipeView.height
+
                 KeyNavigation.left: swipeView.KeyNavigation.left
                 KeyNavigation.tab: swipeView.KeyNavigation.tab
                 Keys.onUpPressed: event => {
@@ -457,6 +465,9 @@ Item {
                 width: decadeView.width
                 height: decadeView.height
                 borderWidth: root.borderWidth
+                headingHeight: viewHeader.height
+                swipeViewWidth: swipeView.width
+                swipeViewHeight: swipeView.height
 
                 gridModel: {
                     switch (index) {

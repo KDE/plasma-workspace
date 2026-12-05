@@ -29,7 +29,7 @@ import org.kde.plasma.extras as PlasmaExtras
 Item {
     id: root
 
-    required property T.SwipeView swipeView
+    required property T.SwipeView parentSwipeView
     // Can't use the real type due to a "Cyclic dependency"
     required property QtObject /*MonthView*/ monthViewRoot
 
@@ -72,7 +72,7 @@ Item {
                 // Needed for Appium testing
                 objectName: "monthHeader"
 
-                text: root.swipeView.currentIndex > 0 || (root.monthViewRoot as MonthView).selectedYear !== today.getFullYear()
+                text: root.parentSwipeView.currentIndex > 0 || (root.monthViewRoot as MonthView).selectedYear !== today.getFullYear()
                     ? i18ndc("plasmashellprivateplugin", "Format: month year", "%1 %2",
                         (root.monthViewRoot as MonthView).selectedMonth, (root.monthViewRoot as MonthView).selectedYear.toString())
                     : (root.monthViewRoot as MonthView).selectedMonth
@@ -137,7 +137,7 @@ Item {
                     decadeViewTabButton.forceActiveFocus(focusReason)
                 }
 
-                currentIndex: root.swipeView.currentIndex
+                currentIndex: root.parentSwipeView.currentIndex
                 Layout.fillWidth: true
                 Layout.bottomMargin: root.isDigitalClock ? 0 : Kirigami.Units.smallSpacing
 
@@ -150,7 +150,7 @@ Item {
                 onFocusChanged: {
                     if (!focus) {
                         // Rebind after potential key navigation
-                        currentIndex = Qt.binding(() => root.swipeView.currentIndex);
+                        currentIndex = Qt.binding(() => root.parentSwipeView.currentIndex);
                     }
                 }
 
@@ -267,7 +267,7 @@ Item {
 
             icon.name: Application.layoutDirection === Qt.RightToLeft ? "go-previous" : "go-next"
             display: T.AbstractButton.IconOnly
-            KeyNavigation.tab: root.swipeView
+            KeyNavigation.tab: root.parentSwipeView
 
             onClicked: (root.monthViewRoot as MonthView).nextView()
             Keys.onReturnPressed: animateClick()
@@ -284,9 +284,9 @@ Item {
 
     component DateAndPin: RowLayout {
         readonly property alias configureButton: configureButton
-        readonly property alias pinButton: pinButton
+        readonly property alias pinButton: pinButtonInstance
 
-        KeyNavigation.up: pinButton
+        KeyNavigation.up: pinButtonInstance
 
         PlasmaComponents.ToolButton {
             id: configureButton
@@ -298,7 +298,7 @@ Item {
             text: (root.monthViewRoot as MonthView).digitalClock.internalAction("configure").text
 
             KeyNavigation.left: tabBar.KeyNavigation.left
-            KeyNavigation.right: pinButton
+            KeyNavigation.right: pinButtonInstance
             KeyNavigation.down: root.todayButton
 
             onClicked: (root.monthViewRoot as MonthView).digitalClock.internalAction("configure").trigger()
@@ -311,7 +311,7 @@ Item {
 
         // Allows the user to keep the calendar open for reference
         PlasmaComponents.ToolButton {
-            id: pinButton
+            id: pinButtonInstance
 
             checkable: true
             checked: (root.monthViewRoot as MonthView).digitalClock.configuration.pin
@@ -326,9 +326,9 @@ Item {
             Keys.onReturnPressed: animateClick()
             Keys.onEnterPressed: animateClick()
 
-            PlasmaComponents.ToolTip {
-                text: pinButton.text
-            }
+            PlasmaComponents.ToolTip.visible: hovered || visualFocus
+            PlasmaComponents.ToolTip.text: text
+            PlasmaComponents.ToolTip.delay: Kirigami.Units.toolTipDelay
         }
     }
 

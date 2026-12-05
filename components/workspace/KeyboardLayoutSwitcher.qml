@@ -8,12 +8,12 @@ import QtQuick
 import org.kde.plasma.workspace.keyboardlayout
 
 MouseArea {
-    property alias keyboardLayout: keyboardLayout
-    readonly property bool hasMultipleKeyboardLayouts: keyboardLayout.layoutsList.length > 1
-    readonly property var layoutNames: keyboardLayout.layoutsList.length ? keyboardLayout.layoutsList[keyboardLayout.layout]
+    property alias keyboardLayout: keyboardLayoutInstance
+    readonly property bool hasMultipleKeyboardLayouts: keyboardLayoutInstance.layoutsList.length > 1
+    readonly property var layoutNames: keyboardLayoutInstance.layoutsList.length ? keyboardLayoutInstance.layoutsList[keyboardLayoutInstance.layout]
                                                                          : { shortName: "", displayName: "", longName: "" }
 
-    onClicked: keyboardLayout.switchToNextLayout()
+    onClicked: keyboardLayoutInstance.switchToNextLayout()
 
     property int wheelDelta: 0
 
@@ -23,15 +23,15 @@ MouseArea {
         wheelDelta += (wheel.inverted ? -1 : 1) * (wheel.angleDelta.y ? wheel.angleDelta.y : wheel.angleDelta.x);
         while (wheelDelta >= 120) {
             wheelDelta -= 120;
-            keyboardLayout.switchToPreviousLayout();
+            keyboardLayoutInstance.switchToPreviousLayout();
         }
         while (wheelDelta <= -120) {
             wheelDelta += 120;
-            keyboardLayout.switchToNextLayout();
+            keyboardLayoutInstance.switchToNextLayout();
         }
     }
 
     KeyboardLayout {
-        id: keyboardLayout
+        id: keyboardLayoutInstance
     }
 }

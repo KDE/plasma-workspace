@@ -22,7 +22,7 @@ Item {
      * Whether the album art image is available or in loading status
      */
     readonly property bool hasImage: (pendingImage !== null && (pendingImage.status === Image.Ready || pendingImage.status === Image.Loading))
-        || (albumArt.currentItem instanceof Image && (albumArt.currentItem as Image).status === Image.Ready)
+        || (albumArtStack.currentItem as Image)?.status === Image.Ready
 
     readonly property bool animating: exitTransition.running || popExitTransition.running
 
@@ -34,7 +34,7 @@ Item {
     /**
      * Provides source item for \ShaderEffectSource
      */
-    readonly property alias albumArt: albumArt
+    readonly property alias albumArt: albumArtStack
 
     property Image pendingImage: null
 
@@ -45,12 +45,12 @@ Item {
         }
 
         if (!root.albumArt) {
-            albumArt.clear(StackView.PopTransition);
+            albumArtStack.clear(StackView.PopTransition);
             return;
         }
 
-        const oldImageRatio = albumArt.currentItem instanceof Image ? (albumArt.currentItem as Image).sourceSize.width / (albumArt.currentItem as Image).sourceSize.height : 1;
-        pendingImage = albumArtComponent.createObject(albumArt, {
+        const oldImageRatio = ((albumArtStack.currentItem as Image)?.sourceSize.width ?? 1) / ((albumArtStack.currentItem as Image)?.sourceSize.height ?? 1);
+        pendingImage = albumArtComponent.createObject(albumArtStack, {
             "source": root.albumArt,
             "sourceSize": Qt.size(container.width * Screen.devicePixelRatio, container.height * Screen.devicePixelRatio),
             "opacity": 0,
@@ -63,7 +63,7 @@ Item {
             // This visiblity heuristic is always the case when we're in this state, returning without pushing
             // anything to the StackView and avoiding the above. Since the artwork is always updated when expanding,
             // we don't have to worry about not being visible due to other reasons.
-            if (!albumArt.visible) {
+            if (!albumArtStack.visible) {
                 return;
             }
 
@@ -83,7 +83,7 @@ Item {
             }
 
             pendingImage.statusChanged.disconnect(replaceWhenLoaded);
-            albumArt.replace(pendingImage, {}, StackView.ReplaceTransition);
+            albumArtStack.replace(pendingImage, {}, StackView.ReplaceTransition);
             pendingImage = null;
         }
 
@@ -110,7 +110,7 @@ Item {
     }
 
     StackView {
-        id: albumArt
+        id: albumArtStack
 
         anchors.fill: parent
 
@@ -182,7 +182,7 @@ Item {
 
                 anchors.margins: Kirigami.Units.gridUnit * 2
                 opacity: 0
-                source: albumArt.icon
+                source: albumArtStack.icon
 
                 NumberAnimation {
                     duration: Kirigami.Units.longDuration
@@ -207,7 +207,7 @@ Item {
                     id: message
                     anchors.centerIn: parent
                     width: parent.width // For text wrap
-                    iconName: albumArt.icon
+                    iconName: albumArtStack.icon
                     text: root.playbackStatus > Mpris.PlaybackStatus.Stopped ? i18n("No title") : i18n("No media playing")
                 }
             }

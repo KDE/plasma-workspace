@@ -49,17 +49,17 @@ PlasmaExtras.Representation {
 
     readonly property int paddings: Kirigami.Units.largeSpacing
     // The alternate calendar only provides day labels, not events
-    readonly property bool showAgenda: eventPluginsManager.enabledPlugins.some(p => p !== "alternatecalendar")
+    readonly property bool showAgenda: eventPluginsManagerInstance.enabledPlugins.some(p => p !== "alternatecalendar")
     readonly property bool showClocks: clocksList.count > 1
     readonly property bool showLeadingColumn: showAgenda || showClocks
 
-    readonly property alias monthView: monthView
+    readonly property alias monthView: monthViewInstance
     // This helps synchronize the header of the agenda and the monthView.
     // We cannot use Kirigami.SizeGroup here because monthView's header is not in a layout.
-    readonly property double headerHeight: Math.max(agendaHeader.implicitHeight, monthView.viewHeader.implicitHeight)
+    readonly property double headerHeight: Math.max(agendaHeader.implicitHeight, monthViewInstance.monthViewHeader.implicitHeight)
 
     PlasmaCalendar.EventPluginsManager {
-        id: eventPluginsManager
+        id: eventPluginsManagerInstance
         enabledPlugins: Plasmoid.configuration.enabledCalendarPlugins
     }
 
@@ -103,19 +103,19 @@ PlasmaExtras.Representation {
                     Layout.rightMargin: calendar.paddings
                     Layout.fillWidth: true
 
-                    text: monthView.currentDate.toLocaleDateString(Qt.locale(), Locale.LongFormat)
+                    text: monthViewInstance.currentDate.toLocaleDateString(Qt.locale(), Locale.LongFormat)
                     textFormat: Text.PlainText
                 }
 
                 PlasmaComponents.Label {
-                    visible: monthView.currentDateAuxilliaryText.length > 0
+                    visible: monthViewInstance.currentDateAuxilliaryText.length > 0
 
                     Layout.leftMargin: calendar.paddings
                     Layout.rightMargin: calendar.paddings
                     Layout.fillWidth: true
 
                     font.pixelSize: Kirigami.Theme.smallFont.pixelSize
-                    text: monthView.currentDateAuxilliaryText
+                    text: monthViewInstance.currentDateAuxilliaryText
                     textFormat: Text.PlainText
                 }
 
@@ -149,7 +149,7 @@ PlasmaExtras.Representation {
 
                         Accessible.description: i18nc("@info:tooltip", "Add a new event")
                         KeyNavigation.down: KeyNavigation.tab
-                        Keys.onRightPressed: monthView.viewHeader.tabBar.focusFirstButton()
+                        Keys.onRightPressed: monthViewInstance.monthViewHeader.tabBar.focusFirstButton()
 
                         onClicked: ApplicationIntegration.launchCalendar()
                         KeyNavigation.tab: calendar.showAgenda && eventsList.count ? eventsList : eventsList.KeyNavigation.down
@@ -187,11 +187,11 @@ PlasmaExtras.Representation {
             }
 
             function updateEventsForCurrentDate() {
-                eventsList.model = monthView.daysModel.eventsForDate(monthView.currentDate);
+                eventsList.model = monthViewInstance.daysModel.eventsForDate(monthViewInstance.currentDate);
             }
 
             Connections {
-                target: monthView
+                target: monthViewInstance
 
                 function onCurrentDateChanged() {
                     agenda.updateEventsForCurrentDate();
@@ -199,10 +199,10 @@ PlasmaExtras.Representation {
             }
 
             Connections {
-                target: monthView.daysModel
+                target: monthViewInstance.daysModel
 
                 function onAgendaUpdated(updatedDate: date) {
-                    if (agenda.dateEquals(updatedDate, monthView.currentDate)) {
+                    if (agenda.dateEquals(updatedDate, monthViewInstance.currentDate)) {
                         agenda.updateEventsForCurrentDate();
                     }
                 }
@@ -281,8 +281,8 @@ PlasmaExtras.Representation {
                             }
                             // Multi-day event which does not start or end today (so
                             // is all-day from today's point of view)
-                            if (modelData.startDateTime - monthView.currentDate < 0 &&
-                                modelData.endDateTime - monthView.currentDate > 86400000) { // 24hrs in ms
+                            if (modelData.startDateTime - monthViewInstance.currentDate < 0 &&
+                                modelData.endDateTime - monthViewInstance.currentDate > 86400000) { // 24hrs in ms
                                 return false;
                             }
 
@@ -322,8 +322,8 @@ PlasmaExtras.Representation {
                             PlasmaComponents.Label {
                                 id: startTimeLabel
 
-                                readonly property bool startsToday: eventItem.modelData.startDateTime - monthView.currentDate >= 0
-                                readonly property bool startedYesterdayLessThan12HoursAgo: eventItem.modelData.startDateTime - monthView.currentDate >= -43200000 //12hrs in ms
+                                readonly property bool startsToday: eventItem.modelData.startDateTime - monthViewInstance.currentDate >= 0
+                                readonly property bool startedYesterdayLessThan12HoursAgo: eventItem.modelData.startDateTime - monthViewInstance.currentDate >= -43200000 //12hrs in ms
 
                                 Layout.row: 0
                                 Layout.column: 1
@@ -340,8 +340,8 @@ PlasmaExtras.Representation {
                             PlasmaComponents.Label {
                                 id: endTimeLabel
 
-                                readonly property bool endsToday: eventItem.modelData.endDateTime - monthView.currentDate <= 86400000 // 24hrs in ms
-                                readonly property bool endsTomorrowInLessThan12Hours: eventItem.modelData.endDateTime - monthView.currentDate <= 86400000 + 43200000 // 36hrs in ms
+                                readonly property bool endsToday: eventItem.modelData.endDateTime - monthViewInstance.currentDate <= 86400000 // 24hrs in ms
+                                readonly property bool endsTomorrowInLessThan12Hours: eventItem.modelData.endDateTime - monthViewInstance.currentDate <= 86400000 + 43200000 // 36hrs in ms
 
                                 Layout.row: 1
                                 Layout.column: 1
@@ -438,7 +438,7 @@ PlasmaExtras.Representation {
                 visible: eventsList.count === 0
 
                 iconName: "checkmark"
-                text: monthView.isToday(monthView.currentDate)
+                text: monthViewInstance.isToday(monthViewInstance.currentDate)
                     ? i18n("No events for today")
                     : i18n("No events for this day");
             }
@@ -498,7 +498,7 @@ PlasmaExtras.Representation {
 
                     KeyNavigation.down: clocksList
                     Keys.onRightPressed: event => {
-                        monthView.Keys.downPressed(event);
+                        monthViewInstance.Keys.downPressed(event);
                     }
 
                     onClicked: KCMUtils.KCMLauncher.openSystemSettings("kcm_clock")
@@ -545,7 +545,7 @@ PlasmaExtras.Representation {
                 // some existing code. Since now the header was in this file and this was not a problem. Now the header is also implicitly
                 // inside the monthViewWrapper.
                 Keys.onTabPressed: event => {
-                    monthView.viewHeader.configureButton.forceActiveFocus(Qt.BacktabFocusReason);
+                    monthViewInstance.monthViewHeader.configureButton.forceActiveFocus(Qt.BacktabFocusReason);
                 }
 
                 model: root.selectedTimeZonesDeduplicatingExplicitLocalTimeZone()
@@ -676,10 +676,10 @@ PlasmaExtras.Representation {
         width: calendar.showLeadingColumn ? Math.round(parent.width / 2) : parent.width
 
         PlasmaCalendar.MonthView {
-            id: monthView
-            viewHeader.height: calendar.headerHeight
+            id: monthViewInstance
+            monthViewHeader.height: calendar.headerHeight
             // Without the leading column, show the alternate calendar date in our own header instead
-            headerSubtitle: calendar.showLeadingColumn ? "" : monthView.currentDateAuxilliaryText
+            headerSubtitle: calendar.showLeadingColumn ? "" : currentDateAuxilliaryText
 
             anchors {
                 fill: parent
@@ -690,7 +690,7 @@ PlasmaExtras.Representation {
 
             borderOpacity: 0.25
 
-            eventPluginsManager: eventPluginsManager
+            eventPluginsManager: eventPluginsManagerInstance
             today: root.currentTime
             firstDayOfWeek: Plasmoid.configuration.firstDayOfWeek > -1
                 ? Plasmoid.configuration.firstDayOfWeek
@@ -703,7 +703,7 @@ PlasmaExtras.Representation {
 
             KeyNavigation.left: KeyNavigation.tab
             KeyNavigation.tab: addEventButton.visible ? addEventButton : addEventButton.KeyNavigation.down
-            Keys.onUpPressed: viewHeader.previousButton.forceActiveFocus(Qt.BacktabFocusReason);
+            Keys.onUpPressed: monthViewHeader.previousButton.forceActiveFocus(Qt.BacktabFocusReason);
         }
     }
 }

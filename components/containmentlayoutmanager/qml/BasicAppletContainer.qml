@@ -70,10 +70,10 @@ ContainmentLayoutManager.AppletContainer {
     Layout.maximumWidth: applet.Layout.maximumWidth
     Layout.maximumHeight: applet.Layout.maximumHeight
 
-    leftPadding: background.margins.left
-    topPadding: background.margins.top
-    rightPadding: background.margins.right
-    bottomPadding: background.margins.bottom
+    leftPadding: backgroundItem.margins.left
+    topPadding: backgroundItem.margins.top
+    rightPadding: backgroundItem.margins.right
+    bottomPadding: backgroundItem.margins.bottom
 
     // render via a layer if we're at an angle
     // resize handles are rendered outside this item, so also disable when they're showing to avoid clipping
@@ -84,7 +84,7 @@ ContainmentLayoutManager.AppletContainer {
     initialSize.height: applet.switchHeight + layout.cellHeight + topPadding + bottomPadding
 
     background: KSvg.FrameSvgItem {
-        id: background
+        id: backgroundItem
 
         property bool blurEnabled: false
         property Item maskItem: null
@@ -247,8 +247,8 @@ ContainmentLayoutManager.AppletContainer {
                     x: appletContainer.Kirigami.ScenePosition.x - backgroundEffect.appletContainerScreenRect.x - appletContainer.layout.containmentItem.Kirigami.ScenePosition.x
                     y: appletContainer.Kirigami.ScenePosition.y - backgroundEffect.appletContainerScreenRect.y - appletContainer.layout.containmentItem.Kirigami.ScenePosition.y
 
-                    width: background.width
-                    height: background.height
+                    width: backgroundItem.width
+                    height: backgroundItem.height
 
                     rotation: appletContainer.rotation
                     scale: appletContainer.scale

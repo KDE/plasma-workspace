@@ -32,7 +32,6 @@ PlasmaExtras.Representation {
 
     collapseMarginsHint: true
 
-    readonly property alias playerSelector: playerSelector
     readonly property int controlSize: Kirigami.Units.iconSizes.medium
 
     readonly property bool softwareRendering: GraphicsInfo.api === GraphicsInfo.Software

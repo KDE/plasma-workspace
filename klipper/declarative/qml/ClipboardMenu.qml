@@ -32,7 +32,7 @@ PlasmaComponents3.ScrollView {
     signal configureClicked
 
     required property bool expanded
-    required property PlasmaExtras.Representation dialogItem
+    required property PlasmaExtras.Representation dialogRepresentation
     required property Private.HistoryModel model
     required property bool showsClearHistoryButton
     required property bool showsConfigureButton
@@ -42,7 +42,7 @@ PlasmaComponents3.ScrollView {
     readonly property bool editing: T.StackView.view.currentItem instanceof EditPage
 
     property alias view: menuListView
-    property alias hoverBlock: hoverBlock
+    property alias hoverBlocker: hoverBlock
     property bool showHeader: true
     // used to help determine whether the action buttons should show. visualFocus does not work,
     // as Qt sets OtherFocusReason even if the currentItem change was initiated by keyboard
@@ -63,7 +63,7 @@ PlasmaComponents3.ScrollView {
     onEdit: modelData => {
         hoverBlock.reset();
         clipboardMenu.T.StackView.view.push(Qt.resolvedUrl("EditPage.qml"), {
-            dialogItem: clipboardMenu.dialogItem,
+            dialogRepresentation: clipboardMenu.dialogRepresentation,
             historyModel: clipboardMenu.model,
             uuid: modelData.uuid,
             text: modelData.display,
@@ -264,7 +264,7 @@ PlasmaComponents3.ScrollView {
                     id: filter
                     Layout.fillWidth: true
                     enabled: menuListView.count > 0 || filter.text.length > 0
-                    KeyNavigation.up: clipboardMenu.dialogItem.KeyNavigation.up /* ToolBar */
+                    KeyNavigation.up: clipboardMenu.dialogRepresentation.KeyNavigation.up /* ToolBar */
                     KeyNavigation.right: clearHistoryButton.visible ? clearHistoryButton : (tabBar.visible ? tabBar : null)
                     Keys.onDownPressed: event => {
                         if (tabBar.visible) {

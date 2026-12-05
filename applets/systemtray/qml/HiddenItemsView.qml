@@ -17,6 +17,7 @@ PlasmaComponents3.ScrollView {
     id: hiddenTasksView
 
     property alias layout: hiddenTasks
+    property alias model: hiddenTasks.model
 
     hoverEnabled: true
     background: null
@@ -52,7 +53,6 @@ PlasmaComponents3.ScrollView {
 
         readonly property int itemCount: model.count
 
-        model: root.hiddenModel
         delegate: ItemLoader {
             width: hiddenTasks.cellWidth
             height: hiddenTasks.cellHeight
