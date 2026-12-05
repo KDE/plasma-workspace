@@ -25,7 +25,7 @@ BaseDelegate {
     Layout.preferredWidth: (footerLoader.item as Item)?.implicitWidth ?? -1
 
     body: bodyLabel
-    icon: icon
+    icon: iconInstance
     footer: footerLoader.item as Item
     columns: 3
 
@@ -100,11 +100,11 @@ BaseDelegate {
     Components.Summary {
         id: summary
         // Base layout intentionally has no row spacing, so add top padding here when needed
-        Layout.topMargin: delegateRoot.hasBodyText || icon.visible ? Kirigami.Units.smallSpacing : 0
+        Layout.topMargin: delegateRoot.hasBodyText || iconInstance.visible ? Kirigami.Units.smallSpacing : 0
         Layout.fillWidth: true
         Layout.row: 2
         Layout.column: delegateRoot.__firstColumn
-        Layout.columnSpan: icon.visible ? 1 : 2
+        Layout.columnSpan: iconInstance.visible ? 1 : 2
         modelInterface: delegateRoot.modelInterface
 
         KQuickControlsAddons.MouseEventListener {
@@ -115,7 +115,7 @@ BaseDelegate {
     }
 
     Components.Icon {
-        id: icon
+        id: iconInstance
         // Base layout intentionally has no row spacing, so add top padding here
         Layout.topMargin: Kirigami.Units.smallSpacing
         Layout.row: 2
@@ -131,7 +131,7 @@ BaseDelegate {
         Layout.fillHeight: true
         Layout.row: summary.visible ? 3 : 2
         Layout.column: delegateRoot.__firstColumn
-        Layout.columnSpan: icon.visible ? 1 : 2
+        Layout.columnSpan: iconInstance.visible ? 1 : 2
         Layout.maximumHeight: Kirigami.Units.gridUnit * delegateRoot.modelInterface.maximumLineCount
         // The body doesn't need to influence the implicit width in any way, this avoids a binding loop
         implicitWidth: -1
@@ -167,7 +167,7 @@ BaseDelegate {
         Layout.column: delegateRoot.__firstColumn
         Layout.columnSpan: 2
         modelInterface: delegateRoot.modelInterface
-        iconContainerItem: icon
+        iconContainerItem: iconInstance
     }
 }
 

@@ -50,7 +50,7 @@ AbstractItem {
         Plasmoid.activate(model.DataEngineSource, pos, taskIcon)
     }
 
-    onContextMenu: mouse => {
+    onContextMenuRequested: mouse => {
         if (mouse === null) {
             Plasmoid.openContextMenu(model.DataEngineSource, Plasmoid.popupPosition(taskIcon, taskIcon.width / 2, taskIcon.height / 2), taskIcon);
         } else {

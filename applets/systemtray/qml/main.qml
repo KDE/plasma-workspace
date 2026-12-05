@@ -29,13 +29,11 @@ ContainmentItem {
     LayoutMirroring.enabled: !vertical && ((Application.layoutDirection === Qt.RightToLeft) !== reverseLayout)
     LayoutMirroring.childrenInherit: true
 
-    readonly property alias systemTrayState: systemTrayState
+    readonly property SystemTrayState systemTrayState: SystemTrayState { }
     readonly property alias itemSize: tasksGrid.itemSize
     readonly property alias visibleLayout: tasksGrid
     readonly property alias hiddenLayout: expandedRepresentation.hiddenLayout
     readonly property bool oneRowOrColumn: tasksGrid.rowsOrColumns === 1
-
-    readonly property alias hiddenModel: hiddenModel
 
     Component.onCompleted: {
         // We need all the plasmoiditems to be there for correct working of shortcuts.
@@ -107,7 +105,7 @@ ContainmentItem {
             target: applet
             function onExpandedChanged(expanded: bool) {
                 if (expanded) {
-                    systemTrayState.setActiveApplet(applet, row)
+                    root.systemTrayState.setActiveApplet(applet, row)
                 }
             }
         }
@@ -123,7 +121,7 @@ ContainmentItem {
             target: applet
             function onExpandedChanged(expanded: bool) {
                 if (expanded) {
-                    systemTrayState.setActiveApplet(applet, row)
+                    root.systemTrayState.setActiveApplet(applet, row)
                 }
             }
         }
@@ -135,10 +133,6 @@ ContainmentItem {
         onWheel: wheel => {
             // Don't propagate unhandled wheel events
             wheel.accepted = true;
-        }
-
-        SystemTrayState {
-            id: systemTrayState
         }
 
         CurrentItemHighLight {
@@ -293,7 +287,7 @@ ContainmentItem {
         Timer {
             id: expandedSync
             interval: 100
-            onTriggered: systemTrayState.expanded = dialog.visible;
+            onTriggered: root.systemTrayState.expanded = dialog.visible;
         }
 
         //Main popup
@@ -331,7 +325,7 @@ ContainmentItem {
 
 
             hideOnWindowDeactivate: !Plasmoid.configuration.pin
-            visible: systemTrayState.expanded
+            visible: root.systemTrayState.expanded
             appletInterface: root
 
             backgroundHints: (Plasmoid.containmentDisplayHints & PlasmaCore.Types.ContainmentPrefersOpaqueBackground) ? PlasmaCore.AppletPopup.SolidBackground : PlasmaCore.AppletPopup.StandardBackground
@@ -351,8 +345,10 @@ ContainmentItem {
             mainItem: ExpandedRepresentation {
                 id: expandedRepresentation
 
+                hiddenItemsModel: hiddenModel
+
                 Keys.onEscapePressed: event => {
-                    systemTrayState.expanded = false
+                    root.systemTrayState.expanded = false
                 }
 
                 // Being there forces the items to fully load, and they will be reparented in the stack one by one, this item is *never* visible

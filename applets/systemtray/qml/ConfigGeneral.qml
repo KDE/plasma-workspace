@@ -498,7 +498,7 @@ KCMUtils.ScrollViewKCM {
     * Delegate representing each system tray item.
     */
     component TrayItemDelegate: QQC2.ItemDelegate {
-        id: listItem
+        id: listDelegate
 
         required property var applet
         required property var decoration
@@ -522,7 +522,7 @@ KCMUtils.ScrollViewKCM {
             implicitHeight: entryLayout.height
 
             onActiveFocusChanged: if (activeFocus) {
-                itemsList.positionViewAtIndex(listItem.index, ListView.Contain);
+                itemsList.positionViewAtIndex(listDelegate.index, ListView.Contain);
             }
 
             Item {
@@ -545,11 +545,11 @@ KCMUtils.ScrollViewKCM {
 
                     anchors.left: parent.left
                     anchors.verticalCenter: parent.verticalCenter
-                    listItem: listItem
+                    listItem: listDelegate
                     listView: itemsList
                     visible: configModel.filterText.length === 0 && !iconsPage.isGroupedByCategory
 
-                    Accessible.name: i18nc("@info:whatsthis %1 is the name of the system tray entry", "Reorder %1", listItem.displayText)
+                    Accessible.name: i18nc("@info:whatsthis %1 is the name of the system tray entry", "Reorder %1", listDelegate.displayText)
 
                     onMoveRequested: (oldIndex, newIndex) => configModel.move(oldIndex, newIndex)
                 }
@@ -566,7 +566,7 @@ KCMUtils.ScrollViewKCM {
                 Kirigami.Icon {
                     implicitWidth: itemsList.iconSize
                     implicitHeight: itemsList.iconSize
-                    source: listItem.decoration
+                    source: listDelegate.decoration
                     animated: false
                 }
 
@@ -574,12 +574,12 @@ KCMUtils.ScrollViewKCM {
                     id: nameLabel
                     Layout.fillWidth: true
                     maximumLineCount: 1
-                    text: listItem.displayText
+                    text: listDelegate.displayText
                     textFormat: Text.PlainText
                     elide: Text.ElideRight
 
                     QQC2.ToolTip {
-                        visible: listItem.hovered && nameLabel.truncated
+                        visible: listDelegate.hovered && nameLabel.truncated
                         text: nameLabel.text
                     }
                 }
@@ -587,13 +587,13 @@ KCMUtils.ScrollViewKCM {
                 QQC2.ComboBox {
                     id: visibilityComboBox
 
-                    readonly property string currentVisibility: iconsPage.changedVisibility.has(listItem.itemId) ? iconsPage.changedVisibility.get(listItem.itemId).replace("-sni", "") : originalVisibility
+                    readonly property string currentVisibility: iconsPage.changedVisibility.has(listDelegate.itemId) ? iconsPage.changedVisibility.get(listDelegate.itemId).replace("-sni", "") : originalVisibility
                     readonly property string originalVisibility: {
-                        if (iconsPage.cfg_showAllItems || iconsPage.cfg_shownItems.indexOf(listItem.itemId) !== -1) {
+                        if (iconsPage.cfg_showAllItems || iconsPage.cfg_shownItems.indexOf(listDelegate.itemId) !== -1) {
                             return "shown";
-                        } else if (iconsPage.cfg_hiddenItems.indexOf(listItem.itemId) !== -1) {
+                        } else if (iconsPage.cfg_hiddenItems.indexOf(listDelegate.itemId) !== -1) {
                             return "hidden";
-                        } else if ((listItem.isPlasmoid && iconsPage.cfg_extraItems.indexOf(listItem.itemId) === -1) || (!listItem.isPlasmoid && iconsPage.cfg_disabledStatusNotifiers.indexOf(listItem.itemId) > -1)) {
+                        } else if ((listDelegate.isPlasmoid && iconsPage.cfg_extraItems.indexOf(listDelegate.itemId) === -1) || (!listDelegate.isPlasmoid && iconsPage.cfg_disabledStatusNotifiers.indexOf(listDelegate.itemId) > -1)) {
                             return "disabled";
                         } else {
                             return "auto";
@@ -602,7 +602,7 @@ KCMUtils.ScrollViewKCM {
 
                     implicitContentWidthPolicy: QQC2.ComboBox.WidestText
 
-                    enabled: !iconsPage.cfg_showAllItems && listItem.itemId
+                    enabled: !iconsPage.cfg_showAllItems && listDelegate.itemId
                     textRole: "text"
                     valueRole: "value"
 
@@ -619,12 +619,12 @@ KCMUtils.ScrollViewKCM {
 
                     onActivated: index => {
                         if (currentValue !== originalVisibility) {
-                            if (currentValue === "disabled" && !listItem.isPlasmoid) {
+                            if (currentValue === "disabled" && !listDelegate.isPlasmoid) {
                                 disablingSniMessage.showWithAppName(nameLabel.text);
                             }
-                            iconsPage.changedVisibility.set(listItem.itemId, currentValue + (listItem.isPlasmoid ? "" : "-sni"));
+                            iconsPage.changedVisibility.set(listDelegate.itemId, currentValue + (listDelegate.isPlasmoid ? "" : "-sni"));
                         } else {
-                            iconsPage.changedVisibility.delete(listItem.itemId);
+                            iconsPage.changedVisibility.delete(listDelegate.itemId);
                         }
                         iconsPage.changedVisibilityChanged();
                     }
@@ -650,17 +650,17 @@ KCMUtils.ScrollViewKCM {
                     // any layout that still needs to be done.
                     Component.onCompleted: Qt.callLater(updateColumnWidth)
 
-                    visible: listItem.isPlasmoid
+                    visible: listDelegate.isPlasmoid
                     enabled: visibilityComboBox.currentValue !== "disabled"
-                    readonly property string originalKeySequence: listItem.applet ? listItem.applet.plasmoid.globalShortcut : ""
-                    keySequence: iconsPage.changedShortcuts.has(listItem.applet?.plasmoid) ? iconsPage.changedShortcuts.get(listItem.applet?.plasmoid) : originalKeySequence
+                    readonly property string originalKeySequence: listDelegate.applet ? listDelegate.applet.plasmoid.globalShortcut : ""
+                    keySequence: iconsPage.changedShortcuts.has(listDelegate.applet?.plasmoid) ? iconsPage.changedShortcuts.get(listDelegate.applet?.plasmoid) : originalKeySequence
 
                     onCaptureFinished: {
-                        if (listItem.applet) {
-                            if (keySequence !== listItem.applet.plasmoid.globalShortcut) {
-                                iconsPage.changedShortcuts.set(listItem.applet.plasmoid, keySequence.toString());
+                        if (listDelegate.applet) {
+                            if (keySequence !== listDelegate.applet.plasmoid.globalShortcut) {
+                                iconsPage.changedShortcuts.set(listDelegate.applet.plasmoid, keySequence.toString());
                             } else {
-                                iconsPage.changedShortcuts.delete(listItem.applet.plasmoid);
+                                iconsPage.changedShortcuts.delete(listDelegate.applet.plasmoid);
                             }
                             iconsPage.changedShortcutsChanged();
 
@@ -676,7 +676,7 @@ KCMUtils.ScrollViewKCM {
                 }
 
                 QQC2.Button {
-                    readonly property QtObject configureAction: (listItem.applet && listItem.applet.plasmoid.internalAction("configure")) || null
+                    readonly property QtObject configureAction: (listDelegate.applet && listDelegate.applet.plasmoid.internalAction("configure")) || null
 
                     Accessible.name: configureAction ? configureAction.text : ""
                     icon.name: "configure"

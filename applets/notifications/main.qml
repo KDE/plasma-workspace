@@ -24,7 +24,7 @@ import plasma.applet.org.kde.plasma.notifications as Notifications
 PlasmoidItem {
     id: root
 
-    readonly property int unreadCount: Math.min(99, historyModel.unreadNotificationsCount)
+    readonly property int unreadCount: Math.min(99, historyModelInstance.unreadNotificationsCount)
 
     readonly property bool inhibitedOrBroken: Notifications.Globals.inhibited || !NotificationManager.Server.valid
 
@@ -33,9 +33,9 @@ PlasmoidItem {
         || Plasmoid.location === PlasmaCore.Types.BottomEdge
         || Plasmoid.location === PlasmaCore.Types.LeftEdge)
 
-    readonly property int effectiveStatus: historyModel.activeJobsCount > 0
-                     || historyModel.unreadNotificationsCount > 0
-                     || historyModel.dismissedResidentNotificationsCount > 0
+    readonly property int effectiveStatus: historyModelInstance.activeJobsCount > 0
+                     || historyModelInstance.unreadNotificationsCount > 0
+                     || historyModelInstance.dismissedResidentNotificationsCount > 0
                      || Notifications.Globals.inhibited ? PlasmaCore.Types.ActiveStatus
                                           : PlasmaCore.Types.PassiveStatus
     onEffectiveStatusChanged: {
@@ -78,18 +78,18 @@ PlasmoidItem {
         } else {
             // Any notification that is newer than "lastRead" is "unread"
             // since it doesn't know the popup is on screen which makes the user see it
-            const actualUnread = historyModel.unreadNotificationsCount - Notifications.Globals.popupNotificationsModel.activeNotificationsCount;
+            const actualUnread = historyModelInstance.unreadNotificationsCount - Notifications.Globals.popupNotificationsModel.activeNotificationsCount;
             if (actualUnread > 0) {
                 lines.push(i18np("%1 unread notification", "%1 unread notifications", actualUnread));
             }
 
-            const dismissedResidents = historyModel.dismissedResidentNotificationsCount;
+            const dismissedResidents = historyModelInstance.dismissedResidentNotificationsCount;
             if (dismissedResidents > 0) {
                 lines.push(i18np("%1 active notification", "%1 active notifications", dismissedResidents));
             }
 
             if (Notifications.Globals.inhibited) {
-                const inhibitedUntil = notificationSettings.notificationsInhibitedUntil
+                const inhibitedUntil = notificationSettingsInstance.notificationsInhibitedUntil
                 const inhibitedUntilTime = inhibitedUntil.getTime();
                 const inhibitedUntilValid = !isNaN(inhibitedUntilTime);
                 const dateNow = Date.now();
@@ -145,8 +145,8 @@ PlasmoidItem {
         if (expanded) {
             Notifications.Globals.popupNotificationsModel.hideInhibitionSummary();
         } else {
-            historyModel.lastRead = undefined; // reset to now
-            historyModel.collapseAllGroups();
+            historyModelInstance.lastRead = undefined; // reset to now
+            historyModelInstance.collapseAllGroups();
         }
     }
 
@@ -154,41 +154,41 @@ PlasmoidItem {
         activeCount: Notifications.Globals.popupNotificationsModel.activeNotificationsCount
         unreadCount: root.unreadCount
 
-        jobsCount: historyModel.activeJobsCount
-        jobsPercentage: historyModel.jobsPercentage
+        jobsCount: historyModelInstance.activeJobsCount
+        jobsPercentage: historyModelInstance.jobsPercentage
 
         inhibited: root.inhibitedOrBroken
     }
 
     fullRepresentation: FullRepresentation {
         appletInterface: root
-        notificationSettings: notificationSettings
+        notificationSettings: notificationSettingsInstance
         clearHistoryAction: clearHistory
-        historyModel: historyModel
+        historyModel: historyModelInstance
     }
 
     NotificationManager.Settings {
-        id: notificationSettings
+        id: notificationSettingsInstance
     }
 
     NotificationManager.Notifications {
-        id: historyModel
+        id: historyModelInstance
         showExpired: true
         showDismissed: true
-        showJobs: notificationSettings.jobsInNotifications
+        showJobs: notificationSettingsInstance.jobsInNotifications
         sortMode: NotificationManager.Notifications.SortByDate
         groupMode: NotificationManager.Notifications.GroupApplicationsFlat
         groupLimit: 2
         expandUnread: true
         ignoreBlacklistDuringInhibition: true
-        blacklistedDesktopEntries: notificationSettings.historyBlacklistedApplications
-        blacklistedNotifyRcNames: notificationSettings.historyBlacklistedServices
-        popupBlacklistedDesktopEntries: notificationSettings.popupBlacklistedApplications
-        popupBlacklistedNotifyRcNames: notificationSettings.popupBlacklistedServices
+        blacklistedDesktopEntries: notificationSettingsInstance.historyBlacklistedApplications
+        blacklistedNotifyRcNames: notificationSettingsInstance.historyBlacklistedServices
+        popupBlacklistedDesktopEntries: notificationSettingsInstance.popupBlacklistedApplications
+        popupBlacklistedNotifyRcNames: notificationSettingsInstance.popupBlacklistedServices
         urgencies: {
             let urgencies = NotificationManager.Notifications.CriticalUrgency
                           | NotificationManager.Notifications.NormalUrgency;
-            if (notificationSettings.lowPriorityHistory) {
+            if (notificationSettingsInstance.lowPriorityHistory) {
                 urgencies |= NotificationManager.Notifications.LowUrgency;
             }
             return urgencies;
@@ -205,14 +205,14 @@ PlasmoidItem {
         id: jobAggregator
         sourceModel: NotificationManager.Notifications {
             id: jobAggregatorModel
-            showExpired: historyModel.showExpired
-            showDismissed: historyModel.showDismissed
-            showJobs: historyModel.showJobs
+            showExpired: historyModelInstance.showExpired
+            showDismissed: historyModelInstance.showDismissed
+            showJobs: historyModelInstance.showJobs
             showNotifications: false
-            ignoreBlacklistDuringInhibition: historyModel.ignoreBlacklistDuringInhibition
-            blacklistedDesktopEntries: historyModel.blacklistedDesktopEntries
-            blacklistedNotifyRcNames: historyModel.blacklistedNotifyRcNames
-            urgencies: historyModel.urgencies
+            ignoreBlacklistDuringInhibition: historyModelInstance.ignoreBlacklistDuringInhibition
+            blacklistedDesktopEntries: historyModelInstance.blacklistedDesktopEntries
+            blacklistedNotifyRcNames: historyModelInstance.blacklistedNotifyRcNames
+            urgencies: historyModelInstance.urgencies
         }
     }
 
@@ -223,8 +223,8 @@ PlasmoidItem {
     }
 
     function clearNotificationHistoryAndShowOsd() {
-        if (historyModel.expiredNotificationsCount > 0 || historyModel.activeNotificationsCount > 0) {
-            historyModel.clear(NotificationManager.Notifications.ClearExpired);
+        if (historyModelInstance.expiredNotificationsCount > 0 || historyModelInstance.activeNotificationsCount > 0) {
+            historyModelInstance.clear(NotificationManager.Notifications.ClearExpired);
             Notifications.Globals.shortcuts.showNotificationsHistoryCleaned();
         }
     }
@@ -247,17 +247,17 @@ PlasmoidItem {
             id: clearHistory
             text: i18n("Clear All Notifications")
             icon.name: "edit-clear-history"
-            visible: historyModel.expiredNotificationsCount > 0
+            visible: historyModelInstance.expiredNotificationsCount > 0
             onTriggered: {
-                historyModel.clear(NotificationManager.Notifications.ClearExpired);
+                historyModelInstance.clear(NotificationManager.Notifications.ClearExpired);
                 // clear is async,
-                historyModel.countChanged.connect(closeWhenCleared)
+                historyModelInstance.countChanged.connect(closeWhenCleared)
             }
             function closeWhenCleared() {
-                if (historyModel.count === 0) {
+                if (historyModelInstance.count === 0) {
                     root.closePlasmoid();
                 }
-                historyModel.countChanged.disconnect(closeWhenCleared)
+                historyModelInstance.countChanged.disconnect(closeWhenCleared)
             }
         }
     ]

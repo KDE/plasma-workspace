@@ -61,8 +61,8 @@ KCM.ScrollViewKCM {
 
             width: list.width
 
-            sourceComponent: Kirigami.SwipeListItem {
-                id: listItem
+            sourceComponent: QQC2.ItemDelegate {
+                id: delegate
                 width: list.width
 
                 Kirigami.Theme.useAlternateBackgroundColor: true
@@ -75,7 +75,7 @@ KCM.ScrollViewKCM {
                     spacing: Kirigami.Units.smallSpacing
 
                     Kirigami.ListItemDragHandle {
-                        listItem: listItem
+                        listItem: delegate
                         listView: list
                         onMoveRequested: (oldIndex, newIndex) => {
                             if (oldIndex === newIndex || oldIndex < 0 || newIndex < 0) {

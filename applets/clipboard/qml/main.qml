@@ -121,7 +121,7 @@ PlasmoidItem {
     }
 
     fullRepresentation: PlasmaExtras.Representation {
-        id: dialogItem
+        id: fullRepItem
         Layout.minimumWidth: Kirigami.Units.gridUnit * 24
         Layout.minimumHeight: Kirigami.Units.gridUnit * 24
         Layout.maximumWidth: Kirigami.Units.gridUnit * 80
@@ -155,7 +155,7 @@ PlasmoidItem {
             initialItem: Private.ClipboardMenu {
                 id: menu
                 expanded: main.expanded
-                dialogItem: dialogItem
+                dialogItem: fullRepItem
                 model: historyModel
                 showsClearHistoryButton: !(Plasmoid.containmentDisplayHints & PlasmaCore.Types.ContainmentDrawsPlasmoidHeading) && clearAction.visible
                 showsConfigureButton: !(Plasmoid.containmentDisplayHints & PlasmaCore.Types.ContainmentDrawsPlasmoidHeading) && configureAction.visible

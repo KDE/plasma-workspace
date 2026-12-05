@@ -22,6 +22,7 @@ Item {
     Layout.minimumHeight: Kirigami.Units.gridUnit * 24
 
     property alias hiddenLayout: hiddenItemsView.layout
+    property alias hiddenItemsModel: hiddenItemsView.model
     property alias plasmoidContainer: container
 
     // Header
