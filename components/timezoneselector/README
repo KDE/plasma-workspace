@@ -1,9 +1,54 @@
-## timezones.json
+Time zone map
+=============
 
-This file is taken from https://github.com/evansiroky/timezone-boundary-builder/releases; the 'timezones.geojson.zip' file is chosen as it maps directly to the system available system timezones on Linux. The file is simplified using mapshaper (https://github.com/mbloch/mapshaper) to keep it under ~400kb.
+The selector follows the Calamares map design. Static UTC offset bands run
+across land and sea. Selecting a city displays its band and a labelled pin.
+On land, clicking the map selects the nearest named city that shares the
+location's clock rules. At sea it selects the nearest named city in the
+clicked band. Both use distance in projected map coordinates. A click leaves
+the selection alone if there is no eligible city. A tap inside the pin keeps
+the selected city if it is the nearest city in the clicked display band or if
+the raster places the pin outside the selected city's display band.
+The map uses a Miller cylindrical projection and a polar crop to match
+the wide Calamares view. Cities outside the crop remain in the list and
+can show their band without a pin.
 
-The script "timezone_geojson_update.py" automates the download and compress process so that it can be run before any release or upon a timezone change.
+The background and indexed lookup image use Timezone Boundary Builder's
+"same since now" geography with oceans. Areas with the same base offset
+share a band. For each area, the generator takes the lowest UTC offset
+observed at local noon during the specified year. This gives each band a
+stable shape through seasonal clock changes. The lookup image retains the
+timekeeping region at each pixel. Where land regions overlap within a band,
+the nearest city in the overlapping regions determines which one the pixel
+represents. The generator can keep a city's pixel in its own region when the
+pixel centre misses a narrow neighboring region in the same band. The
+region-to-band table and city locations are stored in locations.json.
+City coordinates use IANA zone.tab, including locations that zone1970.tab
+merges together.
 
-## offline_tiles
+Regenerate all three assets together:
 
-These tiles are based on the top-most world tile that's available at https://vector.openstreetmap.org/shortbread_v1/0/0/0.mvt, converted to SVG through https://mapbox.github.io/mvt-cruncher/html/mvt2svg.html, replacing the hardcoded red sea color with #AAD3DF; the SVG is then split into sub-tyles using tiles_split.py.
+1. Download timezones-with-oceans-now.geojson.zip and
+   timezone-names-with-oceans-Now.json from the same release at
+   https://github.com/evansiroky/timezone-boundary-builder/releases.
+2. Download and unpack the matching tzdata release from
+   https://data.iana.org/time-zones/releases/. In the unpacked directory,
+   build the zoneinfo files with zic:
+
+       zic -d /path/to/zoneinfo africa antarctica asia australasia europe \
+           northamerica southamerica etcetera backward
+
+3. Get geojson/ne_50m_land.geojson from Natural Earth Vector v5.1.2 at
+   https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2.
+4. With Python, ijson, Pillow and Rasterio installed, run:
+
+       python3 update_map.py timezones-with-oceans-now.geojson.zip \
+           timezone-names-with-oceans-Now.json /path/to/tzdata/zone.tab \
+           ne_50m_land.geojson /path/to/zoneinfo 2027
+
+The checked-in assets use Timezone Boundary Builder and IANA tzdb 2026f,
+with 2027 as the reference year. Timezone boundaries are derived from
+OpenStreetMap data (© OpenStreetMap contributors,
+https://www.openstreetmap.org/copyright) via Timezone Boundary Builder and
+are available under the Open Data Commons Open Database License (ODbL) 1.0.
+Natural Earth land data and IANA zone.tab are in the public domain.

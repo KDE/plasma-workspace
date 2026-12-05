@@ -10,13 +10,8 @@ import QtQuick.Layouts
 import QtQuick.Controls as QQC2
 import QtQuick.Effects
 
-import QtPositioning
-import QtLocation
-import QtCore
-
 import org.kde.kirigami as Kirigami
 import org.kde.plasma.workspace.timezoneselector as Workspace
-import org.kde.kirigamiaddons.components as Components
 import org.kde.kirigamiaddons.formcard as FormCard
 
 /**
@@ -38,23 +33,13 @@ Item {
     * @property string selectedTimeZone
     */
     property string selectedTimeZone: ""
-    onSelectedTimeZoneChanged: {
-        const data = geoDatabase.dataForTimeZone(root.selectedTimeZone)
-        if (data?.properties?.centroid) {
-            view.animateCenterTo(QtPositioning.coordinate(data.properties.centroid[1], data.properties.centroid[0]))
-        }
-        if (data?.properties?.bounds) {
-            view.animateZoomLevel(view.suggestedZoomOf(QtPositioning.rectangle(QtPositioning.coordinate(data.properties.bounds[3], data.properties.bounds[0]), QtPositioning.coordinate(data.properties.bounds[1], data.properties.bounds[2]))))
-        }
-    }
-
     /**
      * @brief This property holds the currently hovered timezone.
      *
      * This is a read-only property that allows you to know
      * which timezone the user is hovering.
      */
-    property string hoveredTimeZone: ""
+    readonly property string hoveredTimeZone: desktopLoader.item?.hoveredTimeZone ?? ""
 
     /**
      * @brief Whether a frame should be shown around the map.
@@ -78,21 +63,6 @@ Item {
     property real comboHorizontalPadding: 0
 //END properties
 
-    property var availableMapTimeZones: geoDatabase.model[0].data.map(zone => zone?.properties?.tzid)
-
-    GeoJsonData {
-        id: geoDatabase
-        // GeoJsonData does not support qrc paths, so we have to install
-        // the timezones file into the shared folder.
-        sourceUrl: StandardPaths.locate(StandardPaths.GenericDataLocation, "timezonefiles", StandardPaths.LocateDirectory)  + "/timezones.json"
-
-        function dataForTimeZone(timeZone: string): var {
-            return geoDatabase.model[0].data.find(zone => zone?.properties?.tzid === timeZone)
-        }
-    }
-
-    // These values get populated by GeoJsonDelegates when the
-    // component is instantiated.
     readonly property var availableTimeZones: Workspace.TimeZoneUtils.availableTimeZoneIds()
     property var areasByRegion: {
         const result = {}
@@ -114,6 +84,7 @@ Item {
         return result
     }
     property var regionsModel: Object.keys(areasByRegion)
+    readonly property list<string> selectedZoneParts: root.split(root.selectedTimeZone)
 
     // This is to convert between the technical name of a timezone,
     // e.g. something/some_thing, to one we can display in the UI.
@@ -130,21 +101,8 @@ Item {
     }
     // This splits "a/b/c_d" to ["a", "b, c d"]
     function split(id: string): list<string> {
-        let i = id.indexOf("/")
-        return [root.understandable(id.slice(0, i)), root.understandable(id.slice(i + 1))]
-    }
-
-    Kirigami.InlineMessage {
-        position: Kirigami.InlineMessage.Header
-        anchors {
-            left: parent.left
-            top: parent.top
-            right: parent.right
-        }
-        text: i18ndc("plasmashellprivateplugin", "@info", "The currently selected time zone is not available for visualization on this map")
-        visible: !Kirigami.Settings.isMobile && !root.availableMapTimeZones.includes(root.selectedTimeZone) && root.selectedTimeZone
-        Kirigami.OverlayZStacking.layer: Kirigami.OverlayZStacking.FullScreen
-        z: Kirigami.OverlayZStacking.z
+        const i = id.indexOf("/")
+        return i < 0 ? ["", ""] : [root.understandable(id.slice(0, i)), root.understandable(id.slice(i + 1))]
     }
 
     // On mobile, show stacked FormCard comboboxes without the map.
@@ -161,12 +119,7 @@ Item {
             text: i18ndc("plasmashellprivateplugin", "@label:listbox In the context of time zone selection", "Region:")
             model: [chooseText, ...regionsModel]
 
-            Connections {
-                target: root
-                function onSelectedTimeZoneChanged() {
-                    mobileRegionComboBox.currentIndex = Math.max(mobileRegionComboBox.model.indexOf(root.split(root.selectedTimeZone)[0]), 0)
-                }
-            }
+            currentIndex: Math.max(model.indexOf(root.selectedZoneParts[0]), 0)
 
             onActivated: {
                 if (mobileRegionComboBox.currentText === chooseText) return;
@@ -187,12 +140,18 @@ Item {
             visible: mobileRegionComboBox.currentText !== mobileRegionComboBox.chooseText
             text: i18ndc("plasmashellprivateplugin", "@label:listbox In the context of time zone selection", "Time zone:")
 
+            function syncSelection(): void {
+                const locations = root.areasByRegion[root.selectedZoneParts[0]] ?? []
+                model = locations
+                currentIndex = locations.indexOf(root.selectedZoneParts[1])
+            }
+
+            Component.onCompleted: syncSelection()
+
             Connections {
                 target: root
-                function onSelectedTimeZoneChanged() {
-                    let [prefix, suffix] = root.split(root.selectedTimeZone)
-                    mobileLocationComboBox.model = root.areasByRegion[prefix]
-                    mobileLocationComboBox.currentIndex = mobileLocationComboBox.model.indexOf(suffix)
+                function onSelectedZonePartsChanged() {
+                    mobileLocationComboBox.syncSelection()
                 }
             }
 
@@ -202,259 +161,144 @@ Item {
         }
     }
 
-    ColumnLayout {
-        anchors.fill: parent
-        visible: !Kirigami.Settings.isMobile
-        spacing: Kirigami.Units.largeSpacing
+    Loader {
+        id: desktopLoader
+        anchors {
+            top: parent.top
+            left: parent.left
+            right: parent.right
+        }
+        height: root.framed && item ? Math.min(root.height, item.implicitHeight) : root.height
+        active: !Kirigami.Settings.isMobile
+        sourceComponent: ColumnLayout {
+            id: desktopLayout
 
-        ColumnLayout {
-            Layout.fillWidth: true
-            Layout.fillHeight: true
-            spacing: 0
-            Kirigami.AbstractCard {
-                id: card
+            readonly property string hoveredTimeZone: mapView.hoveredTimeZone
+            property bool selectingFromMap: false
+
+            spacing: Kirigami.Units.largeSpacing
+
+            Connections {
+                target: root
+                function onSelectedTimeZoneChanged(): void {
+                    if (!desktopLayout.selectingFromMap) {
+                        mapView.focusSelection()
+                    }
+                }
+            }
+
+            Kirigami.InlineMessage {
+                Layout.fillWidth: true
+                position: root.framed ? Kirigami.InlineMessage.Inline : Kirigami.InlineMessage.Header
+                text: i18ndc("plasmashellprivateplugin", "@info", "The currently selected time zone is not available for visualization on this map")
+                visible: root.selectedTimeZone !== "" && !mapView.hasSelectedRegion
+            }
+
+            ColumnLayout {
                 Layout.fillWidth: true
                 Layout.fillHeight: true
-                padding: root.framed ? 1 : 0
-                background.visible: root.framed
+                spacing: 0
 
-                Rectangle {
-                    id: maskRect
-                    layer.enabled: true
-                    width: view.width
-                    height: view.height
-                    radius: ((card.background as Kirigami.ShadowedRectangle)?.radius ?? 0) + 1
-                    visible: false
+                Kirigami.AbstractCard {
+                    id: card
+                    Layout.fillWidth: true
+                    Layout.fillHeight: true
+                    Layout.preferredHeight: Math.max(0, availableWidth) / mapView.mapAspectRatio + topPadding + bottomPadding
+                    padding: root.framed ? 1 : 0
+                    background.visible: root.framed
+
+                    Rectangle {
+                        id: maskRect
+                        layer.enabled: mapView.layer.enabled
+                        width: mapView.width
+                        height: mapView.height
+                        radius: ((card.background as Kirigami.ShadowedRectangle)?.radius ?? 0) + 1
+                        visible: false
+                    }
+
+                    contentItem: TimeZoneMapView {
+                        id: mapView
+
+                        layer.enabled: root.framed && GraphicsInfo.api !== GraphicsInfo.Software
+                        layer.effect: MultiEffect {
+                            maskEnabled: true
+                            maskSource: maskRect
+                        }
+
+                        selectedTimeZone: root.selectedTimeZone
+                        selectedCity: root.selectedZoneParts[1]
+                        onTimeZoneSelected: timeZone => {
+                            desktopLayout.selectingFromMap = true
+                            root.selectedTimeZone = timeZone
+                            desktopLayout.selectingFromMap = false
+                        }
+                    }
                 }
 
-                contentItem: MapView {
-                    id: view
-                    layer.enabled: root.framed
-                    layer.effect: MultiEffect {
-                        maskEnabled: true
-                        maskSource: maskRect
-                    }
+                Kirigami.Separator {
+                    Layout.fillWidth: true
+                    visible: !root.framed
+                }
+            }
 
-                    // HACK: to work around the Qt bug QTBUG-136711,
-                    // we use the "target" property instead of
-                    // "NumberAnimotion on map.zoomLevel"
-                    NumberAnimation {
-                        target: view
-                        property: "map.zoomLevel"
-                        id: zoomLevelAnimation
-                        running: false
-                        duration: Kirigami.Units.shortDuration
-                        easing.type: Easing.InOutCubic
-                    }
-                    CoordinateAnimation {
-                        id: coordAnimation
-                        target: view
-                        property: "map.center"
-                        // HACK: The Map QML element has a bug that sometimes resets
-                        // its center to the default value when assigned a new
-                        // (valid) coordinate. To avoid this, we make the animation
-                        // always last at least one frame, which effectively acts
-                        // as a timer and re-sets the coordinate to the correct one
-                        // after that frame. This is not visible by the user but
-                        // works around the map bug.
-                        duration: Kirigami.Units.shortDuration + 1
-                        easing.type: Easing.InOutCubic
-                        running: false
-                    }
+            RowLayout {
+                Layout.leftMargin: root.comboHorizontalPadding
+                Layout.rightMargin: root.comboHorizontalPadding
+                spacing: Kirigami.Units.largeSpacing
+                QQC2.Label {
+                    text: i18ndc("plasmashellprivateplugin", "@label:listbox In the context of time zone selection", "Region:")
+                    textFormat: Text.PlainText
+                }
 
-                    function animateCenterTo(coordinate) {
-                        coordAnimation.to = coordinate
-                        coordAnimation.running = true
-                    }
+                QQC2.ComboBox {
+                    id: regionComboBox
+                    Layout.fillWidth: true
+                    model: [chooseText, ...root.regionsModel]
 
-                    function suggestedZoomOf(rect) {
-                        const deltaLat = Math.abs(rect.topLeft.latitude - rect.bottomRight.latitude);
-                        const deltaLon = Math.abs(rect.topLeft.longitude - rect.bottomRight.longitude);
-                        const delta = Math.max(deltaLat, deltaLon);
-                        let zoom = Math.round(Math.log2(360 / delta)) * 0.7;
-                        zoom = Math.min(Math.max(zoom, 1), view.map.maximumZoomLevel);
-                        if (Math.abs(zoom - view.map.zoomLevel) < 1) {
-                            return view.map.zoomLevel
-                        }
-                        return zoom
-                    }
+                    property string chooseText: i18ndc("plasmashellprivateplugin", "Placeholder for empty time zone combobox selector", "Choose…")
 
-                    function animateZoomLevel(target: var): void {
-                        zoomLevelAnimation.to = target
-                        zoomLevelAnimation.running = true
-                    }
+                    displayText: currentText
 
-                    map {
-                        plugin: Plugin {
-                            name: "osm"
-                            PluginParameter {
-                                name: 'osm.mapping.offline.directory'
-                                value: ":/plasma-workspace/timezone/offline_tiles"
+                    Accessible.name: i18nd("plasmashellprivateplugin", "Timezone region selector")
+
+                    currentValue: root.regionsModel.includes(root.selectedZoneParts[0]) ? root.selectedZoneParts[0] : chooseText
+
+                    onActivated: {
+                        if (regionComboBox.currentText === chooseText) return;
+                        if (regionComboBox.currentText !== root.split(root.selectedTimeZone)[0]) {
+                            let locations = root.areasByRegion[regionComboBox.currentText]
+                            locationComboBox.forceActiveFocus();
+                            if (locations.length > 0) {
+                                const technicalRegion = root.technical(regionComboBox.currentText)
+                                const technicalLocation = root.technical(locations[0])
+                                root.selectedTimeZone = technicalRegion + '/' + technicalLocation
                             }
-                            PluginParameter {
-                                name: "osm.mapping.providersrepository.disabled"
-                                value: true
-                            }
-                        }
-                        zoomLevel: 0
-                        minimumZoomLevel: 0
-                        // Weirdly enough, the included offline maps of zoom level 0-4
-                        // only work until a zoom level of ~4.90, whereas zoom level
-                        // 5 (or even 4.99) would require offline maps for zoom level 5.
-                        maximumZoomLevel: 4.90
-                        maximumTilt: 0
-                        // No maximumBearing property exists, apparently
-                        onBearingChanged: {
-                            view.map.bearing = 0
-                        }
-                        activeMapType: view.map.supportedMapTypes[0]
-
-                        onCopyrightLinkActivated: (link) => { Qt.openUrlExternally(link); }
-                    }
-
-                    // HACK: Workaround QTBUG-150559. When the map is resized from small to
-                    // large the first time the map item sized are not updated. This fixes it.
-                    onWidthChanged: {
-                        map.pan(1, 1);
-                        map.pan(-1, -1);
-                    }
-
-                    property variant referenceSurface: QtLocation.ReferenceSurface.Map
-
-                    MapItemView {
-                        parent: view.map
-                        model: geoDatabase.model
-                        delegate: GeoJsonDelegate {
-                            selectedTimeZone: root.selectedTimeZone
-                            hoveredTimeZone: root.hoveredTimeZone
-
-                            onTimeZoneselected: (timeZoneId, centroid, bounds) => root.selectedTimeZone = timeZoneId
-                            onTimeZoneHovered: (timeZoneId, hovered) => {
-                                if (hovered) {
-                                    root.hoveredTimeZone = timeZoneId;
-                                } else if (root.hoveredTimeZone === timeZoneId) {
-                                    root.hoveredTimeZone = "";
-                                }
-                            }
-                        }
-                    }
-
-                    RowLayout {
-                        spacing: Kirigami.Units.smallSpacing
-                        anchors {
-                            right: parent.right
-                            rightMargin: Kirigami.Units.largeSpacing
-                            bottom: parent.bottom
-                            bottomMargin: Kirigami.Units.largeSpacing
-                        }
-
-                        QQC2.Button {
-                            id: zoomInButton
-
-                            text: i18ndc("plasmashellprivateplugin", "@action:button", "Zoom in")
-                            display: QQC2.AbstractButton.IconOnly
-                            icon.name: "zoom-in-map-symbolic"
-                            enabled: view.map.zoomLevel < view.map.maximumZoomLevel
-
-                            onClicked: view.map.zoomLevel += 0.5
-                            onDoubleClicked: view.map.zoomLevel += 0.5
-
-                            QQC2.ToolTip.text: zoomInButton.text
-                            QQC2.ToolTip.visible: hovered || visualFocus
-                            QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
-                        }
-
-                        QQC2.Button {
-                            id: zoomOutButton
-
-                            text: i18ndc("plasmashellprivateplugin", "@action:button", "Zoom out")
-                            display: QQC2.AbstractButton.IconOnly
-                            icon.name: "zoom-out-map-symbolic"
-                            enabled: view.map.zoomLevel > view.map.minimumZoomLevel
-
-                            onClicked: view.map.zoomLevel -= 0.5
-                            onDoubleClicked: view.map.zoomLevel -= 0.5
-
-                            QQC2.ToolTip.text: zoomOutButton.text
-                            QQC2.ToolTip.visible: hovered ||visualFocus
-                            QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
+                            locationComboBox.popup.visible = true
                         }
                     }
                 }
-            }
-            Kirigami.Separator {
-                Layout.fillWidth: true
-                visible: !root.framed
-            }
-        }
-        RowLayout {
-            Layout.leftMargin: root.comboHorizontalPadding
-            Layout.rightMargin: root.comboHorizontalPadding
-            spacing: Kirigami.Units.largeSpacing
-            QQC2.Label {
-                text: i18ndc("plasmashellprivateplugin", "@label:listbox In the context of time zone selection", "Region:")
-                textFormat: Text.PlainText
-            }
 
-            QQC2.ComboBox {
-                id: regionComboBox
-                Layout.fillWidth: true
-                model: [chooseText, ...root.regionsModel]
-
-                property string chooseText: i18ndc("plasmashellprivateplugin", "Placeholder for empty time zone combobox selector", "Choose…")
-
-                displayText: currentText
-
-                Accessible.name: i18nd("plasmashellprivateplugin", "Timezone region selector")
-
-                Connections {
-                    target: root
-                    function onSelectedTimeZoneChanged() {
-                        regionComboBox.currentIndex = Math.max(regionComboBox.model.indexOf(root.split(root.selectedTimeZone)[0]), 0)
-                    }
+                QQC2.Label {
+                    text: i18ndc("plasmashellprivateplugin", "@label:listbox In the context of time zone selection", "Time zone:")
+                    visible: locationComboBox.visible
+                    textFormat: Text.PlainText
                 }
 
-                onActivated: {
-                    if (regionComboBox.currentText === chooseText) return;
-                    if (regionComboBox.currentText !== root.split(root.selectedTimeZone)[0]) {
-                        let locations = root.areasByRegion[regionComboBox.currentText]
-                        locationComboBox.forceActiveFocus();
-                        if (locations.length > 0) {
-                            const technicalRegion = root.technical(regionComboBox.currentText)
-                            const technicalLocation = root.technical(locations[0])
-                            root.selectedTimeZone = technicalRegion + '/' + technicalLocation
-                        }
-                        locationComboBox.popup.visible = true
+                QQC2.ComboBox {
+                    id: locationComboBox
+                    Layout.fillWidth: true
+
+                    visible: regionComboBox.currentText !== regionComboBox.chooseText
+                    displayText: currentText
+
+                    Accessible.name: i18nd("plasmashellprivateplugin", "Timezone location selector")
+
+                    model: root.areasByRegion[root.selectedZoneParts[0]] ?? []
+                    currentValue: root.selectedZoneParts[1]
+
+                    onActivated: {
+                        root.selectedTimeZone = root.technical(regionComboBox.currentText) + '/' + root.technical(locationComboBox.currentText)
                     }
-                }
-            }
-
-            QQC2.Label {
-                text: i18ndc("plasmashellprivateplugin", "@label:listbox In the context of time zone selection", "Time zone:")
-                visible: locationComboBox.visible
-                textFormat: Text.PlainText
-            }
-
-            QQC2.ComboBox {
-                id: locationComboBox
-                Layout.fillWidth: true
-
-                visible: regionComboBox.currentText !== regionComboBox.chooseText
-                displayText: currentText
-
-                Accessible.name: i18nd("plasmashellprivateplugin", "Timezone location selector")
-
-                Connections {
-                    target: root
-                    function onSelectedTimeZoneChanged() {
-                        let [prefix, suffix] = root.split(root.selectedTimeZone)
-                        locationComboBox.model = root.areasByRegion[prefix]
-                        locationComboBox.currentIndex = locationComboBox.model.indexOf(suffix)
-                    }
-                }
-
-                onActivated: {
-                    root.selectedTimeZone = root.technical(regionComboBox.currentText) + '/' + root.technical(locationComboBox.currentText)
                 }
             }
         }

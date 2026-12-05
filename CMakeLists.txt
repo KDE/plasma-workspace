@@ -59,7 +59,7 @@ set_package_properties(AccountsService PROPERTIES
 )
 
 find_package(Qt6 ${QT_MIN_VERSION} CONFIG REQUIRED COMPONENTS
-                    Concurrent DBus Location Network Positioning Quick QuickWidgets
+                    Concurrent DBus Network Positioning Quick QuickWidgets
                     ShaderTools Sql Svg Widgets)
 
 find_package(Qt6GuiPrivate ${REQUIRED_QT_VERSION} REQUIRED NO_MODULE)
