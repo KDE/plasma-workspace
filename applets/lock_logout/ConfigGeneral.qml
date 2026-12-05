@@ -84,9 +84,9 @@ KCM.ScrollViewKCM {
 
                             actionsModel.move(oldIndex, newIndex, 1);
 
-                            var order = [];
-                            for (var i = 0; i < actionsModel.count; ++i) {
-                                var model = actionsModel.get(i);
+                            let order = [];
+                            for (let i = 0; i < actionsModel.count; ++i) {
+                                const model = actionsModel.get(i);
                                 if (model && model.configKey) {
                                     order.push(model.configKey);
                                 }
@@ -139,24 +139,24 @@ KCM.ScrollViewKCM {
     }
 
     Component.onCompleted: {
-        var actions = Data.data;
+        const actions = Data.data;
 
-        var actionMap = {};
+        let actionMap = {};
         actions.forEach(action => {
             actionMap[action.configKey] = action;
         });
-        for (var i = 0; i < actions.length; i++) {
+        for (let i = 0; i < actions.length; i++) {
             actionMap[actions[i].configKey] = actions[i];
         }
 
-        var order = cfg_actionsOrder && cfg_actionsOrder.length ? cfg_actionsOrder : [];
+        let order = cfg_actionsOrder && cfg_actionsOrder.length ? cfg_actionsOrder : [];
         if (!order.length) {
             actions.forEach(action => order.push(action.configKey));
             cfg_actionsOrder = order;
         }
 
         order.forEach(keyName => {
-            var item = actionMap[keyName];
+            const item = actionMap[keyName];
             if (!item) {
                 return;
             }

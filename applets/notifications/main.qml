@@ -55,7 +55,7 @@ PlasmoidItem {
     Plasmoid.status: effectiveStatus
 
     toolTipSubText: {
-        var lines = [];
+        let lines = [];
 
         if (jobAggregator.count > 0) {
             let description = i18np("%1 running job", "%1 running jobs", jobAggregator.count);
@@ -78,7 +78,7 @@ PlasmoidItem {
         } else {
             // Any notification that is newer than "lastRead" is "unread"
             // since it doesn't know the popup is on screen which makes the user see it
-            var actualUnread = historyModel.unreadNotificationsCount - Notifications.Globals.popupNotificationsModel.activeNotificationsCount;
+            const actualUnread = historyModel.unreadNotificationsCount - Notifications.Globals.popupNotificationsModel.activeNotificationsCount;
             if (actualUnread > 0) {
                 lines.push(i18np("%1 unread notification", "%1 unread notifications", actualUnread));
             }
@@ -89,10 +89,10 @@ PlasmoidItem {
             }
 
             if (Notifications.Globals.inhibited) {
-                var inhibitedUntil = notificationSettings.notificationsInhibitedUntil
-                var inhibitedUntilTime = inhibitedUntil.getTime();
-                var inhibitedUntilValid = !isNaN(inhibitedUntilTime);
-                var dateNow = Date.now();
+                const inhibitedUntil = notificationSettings.notificationsInhibitedUntil
+                const inhibitedUntilTime = inhibitedUntil.getTime();
+                const inhibitedUntilValid = !isNaN(inhibitedUntilTime);
+                const dateNow = Date.now();
 
                 // Show until time if valid but not if too far in the future
                 // TODO check app inhibition, too
@@ -186,7 +186,7 @@ PlasmoidItem {
         popupBlacklistedDesktopEntries: notificationSettings.popupBlacklistedApplications
         popupBlacklistedNotifyRcNames: notificationSettings.popupBlacklistedServices
         urgencies: {
-            var urgencies = NotificationManager.Notifications.CriticalUrgency
+            let urgencies = NotificationManager.Notifications.CriticalUrgency
                           | NotificationManager.Notifications.NormalUrgency;
             if (notificationSettings.lowPriorityHistory) {
                 urgencies |= NotificationManager.Notifications.LowUrgency;

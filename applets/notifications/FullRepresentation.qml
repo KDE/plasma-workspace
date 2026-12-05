@@ -122,10 +122,10 @@ PlasmaExtras.Representation {
                         }
 
                         model: {
-                            var model = [];
+                            let model = [];
 
                             // For 1 hour
-                            var d = dndMenu.date;
+                            let d = dndMenu.date;
                             d.setHours(d.getHours() + 1);
                             d.setSeconds(0);
                             model.push({date: d, text: i18n("For 1 hour")});
@@ -207,16 +207,16 @@ PlasmaExtras.Representation {
                         return "";
                     }
 
-                    var inhibitedUntil = fullRepresentationRoot.notificationSettings.notificationsInhibitedUntil;
-                    var inhibitedUntilTime = inhibitedUntil.getTime();
-                    var inhibitedByApp = fullRepresentationRoot.notificationSettings.notificationsInhibitedByApplication;
-                    var inhibitedByMirroredScreens = fullRepresentationRoot.notificationSettings.inhibitNotificationsWhenScreensMirrored
+                    const inhibitedUntil = fullRepresentationRoot.notificationSettings.notificationsInhibitedUntil;
+                    const inhibitedUntilTime = inhibitedUntil.getTime();
+                    const inhibitedByApp = fullRepresentationRoot.notificationSettings.notificationsInhibitedByApplication;
+                    const inhibitedByMirroredScreens = fullRepresentationRoot.notificationSettings.inhibitNotificationsWhenScreensMirrored
                                                         && fullRepresentationRoot.notificationSettings.screensMirrored;
-                    var inhibitedByFullscreen = fullRepresentationRoot.notificationSettings.inhibitNotificationsWhenFullscreen
+                    const inhibitedByFullscreen = fullRepresentationRoot.notificationSettings.inhibitNotificationsWhenFullscreen
                                                         && fullRepresentationRoot.notificationSettings.fullscreenFocused;
-                    var dateNow = Date.now();
+                    const dateNow = Date.now();
 
-                    var sections = [];
+                    let sections = [];
 
                     // Show until time if valid but not if too far int he future
                     if (!isNaN(inhibitedUntilTime) && inhibitedUntilTime - dateNow > 0 &&
@@ -227,12 +227,12 @@ PlasmaExtras.Representation {
                     }
 
                     if (inhibitedByApp) {
-                        var inhibitionAppNames = fullRepresentationRoot.notificationSettings.notificationInhibitionApplications;
-                        var inhibitionAppReasons = fullRepresentationRoot.notificationSettings.notificationInhibitionReasons;
+                        const inhibitionAppNames = fullRepresentationRoot.notificationSettings.notificationInhibitionApplications;
+                        const inhibitionAppReasons = fullRepresentationRoot.notificationSettings.notificationInhibitionReasons;
 
-                        for (var i = 0, length = inhibitionAppNames.length; i < length; ++i) {
-                            var name = inhibitionAppNames[i];
-                            var reason = inhibitionAppReasons[i];
+                        for (let i = 0, length = inhibitionAppNames.length; i < length; ++i) {
+                            const name = inhibitionAppNames[i];
+                            const reason = inhibitionAppReasons[i];
 
                             if (reason) {
                                 sections.push(i18nc("Do not disturb until app has finished (reason)", "While %1 is active (%2)", name, reason));
@@ -277,7 +277,7 @@ PlasmaExtras.Representation {
             KeyNavigation.up: dndCheck
 
             Keys.onDeletePressed: {
-                var idx = fullRepresentationRoot.historyModel.index(currentIndex, 0);
+                const idx = fullRepresentationRoot.historyModel.index(currentIndex, 0);
                 if (fullRepresentationRoot.historyModel.data(idx, NotificationManager.Notifications.ClosableRole)) {
                     fullRepresentationRoot.historyModel.close(idx);
                     // TODO would be nice to stay inside the current group when deleting an item
@@ -286,14 +286,14 @@ PlasmaExtras.Representation {
             Keys.onEnterPressed: event => { Keys.returnPressed(event) }
             Keys.onReturnPressed: {
                 // Trigger default action, if any
-                var idx = fullRepresentationRoot.historyModel.index(currentIndex, 0);
+                const idx = fullRepresentationRoot.historyModel.index(currentIndex, 0);
                 if (fullRepresentationRoot.historyModel.data(idx, NotificationManager.Notifications.HasDefaultActionRole)) {
                     fullRepresentationRoot.historyModel.invokeDefaultAction(idx);
                     return;
                 }
 
                 // Trigger thumbnail URL if there's one
-                var urls = fullRepresentationRoot.historyModel.data(idx, NotificationManager.Notifications.UrlsRole);
+                const urls = fullRepresentationRoot.historyModel.data(idx, NotificationManager.Notifications.UrlsRole);
                 if (urls && urls.length === 1) {
                     Plasmoid.openUrl(urls[0]);
                     return;
@@ -316,9 +316,9 @@ PlasmaExtras.Representation {
             }
 
             function setGroupExpanded(row, expanded) {
-                var rowIdx = fullRepresentationRoot.historyModel.index(row, 0);
-                var persistentRowIdx = fullRepresentationRoot.historyModel.makePersistentModelIndex(rowIdx);
-                var persistentGroupIdx = fullRepresentationRoot.historyModel.makePersistentModelIndex(fullRepresentationRoot.historyModel.groupIndex(rowIdx));
+                const rowIdx = fullRepresentationRoot.historyModel.index(row, 0);
+                const persistentRowIdx = fullRepresentationRoot.historyModel.makePersistentModelIndex(rowIdx);
+                const persistentGroupIdx = fullRepresentationRoot.historyModel.makePersistentModelIndex(fullRepresentationRoot.historyModel.groupIndex(rowIdx));
 
                 fullRepresentationRoot.historyModel.setData(rowIdx, expanded, NotificationManager.Notifications.IsGroupExpandedRole);
 

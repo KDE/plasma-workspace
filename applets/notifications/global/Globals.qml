@@ -42,12 +42,12 @@ QtObject {
             popupNotificationsModel.showInhibitionSummary(urgency, notificationSettings.popupBlacklistedApplications, notificationSettings.popupBlacklistedServices);
         }
 
-        var pa = pulseAudio.item;
+        const pa = pulseAudio.item;
         if (!pa) {
             return;
         }
 
-        var stream = pa.notificationStream;
+        let stream = pa.notificationStream;
         if (!stream) {
             return;
         }
@@ -90,7 +90,7 @@ QtObject {
                 return Qt.AlignBottom | Qt.AlignRight; // just in case
             }
 
-            var alignment = 0;
+            let alignment = 0;
             // NOTE this is our "plasmoid" property from above, don't port this to Plasmoid attached property!
             if (plasmoid.location === PlasmaCore.Types.LeftEdge) {
                 alignment |= Qt.AlignLeft;
@@ -209,13 +209,13 @@ QtObject {
 
     // Sorts plasmoids based on a heuristic to find a suitable plasmoid to follow when placing popups
     function ratePlasmoids() {
-        var plasmoidScore = function(plasmoidItem) {
+        let plasmoidScore = function(plasmoidItem) {
             if (!plasmoidItem || !plasmoidItem.plasmoid) {
                 return 0;
             }
 
             const plasmoid = plasmoidItem.plasmoid;
-            var score = 0;
+            let score = 0;
 
             // Prefer plasmoids in a panel, prefer horizontal panels over vertical ones
             // right over left and bottom over top: they need to have all different scores
@@ -249,10 +249,10 @@ QtObject {
             return score;
         }
 
-        var newPlasmoidItems = plasmoidItems;
+        let newPlasmoidItems = plasmoidItems;
         newPlasmoidItems.sort(function (a, b) {
-            var scoreA = plasmoidScore(a);
-            var scoreB = plasmoidScore(b);
+            const scoreA = plasmoidScore(a);
+            const scoreB = plasmoidScore(b);
             // Sort descending by score
             if (scoreA < scoreB) {
                 return 1;
@@ -274,13 +274,13 @@ QtObject {
 
     function checkInhibition() {
         globals.inhibited = Qt.binding(function() {
-            var inhibited = false;
+            let inhibited = false;
 
             if (!NotificationManager.Server.valid) {
                 return false;
             }
 
-            var inhibitedUntil = notificationSettings.notificationsInhibitedUntil;
+            const inhibitedUntil = notificationSettings.notificationsInhibitedUntil;
             if (!isNaN(inhibitedUntil.getTime())) {
                 inhibited |= (Date.now() < inhibitedUntil.getTime());
             }
@@ -370,7 +370,7 @@ QtObject {
             y += popupEdgeDistance;
         }
 
-        for (var i = 0; i < popupInstantiator.count; ++i) {
+        for (let i = 0; i < popupInstantiator.count; ++i) {
             let popup = popupInstantiator.objectAt(i);
             if (!popup) {
                 continue;
@@ -413,7 +413,7 @@ QtObject {
             }
 
             // don't let notifications take more than popupMaximumScreenFill of the screen
-            var visible = true;
+            let visible = true;
             if (i > 0) { // however always show at least one popup
                 if (effectivePopupLocation & Qt.AlignTop) {
                     visible = (popup.y + popup.height < screenRect.y + (screenRect.height * popupMaximumScreenFill));
@@ -441,7 +441,7 @@ QtObject {
         groupMode: NotificationManager.Notifications.GroupDisabled
         window: globals.visualParent ? globals.visualParent.Window.window : null
         urgencies: {
-            var urgencies = 0;
+            let urgencies = 0;
 
             // Critical always except in do not disturb mode when disabled in settings
             if (!globals.inhibited || globals.notificationSettings.criticalPopupsInDoNotDisturbMode) {
@@ -719,7 +719,7 @@ QtObject {
             globals.popupNotificationsModel.playSoundHint(globals.popupNotificationsModel.index(index, 0));
         }
         onObjectRemoved: (index, object) => {
-            var notificationId = object.notificationId
+            const notificationId = object.notificationId
             // Popup might have been destroyed because of a filter change, tell the model to do the timeout work for us again
             // cannot use QModelIndex here as the model row is already gone
             globals.popupNotificationsModel.startTimeout(notificationId);
@@ -777,12 +777,12 @@ QtObject {
     }
 
     function toggleDoNotDisturbMode() {
-        var oldInhibited = globals.inhibited;
+        const oldInhibited = globals.inhibited;
         if (oldInhibited) {
             globals.revokeInhibitions();
         } else {
             // Effectively "in a year" is "until turned off"
-            var d = new Date();
+            let d = new Date();
             d.setFullYear(d.getFullYear() + 1);
             notificationSettings.notificationsInhibitedUntil = d;
             notificationSettings.save();

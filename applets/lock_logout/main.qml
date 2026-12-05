@@ -47,8 +47,8 @@ PlasmoidItem {
         Layout.preferredHeight: Layout.minimumHeight
 
         readonly property int visibleButtons: {
-            var count = 0
-            for (var i = 0, j = items.count; i < j; ++i) {
+            let count = 0
+            for (let i = 0, j = items.count; i < j; ++i) {
                 if (items.itemAt(i).visible) {
                     ++count
                 }
@@ -73,14 +73,14 @@ PlasmoidItem {
         function buildOrderedModel() {
             orderedActionsModel.clear();
 
-            var data = Data.data;
+            const data = Data.data;
 
-            var actionMap = {};
+            let actionMap = {};
             for (const item of data) {
                 actionMap[item.configKey] = item;
             }
 
-            var order = Plasmoid.configuration.actionsOrder || [];
+            let order = Plasmoid.configuration.actionsOrder || [];
 
             if (!order.length) {
                 for (const item of data) {
@@ -89,7 +89,7 @@ PlasmoidItem {
             }
 
             for (const key of order) {
-                var item = actionMap[key];
+                const item = actionMap[key];
                 if (!item) {
                     continue;
                 }
