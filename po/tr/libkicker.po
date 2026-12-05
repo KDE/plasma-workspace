@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 14:06+0000\n"
+"POT-Creation-Date: 2026-12-04 13:04+0000\n"
 "PO-Revision-Date: 2026-12-03 19:52+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -82,7 +82,7 @@ msgctxt "Generic name (App name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:93 computermodel.cpp:220
+#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:97 computermodel.cpp:224
 #: recentusagemodel.cpp:145 recentusagemodel.cpp:216
 #, kde-format
 msgid "Applications"
@@ -98,17 +98,17 @@ msgstr "Bu Alt Menüdeki Uygulamaları Göster"
 msgid "Unhide Applications in '%1'"
 msgstr "“%1” İçindeki Uygulamaları Göster"
 
-#: computermodel.cpp:87
+#: computermodel.cpp:91
 #, kde-format
 msgid "Show KRunner"
 msgstr "K Çalıştır’ı Göster"
 
-#: computermodel.cpp:91
+#: computermodel.cpp:95
 #, kde-format
 msgid "Search, calculate, or run a command"
 msgstr "Bir komutu ara, hesapla veya çalıştır"
 
-#: computermodel.cpp:142
+#: computermodel.cpp:146
 #, kde-format
 msgid "Computer"
 msgstr "Bilgisayar"

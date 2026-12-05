@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 12:13+0000\n"
-"PO-Revision-Date: 2026-12-03 17:53+0100\n"
-"Last-Translator: freek <freekdekruijf@kde.nl>\n"
+"PO-Revision-Date: 2026-12-04 15:41+0100\n"
+"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: qml/BackgroundAppItem.qml:84
 #, kde-format
@@ -240,9 +240,7 @@ msgid "Entries"
 msgstr "Items"
 
 #: qml/ConfigGeneral.qml:378
-#, fuzzy, kde-format
-#| msgctxt "@option:check, This is referring to system tray icons"
-#| msgid "Always show all"
+#, kde-format
 msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
 msgstr "Altijd alles tonen"
@@ -274,17 +272,13 @@ msgid "Custom order"
 msgstr "Op aangepaste volgorde"
 
 #: qml/ConfigGeneral.qml:428
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox Icons are freely reordered by the user"
-#| msgid "Custom order"
+#, kde-format
 msgctxt "@action:button Clear the user-defined order of System Tray icons"
 msgid "Clear custom order"
-msgstr "Op aangepaste volgorde"
+msgstr "Aangepaste volgorde wissen"
 
 #: qml/ConfigGeneral.qml:552
-#, fuzzy, kde-format
-#| msgctxt "@info:whatsthis %1 is the name of the system tray icon"
-#| msgid "Reorder %1"
+#, kde-format
 msgctxt "@info:whatsthis %1 is the name of the system tray entry"
 msgid "Reorder %1"
 msgstr "%1 opnieuw ordenen"

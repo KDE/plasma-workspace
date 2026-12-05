@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 14:06+0000\n"
+"POT-Creation-Date: 2026-12-04 13:04+0000\n"
 "PO-Revision-Date: 2022-02-26 11:47+0530\n"
 "Last-Translator: Raghavendra Kamath <raghu@raghukamath.com>\n"
 "Language-Team: Hindi <kde-l10n-hi@kde.org>\n"
@@ -82,7 +82,7 @@ msgctxt "Generic name (App name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:93 computermodel.cpp:220
+#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:97 computermodel.cpp:224
 #: recentusagemodel.cpp:145 recentusagemodel.cpp:216
 #, kde-format
 msgid "Applications"
@@ -98,17 +98,17 @@ msgstr "इस सबमेनू के अनुप्रयोगों क�
 msgid "Unhide Applications in '%1'"
 msgstr "'%1' में के अनुप्रयोगों को दिखाएं"
 
-#: computermodel.cpp:87
+#: computermodel.cpp:91
 #, kde-format
 msgid "Show KRunner"
 msgstr "केरनर दिखाएँ"
 
-#: computermodel.cpp:91
+#: computermodel.cpp:95
 #, kde-format
 msgid "Search, calculate, or run a command"
 msgstr "खोजें, गणना करें या एक समादेश चलाएं"
 
-#: computermodel.cpp:142
+#: computermodel.cpp:146
 #, kde-format
 msgid "Computer"
 msgstr "कम्प्यूटर"

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 12:13+0000\n"
-"PO-Revision-Date: 2026-11-19 16:54+0400\n"
+"PO-Revision-Date: 2026-12-04 16:14+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -237,9 +237,7 @@ msgid "Entries"
 msgstr "المُدخلات"
 
 #: qml/ConfigGeneral.qml:378
-#, fuzzy, kde-format
-#| msgctxt "@option:check, This is referring to system tray entries"
-#| msgid "Always show all"
+#, kde-format
 msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
 msgstr "دائما أظهر الكل"
@@ -248,13 +246,13 @@ msgstr "دائما أظهر الكل"
 #, kde-format
 msgctxt "@action:button"
 msgid "Search"
-msgstr ""
+msgstr "ابحث"
 
 #: qml/ConfigGeneral.qml:397
 #, kde-format
 msgctxt "@title:menu Submenu for choosing how System Tray icons are ordered"
 msgid "Icon order"
-msgstr ""
+msgstr "ترتيب الأيقونات"
 
 #: qml/ConfigGeneral.qml:413
 #, kde-format
@@ -262,13 +260,13 @@ msgctxt ""
 "@item:inlistbox Icons are grouped by category and sorted alphabetically "
 "within each category"
 msgid "Alphabetical by category"
-msgstr ""
+msgstr "أبجديًا حسب الفئة"
 
 #: qml/ConfigGeneral.qml:421
 #, kde-format
 msgctxt "@item:inlistbox Icons are freely reordered by the user"
 msgid "Custom order"
-msgstr ""
+msgstr "ترتيب مخصص"
 
 #: qml/ConfigGeneral.qml:428
 #, kde-format

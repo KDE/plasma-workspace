@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 12:13+0000\n"
-"PO-Revision-Date: 2026-12-03 09:44+0100\n"
+"PO-Revision-Date: 2026-12-04 09:42+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -238,9 +238,7 @@ msgid "Entries"
 msgstr "Vnosi"
 
 #: qml/ConfigGeneral.qml:378
-#, fuzzy, kde-format
-#| msgctxt "@option:check, This is referring to system tray icons"
-#| msgid "Always show all"
+#, kde-format
 msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
 msgstr "Vedno prikazuj vse"
@@ -272,17 +270,13 @@ msgid "Custom order"
 msgstr "Razvrstitev po meri"
 
 #: qml/ConfigGeneral.qml:428
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox Icons are freely reordered by the user"
-#| msgid "Custom order"
+#, kde-format
 msgctxt "@action:button Clear the user-defined order of System Tray icons"
 msgid "Clear custom order"
-msgstr "Razvrstitev po meri"
+msgstr "Počisti razvrstitev po meri"
 
 #: qml/ConfigGeneral.qml:552
-#, fuzzy, kde-format
-#| msgctxt "@info:whatsthis %1 is the name of the system tray icon"
-#| msgid "Reorder %1"
+#, kde-format
 msgctxt "@info:whatsthis %1 is the name of the system tray entry"
 msgid "Reorder %1"
 msgstr "Ponovno razvrsti %1"

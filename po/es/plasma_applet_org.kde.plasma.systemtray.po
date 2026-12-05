@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.systemtray\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 12:13+0000\n"
-"PO-Revision-Date: 2026-12-03 23:55+0100\n"
+"PO-Revision-Date: 2026-12-05 00:10+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -238,15 +238,13 @@ msgstr "Grande de forma automática para el modo táctil"
 #, kde-format
 msgctxt "@title:column"
 msgid "Entries"
-msgstr ""
+msgstr "Entradas"
 
 #: qml/ConfigGeneral.qml:378
-#, fuzzy, kde-format
-#| msgctxt "@option:check, This is referring to system tray icons"
-#| msgid "Always show all"
+#, kde-format
 msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
-msgstr "Mostrar siempre todos"
+msgstr "Mostrar siempre todas"
 
 #: qml/ConfigGeneral.qml:390
 #, kde-format
@@ -275,17 +273,13 @@ msgid "Custom order"
 msgstr "Orden personalizado"
 
 #: qml/ConfigGeneral.qml:428
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox Icons are freely reordered by the user"
-#| msgid "Custom order"
+#, kde-format
 msgctxt "@action:button Clear the user-defined order of System Tray icons"
 msgid "Clear custom order"
-msgstr "Orden personalizado"
+msgstr "Borrar orden personalizado"
 
 #: qml/ConfigGeneral.qml:552
-#, fuzzy, kde-format
-#| msgctxt "@info:whatsthis %1 is the name of the system tray icon"
-#| msgid "Reorder %1"
+#, kde-format
 msgctxt "@info:whatsthis %1 is the name of the system tray entry"
 msgid "Reorder %1"
 msgstr "Reordenar %1"
@@ -339,11 +333,3 @@ msgstr "Cuadrícula con %1 elementos en %2 columnas"
 msgctxt "Some letters with tall characters, ascenders, descenders, etc"
 msgid "AILlmyjgGJP"
 msgstr "AILlmyjgGJP"
-
-#~ msgctxt "@title:column"
-#~ msgid "Icons"
-#~ msgstr "Iconos"
-
-#~ msgctxt "@action:button Restore the default order of System Tray icons"
-#~ msgid "Reset order"
-#~ msgstr "Reiniciar el orden"
