@@ -220,7 +220,7 @@ Kirigami.ScrollablePage {
                     const cfgKey = "cfg_" + key;
                     if (cfgKey in main.currentItem) {
 
-                        var changedSignal = main.currentItem[cfgKey + "Changed"]
+                        let changedSignal = main.currentItem[cfgKey + "Changed"]
                         if (changedSignal) {
                             changedSignal.disconnect(appearanceRoot.onConfigurationChanged);
                         }
@@ -246,7 +246,7 @@ Kirigami.ScrollablePage {
                 const wallpaperPluginSource = main.sourceFile
                 // BUG 407619: wallpaperConfig can be null before calling `ContainmentItem::loadWallpaper()`
                 if (wallpaperConfig && wallpaperPluginSource) {
-                    var props = {
+                    let props = {
                         "configDialog": kcm,
                         "wallpaperConfiguration": wallpaperConfig
                     };
@@ -273,7 +273,7 @@ Kirigami.ScrollablePage {
                     }
                     temp.destroy()
 
-                    var newItem = replace(Qt.resolvedUrl(wallpaperPluginSource), props)
+                    const newItem = replace(Qt.resolvedUrl(wallpaperPluginSource), props)
 
                     wallpaperConfig.keys().forEach(key => {
                         const cfgKey = "cfg_" + key;

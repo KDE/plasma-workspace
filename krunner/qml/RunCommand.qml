@@ -215,8 +215,8 @@ ColumnLayout {
                     // Match the user's exact typed characters to account for case insensitive matches
                     fadedTextCompletion.text = text + root.runnerManager.getHistorySuggestion(text).substring(text.length)
                 } else if (length > 0 && root.runnerWindow.historyBehavior === RunnerWindow.ImmediateCompletion) {
-                    var oldText = text
-                    var suggestedText = root.runnerManager.getHistorySuggestion(text);
+                    const oldText = text
+                    const suggestedText = root.runnerManager.getHistorySuggestion(text);
                     if (suggestedText.length > 0) {
                         text = text + suggestedText.substr(oldText.length)
                         select(text.length, oldText.length)
@@ -469,7 +469,7 @@ ColumnLayout {
 
 
             function runCurrentIndex(event) {
-                var entry = root.runnerManager.history[currentIndex]
+                const entry = root.runnerManager.history[currentIndex]
                 if (entry) {
                     // If user presses Shift+Return to invoke an action, invoke the first runner action
                     if (event && event.modifiers === Qt.ShiftModifier
@@ -486,7 +486,7 @@ ColumnLayout {
             function runAction(actionIndex) {
                 if (actionIndex === 0) {
                     // QStringList changes just reset the model, so we'll remember the index and set it again
-                    var currentIndex = listView.currentIndex
+                    const currentIndex = listView.currentIndex
                     root.runnerManager.removeFromHistory(currentIndex)
                     model = root.runnerManager.history
                     listView.currentIndex = currentIndex

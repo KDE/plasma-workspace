@@ -373,8 +373,8 @@ MouseArea {
             return;
         }
 
-        var delta = (wheel.inverted ? -1 : 1) * (wheel.angleDelta.y ? wheel.angleDelta.y : wheel.angleDelta.x);
-        var newIndex = tzIndex;
+        const delta = (wheel.inverted ? -1 : 1) * (wheel.angleDelta.y ? wheel.angleDelta.y : wheel.angleDelta.x);
+        let newIndex = tzIndex;
         wheelDelta += delta;
         // magic number 120 for common "one click"
         // See: https://doc.qt.io/qt-5/qml-qtquick-wheelevent.html#angleDelta-prop

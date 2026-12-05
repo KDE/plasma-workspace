@@ -66,7 +66,7 @@ Item {
                 id: clockSvg
                 imagePath: "widgets/clock"
                 function estimateHorizontalHandShadowOffset() {
-                    var id = "hint-hands-shadow-offset-to-west";
+                    let id = "hint-hands-shadow-offset-to-west";
                     if (hasElement(id)) {
                         return -elementSize(id).width;
                     }
@@ -77,7 +77,7 @@ Item {
                     return 0;
                 }
                 function estimateVerticalHandShadowOffset() {
-                    var id = "hint-hands-shadow-offset-to-north";
+                    let id = "hint-hands-shadow-offset-to-north";
                     if (hasElement(id)) {
                         return -elementSize(id).height;
                     }

@@ -20,13 +20,13 @@ QQC2.Pane {
     readonly property int yOffset: (height - totalSize.height / relativeFactor) / 2;
     
     readonly property rect totalSize: {
-        var topleft_x = outputs[0].geometry.x;
-        var topleft_y = outputs[0].geometry.y;
-        var bottomRight_x = outputs[0].geometry.x + outputs[0].geometry.width;
-        var bottomRight_y = outputs[0].geometry.y + outputs[0].geometry.height;
+        let topleft_x = outputs[0].geometry.x;
+        let topleft_y = outputs[0].geometry.y;
+        let bottomRight_x = outputs[0].geometry.x + outputs[0].geometry.width;
+        let bottomRight_y = outputs[0].geometry.y + outputs[0].geometry.height;
         
         for (let i = 1; i < outputs.length; ++i) {
-            var out = outputs[i].geometry
+            const out = outputs[i].geometry
             
             if (out.x < topleft_x) {
                 topleft_x = out.x
@@ -45,8 +45,8 @@ QQC2.Pane {
     }
     
     readonly property real relativeFactor: {
-        var relativeSize = Qt.size(width === 0 ? 1 : totalSize.width / (0.8 * width),
-                                   height === 0 ? 1 : totalSize.height / (0.8 * height));
+        const relativeSize = Qt.size(width === 0 ? 1 : totalSize.width / (0.8 * width),
+                                     height === 0 ? 1 : totalSize.height / (0.8 * height));
             if (relativeSize.width > relativeSize.height) {
             // Available width smaller than height, optimize for width (we have
             // '>' because the available width, height is in the denominator).

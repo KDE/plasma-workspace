@@ -37,9 +37,9 @@ Item {
     }
 
     onSelectedPositionChanged: {
-        var buttons = positionRadios.buttons.length;
-        for (var i = 0; i < buttons.length; ++i) {
-            var button = buttons[i];
+        const buttons = positionRadios.buttons;
+        for (let i = 0; i < buttons.length; ++i) {
+            const button = buttons[i];
             if (button.position === selectedPosition) {
                 button.checked = true;
                 break;

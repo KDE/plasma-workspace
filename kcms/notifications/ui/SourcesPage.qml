@@ -113,7 +113,7 @@ KCM.AbstractKCM {
                 }
 
                 onCurrentItemChanged: {
-                    var sourceIdx = kcm.filteredModel.mapToSource(kcm.filteredModel.index(sourcesList.currentIndex, 0));
+                    const sourceIdx = kcm.filteredModel.mapToSource(kcm.filteredModel.index(sourcesList.currentIndex, 0));
                     appConfiguration.rootIndex = kcm.sourcesModel.makePersistentModelIndex(sourceIdx);
                 }
 

@@ -30,7 +30,7 @@ PlasmoidItem {
         // /all/ locales in LongFormat have "dddd" either
         // at the beginning or at the end. so we just
         // remove it + the delimiter and space
-        var format = Qt.locale().dateFormat(Locale.LongFormat);
+        let format = Qt.locale().dateFormat(Locale.LongFormat);
         format = format.replace(/(^dddd.?\s)|(,?\sdddd$)/, "");
         return Qt.formatDate(clockSource.dateTime, format)
     }
@@ -71,7 +71,7 @@ PlasmoidItem {
                 color: "black"
 
                 text: {
-                    var d = new Date(clockSource.dateTime);
+                    const d = new Date(clockSource.dateTime);
                     return Qt.formatDate(d, "MMM");
                 }
                 textFormat: Text.PlainText
@@ -93,8 +93,8 @@ PlasmoidItem {
                 /* color must be black because it's set on top of a white icon */
                 color: "black"
                 text: {
-                    var d = new Date(clockSource.dateTime)
-                    var format = Plasmoid.configuration.compactDisplay
+                    const d = new Date(clockSource.dateTime)
+                    const format = Plasmoid.configuration.compactDisplay
 
                     if (format === "w") {
                         return Plasmoid.weekNumber(d)

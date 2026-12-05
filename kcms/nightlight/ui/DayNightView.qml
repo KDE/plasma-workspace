@@ -274,7 +274,7 @@ ColumnLayout {
             [1.00000000, 0.99448139, 0.98899179],
             [1.00000000, 1.00000000, 1.00000000]      /* 6500K */
         ]
-        var rgb = temp2RGB[(temp - 1000)/100];
+        const rgb = temp2RGB[(temp - 1000)/100];
         return Qt.rgba(rgb[0], rgb[1], rgb[2], 1);
     }
 }

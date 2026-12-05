@@ -191,7 +191,7 @@ ColumnLayout {
                     }
 
                     function setMethod() {
-                        for (var i = 0; i < model.length; i++) {
+                        for (let i = 0; i < model.length; i++) {
                             if (model[i]["fillMode"] === root.cfg_FillMode) {
                                 resizeComboBox.currentIndex = i;
                                 break;
@@ -320,7 +320,7 @@ ColumnLayout {
                     }
                     Component.onCompleted: setMethod();
                     function setMethod() {
-                        for (var i = 0; i < model.length; i++) {
+                        for (let i = 0; i < model.length; i++) {
                             if (model[i]["slideshowMode"] === root.wallpaperConfiguration.SlideshowMode) {
                                 slideshowModeComboBox.currentIndex = i;
                                 break;

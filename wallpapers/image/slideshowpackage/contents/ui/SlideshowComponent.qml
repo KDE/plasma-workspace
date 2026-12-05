@@ -74,12 +74,12 @@ ColumnLayout {
                         down: false
 
                         text: {
-                            var strippedPath = baseListItem.modelData.replace(/\/+$/, "");
+                            let strippedPath = baseListItem.modelData.replace(/\/+$/, "");
                             return strippedPath.split('/').pop()
                         }
                         // Subtitle: the path to the folder
                         subtitle: {
-                            var strippedPath = baseListItem.modelData.replace(/\/+$/, "");
+                            let strippedPath = baseListItem.modelData.replace(/\/+$/, "");
                             return strippedPath.replace(/\/[^\/]*$/, '');;
                         }
 
