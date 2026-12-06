@@ -53,6 +53,18 @@ Item {
 
     property int firstDay: new Date(showDate.getFullYear(), showDate.getMonth(), 1).getDay()
     property alias today: calendarBackend.today
+    // Used to move the selection along with today at midnight, unless the user selected another day
+    property date previousToday
+
+    onTodayChanged: {
+        if (root.currentDate.toDateString() === root.previousToday.toDateString()
+                && root.today.toDateString() !== root.previousToday.toDateString()) {
+            root.currentDate = root.today;
+            root.currentDateAuxilliaryText = root.todayAuxilliaryText;
+        }
+        root.previousToday = root.today;
+    }
+
     property bool showWeekNumbers: false
 
     // properties for communicating with the digital clock applet
@@ -60,6 +72,8 @@ Item {
     property var digitalClock: null
     property var eventButton: null
     property alias viewHeader: viewHeader
+    // Optional secondary line below the header's heading, e.g. the date in an alternate calendar system
+    property string headerSubtitle
 
     /**
      * SwipeView currentIndex needed for binding a TabBar to the MonthView.
@@ -248,6 +262,7 @@ Item {
         anchors.top: parent.top
         swipeView: swipeView
         monthViewRoot: root
+        subtitle: root.headerSubtitle
         KeyNavigation.down: (swipeView?.currentItem as InfiniteList)?.currentItem ?? null
     }
 
@@ -374,7 +389,10 @@ Item {
 
                 onActivated: (index, date, item) => {
                     const rowNumber = Math.floor(index / root.columns);
-                    root.currentDate = new Date(date.yearNumber, date.monthNumber - 1, date.dayNumber)
+                    // Don't use new Date(year, month, day), it maps years 0-99 to 1900-1999
+                    const selectedDate = new Date(2000, 0, 1);
+                    selectedDate.setFullYear(date.yearNumber, date.monthNumber - 1, date.dayNumber);
+                    root.currentDate = selectedDate;
 
                     if (date.subLabel) {
                         root.currentDateAuxilliaryText = date.subLabel;
@@ -467,5 +485,6 @@ Item {
 
     Component.onCompleted: {
         root.currentDate = calendarBackend.today;
+        root.previousToday = calendarBackend.today;
     }
 }

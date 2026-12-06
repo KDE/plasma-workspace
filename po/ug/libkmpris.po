@@ -1,14 +1,14 @@
 # Uyghur translation for libkmpris.
 # Copyright (C) YEAR This file is copyright:
 # This file is distributed under the same license as the plasma-workspace package.
-# Abduqadir Abliz <sahranbay@gmail.com>, 2026., YEAR.
+# Abduqadir Abliz <sahranbay@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-29 00:44+0000\n"
-"PO-Revision-Date: 2026-06-01 18:22-0400\n"
+"POT-Creation-Date: 2026-10-24 00:52+0000\n"
+"PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
 "Language: ug\n"
@@ -24,73 +24,73 @@ msgctxt "@title Name for global shortcuts category"
 msgid "Media Controller"
 msgstr "ۋاسىتە تىزگىنى"
 
-#: kded/mprisservice.cpp:140
-#, kde-format
-msgctxt "@title shortcut"
-msgid "Play/Pause media playback"
-msgstr ""
-
-#: kded/mprisservice.cpp:141
-#, kde-format
-msgctxt "@title shortcut"
-msgid "Media playback next"
-msgstr ""
-
 #: kded/mprisservice.cpp:142
 #, kde-format
 msgctxt "@title shortcut"
-msgid "Media playback previous"
-msgstr ""
+msgid "Play/Pause media playback"
+msgstr "ۋاسىتە ياڭرات/ۋاقىتلىق توختات"
 
 #: kded/mprisservice.cpp:144
 #, kde-format
 msgctxt "@title shortcut"
-msgid "Media playback seek forward 5s"
-msgstr ""
+msgid "Media playback next"
+msgstr "كېيىنكى ۋاسىتەنى ياڭرات"
 
-#: kded/mprisservice.cpp:148
+#: kded/mprisservice.cpp:145
+#, kde-format
+msgctxt "@title shortcut"
+msgid "Media playback previous"
+msgstr "ئالدىنقى ۋاسىتەنى ياڭرات"
+
+#: kded/mprisservice.cpp:147
+#, kde-format
+msgctxt "@title shortcut"
+msgid "Media playback seek forward 5s"
+msgstr "ۋاسىتە ياڭراتنى ئالدىغا 5 سېكۇنت"
+
+#: kded/mprisservice.cpp:151
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback seek backward 5s"
-msgstr ""
+msgstr "ۋاسىتە ياڭراتنى كەينىگە 5 سېكۇنت"
 
-#: kded/mprisservice.cpp:152
+#: kded/mprisservice.cpp:155
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback seek forward 30s"
-msgstr ""
-
-#: kded/mprisservice.cpp:156
-#, kde-format
-msgctxt "@title shortcut"
-msgid "Media playback seek backward 30s"
-msgstr ""
+msgstr "ۋاسىتە ياڭراتنى ئالدىغا 30 سېكۇنت"
 
 #: kded/mprisservice.cpp:159
 #, kde-format
 msgctxt "@title shortcut"
-msgid "Stop media playback"
-msgstr ""
+msgid "Media playback seek backward 30s"
+msgstr "ۋاسىتە ياڭراتنى كەينىگە 30 سېكۇنت"
 
-#: kded/mprisservice.cpp:160
+#: kded/mprisservice.cpp:162
+#, kde-format
+msgctxt "@title shortcut"
+msgid "Stop media playback"
+msgstr "ۋاسىتە ياڭراتنى توختات"
+
+#: kded/mprisservice.cpp:163
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Pause media playback"
-msgstr ""
+msgstr "ۋاسىتە ياڭراتنى ۋاقىتلىق توختات"
 
-#: kded/mprisservice.cpp:161
+#: kded/mprisservice.cpp:164
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Play media playback"
-msgstr ""
+msgstr "ۋاسىتە ياڭرات"
 
-#: kded/mprisservice.cpp:162
+#: kded/mprisservice.cpp:165
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media volume up"
 msgstr "ۋاسىتە ئۈنىنى يۇقىرىلات"
 
-#: kded/mprisservice.cpp:163
+#: kded/mprisservice.cpp:166
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media volume down"

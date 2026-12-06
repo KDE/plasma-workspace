@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcminput\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-16 00:46+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2026-06-24 20:31+0200\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -34,33 +34,33 @@ msgstr "Namn på gjeldande peikartema"
 msgid "Current pointer size"
 msgstr "Gjeldande peikarstorleik"
 
-#: kcmcursortheme.cpp:375
+#: kcmcursortheme.cpp:372
 #, kde-format
 msgid "Unable to create a temporary file."
 msgstr "Klarte ikkje laga mellombels fil."
 
-#: kcmcursortheme.cpp:386
+#: kcmcursortheme.cpp:383
 #, kde-format
 msgid "Unable to download the icon theme archive: %1"
 msgstr "Klarte ikkje lasta ned ikontema-arkivet: %1"
 
-#: kcmcursortheme.cpp:400
+#: kcmcursortheme.cpp:397
 #, kde-format
 msgctxt "@info"
 msgid "Unable to open the icon theme archive."
 msgstr "Klarte ikkje opna ikontemaarkivet."
 
-#: kcmcursortheme.cpp:420
+#: kcmcursortheme.cpp:417
 #, kde-format
 msgid "The file is not a valid icon theme archive."
 msgstr "Fila er ikkje eit gyldig ikontemaarkiv."
 
-#: kcmcursortheme.cpp:427
+#: kcmcursortheme.cpp:424
 #, kde-format
 msgid "Failed to create 'icons' folder."
 msgstr "Klarte ikkje oppretta ikonmappa."
 
-#: kcmcursortheme.cpp:436
+#: kcmcursortheme.cpp:433
 #, kde-format
 msgid ""
 "A theme named %1 already exists in your icon theme folder. Do you want "
@@ -69,24 +69,24 @@ msgstr ""
 "Det finst alt eit tema som heiter %1 i mappa for ikontema. Vil du byta ut "
 "det gamle temaet?"
 
-#: kcmcursortheme.cpp:440
+#: kcmcursortheme.cpp:437
 #, kde-format
 msgid "Overwrite Theme?"
 msgstr "Skriv over tema?"
 
-#: kcmcursortheme.cpp:464
+#: kcmcursortheme.cpp:461
 #, kde-format
 msgid "Theme installed successfully."
 msgstr "Temaet er no installert."
 
 #. i18n: ectx: label, entry (cursorTimeout), group (BusyCursorSettings)
 #. i18n: ectx: label, entry (taskbarTimeout), group (TaskbarButtonSettings)
-#: launchfeedbacksettings.kcfg:19 launchfeedbacksettings.kcfg:33
+#: launchfeedbacksettings.kcfg:22 launchfeedbacksettings.kcfg:36
 #, kde-format
 msgid "Timeout in seconds"
 msgstr "Tidsgrense (sekund)"
 
-#: plasma-apply-cursortheme.cpp:38
+#: plasma-apply-cursortheme.cpp:37
 #, kde-format
 msgid ""
 "This tool allows you to set the mouse pointer theme for the current Plasma "
@@ -96,7 +96,7 @@ msgstr ""
 "Dette verktøyet lèt deg velja peikartema for den gjeldande Plasma-økta og "
 "hindrar deg i å velja eit tema som ikkje finst eller som alt er valt."
 
-#: plasma-apply-cursortheme.cpp:42
+#: plasma-apply-cursortheme.cpp:41
 #, kde-format
 msgid ""
 "The name of the pointer theme you wish to set for your current Plasma "
@@ -106,75 +106,75 @@ msgstr ""
 "oppgjev ei fullstendig filadresse, vert berre den siste delen av adressa "
 "brukt)"
 
-#: plasma-apply-cursortheme.cpp:43
+#: plasma-apply-cursortheme.cpp:42
 #, kde-format
 msgid ""
 "Show all the themes available on the system (and which is the current theme)"
 msgstr ""
 "Vis alle temaa som finst på systemet (og marker kva som er gjeldande tema)"
 
-#: plasma-apply-cursortheme.cpp:44
+#: plasma-apply-cursortheme.cpp:43
 #, kde-format
 msgid "Use a specific size, rather than the theme default size"
 msgstr "Bruk spesifikk storleik i staden for standard­storleiken i temaet"
 
-#: plasma-apply-cursortheme.cpp:65
+#: plasma-apply-cursortheme.cpp:64
 #, kde-format
 msgid ""
 "The requested theme “%1” is already set as the theme for the current Plasma "
 "session."
 msgstr "Det valde temaet «%1» er alt i bruk som tema for gjelande Plasma-økt."
 
-#: plasma-apply-cursortheme.cpp:77
+#: plasma-apply-cursortheme.cpp:75
 #, kde-format
 msgid ""
 "Successfully applied the mouse pointer theme %1 to your current Plasma "
 "session"
 msgstr "Peikartemaet %1 er no teke i bruk i gjeldande Plasma-økt."
 
-#: plasma-apply-cursortheme.cpp:79
+#: plasma-apply-cursortheme.cpp:77
 #, kde-format
 msgid ""
 "You have to restart the Plasma session for your newly applied mouse pointer "
 "theme to display correctly."
 msgstr "Du må starta økta på nytt for at peikartemaet skal verta vist rett."
 
-#: plasma-apply-cursortheme.cpp:89
+#: plasma-apply-cursortheme.cpp:87
 #, kde-format
 msgid ""
 "Could not find theme “%1”. The theme should be one of the following options: "
 "%2"
 msgstr "Fann ikkje temaet «%1». Temaet må vera eitt av følgjande: %2"
 
-#: plasma-apply-cursortheme.cpp:97
+#: plasma-apply-cursortheme.cpp:95
 #, kde-format
 msgid "You have the following mouse pointer themes on your system:"
 msgstr "Du har desse peikartemaa tilgjengeleg:"
 
-#: plasma-apply-cursortheme.cpp:102
+#: plasma-apply-cursortheme.cpp:100
 #, kde-format
 msgid "(Current theme for this Plasma session)"
 msgstr "(gjeldande tema for denne Plasma-økta)"
 
-#: ui/Delegate.qml:48
+#: ui/Delegate.qml:51
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove pointer theme"
 msgstr "Fjern peikartema"
 
-#: ui/Delegate.qml:50
+#: ui/Delegate.qml:53
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete the active pointer theme"
 msgstr "Kan ikkje sletta det gjeldande peikartemaet"
 
-#: ui/Delegate.qml:52
+#: ui/Delegate.qml:55
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete system-installed pointer themes"
 msgstr "Kan ikkje sletta systeminstallerte peikartema"
 
-#: ui/Delegate.qml:60
+#: ui/Delegate.qml:63
 #, kde-format
 msgid "Don’t delete this pointer theme"
 msgstr "Ikkje slett dette peikartemaet"
@@ -191,55 +191,62 @@ msgctxt "@info:usagetip"
 msgid "Configure the animations played while an application is launching."
 msgstr "Set opp animasjonar viste når eit program vert starta."
 
-#: ui/LaunchFeedbackDialog.qml:49
+#: ui/LaunchFeedbackDialog.qml:50
 #, kde-format
 msgctxt "@label"
 msgid "Pointer feedback:"
 msgstr "Peikar-tilbakemelding:"
 
-#: ui/LaunchFeedbackDialog.qml:50
+#: ui/LaunchFeedbackDialog.qml:51
 #, kde-format
 msgctxt "@option:radio No pointer feedback when launching apps"
 msgid "None"
 msgstr "Ingen"
 
-#: ui/LaunchFeedbackDialog.qml:59
+#: ui/LaunchFeedbackDialog.qml:60
 #, kde-format
 msgctxt "@option:radio"
 msgid "Static"
 msgstr "Statisk"
 
-#: ui/LaunchFeedbackDialog.qml:68
+#: ui/LaunchFeedbackDialog.qml:69
 #, kde-format
 msgctxt "@option:radio"
 msgid "Blinking"
 msgstr "Blinkande"
 
-#: ui/LaunchFeedbackDialog.qml:77
+#: ui/LaunchFeedbackDialog.qml:78
 #, kde-format
 msgctxt "@option:radio"
 msgid "Bouncing"
 msgstr "Sprettande"
 
-#: ui/LaunchFeedbackDialog.qml:92
+#: ui/LaunchFeedbackDialog.qml:93
+#, kde-format
+msgctxt ""
+"@option:radio a spinning busy indicator graphic from the pointer theme"
+msgid "Busy spinner"
+msgstr ""
+
+#: ui/LaunchFeedbackDialog.qml:109
 #, kde-format
 msgctxt "@label"
 msgid "Task Manager feedback:"
 msgstr "Markering på oppgåvehandsamar:"
 
-#: ui/LaunchFeedbackDialog.qml:94
+#: ui/LaunchFeedbackDialog.qml:111
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable animation"
 msgstr "Bruk animasjonar"
 
-#: ui/LaunchFeedbackDialog.qml:113
+#: ui/LaunchFeedbackDialog.qml:130
 #, kde-format
 msgctxt "@label"
 msgid "Stop animations after:"
 msgstr "Stopp animasjonar etter:"
 
-#: ui/LaunchFeedbackDialog.qml:127 ui/LaunchFeedbackDialog.qml:139
+#: ui/LaunchFeedbackDialog.qml:144 ui/LaunchFeedbackDialog.qml:156
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"

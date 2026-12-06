@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-17 00:46+0000\n"
-"PO-Revision-Date: 2026-07-17 16:21+0200\n"
+"POT-Creation-Date: 2026-11-20 01:14+0000\n"
+"PO-Revision-Date: 2026-10-09 18:12+0200\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
 "Language: ia\n"
@@ -139,9 +139,9 @@ msgid ""
 "filename> config file."
 msgstr ""
 "Tu es secur que tu vole celar permanentemente le standardo de vista "
-"preliminar?<nl/><nl/>Iste action pote solmente esser annullateper remover le "
-"rango initiante con  <icode>ShowDesktopPreviewBanner</icode> in le file de "
-"configuration <filename>kdeglobals</filename>."
+"preliminar?<nl/><nl/>Iste action pote solmente esser annullate per remover "
+"le rango initiante con  <icode>ShowDesktopPreviewBanner</icode> in le file "
+"de configuration <filename>kdeglobals</filename>."
 
 #: desktopview.cpp:305
 #, kde-format
@@ -149,52 +149,52 @@ msgctxt "@title:window"
 msgid "Hide Preview Banner?"
 msgstr "Cela Standardo de Vista Preliminar?"
 
-#: desktopview.cpp:520 desktopview.cpp:536
+#: desktopview.cpp:522 desktopview.cpp:538
 #, kde-format
 msgid "Enter Edit Mode"
 msgstr "Entra modo de modificar"
 
-#: desktopview.cpp:534
+#: desktopview.cpp:536
 #, kde-format
 msgid "Exit Edit Mode"
 msgstr "Exi modo de modificar"
 
-#: main.cpp:108
+#: main.cpp:132
 #, kde-format
 msgid "Plasma Shell"
 msgstr "Plasma Shell (Shell de Plasma)"
 
-#: main.cpp:121
+#: main.cpp:145
 #, kde-format
 msgid "Enable QML Javascript debugger"
 msgstr "Habilita Cribrator (Debugger) de JavaScript de QML"
 
-#: main.cpp:124
+#: main.cpp:148
 #, kde-format
 msgid "Do not restart plasma-shell automatically after a crash"
 msgstr "Non reinitia automaticamente le shell de plasma postea un fracasso"
 
-#: main.cpp:127
+#: main.cpp:151
 #, kde-format
 msgid "Force loading the given shell plugin"
 msgstr "Fortia a encargar le date plugin de shell"
 
-#: main.cpp:131
+#: main.cpp:155
 #, kde-format
 msgid "Replace an existing instance"
 msgstr "Reimplacia un instantia existente"
 
-#: main.cpp:134
+#: main.cpp:158
 #, kde-format
 msgid "Lists the available options for user feedback"
 msgstr "Lista le optiones disponibile per responsa al usator"
 
-#: main.cpp:190
+#: main.cpp:214
 #, kde-format
 msgid "Plasma Failed To Start"
 msgstr "Plasma falleva a initiar"
 
-#: main.cpp:191
+#: main.cpp:215
 #, kde-format
 msgid ""
 "Plasma is unable to start as it could not correctly use OpenGL 2 or software "
@@ -323,13 +323,13 @@ msgctxt "Power profile was changed to performance mode, keep short"
 msgid "Performance Mode"
 msgstr "Modo de Prestation"
 
-#: panelview.cpp:1066
+#: panelview.cpp:1075
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Hide Panel Configuration"
 msgstr "Cela configuration de pannello"
 
-#: panelview.cpp:1068
+#: panelview.cpp:1077
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Panel Configuration"
@@ -351,53 +351,53 @@ msgstr "Schermo includite"
 msgid "Disconnected Screen %1"
 msgstr "Schermo Disconnectite %1"
 
-#: shellcorona.cpp:174 shellcorona.cpp:176
+#: shellcorona.cpp:182 shellcorona.cpp:184
 #, kde-format
 msgid "Show Desktop"
 msgstr "Monstra Scriptorio"
 
-#: shellcorona.cpp:176
+#: shellcorona.cpp:184
 #, kde-format
 msgid "Hide Desktop"
 msgstr "Cela Scriptorio"
 
-#: shellcorona.cpp:192
+#: shellcorona.cpp:200
 #, kde-format
 msgid "Activate Application Launcher"
 msgstr "Activa Lanceator de application "
 
-#: shellcorona.cpp:200
+#: shellcorona.cpp:208
 #, kde-format
 msgid "Show Activity Switcher"
 msgstr "Monstra commutator de activitate"
 
-#: shellcorona.cpp:209
+#: shellcorona.cpp:217
 #, kde-format
 msgid "Switch to Previous Activity"
 msgstr "Commuta a previe activitate"
 
-#: shellcorona.cpp:217
+#: shellcorona.cpp:225
 #, kde-format
 msgid "Switch to Next Activity"
 msgstr "Commuta a proxime activitate"
 
-#: shellcorona.cpp:248
+#: shellcorona.cpp:261
 #, kde-format
 msgctxt "@action:button"
 msgid "Manage Desktops and Panels…"
 msgstr "Gere scriptorios e pannellos..."
 
-#: shellcorona.cpp:270
+#: shellcorona.cpp:283
 #, kde-format
 msgid "Move keyboard focus between panels"
 msgstr "Move foco de claviero inter pannellos"
 
-#: shellcorona.cpp:2282
+#: shellcorona.cpp:2299
 #, kde-format
 msgid "Add Panel"
 msgstr "Adde Pannello"
 
-#: shellcorona.cpp:2369
+#: shellcorona.cpp:2386
 #, kde-format
 msgctxt "Creates an empty containment (%1 is the containment name)"
 msgid "Empty %1"

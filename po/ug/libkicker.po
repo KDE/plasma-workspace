@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-06 00:47+0000\n"
-"PO-Revision-Date: 2026-06-01 18:22-0400\n"
+"POT-Creation-Date: 2026-12-04 13:04+0000\n"
+"PO-Revision-Date: 2026-09-24 20:34-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
 "Language: ug\n"
@@ -58,31 +58,31 @@ msgstr "يېقىنقى ھۆججەتنى ئۇنتۇ"
 msgid "Edit Application…"
 msgstr "پىروگرامما تەھرىرلە…"
 
-#: actionlist.cpp:425
+#: actionlist.cpp:466
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
 msgstr "قوشۇلما سۆك ياكى باشقۇر…"
 
-#: appentry.cpp:410
+#: appentry.cpp:420
 #, kde-format
 msgid "Hide Application"
 msgstr "ئەپنى يوشۇر"
 
-#: appentry.cpp:472
+#: appentry.cpp:482
 #, kde-format
 msgctxt "App name (Comment or Generic name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appentry.cpp:474
+#: appentry.cpp:484
 #, kde-format
 msgctxt "Generic name (App name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:93 computermodel.cpp:220
-#: recentusagemodel.cpp:158 recentusagemodel.cpp:229
+#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:97 computermodel.cpp:224
+#: recentusagemodel.cpp:145 recentusagemodel.cpp:216
 #, kde-format
 msgid "Applications"
 msgstr "پىروگرامما"
@@ -97,83 +97,212 @@ msgstr "بۇ تىزىملىكتىكى پىروگراممىنى يوشۇرماي�
 msgid "Unhide Applications in '%1'"
 msgstr "«%1» دىكى پىروگراممىنى يوشۇرمايدۇ"
 
-#: computermodel.cpp:87
+#: computermodel.cpp:91
 #, kde-format
 msgid "Show KRunner"
 msgstr "KRunner نى كۆرسەت"
 
-#: computermodel.cpp:91
+#: computermodel.cpp:95
 #, kde-format
 msgid "Search, calculate, or run a command"
 msgstr "ئىزدەپ، ھېسابلاپ ياكى بۇيرۇق ئىجرا قىلىدۇ"
 
-#: computermodel.cpp:142
+#: computermodel.cpp:146
 #, kde-format
 msgid "Computer"
 msgstr "كومپيۇتېر"
 
 #. i18n.
-#: kastatsfavoritesmodel.cpp:537 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
+#: kastatsfavoritesmodel.cpp:557 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
 #, kde-format
 msgid "Favorites"
 msgstr "يىغقۇچ"
 
-#: recentusagemodel.cpp:156
+#: qml/FormEntries/AppNameFormatEntry.qml:20
+#, fuzzy, kde-format
+#| msgid "Show applications as:"
+msgctxt "@label:listbox"
+msgid "Show applications as:"
+msgstr "پروگراممىلار"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:25
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Name only"
+msgstr ""
+
+#: qml/FormEntries/AppNameFormatEntry.qml:26
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Description only"
+msgstr ""
+
+#: qml/FormEntries/AppNameFormatEntry.qml:27
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Name (Description)"
+msgstr ""
+
+#: qml/FormEntries/AppNameFormatEntry.qml:28
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Description (Name)"
+msgstr ""
+
+#: qml/FormEntries/HighlightNewEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "Often used applications"
+msgctxt "@option:check"
+msgid "Highlight newly-installed applications"
+msgstr "پروگراممىلار"
+
+#: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
+#, fuzzy, kde-format
+#| msgid "Icon:"
+msgctxt "@label prefix for icon-only button"
+msgid "Icon:"
+msgstr "سىنبەلگە:"
+
+#: qml/FormEntries/MenuLabelEntry.qml:24
+#, fuzzy, kde-format
+#| msgid "Text Color:"
+msgctxt "@label:textbox"
+msgid "Text label:"
+msgstr "تېكىست رەڭگى:"
+
+#: qml/FormEntries/MenuLabelEntry.qml:29
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Type here to add a text label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:36
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset menu label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:43
+#, kde-format
+msgctxt "@info"
+msgid "A text label cannot be set when the Panel is vertical."
+msgstr ""
+
+#: qml/FormEntries/SortEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "Sort applications alphabetically"
+msgctxt "@option:check"
+msgid "Sort applications alphabetically"
+msgstr "پروگراممىلار"
+
+#: qml/FormEntries/SortEntry.qml:27
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This doesn't affect how applications are sorted in either search results or "
+"the favorites page."
+msgstr ""
+
+#: qml/IconButton.qml:41
+#, kde-format
+msgctxt "@action:button %1 is widget name"
+msgid "Change %1's icon"
+msgstr ""
+
+#: qml/IconButton.qml:42
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Current icon is %1. Click to open menu to change the current icon or reset "
+"to the default icon."
+msgstr ""
+
+#: qml/IconButton.qml:46
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Icon name is \"%1\""
+msgstr ""
+
+#: qml/IconButton.qml:113
+#, kde-format
+msgctxt "@item:inmenu Open icon chooser dialog"
+msgid "Choose…"
+msgstr ""
+
+#: qml/IconButton.qml:115
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Choose an icon for %1"
+msgstr ""
+
+#: qml/IconButton.qml:119
+#, kde-format
+msgctxt "@item:inmenu Reset icon to default"
+msgid "Reset to default icon"
+msgstr ""
+
+#: qml/IconButton.qml:125
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove icon"
+msgstr ""
+
+#: recentusagemodel.cpp:143
 #, kde-format
 msgid "Recently Used"
 msgstr "يېقىندا ئىشلەتكەن"
 
-#: recentusagemodel.cpp:160
+#: recentusagemodel.cpp:147
 #, kde-format
 msgid "Places"
 msgstr "ئورۇن"
 
-#: recentusagemodel.cpp:163 recentusagemodel.cpp:330
+#: recentusagemodel.cpp:150 recentusagemodel.cpp:320
 #, kde-format
 msgid "Files"
 msgstr "ھۆججەت"
 
-#: recentusagemodel.cpp:263
+#: recentusagemodel.cpp:250
 #, kde-format
 msgid "Forget Application"
 msgstr "پىروگراممىنى ئۇنتۇ"
 
-#: recentusagemodel.cpp:328
+#: recentusagemodel.cpp:318
 #, kde-format
 msgid "Folders"
 msgstr "قىسقۇچ"
 
-#: recentusagemodel.cpp:375
+#: recentusagemodel.cpp:365
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "ئىچىدىكى قىسقۇچنى ئاچ"
 
-#: recentusagemodel.cpp:380
+#: recentusagemodel.cpp:370
 #, kde-format
 msgid "Forget Folder"
-msgstr ""
+msgstr "قىسقۇچنى ئۇنتۇ"
 
-#: recentusagemodel.cpp:380
+#: recentusagemodel.cpp:370
 #, kde-format
 msgid "Forget File"
 msgstr "ھۆججەتنى ئۇنتۇ"
 
-#: recentusagemodel.cpp:526
+#: recentusagemodel.cpp:516
 #, kde-format
 msgid "Forget All"
 msgstr "ھەممىنى ئۇنتۇ"
 
-#: recentusagemodel.cpp:528
+#: recentusagemodel.cpp:518
 #, kde-format
 msgid "Forget All Applications"
 msgstr "ھەممە پىروگراممىنى ئۇنتۇ"
 
-#: recentusagemodel.cpp:530
+#: recentusagemodel.cpp:520
 #, kde-format
 msgid "Forget All Folders"
 msgstr "ھەممە قىسقۇچنى ئۇنتۇ"
 
-#: recentusagemodel.cpp:533
+#: recentusagemodel.cpp:523
 #, kde-format
 msgid "Forget All Files"
 msgstr "ھەممە ھۆججەتنى ئۇنتۇ"
@@ -201,7 +330,7 @@ msgstr "يېقىنقى ئورۇن"
 #: rootmodel.cpp:581
 #, kde-format
 msgid "Often Used Places"
-msgstr ""
+msgstr "دائىم ئىشلىتىدىغان ئورۇن"
 
 #: rootmodel.cpp:590
 #, kde-format
@@ -347,28 +476,12 @@ msgstr "سىستېما مەشغۇلاتى"
 #~ msgid "Show In Favorites"
 #~ msgstr "يىغقۇچقا قوش"
 
-#~| msgid "Icon:"
-#~ msgid "Icon:"
-#~ msgstr "سىنبەلگە:"
-
-#~| msgid "Applications"
-#~ msgid "Show applications as:"
-#~ msgstr "پروگراممىلار"
-
-#~| msgid "Applications"
-#~ msgid "Sort applications alphabetically"
-#~ msgstr "پروگراممىلار"
-
 #~| msgid "Add to Favorites"
 #~ msgid "Show categories:"
 #~ msgstr "يىغقۇچقا قوش"
 
 #~| msgid "Applications"
 #~ msgid "Recent applications"
-#~ msgstr "پروگراممىلار"
-
-#~| msgid "Applications"
-#~ msgid "Often used applications"
 #~ msgstr "پروگراممىلار"
 
 #~| msgid "Recent Documents"
@@ -513,9 +626,6 @@ msgstr "سىستېما مەشغۇلاتى"
 
 #~ msgid "Hello World"
 #~ msgstr "سالام دۇنيا"
-
-#~ msgid "Text Color:"
-#~ msgstr "تېكىست رەڭگى:"
 
 #~ msgid "None"
 #~ msgstr "يوق"

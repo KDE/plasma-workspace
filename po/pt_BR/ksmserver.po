@@ -12,21 +12,21 @@
 # Luiz Fernando Ranghetti <elchevive@opensuse.org>, 2017, 2018, 2020.
 # SPDX-FileCopyrightText: 2024, 2025 Geraldo Simiao <geraldosimiao@fedoraproject.org>
 # SPDX-FileCopyrightText: 2025 Guilherme Marçal Silva <guimarcalsilva@gmail.com>
-# SPDX-FileCopyrightText: 2025 Marcus Gama <marcus.gama@gmail.com>
+# SPDX-FileCopyrightText: 2025-2026 Marcus Gama <marcus.gama@kde.org>
 msgid ""
 msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-20 00:46+0000\n"
-"PO-Revision-Date: 2025-08-19 11:23-0300\n"
-"Last-Translator: Marcus Gama <marcus.gama@gmail.com>\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"PO-Revision-Date: 2026-12-03 09:04-0300\n"
+"Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.08.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -37,6 +37,24 @@ msgstr "Guilherme Marçal Silva, Geraldo Simião"
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "guimarcalsilva@gmail.com, geraldosimiao@fedoraproject.org"
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#, kde-format
+msgctxt "@title:notification"
+msgid "Cannot Restart"
+msgstr "Não é possível reiniciar"
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#, kde-format
+msgctxt "@title:notification"
+msgid "Cannot Shut Down"
+msgstr "Não é possível desligar"
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
+#, kde-format
+msgctxt "@info:status"
+msgid "An unknown application is currently preventing it."
+msgstr "Um aplicativo desconhecido está impedindo isso no momento."
 
 #: logout.cpp:260
 #, kde-format
@@ -98,13 +116,13 @@ msgstr "Restaura a sessão salva pelo usuário, se disponível"
 msgid "Also allow remote connections"
 msgstr "Permitir também conexões remotas"
 
-#: server.cpp:764
+#: server.cpp:757
 #, kde-format
 msgctxt "@label an unknown executable is using resources"
 msgid "[unknown]"
 msgstr "[Desconhecido]"
 
-#: server.cpp:787
+#: server.cpp:780
 #, kde-kuit-format
 msgctxt "@label notification; %1 is a list of executables"
 msgid ""
@@ -117,7 +135,7 @@ msgstr ""
 "principais consumidores de recursos de sessão:\n"
 "%1"
 
-#: server.cpp:1042
+#: server.cpp:1035
 #, kde-kuit-format
 msgctxt "@label notification; %1 is an executable name"
 msgid ""

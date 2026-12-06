@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.appmenu\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-03-14 00:46+0000\n"
+"POT-Creation-Date: 2026-11-17 13:09+0000\n"
 "PO-Revision-Date: 2023-01-11 21:31+0100\n"
 "Last-Translator: Matej Mrenica <matejm98mthw@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -16,12 +16,12 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Lokalize 22.12.1\n"
 
-#: appmenumodel.cpp:85
+#: appmenumodel.cpp:86
 #, kde-format
 msgid "Search"
 msgstr "Hľadať"
 
-#: appmenumodel.cpp:92
+#: appmenumodel.cpp:93
 #, kde-format
 msgid "Search…"
 msgstr "Hľadať..."
@@ -31,18 +31,21 @@ msgstr "Hľadať..."
 msgid "Appearance"
 msgstr "Vzhľad"
 
-#: qml/configGeneral.qml:21
+#: qml/configGeneral.qml:24
 #, kde-format
+msgctxt "@option:radio"
 msgid "Use single button for application menu"
 msgstr "Použiť jedno tlačidlo pre ponuku aplikácie"
 
-#: qml/configGeneral.qml:27
+#: qml/configGeneral.qml:33
 #, kde-format
+msgctxt "@option:radio"
 msgid "Show full application menu"
 msgstr "Zobraziť plnú ponuku aplikácie"
 
-#: qml/configGeneral.qml:32
+#: qml/configGeneral.qml:42
 #, kde-format
+msgctxt "@option:check"
 msgid "Show menus for apps on different screens"
 msgstr "Zobraziť ponuky pre aplikácie na rôznych obrazovkách"
 

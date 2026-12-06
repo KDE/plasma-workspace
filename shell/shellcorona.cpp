@@ -15,8 +15,13 @@
 
 #include <QApplication>
 #include <QDBusConnection>
+#include <QDBusMessage>
 #include <QDBusMetaType>
+#include <QDBusPendingCallWatcher>
+#include <QDBusReply>
 #include <QDebug>
+#include <QFile>
+#include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QMenu>
@@ -70,6 +75,7 @@
 #include <algorithm>
 #include <chrono>
 #include <ranges>
+#include <tuple>
 
 #ifndef NDEBUG
 #define CHECK_SCREEN_INVARIANTS screenInvariants();
@@ -116,6 +122,8 @@ ShellCorona::ShellCorona(QObject *parent)
     connect(this, &Plasma::Corona::containmentUiReadyChanged, this, &ShellCorona::checkAllDesktopsUiReady);
     setupWaylandIntegration();
 
+    QDBusConnection::sessionBus().interface()->registerService(QStringLiteral("org.kde.PlasmaLoading"),
+                                                               QDBusConnectionInterface::ServiceQueueOptions::ReplaceExistingService);
     qDBusRegisterMetaType<QColor>();
 
     setupLookAndFeel();
@@ -234,7 +242,12 @@ void ShellCorona::init()
         for (auto it = m_desktopViewForScreen.keyBegin(); it != m_desktopViewForScreen.keyEnd(); it = std::next(it)) {
             Q_EMIT availableScreenRectChanged(*it);
         }
-        setDashboardShown(edit);
+        if (edit) {
+            m_editModeShowedDesktop = !KWindowSystem::showingDesktop();
+            setDashboardShown(true);
+        } else if (m_editModeShowedDesktop) {
+            setDashboardShown(false);
+        }
     });
     connect(KWindowSystem::self(), &KWindowSystem::showingDesktopChanged, [this](bool showingDesktop) {
         if (!showingDesktop) {
@@ -488,6 +501,8 @@ QByteArray ShellCorona::dumpCurrentLayoutJS() const
             panelJson.insert(u"minimumLength", (qreal)view->minimumLength() / gridUnit);
             panelJson.insert(u"offset", (qreal)view->offset() / gridUnit);
             panelJson.insert(u"alignment", alignment == Qt::AlignRight ? u"right"_s : alignment == Qt::AlignCenter ? u"center"_s : u"left"_s);
+            panelJson.insert(u"floating"_s, view->floating());
+            panelJson.insert(u"floatingApplets"_s, view->floatingApplets());
 
             switch (view->visibilityMode()) {
             case PanelView::AutoHide:
@@ -1526,12 +1541,7 @@ void ShellCorona::checkAllDesktopsUiReady()
     createWaitingPanels();
 
     qCDebug(PLASMASHELL) << "Plasma Shell startup completed";
-    QDBusMessage ksplashProgressMessage = QDBusMessage::createMethodCall(QStringLiteral("org.kde.KSplash"),
-                                                                         QStringLiteral("/KSplash"),
-                                                                         QStringLiteral("org.kde.KSplash"),
-                                                                         QStringLiteral("setStage"));
-    ksplashProgressMessage.setArguments(QList<QVariant>() << QStringLiteral("desktop"));
-    QDBusConnection::sessionBus().asyncCall(ksplashProgressMessage);
+    QDBusConnection::sessionBus().unregisterService(QStringLiteral("org.kde.PlasmaLoading"));
 
     m_waitingPanels.removeAll(nullptr);
     if (!m_waitingPanels.isEmpty()) {
@@ -1693,6 +1703,9 @@ void ShellCorona::handleContainmentAdded(Plasma::Containment *c)
         if (view) {
             view->disconnect(this);
             delete view;
+            if (!m_closingDown && !m_screenReorderInProgress) {
+                Q_EMIT availableScreenRectChanged(c->screen());
+            }
         }
         const QString snapshotPath = containmentPreviewPath(c);
         if (!snapshotPath.isEmpty()) {
@@ -1837,7 +1850,11 @@ void ShellCorona::handleColorRequestedFromDBus(const QDBusMessage &msg)
 
     m_fakeColorRequestConn = connect(this, &ShellCorona::colorChanged, this, [this, msg] {
         disconnect(m_fakeColorRequestConn);
-        const QRgb color = desktopForScreen(m_screenPool->primaryScreen())->accentColor().rgba();
+        const DesktopView *desktopView = desktopForScreen(m_screenPool->primaryScreen());
+        if (!desktopView) {
+            return;
+        }
+        const QRgb color = desktopView->accentColor().rgba();
 
         m_accentColorFromWallpaperEnabled = false;
         Q_EMIT accentColorFromWallpaperEnabledChanged();
@@ -1862,13 +1879,13 @@ QRgb ShellCorona::color() const
     // may not be removed accidentally.
 
     static QRgb defaultColor = QColor(Qt::transparent).rgba();
-    auto const primaryDesktopViewExists = desktopForScreen(m_screenPool->primaryScreen());
-    if (!primaryDesktopViewExists) {
+    const DesktopView *primaryDesktopView = desktopForScreen(m_screenPool->primaryScreen());
+    if (!primaryDesktopView) {
         return defaultColor;
     }
 
     if (m_accentColorFromWallpaperEnabled) {
-        return desktopForScreen(m_screenPool->primaryScreen())->accentColor().rgba();
+        return primaryDesktopView->accentColor().rgba();
     } else if (calledFromDBus()) {
         if (m_fakeColorRequestConn) {
             disconnect(m_fakeColorRequestConn);
@@ -2503,6 +2520,9 @@ void ShellCorona::clonePanelTo(PanelView *oldPanelView, Plasma::Types::Location 
     targetGeneralConfig.writeEntry("AppletOrder", appletsOrderList.join(QStringLiteral(";")));
 
     Q_ASSERT(targetPanel);
+    // The screen is what the panel is restored on, so the copy gets the screen it is made for.
+    const uint targetScreen = wantedScreen ? m_screenPool->idForScreen(wantedScreen).value_or(oldPanel->screen()) : oldPanel->screen();
+    targetPanel->setScreen(targetScreen);
     m_waitingPanels << targetPanel;
     // immediately create the panel here so that we have access to the panel view
     createWaitingPanels();
@@ -2914,7 +2934,7 @@ QString ShellCorona::defaultContainmentPlugin() const
 {
     QString plugin = m_lnfDefaultsConfig.readEntry("Containment", QString());
     if (plugin.isEmpty()) {
-        plugin = m_desktopDefaultsConfig.readEntry("Containment", "org.kde.desktopcontainment");
+        plugin = m_desktopDefaultsConfig.readEntry("Containment", "org.kde.plasma.folder");
     }
     return plugin;
 }
@@ -2955,19 +2975,16 @@ void ShellCorona::activateLauncherMenu(const QString &screenName)
 
     QList<Plasma::Containment *> conts = containments();
 
-    // Sort in a way that containments with the "proper" screen are before the others,
-    // and panels go before desktops
+    // Sort key: containments on the active screen first, then panels before desktops, then by id.
+    // Requires strict weak ordering; to avoid bugs like https://gcc.gnu.org/bugzilla/show_bug.cgi?id=59391
     std::sort(conts.begin(), conts.end(), [screenId](Plasma::Containment *conta, Plasma::Containment *contb) {
-        if (conta->screen() == screenId && contb->screen() != screenId) {
-            return true;
-        }
+        const auto key = [screenId](Plasma::Containment *cont) {
+            const auto type = cont->containmentType();
+            const bool isPanel = type == Plasma::Containment::Panel || type == Plasma::Containment::CustomPanel;
+            return std::tuple(cont->screen() != screenId, !isPanel, cont->id());
+        };
 
-        if ((conta->containmentType() == Plasma::Containment::Panel || conta->containmentType() == Plasma::Containment::CustomPanel)
-            && (contb->containmentType() != Plasma::Containment::Panel && contb->containmentType() != Plasma::Containment::CustomPanel)) {
-            return true;
-        }
-        // Make it stable
-        return conta->id() < contb->id();
+        return key(conta) < key(contb);
     });
 
     for (auto *cont : std::as_const(conts)) {

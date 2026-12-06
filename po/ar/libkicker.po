@@ -1,14 +1,14 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 # Safa Alfulaij <safa1996alfulaij@gmail.com>, 2014, 2015, 2016, 2017.
-# SPDX-FileCopyrightText: 2021, 2024, 2025, 2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+# SPDX-FileCopyrightText: 2021, 2024-2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-06 00:47+0000\n"
-"PO-Revision-Date: 2026-04-30 09:00+0400\n"
+"POT-Creation-Date: 2026-12-04 13:04+0000\n"
+"PO-Revision-Date: 2026-12-04 16:13+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Lokalize 23.08.5\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #: actionlist.cpp:93
 #, kde-format
@@ -59,31 +59,31 @@ msgstr "انسَ آخر الملفات"
 msgid "Edit Application…"
 msgstr "حرّر التّطبيق..."
 
-#: actionlist.cpp:425
+#: actionlist.cpp:466
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
 msgstr "أزل أو أدر الإضافات..."
 
-#: appentry.cpp:410
+#: appentry.cpp:420
 #, kde-format
 msgid "Hide Application"
 msgstr "أخفِ التّطبيق"
 
-#: appentry.cpp:472
+#: appentry.cpp:482
 #, kde-format
 msgctxt "App name (Comment or Generic name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appentry.cpp:474
+#: appentry.cpp:484
 #, kde-format
 msgctxt "Generic name (App name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:93 computermodel.cpp:220
-#: recentusagemodel.cpp:158 recentusagemodel.cpp:229
+#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:97 computermodel.cpp:224
+#: recentusagemodel.cpp:145 recentusagemodel.cpp:216
 #, kde-format
 msgid "Applications"
 msgstr "التّطبيقات"
@@ -98,83 +98,209 @@ msgstr "أظهر التّطبيقات في هذه القائمة الفرعيّ�
 msgid "Unhide Applications in '%1'"
 msgstr "أظهر التّطبيقات في '%1'"
 
-#: computermodel.cpp:87
+#: computermodel.cpp:91
 #, kde-format
 msgid "Show KRunner"
 msgstr "أظهر مشغل.ك"
 
-#: computermodel.cpp:91
+#: computermodel.cpp:95
 #, kde-format
 msgid "Search, calculate, or run a command"
 msgstr "ابحث أو احسب أو شغل أمر"
 
-#: computermodel.cpp:142
+#: computermodel.cpp:146
 #, kde-format
 msgid "Computer"
 msgstr "الحاسوب"
 
 #. i18n.
-#: kastatsfavoritesmodel.cpp:537 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
+#: kastatsfavoritesmodel.cpp:557 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
 #, kde-format
 msgid "Favorites"
 msgstr "المفضّلة"
 
-#: recentusagemodel.cpp:156
+#: qml/FormEntries/AppNameFormatEntry.qml:20
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Show applications as:"
+msgstr "أظهر التطبيقات كـ:"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:25
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Name only"
+msgstr "الاسم فقط"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:26
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Description only"
+msgstr "الوصف فقط"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:27
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Name (Description)"
+msgstr "الاسم (الوصف)"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:28
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Description (Name)"
+msgstr "الوصف (الاسم)"
+
+#: qml/FormEntries/HighlightNewEntry.qml:22
+#, kde-format
+msgctxt "@option:check"
+msgid "Highlight newly-installed applications"
+msgstr "أبرز التطبيقات المثبتة حديثًا"
+
+#: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
+#, kde-format
+msgctxt "@label prefix for icon-only button"
+msgid "Icon:"
+msgstr "الأيقونة:"
+
+#: qml/FormEntries/MenuLabelEntry.qml:24
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Text label:"
+msgstr "لصيقة نصية:"
+
+#: qml/FormEntries/MenuLabelEntry.qml:29
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Type here to add a text label"
+msgstr "اكتب هنا لإضافة لصيقة نصية"
+
+#: qml/FormEntries/MenuLabelEntry.qml:36
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset menu label"
+msgstr "أعد ضبط لصيقة القائمة"
+
+#: qml/FormEntries/MenuLabelEntry.qml:43
+#, kde-format
+msgctxt "@info"
+msgid "A text label cannot be set when the Panel is vertical."
+msgstr "لا يمكن ضبط لصيقة نصية عندما تكون اللوحة عمودية."
+
+#: qml/FormEntries/SortEntry.qml:22
+#, kde-format
+msgctxt "@option:check"
+msgid "Sort applications alphabetically"
+msgstr "افرز التطبيقات أبجديًا"
+
+#: qml/FormEntries/SortEntry.qml:27
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This doesn't affect how applications are sorted in either search results or "
+"the favorites page."
+msgstr "لا يؤثر هذا على كيفية فرز التطبيقات في نتائج البحث أو صفحة المفضلة."
+
+#: qml/IconButton.qml:41
+#, kde-format
+msgctxt "@action:button %1 is widget name"
+msgid "Change %1's icon"
+msgstr "غيّر أيقونة %1"
+
+#: qml/IconButton.qml:42
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Current icon is %1. Click to open menu to change the current icon or reset "
+"to the default icon."
+msgstr ""
+"الأيقونة الحالية %1. انقر لتفتح قائمة لتغير الأيقونة الحالية أو تصفرها إلى "
+"المبدئية."
+
+#: qml/IconButton.qml:46
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Icon name is \"%1\""
+msgstr "اسم الأيقونة \"%1\""
+
+#: qml/IconButton.qml:113
+#, kde-format
+msgctxt "@item:inmenu Open icon chooser dialog"
+msgid "Choose…"
+msgstr "اختر..."
+
+#: qml/IconButton.qml:115
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Choose an icon for %1"
+msgstr "اختر أيقونة لـ%1"
+
+#: qml/IconButton.qml:119
+#, kde-format
+msgctxt "@item:inmenu Reset icon to default"
+msgid "Reset to default icon"
+msgstr "صفّر إلى الأيقونة المبدئية"
+
+#: qml/IconButton.qml:125
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove icon"
+msgstr "أزل الأيقونة"
+
+#: recentusagemodel.cpp:143
 #, kde-format
 msgid "Recently Used"
 msgstr "المستخدمة حديثًا"
 
-#: recentusagemodel.cpp:160
+#: recentusagemodel.cpp:147
 #, kde-format
 msgid "Places"
 msgstr "الأماكن"
 
-#: recentusagemodel.cpp:163 recentusagemodel.cpp:330
+#: recentusagemodel.cpp:150 recentusagemodel.cpp:320
 #, kde-format
 msgid "Files"
 msgstr "الملفات"
 
-#: recentusagemodel.cpp:263
+#: recentusagemodel.cpp:250
 #, kde-format
 msgid "Forget Application"
 msgstr "انسَ التّطبيق"
 
-#: recentusagemodel.cpp:328
+#: recentusagemodel.cpp:318
 #, kde-format
 msgid "Folders"
 msgstr "المجلّدات"
 
-#: recentusagemodel.cpp:375
+#: recentusagemodel.cpp:365
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "افتح المجلد الحاوي"
 
-#: recentusagemodel.cpp:380
+#: recentusagemodel.cpp:370
 #, kde-format
 msgid "Forget Folder"
 msgstr "انسَ المجلد"
 
-#: recentusagemodel.cpp:380
+#: recentusagemodel.cpp:370
 #, kde-format
 msgid "Forget File"
 msgstr "انسَ الملف"
 
-#: recentusagemodel.cpp:526
+#: recentusagemodel.cpp:516
 #, kde-format
 msgid "Forget All"
 msgstr "انسَ الكلّ"
 
-#: recentusagemodel.cpp:528
+#: recentusagemodel.cpp:518
 #, kde-format
 msgid "Forget All Applications"
 msgstr "انسَ كلّ التّطبيقات"
 
-#: recentusagemodel.cpp:530
+#: recentusagemodel.cpp:520
 #, kde-format
 msgid "Forget All Folders"
 msgstr "انسَ كل المجلدات"
 
-#: recentusagemodel.cpp:533
+#: recentusagemodel.cpp:523
 #, kde-format
 msgid "Forget All Files"
 msgstr "انسَ كلّ الملفات"
@@ -359,34 +485,9 @@ msgstr "إجراءات النّظام"
 #~ msgstr "المفضّلة"
 
 #, fuzzy
-#~| msgid "Icon"
-#~ msgid "Icon:"
-#~ msgstr "الأيقونة"
-
-#~ msgid "Show applications as:"
-#~ msgstr "أظهر التّطبيقات ك‍:"
-
-#~ msgid "Name only"
-#~ msgstr "الاسم فقط"
-
-#~ msgid "Description only"
-#~ msgstr "الوصف فقط"
-
-#~ msgid "Name (Description)"
-#~ msgstr "الاسم (الوصف)"
-
-#~ msgid "Description (Name)"
-#~ msgstr "الوصف (الاسم)"
-
-#, fuzzy
 #~| msgid "Behavior"
 #~ msgid "Behavior:"
 #~ msgstr "السّلوك"
-
-#, fuzzy
-#~| msgid "Sort alphabetically"
-#~ msgid "Sort applications alphabetically"
-#~ msgstr "افرز أبجديًّا"
 
 #, fuzzy
 #~| msgid "Flatten menu to a single level"
@@ -401,11 +502,6 @@ msgstr "إجراءات النّظام"
 #, fuzzy
 #~| msgid "Recent Applications"
 #~ msgid "Recent applications"
-#~ msgstr "آخر التّطبيقات"
-
-#, fuzzy
-#~| msgid "Recent Applications"
-#~ msgid "Often used applications"
 #~ msgstr "آخر التّطبيقات"
 
 #, fuzzy
@@ -516,9 +612,6 @@ msgstr "إجراءات النّظام"
 
 #~ msgid "Use custom image:"
 #~ msgstr "استخدم صورة مخصّصة:"
-
-#~ msgid "Choose an image"
-#~ msgstr "اختر صورة"
 
 #~ msgid "Image Files (*.png *.jpg *.jpeg *.bmp *.svg *.svgz)"
 #~ msgstr "ملفات الصّور (*.png *.jpg *.jpeg *.bmp *.svg *.svgz)"

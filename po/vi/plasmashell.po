@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-17 00:46+0000\n"
+"POT-Creation-Date: 2026-11-20 01:14+0000\n"
 "PO-Revision-Date: 2023-01-08 09:29+0100\n"
 "Last-Translator: Phu Hung Nguyen <phu.nguyen@kdemail.net>\n"
 "Language-Team: Vietnamese <kde-l10n-vi@kde.org>\n"
@@ -153,52 +153,52 @@ msgctxt "@title:window"
 msgid "Hide Preview Banner?"
 msgstr ""
 
-#: desktopview.cpp:520 desktopview.cpp:536
+#: desktopview.cpp:522 desktopview.cpp:538
 #, kde-format
 msgid "Enter Edit Mode"
 msgstr ""
 
-#: desktopview.cpp:534
+#: desktopview.cpp:536
 #, kde-format
 msgid "Exit Edit Mode"
 msgstr ""
 
-#: main.cpp:108
+#: main.cpp:132
 #, kde-format
 msgid "Plasma Shell"
 msgstr "Hệ vỏ Plasma"
 
-#: main.cpp:121
+#: main.cpp:145
 #, kde-format
 msgid "Enable QML Javascript debugger"
 msgstr "Bật trình gỡ lỗi QML Javascript"
 
-#: main.cpp:124
+#: main.cpp:148
 #, kde-format
 msgid "Do not restart plasma-shell automatically after a crash"
 msgstr "Đừng tự động khởi động lại hệ vỏ plasma sau một sự cố"
 
-#: main.cpp:127
+#: main.cpp:151
 #, kde-format
 msgid "Force loading the given shell plugin"
 msgstr "Ép tải phần cài cắm của hệ vỏ đã cho"
 
-#: main.cpp:131
+#: main.cpp:155
 #, kde-format
 msgid "Replace an existing instance"
 msgstr "Thay thế một hiện thể đã có"
 
-#: main.cpp:134
+#: main.cpp:158
 #, kde-format
 msgid "Lists the available options for user feedback"
 msgstr "Liệt kê các lựa chọn khả dụng cho phản hồi của người dùng"
 
-#: main.cpp:190
+#: main.cpp:214
 #, kde-format
 msgid "Plasma Failed To Start"
 msgstr "Plasma khởi động thất bại"
 
-#: main.cpp:191
+#: main.cpp:215
 #, kde-format
 msgid ""
 "Plasma is unable to start as it could not correctly use OpenGL 2 or software "
@@ -328,13 +328,13 @@ msgctxt "Power profile was changed to performance mode, keep short"
 msgid "Performance Mode"
 msgstr ""
 
-#: panelview.cpp:1066
+#: panelview.cpp:1075
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Hide Panel Configuration"
 msgstr ""
 
-#: panelview.cpp:1068
+#: panelview.cpp:1077
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Panel Configuration"
@@ -356,54 +356,54 @@ msgstr ""
 msgid "Disconnected Screen %1"
 msgstr "Màn hình đã ngắt kết nối %1"
 
-#: shellcorona.cpp:174 shellcorona.cpp:176
+#: shellcorona.cpp:182 shellcorona.cpp:184
 #, kde-format
 msgid "Show Desktop"
 msgstr "Hiện bàn làm việc"
 
-#: shellcorona.cpp:176
+#: shellcorona.cpp:184
 #, kde-format
 msgid "Hide Desktop"
 msgstr "Ẩn bàn làm việc"
 
-#: shellcorona.cpp:192
+#: shellcorona.cpp:200
 #, kde-format
 msgid "Activate Application Launcher"
 msgstr ""
 
-#: shellcorona.cpp:200
+#: shellcorona.cpp:208
 #, kde-format
 msgid "Show Activity Switcher"
 msgstr "Hiện trình chuyển Hoạt động"
 
-#: shellcorona.cpp:209
+#: shellcorona.cpp:217
 #, kde-format
 msgid "Switch to Previous Activity"
 msgstr "Chuyển sang Hoạt động trước"
 
-#: shellcorona.cpp:217
+#: shellcorona.cpp:225
 #, kde-format
 msgid "Switch to Next Activity"
 msgstr "Chuyển sang Hoạt động sau"
 
-#: shellcorona.cpp:248
+#: shellcorona.cpp:261
 #, fuzzy, kde-format
 #| msgid "Manage Desktops And Panels..."
 msgctxt "@action:button"
 msgid "Manage Desktops and Panels…"
 msgstr "Quản lí các bảng và bàn làm việc..."
 
-#: shellcorona.cpp:270
+#: shellcorona.cpp:283
 #, kde-format
 msgid "Move keyboard focus between panels"
 msgstr "Di chuyển nhắm của bàn phím giữa các bảng"
 
-#: shellcorona.cpp:2282
+#: shellcorona.cpp:2299
 #, kde-format
 msgid "Add Panel"
 msgstr "Thêm bảng"
 
-#: shellcorona.cpp:2369
+#: shellcorona.cpp:2386
 #, kde-format
 msgctxt "Creates an empty containment (%1 is the containment name)"
 msgid "Empty %1"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-16 00:46+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2024-05-17 19:28+0100\n"
 "Last-Translator: Steve Allewell <steve.allewell@gmail.com>\n"
 "Language-Team: British English\n"
@@ -31,34 +31,34 @@ msgstr "Name of the current cursor theme"
 msgid "Current pointer size"
 msgstr "Current cursor size"
 
-#: kcmcursortheme.cpp:375
+#: kcmcursortheme.cpp:372
 #, kde-format
 msgid "Unable to create a temporary file."
 msgstr "Unable to create a temporary file."
 
-#: kcmcursortheme.cpp:386
+#: kcmcursortheme.cpp:383
 #, kde-format
 msgid "Unable to download the icon theme archive: %1"
 msgstr "Unable to download the icon theme archive: %1"
 
-#: kcmcursortheme.cpp:400
+#: kcmcursortheme.cpp:397
 #, fuzzy, kde-format
 #| msgid "Unable to download the icon theme archive: %1"
 msgctxt "@info"
 msgid "Unable to open the icon theme archive."
 msgstr "Unable to download the icon theme archive: %1"
 
-#: kcmcursortheme.cpp:420
+#: kcmcursortheme.cpp:417
 #, kde-format
 msgid "The file is not a valid icon theme archive."
 msgstr "The file is not a valid icon theme archive."
 
-#: kcmcursortheme.cpp:427
+#: kcmcursortheme.cpp:424
 #, kde-format
 msgid "Failed to create 'icons' folder."
 msgstr "Failed to create 'icons' folder."
 
-#: kcmcursortheme.cpp:436
+#: kcmcursortheme.cpp:433
 #, kde-format
 msgid ""
 "A theme named %1 already exists in your icon theme folder. Do you want "
@@ -67,24 +67,24 @@ msgstr ""
 "A theme named %1 already exists in your icon theme folder. Do you want "
 "replace it with this one?"
 
-#: kcmcursortheme.cpp:440
+#: kcmcursortheme.cpp:437
 #, kde-format
 msgid "Overwrite Theme?"
 msgstr "Overwrite Theme?"
 
-#: kcmcursortheme.cpp:464
+#: kcmcursortheme.cpp:461
 #, kde-format
 msgid "Theme installed successfully."
 msgstr "Theme installed successfully."
 
 #. i18n: ectx: label, entry (cursorTimeout), group (BusyCursorSettings)
 #. i18n: ectx: label, entry (taskbarTimeout), group (TaskbarButtonSettings)
-#: launchfeedbacksettings.kcfg:19 launchfeedbacksettings.kcfg:33
+#: launchfeedbacksettings.kcfg:22 launchfeedbacksettings.kcfg:36
 #, kde-format
 msgid "Timeout in seconds"
 msgstr "Timeout in seconds"
 
-#: plasma-apply-cursortheme.cpp:38
+#: plasma-apply-cursortheme.cpp:37
 #, fuzzy, kde-format
 #| msgid ""
 #| "This tool allows you to set the mouse cursor theme for the current Plasma "
@@ -99,7 +99,7 @@ msgstr ""
 "session, without accidentally setting it to one that is either not "
 "available, or which is already set."
 
-#: plasma-apply-cursortheme.cpp:42
+#: plasma-apply-cursortheme.cpp:41
 #, fuzzy, kde-format
 #| msgid ""
 #| "The name of the cursor theme you wish to set for your current Plasma "
@@ -111,19 +111,19 @@ msgstr ""
 "The name of the cursor theme you wish to set for your current Plasma session "
 "(passing a full path will only use the last part of the path)"
 
-#: plasma-apply-cursortheme.cpp:43
+#: plasma-apply-cursortheme.cpp:42
 #, kde-format
 msgid ""
 "Show all the themes available on the system (and which is the current theme)"
 msgstr ""
 "Show all the themes available on the system (and which is the current theme)"
 
-#: plasma-apply-cursortheme.cpp:44
+#: plasma-apply-cursortheme.cpp:43
 #, kde-format
 msgid "Use a specific size, rather than the theme default size"
 msgstr "Use a specific size, rather than the theme default size"
 
-#: plasma-apply-cursortheme.cpp:65
+#: plasma-apply-cursortheme.cpp:64
 #, fuzzy, kde-format
 #| msgid ""
 #| "The requested theme \"%1\" is already set as the theme for the current "
@@ -135,7 +135,7 @@ msgstr ""
 "The requested theme \"%1\" is already set as the theme for the current "
 "Plasma session."
 
-#: plasma-apply-cursortheme.cpp:77
+#: plasma-apply-cursortheme.cpp:75
 #, fuzzy, kde-format
 #| msgid ""
 #| "Successfully applied the mouse cursor theme %1 to your current Plasma "
@@ -146,7 +146,7 @@ msgid ""
 msgstr ""
 "Successfully applied the mouse cursor theme %1 to your current Plasma session"
 
-#: plasma-apply-cursortheme.cpp:79
+#: plasma-apply-cursortheme.cpp:77
 #, fuzzy, kde-format
 #| msgid ""
 #| "You have to restart the Plasma session for your newly applied mouse "
@@ -158,7 +158,7 @@ msgstr ""
 "You have to restart the Plasma session for your newly applied mouse cursor "
 "theme to display correctly."
 
-#: plasma-apply-cursortheme.cpp:89
+#: plasma-apply-cursortheme.cpp:87
 #, fuzzy, kde-format
 #| msgid ""
 #| "Could not find theme \"%1\". The theme should be one of the following "
@@ -170,39 +170,39 @@ msgstr ""
 "Could not find theme \"%1\". The theme should be one of the following "
 "options: %2"
 
-#: plasma-apply-cursortheme.cpp:97
+#: plasma-apply-cursortheme.cpp:95
 #, fuzzy, kde-format
 #| msgid "You have the following mouse cursor themes on your system:"
 msgid "You have the following mouse pointer themes on your system:"
 msgstr "You have the following mouse cursor themes on your system:"
 
-#: plasma-apply-cursortheme.cpp:102
+#: plasma-apply-cursortheme.cpp:100
 #, kde-format
 msgid "(Current theme for this Plasma session)"
 msgstr "(Current theme for this Plasma session)"
 
-#: ui/Delegate.qml:48
+#: ui/Delegate.qml:51
 #, fuzzy, kde-format
 #| msgid "Restore Cursor Theme"
 msgctxt "@info:tooltip"
 msgid "Remove pointer theme"
 msgstr "Restore Cursor Theme"
 
-#: ui/Delegate.qml:50
+#: ui/Delegate.qml:53
 #, fuzzy, kde-format
 #| msgid "Name of the current cursor theme"
 msgctxt "@info:tooltip"
 msgid "Cannot delete the active pointer theme"
 msgstr "Name of the current cursor theme"
 
-#: ui/Delegate.qml:52
+#: ui/Delegate.qml:55
 #, fuzzy, kde-format
 #| msgid "Name of the current cursor theme"
 msgctxt "@info:tooltip"
 msgid "Cannot delete system-installed pointer themes"
 msgstr "Name of the current cursor theme"
 
-#: ui/Delegate.qml:60
+#: ui/Delegate.qml:63
 #, fuzzy, kde-format
 #| msgid "Name of the current cursor theme"
 msgid "Don’t delete this pointer theme"
@@ -220,7 +220,7 @@ msgctxt "@info:usagetip"
 msgid "Configure the animations played while an application is launching."
 msgstr "Configure the animations played while an application is launching."
 
-#: ui/LaunchFeedbackDialog.qml:49
+#: ui/LaunchFeedbackDialog.qml:50
 #, fuzzy, kde-format
 #| msgctxt "@label"
 #| msgid "Cursor feedback:"
@@ -228,7 +228,7 @@ msgctxt "@label"
 msgid "Pointer feedback:"
 msgstr "Cursor feedback:"
 
-#: ui/LaunchFeedbackDialog.qml:50
+#: ui/LaunchFeedbackDialog.qml:51
 #, fuzzy, kde-format
 #| msgctxt "@option:radio No cursor feedback when launching apps"
 #| msgid "None"
@@ -236,43 +236,50 @@ msgctxt "@option:radio No pointer feedback when launching apps"
 msgid "None"
 msgstr "None"
 
-#: ui/LaunchFeedbackDialog.qml:59
+#: ui/LaunchFeedbackDialog.qml:60
 #, kde-format
 msgctxt "@option:radio"
 msgid "Static"
 msgstr "Static"
 
-#: ui/LaunchFeedbackDialog.qml:68
+#: ui/LaunchFeedbackDialog.qml:69
 #, kde-format
 msgctxt "@option:radio"
 msgid "Blinking"
 msgstr "Blinking"
 
-#: ui/LaunchFeedbackDialog.qml:77
+#: ui/LaunchFeedbackDialog.qml:78
 #, kde-format
 msgctxt "@option:radio"
 msgid "Bouncing"
 msgstr "Bouncing"
 
-#: ui/LaunchFeedbackDialog.qml:92
+#: ui/LaunchFeedbackDialog.qml:93
+#, kde-format
+msgctxt ""
+"@option:radio a spinning busy indicator graphic from the pointer theme"
+msgid "Busy spinner"
+msgstr ""
+
+#: ui/LaunchFeedbackDialog.qml:109
 #, kde-format
 msgctxt "@label"
 msgid "Task Manager feedback:"
 msgstr "Task Manager feedback:"
 
-#: ui/LaunchFeedbackDialog.qml:94
+#: ui/LaunchFeedbackDialog.qml:111
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable animation"
 msgstr "Enable animation"
 
-#: ui/LaunchFeedbackDialog.qml:113
+#: ui/LaunchFeedbackDialog.qml:130
 #, kde-format
 msgctxt "@label"
 msgid "Stop animations after:"
 msgstr "Stop animations after:"
 
-#: ui/LaunchFeedbackDialog.qml:127 ui/LaunchFeedbackDialog.qml:139
+#: ui/LaunchFeedbackDialog.qml:144 ui/LaunchFeedbackDialog.qml:156
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"

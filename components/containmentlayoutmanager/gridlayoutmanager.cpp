@@ -104,7 +104,6 @@ void GridLayoutManager::layoutGeometryChanged(const QRectF &newGeometry, const Q
 {
     Q_UNUSED(newGeometry);
     Q_UNUSED(oldGeometry);
-
     m_grid.clear();
     m_pointsForItem.clear();
     for (auto *item : layout()->childItems()) {
@@ -167,6 +166,7 @@ bool GridLayoutManager::restoreItem(ItemContainer *item)
         item->setPosition(QPointF(it.value().x, it.value().y));
         item->setSize(QSizeF(it.value().width, it.value().height));
         item->setRotation(it.value().rotation);
+        m_restoredItemKeys.insert(item->key());
 
         // NOTE: do not use positionItemAndAssign here, because we do not want to Q_EMIT layoutNeedsSaving, to not save after resize
         // If size is empty the layout is not in a valid state and probably startup is not completed yet
@@ -286,17 +286,20 @@ void GridLayoutManager::adjustToItemSizeHints(ItemContainer *item)
         changed = true;
     }
 
-    // Preferred
-    const qreal newPreferredHeight = item->layoutAttached()->property("preferredHeight").toReal();
-    const qreal newPreferredWidth = item->layoutAttached()->property("preferredWidth").toReal();
+    // Preferred: only for items which do not have a saved geometry, otherwise the
+    // applet's preferred size would override the size chosen by the user on every startup
+    if (!m_restoredItemKeys.contains(item->key())) {
+        const qreal newPreferredHeight = item->layoutAttached()->property("preferredHeight").toReal();
+        const qreal newPreferredWidth = item->layoutAttached()->property("preferredWidth").toReal();
 
-    if (newPreferredHeight > item->height()) {
-        item->setHeight(layout()->cellHeight() * ceil(newPreferredHeight / layout()->cellHeight()));
-        changed = true;
-    }
-    if (newPreferredWidth > item->width()) {
-        item->setWidth(layout()->cellWidth() * ceil(newPreferredWidth / layout()->cellWidth()));
-        changed = true;
+        if (newPreferredHeight > item->height()) {
+            item->setHeight(layout()->cellHeight() * ceil(newPreferredHeight / layout()->cellHeight()));
+            changed = true;
+        }
+        if (newPreferredWidth > item->width()) {
+            item->setWidth(layout()->cellWidth() * ceil(newPreferredWidth / layout()->cellWidth()));
+            changed = true;
+        }
     }
 
     /*// Maximum : IGNORE?
@@ -350,50 +353,64 @@ QRectF GridLayoutManager::itemGeometry(QQuickItem *item) const
     return {item->property("x").toReal(), item->property("y").toReal(), item->width(), item->height()};
 }
 
-QPair<int, int> GridLayoutManager::nextCell(const QPair<int, int> &cell, AppletsLayout::PreferredLayoutDirection direction) const
+QPair<int, int>
+GridLayoutManager::nextCell(const QPair<int, int> &cell, AppletsLayout::PreferredLayoutDirection direction, AppletsLayout::WrapDirection wrap) const
 {
     QPair<int, int> nCell = cell;
 
+    const int wrapStep = wrap == AppletsLayout::WrapBackward ? -1 : 1;
+
     switch (direction) {
     case AppletsLayout::AppletsLayout::BottomToTop:
-        --nCell.first;
+        if (--nCell.first < 0) {
+            nCell.first = rows() - 1;
+            nCell.second += wrapStep;
+        }
         break;
     case AppletsLayout::AppletsLayout::TopToBottom:
-        ++nCell.first;
+        if (++nCell.first >= rows()) {
+            nCell.first = 0;
+            nCell.second += wrapStep;
+        }
         break;
     case AppletsLayout::AppletsLayout::RightToLeft:
-        --nCell.second;
+        if (--nCell.second < 0) {
+            nCell.second = columns() - 1;
+            nCell.first += wrapStep;
+        }
         break;
     case AppletsLayout::AppletsLayout::LeftToRight:
     default:
-        ++nCell.second;
+        if (++nCell.second >= columns()) {
+            nCell.second = 0;
+            nCell.first += wrapStep;
+        }
         break;
     }
 
     return nCell;
 }
 
-QPair<int, int> GridLayoutManager::nextAvailableCell(const QPair<int, int> &cell, AppletsLayout::PreferredLayoutDirection direction) const
+QPair<int, int>
+GridLayoutManager::nextAvailableCell(const QPair<int, int> &cell, AppletsLayout::PreferredLayoutDirection direction, AppletsLayout::WrapDirection wrap) const
 {
     // Let's start from the nearest cell in the grid
     QPair<int, int> nCell = {std::min(cell.first, rows() - 1), std::min(cell.second, columns() - 1)};
+    const int wrapStep = wrap == AppletsLayout::WrapBackward ? -1 : 1;
+
     while (!isOutOfBounds(nCell)) {
-        nCell = nextCell(nCell, direction);
+        nCell = nextCell(nCell, direction, wrap);
 
         if (isOutOfBounds(nCell)) {
             switch (direction) {
             case AppletsLayout::AppletsLayout::BottomToTop:
-                --nCell.second;
-                break;
             case AppletsLayout::AppletsLayout::TopToBottom:
-                ++nCell.second;
+                nCell.second += wrapStep;
                 break;
             case AppletsLayout::AppletsLayout::RightToLeft:
-                --nCell.first;
-                break;
             case AppletsLayout::AppletsLayout::LeftToRight:
             default:
-                ++nCell.first;
+                nCell.first += wrapStep;
                 break;
             }
         }
@@ -406,11 +423,12 @@ QPair<int, int> GridLayoutManager::nextAvailableCell(const QPair<int, int> &cell
     return QPair<int, int>(-1, -1);
 }
 
-QPair<int, int> GridLayoutManager::nextTakenCell(const QPair<int, int> &cell, AppletsLayout::PreferredLayoutDirection direction) const
+QPair<int, int>
+GridLayoutManager::nextTakenCell(const QPair<int, int> &cell, AppletsLayout::PreferredLayoutDirection direction, AppletsLayout::WrapDirection wrap) const
 {
     QPair<int, int> nCell = {std::min(cell.first, rows() - 1), std::min(cell.second, columns() - 1)};
     while (!isOutOfBounds(nCell)) {
-        nCell = nextCell(nCell, direction);
+        nCell = nextCell(nCell, direction, wrap);
 
         if (isOutOfBounds(nCell)) {
             switch (direction) {
@@ -438,7 +456,10 @@ QPair<int, int> GridLayoutManager::nextTakenCell(const QPair<int, int> &cell, Ap
     return QPair<int, int>(-1, -1);
 }
 
-int GridLayoutManager::freeSpaceInDirection(const QPair<int, int> &cell, AppletsLayout::PreferredLayoutDirection direction, int maxCellsNeeded) const
+int GridLayoutManager::freeSpaceInDirection(const QPair<int, int> &cell,
+                                            AppletsLayout::PreferredLayoutDirection direction,
+                                            AppletsLayout::WrapDirection wrap,
+                                            int maxCellsNeeded) const
 {
     QPair<int, int> nCell = cell;
 
@@ -449,13 +470,16 @@ int GridLayoutManager::freeSpaceInDirection(const QPair<int, int> &cell, Applets
             break;
         }
         ++avail;
-        nCell = nextCell(nCell, direction);
+        nCell = nextCell(nCell, direction, wrap);
     }
 
     return avail;
 }
 
-QRectF GridLayoutManager::nextAvailableSpace(ItemContainer *item, const QSizeF &minimumSize, AppletsLayout::PreferredLayoutDirection direction) const
+QRectF GridLayoutManager::nextAvailableSpace(ItemContainer *item,
+                                             const QSizeF &minimumSize,
+                                             AppletsLayout::PreferredLayoutDirection direction,
+                                             AppletsLayout::WrapDirection wrap) const
 {
     // The mionimum size in grid units
     const QSize minimumGridSize(ceil((qreal)minimumSize.width() / cellSize().width()), ceil((qreal)minimumSize.height() / cellSize().height()));
@@ -474,7 +498,7 @@ QRectF GridLayoutManager::nextAvailableSpace(ItemContainer *item, const QSizeF &
     }
 
     if (!isCellAvailable(cell)) {
-        cell = nextAvailableCell(cell, direction);
+        cell = nextAvailableCell(cell, direction, wrap);
     }
 
     while (!isOutOfBounds(cell) && isCellAvailable(cell)) {
@@ -483,7 +507,7 @@ QRectF GridLayoutManager::nextAvailableSpace(ItemContainer *item, const QSizeF &
 
             int currentRow = cell.first;
             for (; currentRow < cell.first + itemCellGeom.height(); ++currentRow) {
-                const int freeRow = freeSpaceInDirection(QPair<int, int>(currentRow, cell.second), direction, itemCellGeom.width());
+                const int freeRow = freeSpaceInDirection(QPair<int, int>(currentRow, cell.second), direction, wrap, itemCellGeom.width());
 
                 partialSize.setWidth(qMin(partialSize.width(), freeRow));
 
@@ -504,7 +528,7 @@ QRectF GridLayoutManager::nextAvailableSpace(ItemContainer *item, const QSizeF &
 
             int currentColumn = cell.second;
             for (; currentColumn < cell.second + itemCellGeom.width(); ++currentColumn) {
-                const int freeColumn = freeSpaceInDirection(QPair<int, int>(cell.first, currentColumn), direction, itemCellGeom.height());
+                const int freeColumn = freeSpaceInDirection(QPair<int, int>(cell.first, currentColumn), direction, wrap, itemCellGeom.height());
 
                 partialSize.setHeight(qMin(partialSize.height(), freeColumn));
 
@@ -543,7 +567,7 @@ QRectF GridLayoutManager::nextAvailableSpace(ItemContainer *item, const QSizeF &
                 break;
             }
         } else {
-            cell = nextAvailableCell(cell, direction);
+            cell = nextAvailableCell(cell, direction, wrap);
         }
     }
 

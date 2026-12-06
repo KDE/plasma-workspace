@@ -114,16 +114,18 @@ to have an action menu pop up any time
 a match is placed on the clipboard by using the
 <guilabel>Automatic Action Popup Menu</guilabel> shortcut that you can set up
 on the <guilabel>Shortcuts</guilabel> page, or by checking
-<guilabel>Immediately on selection</guilabel> under <guilabel>Show action popup
-menu</guilabel> on the <guilabel>Action Menu</guilabel> page. There, with the option <guilabel>Automatic action menu time</guilabel>, you can also change how long it takes the automatic
+<guilabel>When text or a file is copied</guilabel> under <guilabel>Show action popup
+menu</guilabel> on the <guilabel>Action Menu</guilabel> page. 
+There, with the option <guilabel>Automatic action menu time</guilabel>, you can also change how long it takes the automatic
 menu to close on its own if you do not act up on it.</para>
 
 <para>Clipboard contents which match a regular expression can also be
 edited before performing an action on them. Select <guimenuitem>Edit
 contents...</guimenuitem> at the right of the clipboard entry, and you can
 change the clipboard contents in the dialog which appears, before
-clicking the <guibutton>OK</guibutton> button to run the appropriate
-action.</para>
+clicking the <guibutton>OK</guibutton> button. The actions pop-up is then
+shown automatically for the edited contents if <guilabel>When an item is chosen
+from history</guilabel> is checked.</para>
 
 <para>If you define a shortcut for <guilabel>Manually Invoke Action
 on Current Clipboard</guilabel> pressing this shortcut will show
@@ -217,8 +219,24 @@ Screenshots saved by &spectacle; will also be saved when configured so there.
 <variablelist>
 
 <varlistentry>
-<term><guilabel>For an item chosen from history</guilabel></term>
-<listitem><para>If this is switched on, selecting an item from the history
+<term><guilabel>Show action popup menu: When text or a file is copied</guilabel></term>
+<listitem><para>If checked, the popup menu appears as soon as
+matching text or file is copied. If the option below is checked,
+the only effect of this option is to make the menu appear when copying files.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term><guilabel>Show action popup menu: When text is selected</guilabel></term>
+<listitem><para>If checked, the popup menu appears as soon as
+matching text is selected, without waiting for it to be copied. This works
+even when selections are not saved in the clipboard history.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term><guilabel>Show action popup menu: When an item is chosen from history</guilabel></term>
+<listitem><para>If checked, selecting an item from the history, editing an item in history or cycling to it with a keyboard shortcut
 causes &klipper; to display the actions pop-up on that item, if
 appropriate.</para>
 </listitem>

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-03-14 00:46+0000\n"
+"POT-Creation-Date: 2026-11-17 13:09+0000\n"
 "PO-Revision-Date: 2023-05-03 22:35+0200\n"
 "Last-Translator: Enol P. <enolp@softastur.org>\n"
 "Language-Team: \n"
@@ -17,12 +17,12 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 23.04.0\n"
 
-#: appmenumodel.cpp:85
+#: appmenumodel.cpp:86
 #, kde-format
 msgid "Search"
 msgstr ""
 
-#: appmenumodel.cpp:92
+#: appmenumodel.cpp:93
 #, kde-format
 msgid "Search…"
 msgstr ""
@@ -32,18 +32,21 @@ msgstr ""
 msgid "Appearance"
 msgstr "Aspeutu"
 
-#: qml/configGeneral.qml:21
+#: qml/configGeneral.qml:24
 #, kde-format
+msgctxt "@option:radio"
 msgid "Use single button for application menu"
 msgstr ""
 
-#: qml/configGeneral.qml:27
+#: qml/configGeneral.qml:33
 #, kde-format
+msgctxt "@option:radio"
 msgid "Show full application menu"
 msgstr ""
 
-#: qml/configGeneral.qml:32
+#: qml/configGeneral.qml:42
 #, kde-format
+msgctxt "@option:check"
 msgid "Show menus for apps on different screens"
 msgstr ""
 

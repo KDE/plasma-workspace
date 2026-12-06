@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-03-03 00:49+0000\n"
+"POT-Creation-Date: 2026-11-17 13:09+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -25,16 +25,19 @@ msgstr "外观"
 
 #: qml/configGeneral.qml:19
 #, kde-format
-msgid "Show seconds hand"
-msgstr "显示秒针"
-
-#: qml/configGeneral.qml:20
-#, kde-format
+msgctxt "@title:group"
 msgid "General:"
 msgstr "常规："
 
-#: qml/configGeneral.qml:24
+#: qml/configGeneral.qml:22
 #, kde-format
+msgctxt "@option:check"
+msgid "Show seconds hand"
+msgstr "显示秒针"
+
+#: qml/configGeneral.qml:28
+#, kde-format
+msgctxt "@option:check"
 msgid "Show time zone"
 msgstr "显示时区"
 

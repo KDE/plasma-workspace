@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-28 00:48+0000\n"
+"POT-Creation-Date: 2026-12-03 12:13+0000\n"
 "PO-Revision-Date: 2026-07-07 22:10+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 26.04.3\n"
 
-#: qml/BackgroundAppItem.qml:76
+#: qml/BackgroundAppItem.qml:84
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Quit %1"
@@ -28,56 +28,66 @@ msgstr "Avsluta %1"
 msgid "General"
 msgstr "Allmänt"
 
-#: qml/ConfigGeneral.qml:45
+#: qml/ConfigGeneral.qml:50
 #, kde-format
 msgctxt "@item:inlistbox Show this System Tray item when relevant"
 msgid "Show when relevant"
 msgstr "Visa om relevant"
 
-#: qml/ConfigGeneral.qml:49
+#: qml/ConfigGeneral.qml:54
 #, kde-format
 msgctxt "@item:inlistbox Always show this System Tray item"
 msgid "Always show"
 msgstr "Visa alltid"
 
-#: qml/ConfigGeneral.qml:53
+#: qml/ConfigGeneral.qml:58
 #, kde-format
 msgctxt "@item:inlistbox Show this System Tray item only in the expanded popup"
 msgid "Show only in popup"
 msgstr "Visa bara i panelruta"
 
-#: qml/ConfigGeneral.qml:57
+#: qml/ConfigGeneral.qml:62
 #, kde-format
 msgctxt "@item:inlistbox Never show this System Tray item; disable it"
 msgid "Never show (disabled)"
 msgstr "Visa aldrig (inaktiverad)"
 
-#: qml/ConfigGeneral.qml:128
-#, kde-format
+#: qml/ConfigGeneral.qml:139
+#, fuzzy, kde-format
+#| msgid "Application Status"
+msgctxt "@title:group section title"
 msgid "Application Status"
 msgstr "Programstatus"
 
-#: qml/ConfigGeneral.qml:130
-#, kde-format
+#: qml/ConfigGeneral.qml:141
+#, fuzzy, kde-format
+#| msgid "Communications"
+msgctxt "@title:group section title"
 msgid "Communications"
 msgstr "Kommunikation"
 
-#: qml/ConfigGeneral.qml:132
-#, kde-format
+#: qml/ConfigGeneral.qml:143
+#, fuzzy, kde-format
+#| msgid "System Services"
+msgctxt "@title:group section title"
 msgid "System Services"
 msgstr "Systemtjänster"
 
-#: qml/ConfigGeneral.qml:134
-#, kde-format
+#: qml/ConfigGeneral.qml:145
+#, fuzzy, kde-format
+#| msgid "Hardware Control"
+msgctxt "@title:group section title"
 msgid "Hardware Control"
 msgstr "Maskinvarukontroll"
 
-#: qml/ConfigGeneral.qml:137
-#, kde-format
+#: qml/ConfigGeneral.qml:148
+#, fuzzy, kde-format
+#| msgid "Miscellaneous"
+msgctxt "@title:group section title"
 msgid "Miscellaneous"
 msgstr "Diverse"
 
-#: qml/ConfigGeneral.qml:174
+#: qml/ConfigGeneral.qml:185
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -93,13 +103,13 @@ msgstr ""
 "de bete sig på oväntat sätt.<nl/><nl/>Använd inställningen på egen risk och "
 "rapportera inte problem till KDE eller programmets upphovsman."
 
-#: qml/ConfigGeneral.qml:177
+#: qml/ConfigGeneral.qml:188
 #, kde-format
 msgctxt "@action:button"
 msgid "I understand the risks"
 msgstr "Jag förstår riskerna"
 
-#: qml/ConfigGeneral.qml:189
+#: qml/ConfigGeneral.qml:200
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -117,7 +127,7 @@ msgstr ""
 "Överväg också att ställa in klippbordet så att historiken inte sparas, eller "
 "att bara komma ihåg ett objekt åt gången."
 
-#: qml/ConfigGeneral.qml:198
+#: qml/ConfigGeneral.qml:209
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -132,19 +142,19 @@ msgstr ""
 "annanstans, eller om du avsiktligt använder en underrättelsehanterare från "
 "tredje part för att hantera underrättelser."
 
-#: qml/ConfigGeneral.qml:210
+#: qml/ConfigGeneral.qml:224
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Scale with Panel height"
 msgstr "Skala till panelhöjd"
 
-#: qml/ConfigGeneral.qml:211
+#: qml/ConfigGeneral.qml:225
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Scale with Panel width"
 msgstr "Skala till panelbredd"
 
-#: qml/ConfigGeneral.qml:213
+#: qml/ConfigGeneral.qml:227
 #, kde-format
 msgctxt ""
 "@label:listbox Whether the system tray icons in the Panel always stay small "
@@ -152,37 +162,43 @@ msgctxt ""
 msgid "Panel icon size:"
 msgstr "Panelens ikonstorlek:"
 
-#: qml/ConfigGeneral.qml:217
+#: qml/ConfigGeneral.qml:235
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Small"
 msgstr "Liten"
 
-#: qml/ConfigGeneral.qml:237
+#: qml/ConfigGeneral.qml:239
+#, kde-format
+msgctxt "@item:inlistbox Icon size"
+msgid "Tiny"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:278
 #, kde-format
 msgctxt "@label:listbox The spacing between system tray icons in the Panel"
 msgid "Spacing:"
 msgstr "Mellanrum:"
 
-#: qml/ConfigGeneral.qml:241
+#: qml/ConfigGeneral.qml:282
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Small"
 msgstr "Litet"
 
-#: qml/ConfigGeneral.qml:245
+#: qml/ConfigGeneral.qml:286
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Normal"
 msgstr "Normalt"
 
-#: qml/ConfigGeneral.qml:249
+#: qml/ConfigGeneral.qml:290
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Large"
 msgstr "Stort"
 
-#: qml/ConfigGeneral.qml:269
+#: qml/ConfigGeneral.qml:311
 #, kde-format
 msgctxt ""
 "@label:listbox Which direction system tray icons in the Panel emerge from "
@@ -190,43 +206,91 @@ msgctxt ""
 msgid "Direction:"
 msgstr "Riktning:"
 
-#: qml/ConfigGeneral.qml:283
-#, kde-format
+#: qml/ConfigGeneral.qml:325
+#, fuzzy, kde-format
+#| msgid "Bottom-to-top"
+msgctxt "@option:inlistbox tray orientation"
 msgid "Bottom-to-top"
 msgstr "Nerifrån och upp"
 
-#: qml/ConfigGeneral.qml:284
-#, kde-format
+#: qml/ConfigGeneral.qml:326
+#, fuzzy, kde-format
+#| msgid "Top-to-bottom"
+msgctxt "@option:inlistbox tray orientation"
 msgid "Top-to-bottom"
 msgstr "Uppifrån och neråt"
 
-#: qml/ConfigGeneral.qml:289 qml/ConfigGeneral.qml:296
-#, kde-format
+#: qml/ConfigGeneral.qml:331 qml/ConfigGeneral.qml:338
+#, fuzzy, kde-format
+#| msgid "Left-to-right"
+msgctxt "@option:inlistbox tray orientation"
 msgid "Left-to-right"
 msgstr "Vänster till höger"
 
-#: qml/ConfigGeneral.qml:290 qml/ConfigGeneral.qml:295
-#, kde-format
+#: qml/ConfigGeneral.qml:332 qml/ConfigGeneral.qml:337
+#, fuzzy, kde-format
+#| msgid "Right-to-left"
+msgctxt "@option:inlistbox tray orientation"
 msgid "Right-to-left"
 msgstr "Höger till vänster"
 
-#: qml/ConfigGeneral.qml:307
+#: qml/ConfigGeneral.qml:346
 #, kde-format
 msgctxt "@info:usagetip under a combobox when Touch Mode is on"
 msgid "Automatically set to Large when in Touch Mode"
 msgstr "Ställ automatiskt in till stort med pekläge"
 
-#: qml/ConfigGeneral.qml:332
+#: qml/ConfigGeneral.qml:373
 #, kde-format
 msgctxt "@title:column"
 msgid "Entries"
 msgstr "Poster"
 
-#: qml/ConfigGeneral.qml:336
-#, kde-format
+#: qml/ConfigGeneral.qml:378
+#, fuzzy, kde-format
+#| msgctxt "@option:check, This is referring to system tray entries"
+#| msgid "Always show all"
 msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
 msgstr "Visa alltid alla"
+
+#: qml/ConfigGeneral.qml:390
+#, kde-format
+msgctxt "@action:button"
+msgid "Search"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:397
+#, kde-format
+msgctxt "@title:menu Submenu for choosing how System Tray icons are ordered"
+msgid "Icon order"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:413
+#, kde-format
+msgctxt ""
+"@item:inlistbox Icons are grouped by category and sorted alphabetically "
+"within each category"
+msgid "Alphabetical by category"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:421
+#, kde-format
+msgctxt "@item:inlistbox Icons are freely reordered by the user"
+msgid "Custom order"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:428
+#, kde-format
+msgctxt "@action:button Clear the user-defined order of System Tray icons"
+msgid "Clear custom order"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:552
+#, kde-format
+msgctxt "@info:whatsthis %1 is the name of the system tray entry"
+msgid "Reorder %1"
+msgstr ""
 
 #: qml/ExpandedRepresentation.qml:60
 #, kde-format

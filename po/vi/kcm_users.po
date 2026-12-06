@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-04 00:47+0000\n"
+"POT-Creation-Date: 2026-12-01 11:44+0000\n"
 "PO-Revision-Date: 2023-01-08 16:06+0100\n"
 "Last-Translator: Phu Hung Nguyen <phu.nguyen@kdemail.net>\n"
 "Language-Team: Vietnamese <kde-l10n-vi@kde.org>\n"
@@ -66,7 +66,7 @@ msgstr "Thiết bị đã bị ngắt kết nối."
 msgid "An unknown error has occurred."
 msgstr "Đã xảy ra một lỗi không rõ."
 
-#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:228
+#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:249
 #, kde-format
 msgid "Change Password"
 msgstr "Đổi mật khẩu"
@@ -86,7 +86,7 @@ msgstr "Mật khẩu"
 msgid "Confirm password"
 msgstr "Xác nhận mật khẩu"
 
-#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:114
+#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:102
 #, kde-format
 msgid "Passwords must match"
 msgstr "Mật khẩu phải khớp"
@@ -145,17 +145,17 @@ msgstr "Giữ nguyên"
 msgid "Create User"
 msgstr "Tạo người dùng"
 
-#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:165
+#: src/ui/CreateUser.qml:38 src/ui/UserDetailsPage.qml:200
 #, kde-format
 msgid "Name:"
 msgstr "Tên:"
 
-#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:171
+#: src/ui/CreateUser.qml:43 src/ui/UserDetailsPage.qml:182
 #, kde-format
 msgid "Username:"
 msgstr "Tên người dùng:"
 
-#: src/ui/CreateUser.qml:82
+#: src/ui/CreateUser.qml:80
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -163,7 +163,7 @@ msgid ""
 "characters were removed."
 msgstr ""
 
-#: src/ui/CreateUser.qml:84
+#: src/ui/CreateUser.qml:82
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -171,39 +171,39 @@ msgid ""
 "lowercase."
 msgstr ""
 
-#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:203
-#, kde-format
-msgid "Standard"
-msgstr "Thông thường"
-
-#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:204
-#, kde-format
-msgid "Administrator"
-msgstr "Quản trị viên"
-
-#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:193
-#, kde-format
-msgid "Account type:"
-msgstr "Kiểu danh khoản:"
-
-#: src/ui/CreateUser.qml:102
+#: src/ui/CreateUser.qml:88
 #, kde-format
 msgid "Password:"
 msgstr "Mật khẩu:"
 
-#: src/ui/CreateUser.qml:107
+#: src/ui/CreateUser.qml:94
 #, kde-format
 msgid "Confirm password:"
 msgstr "Xác nhận mật khẩu:"
 
-#: src/ui/CreateUser.qml:129
+#: src/ui/CreateUser.qml:112 src/ui/UserDetailsPage.qml:220
+#, kde-format
+msgid "Account type:"
+msgstr "Kiểu danh khoản:"
+
+#: src/ui/CreateUser.qml:119 src/ui/UserDetailsPage.qml:228
+#, kde-format
+msgid "Standard"
+msgstr "Thông thường"
+
+#: src/ui/CreateUser.qml:123 src/ui/UserDetailsPage.qml:229
+#, kde-format
+msgid "Administrator"
+msgstr "Quản trị viên"
+
+#: src/ui/CreateUser.qml:132
 #, fuzzy, kde-format
 #| msgid "Create"
 msgctxt "@action:button Create a new user"
 msgid "Create"
 msgstr "Tạo"
 
-#: src/ui/CreateUser.qml:152
+#: src/ui/CreateUser.qml:148
 #, fuzzy, kde-format
 #| msgid "Cancel"
 msgctxt "@action:button Cancel creating new user"
@@ -404,15 +404,28 @@ msgstr "Vui lòng liên tục %1 ngón %2 vào cảm biến vân tay."
 msgid "Configure Fingerprints"
 msgstr "Cấu hình dấu vân tay"
 
-#: src/ui/FingerprintDialog.qml:39
+#: src/ui/FingerprintDialog.qml:37
 #, kde-format
 msgid "Add"
 msgstr "Thêm"
 
-#: src/ui/FingerprintDialog.qml:52
+#: src/ui/FingerprintDialog.qml:50
 #, kde-format
 msgid "Done"
 msgstr "Xong"
+
+#: src/ui/FingerprintDialog.qml:104
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Fingerprints can be used in place of a password when unlocking the screen "
+"and providing administrator permissions to applications and command-line "
+"programs that request them.<nl/><nl/>Logging into the system with your "
+"fingerprint is not yet supported."
+msgstr ""
+"Dấu vân tay có thể được dùng thay cho mật khẩu khi mở khoá màn hình và cấp "
+"quyền quản trị viên cho các ứng dụng và chương trình dòng lệnh có yêu cầu."
+"<nl/><nl/>Việc dùng dấu vân tay để đăng nhập vào hệ thống chưa được hỗ trợ."
 
 #: src/ui/FingerprintList.qml:47
 #, kde-format
@@ -429,26 +442,26 @@ msgstr "Xoá dấu vân tay"
 msgid "No fingerprints added"
 msgstr "Không thêm dấu vân tay nào"
 
-#: src/ui/main.qml:20
+#: src/ui/main.qml:19
 #, kde-format
 msgid "Users"
 msgstr ""
 
-#: src/ui/main.qml:31
+#: src/ui/main.qml:34
 #, fuzzy, kde-format
 #| msgid "Add New User"
 msgctxt "@action:button As in, 'add new user'"
 msgid "Add New…"
 msgstr "Thêm người dùng mới"
 
-#: src/ui/main.qml:32
+#: src/ui/main.qml:35
 #, fuzzy, kde-format
 #| msgid "Add New User"
 msgctxt "@action:button"
 msgid "Add New User…"
 msgstr "Thêm người dùng mới"
 
-#: src/ui/main.qml:137
+#: src/ui/main.qml:135
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Press Space to edit the user profile"
@@ -585,13 +598,13 @@ msgctxt "@action:button"
 msgid "Choose File…"
 msgstr "Chọn tệp…"
 
-#: src/ui/PicturesSheet.qml:140
+#: src/ui/PicturesSheet.qml:149
 #, kde-format
 msgctxt "@title"
 msgid "Choose a picture"
 msgstr "Chọn một ảnh"
 
-#: src/ui/PicturesSheet.qml:144
+#: src/ui/PicturesSheet.qml:153
 #, kde-format
 msgctxt ""
 "@option file type (mime type) for avif, bmp, gif, jp2, jpeg, jpg, pbm, pgm, "
@@ -603,32 +616,32 @@ msgid ""
 "pbm *.pgm *.png *.ppm *.tiff *.wbmp *.webp *.xbm *.xpm)"
 msgstr ""
 
-#: src/ui/PicturesSheet.qml:201
+#: src/ui/PicturesSheet.qml:202
 #, kde-format
 msgctxt "@action:button"
 msgid "Placeholder Icon"
 msgstr ""
 
-#: src/ui/PicturesSheet.qml:290
+#: src/ui/PicturesSheet.qml:291
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "User avatar placeholder icon"
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:114
+#: src/ui/UserDetailsPage.qml:113
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User Without Deleting Files?"
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:115
+#: src/ui/UserDetailsPage.qml:114
 #, fuzzy, kde-format
 #| msgid "Delete User…"
 msgctxt "@title:window"
 msgid "Delete Logged-In User?"
 msgstr "Xoá người dùng…"
 
-#: src/ui/UserDetailsPage.qml:117
+#: src/ui/UserDetailsPage.qml:116
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -637,7 +650,7 @@ msgid ""
 "may experience strange behaviors until they log out."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:118
+#: src/ui/UserDetailsPage.qml:117
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -645,19 +658,19 @@ msgid ""
 "in again, and they may experience strange behaviors until they log out."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:125
+#: src/ui/UserDetailsPage.qml:124
 #, fuzzy, kde-format
 #| msgid "Delete files"
 msgctxt "@action: button"
 msgid "Delete %1"
 msgstr "Xoá tệp"
 
-#: src/ui/UserDetailsPage.qml:144
+#: src/ui/UserDetailsPage.qml:160
 #, kde-format
 msgid "Change avatar"
 msgstr "Đổi hiện thân ảo"
 
-#: src/ui/UserDetailsPage.qml:185
+#: src/ui/UserDetailsPage.qml:193
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -665,7 +678,7 @@ msgid ""
 "another user to change this account’s username."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:186
+#: src/ui/UserDetailsPage.qml:194
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -673,7 +686,12 @@ msgid ""
 "out first."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:214
+#: src/ui/UserDetailsPage.qml:209
+#, kde-format
+msgid "Email address:"
+msgstr "Địa chỉ thư điện tử:"
+
+#: src/ui/UserDetailsPage.qml:236
 #, kde-format
 msgid ""
 "Cannot change the account type to Standard unless there is at least one "
@@ -681,51 +699,33 @@ msgid ""
 "become impossible or require the insecure use of the root password."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:222
-#, kde-format
-msgid "Email address:"
-msgstr "Địa chỉ thư điện tử:"
-
-#: src/ui/UserDetailsPage.qml:254
-#, kde-format
-msgid "Delete files"
-msgstr "Xoá tệp"
-
-#: src/ui/UserDetailsPage.qml:261
-#, kde-format
-msgid "Keep files"
-msgstr "Giữ tệp"
-
 #: src/ui/UserDetailsPage.qml:268
+#, kde-format
+msgid "Configure Fingerprint Authentication…"
+msgstr "Cấu hình xác thực bằng dấu vân tay..."
+
+#: src/ui/UserDetailsPage.qml:290
 #, kde-format
 msgid "Delete User…"
 msgstr "Xoá người dùng…"
 
-#: src/ui/UserDetailsPage.qml:274
+#: src/ui/UserDetailsPage.qml:300
+#, kde-format
+msgid "Keep files"
+msgstr "Giữ tệp"
+
+#: src/ui/UserDetailsPage.qml:307
+#, kde-format
+msgid "Delete files"
+msgstr "Xoá tệp"
+
+#: src/ui/UserDetailsPage.qml:315
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
 "Cannot delete yourself! Log out and then log in as another user to delete "
 "this user account."
 msgstr ""
-
-#: src/ui/UserDetailsPage.qml:286
-#, kde-format
-msgid "Configure Fingerprint Authentication…"
-msgstr "Cấu hình xác thực bằng dấu vân tay..."
-
-#: src/ui/UserDetailsPage.qml:318
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"Fingerprints can be used in place of a password when unlocking the screen "
-"and providing administrator permissions to applications and command-line "
-"programs that request them.<nl/><nl/>Logging into the system with your "
-"fingerprint is not yet supported."
-msgstr ""
-"Dấu vân tay có thể được dùng thay cho mật khẩu khi mở khoá màn hình và cấp "
-"quyền quản trị viên cho các ứng dụng và chương trình dòng lệnh có yêu cầu."
-"<nl/><nl/>Việc dùng dấu vân tay để đăng nhập vào hệ thống chưa được hỗ trợ."
 
 #: src/user.cpp:141
 #, kde-format

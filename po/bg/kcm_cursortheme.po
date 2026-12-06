@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcminput\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-16 00:46+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2026-06-14 21:30+0200\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -31,57 +31,57 @@ msgstr "Име на текущата тема на показалеца"
 msgid "Current pointer size"
 msgstr "Текущ размер на показалеца"
 
-#: kcmcursortheme.cpp:375
+#: kcmcursortheme.cpp:372
 #, kde-format
 msgid "Unable to create a temporary file."
 msgstr "Не може да се създаде временен файл."
 
-#: kcmcursortheme.cpp:386
+#: kcmcursortheme.cpp:383
 #, kde-format
 msgid "Unable to download the icon theme archive: %1"
 msgstr "Не може да се изтегли архивът с теми на иконите: %1"
 
-#: kcmcursortheme.cpp:400
+#: kcmcursortheme.cpp:397
 #, kde-format
 msgctxt "@info"
 msgid "Unable to open the icon theme archive."
 msgstr "Не може да се отвори архивът с теми на икони."
 
-#: kcmcursortheme.cpp:420
+#: kcmcursortheme.cpp:417
 #, kde-format
 msgid "The file is not a valid icon theme archive."
 msgstr "Файлът не е валиден архив на тема на икони."
 
-#: kcmcursortheme.cpp:427
+#: kcmcursortheme.cpp:424
 #, kde-format
 msgid "Failed to create 'icons' folder."
 msgstr "Създаването на папка  \"икони\" е неуспешно."
 
-#: kcmcursortheme.cpp:436
+#: kcmcursortheme.cpp:433
 #, kde-format
 msgid ""
 "A theme named %1 already exists in your icon theme folder. Do you want "
 "replace it with this one?"
 msgstr "Вече има тема с име „%1“. Искате ли да бъде презаписана?"
 
-#: kcmcursortheme.cpp:440
+#: kcmcursortheme.cpp:437
 #, kde-format
 msgid "Overwrite Theme?"
 msgstr "Презапис на тема?"
 
-#: kcmcursortheme.cpp:464
+#: kcmcursortheme.cpp:461
 #, kde-format
 msgid "Theme installed successfully."
 msgstr "Темата е инсталирана успешно."
 
 #. i18n: ectx: label, entry (cursorTimeout), group (BusyCursorSettings)
 #. i18n: ectx: label, entry (taskbarTimeout), group (TaskbarButtonSettings)
-#: launchfeedbacksettings.kcfg:19 launchfeedbacksettings.kcfg:33
+#: launchfeedbacksettings.kcfg:22 launchfeedbacksettings.kcfg:36
 #, kde-format
 msgid "Timeout in seconds"
 msgstr "Време за изчакване в секунди"
 
-#: plasma-apply-cursortheme.cpp:38
+#: plasma-apply-cursortheme.cpp:37
 #, kde-format
 msgid ""
 "This tool allows you to set the mouse pointer theme for the current Plasma "
@@ -92,7 +92,7 @@ msgstr ""
 "текущата Plasma сесия, без случайно да го зададете на този, който или не е "
 "на разположение, или който вече е зададен."
 
-#: plasma-apply-cursortheme.cpp:42
+#: plasma-apply-cursortheme.cpp:41
 #, kde-format
 msgid ""
 "The name of the pointer theme you wish to set for your current Plasma "
@@ -102,19 +102,19 @@ msgstr ""
 "на Plasma (посочването на пълен път, ще използва само последната част на "
 "пътя)"
 
-#: plasma-apply-cursortheme.cpp:43
+#: plasma-apply-cursortheme.cpp:42
 #, kde-format
 msgid ""
 "Show all the themes available on the system (and which is the current theme)"
 msgstr "Показване на всички налични теми на системата (и коя е текущата тема)"
 
-#: plasma-apply-cursortheme.cpp:44
+#: plasma-apply-cursortheme.cpp:43
 #, kde-format
 msgid "Use a specific size, rather than the theme default size"
 msgstr ""
 "Използване на определен размер, а не на размера по подразбиране на темата"
 
-#: plasma-apply-cursortheme.cpp:65
+#: plasma-apply-cursortheme.cpp:64
 #, kde-format
 msgid ""
 "The requested theme “%1” is already set as the theme for the current Plasma "
@@ -122,7 +122,7 @@ msgid ""
 msgstr ""
 "Заявената тема „%1“ вече е зададена като тема за текущата сесия на Plasma."
 
-#: plasma-apply-cursortheme.cpp:77
+#: plasma-apply-cursortheme.cpp:75
 #, kde-format
 msgid ""
 "Successfully applied the mouse pointer theme %1 to your current Plasma "
@@ -130,7 +130,7 @@ msgid ""
 msgstr ""
 "Успешно прилагане на тема на показалеца %1 към текущата сесия на Plasma"
 
-#: plasma-apply-cursortheme.cpp:79
+#: plasma-apply-cursortheme.cpp:77
 #, kde-format
 msgid ""
 "You have to restart the Plasma session for your newly applied mouse pointer "
@@ -139,7 +139,7 @@ msgstr ""
 "Трябва да рестартирате сесията на Plasma, за да се покаже правилно новата "
 "тема на показалеца на мишката."
 
-#: plasma-apply-cursortheme.cpp:89
+#: plasma-apply-cursortheme.cpp:87
 #, kde-format
 msgid ""
 "Could not find theme “%1”. The theme should be one of the following options: "
@@ -147,35 +147,35 @@ msgid ""
 msgstr ""
 "Не може да се намери тема „%1“. Темата трябва да има следните опции: %2"
 
-#: plasma-apply-cursortheme.cpp:97
+#: plasma-apply-cursortheme.cpp:95
 #, kde-format
 msgid "You have the following mouse pointer themes on your system:"
 msgstr "Имате следните теми на показалеца на мишката на вашата система:"
 
-#: plasma-apply-cursortheme.cpp:102
+#: plasma-apply-cursortheme.cpp:100
 #, kde-format
 msgid "(Current theme for this Plasma session)"
 msgstr "(Текуща тема за тази сесия на Plasma)"
 
-#: ui/Delegate.qml:48
+#: ui/Delegate.qml:51
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove pointer theme"
 msgstr "Премахване на тема с показалци"
 
-#: ui/Delegate.qml:50
+#: ui/Delegate.qml:53
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete the active pointer theme"
 msgstr "Не може да се изтрие активната тема на показалеца"
 
-#: ui/Delegate.qml:52
+#: ui/Delegate.qml:55
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete system-installed pointer themes"
 msgstr "Не може да се изтрие системна тема с показалци"
 
-#: ui/Delegate.qml:60
+#: ui/Delegate.qml:63
 #, kde-format
 msgid "Don’t delete this pointer theme"
 msgstr "Да не се изтрива тази тема с показалци"
@@ -194,55 +194,62 @@ msgstr ""
 "Конфигуриране на анимациите, които се възпроизвеждат по време на "
 "стартирането на дадено приложение."
 
-#: ui/LaunchFeedbackDialog.qml:49
+#: ui/LaunchFeedbackDialog.qml:50
 #, kde-format
 msgctxt "@label"
 msgid "Pointer feedback:"
 msgstr "Обратна връзка на показалеца:"
 
-#: ui/LaunchFeedbackDialog.qml:50
+#: ui/LaunchFeedbackDialog.qml:51
 #, kde-format
 msgctxt "@option:radio No pointer feedback when launching apps"
 msgid "None"
 msgstr "Без"
 
-#: ui/LaunchFeedbackDialog.qml:59
+#: ui/LaunchFeedbackDialog.qml:60
 #, kde-format
 msgctxt "@option:radio"
 msgid "Static"
 msgstr "Статична икона"
 
-#: ui/LaunchFeedbackDialog.qml:68
+#: ui/LaunchFeedbackDialog.qml:69
 #, kde-format
 msgctxt "@option:radio"
 msgid "Blinking"
 msgstr "Мигаща икона"
 
-#: ui/LaunchFeedbackDialog.qml:77
+#: ui/LaunchFeedbackDialog.qml:78
 #, kde-format
 msgctxt "@option:radio"
 msgid "Bouncing"
 msgstr "Подскачаща икона"
 
-#: ui/LaunchFeedbackDialog.qml:92
+#: ui/LaunchFeedbackDialog.qml:93
+#, kde-format
+msgctxt ""
+"@option:radio a spinning busy indicator graphic from the pointer theme"
+msgid "Busy spinner"
+msgstr ""
+
+#: ui/LaunchFeedbackDialog.qml:109
 #, kde-format
 msgctxt "@label"
 msgid "Task Manager feedback:"
 msgstr "Диспечер на задачи обратна връзка:"
 
-#: ui/LaunchFeedbackDialog.qml:94
+#: ui/LaunchFeedbackDialog.qml:111
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable animation"
 msgstr "Активиране на анимация"
 
-#: ui/LaunchFeedbackDialog.qml:113
+#: ui/LaunchFeedbackDialog.qml:130
 #, kde-format
 msgctxt "@label"
 msgid "Stop animations after:"
 msgstr "Спиране на анимациите след:"
 
-#: ui/LaunchFeedbackDialog.qml:127 ui/LaunchFeedbackDialog.qml:139
+#: ui/LaunchFeedbackDialog.qml:144 ui/LaunchFeedbackDialog.qml:156
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"

@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-20 00:46+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2024-10-16 19:01+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -40,6 +40,25 @@ msgid "Your emails"
 msgstr ""
 "kim.enkovaara@iki.fi,eleknader@phnet.fi,teemu.rytilahti@kde-fi.org,ilpo@iki."
 "fi,lliehu@kolumbus.fi"
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#, kde-format
+msgctxt "@title:notification"
+msgid "Cannot Restart"
+msgstr ""
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#, fuzzy, kde-format
+#| msgid "Shut Down"
+msgctxt "@title:notification"
+msgid "Cannot Shut Down"
+msgstr "Sammuta"
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
+#, kde-format
+msgctxt "@info:status"
+msgid "An unknown application is currently preventing it."
+msgstr ""
 
 #: logout.cpp:260
 #, kde-format
@@ -101,13 +120,13 @@ msgstr "Palauttaa tallennetun käyttäjän istunnon, jos mahdollista"
 msgid "Also allow remote connections"
 msgstr "Salli myös etäyhteydet"
 
-#: server.cpp:764
+#: server.cpp:757
 #, kde-format
 msgctxt "@label an unknown executable is using resources"
 msgid "[unknown]"
 msgstr "[tuntematon]"
 
-#: server.cpp:787
+#: server.cpp:780
 #, kde-kuit-format
 msgctxt "@label notification; %1 is a list of executables"
 msgid ""
@@ -119,7 +138,7 @@ msgstr ""
 "ovat lopussa. Niitä kuluttavat eniten seuraavat kolme:\n"
 "%1"
 
-#: server.cpp:1042
+#: server.cpp:1035
 #, kde-kuit-format
 msgctxt "@label notification; %1 is an executable name"
 msgid ""
@@ -182,9 +201,6 @@ msgstr ""
 
 #~ msgid "Log Out"
 #~ msgstr "Kirjaudu ulos"
-
-#~ msgid "Shut Down"
-#~ msgstr "Sammuta"
 
 #~ msgid "Reboot"
 #~ msgstr "Käynnistä uudelleen"

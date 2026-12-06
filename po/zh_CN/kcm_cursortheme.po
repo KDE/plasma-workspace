@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-16 00:46+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -29,57 +29,57 @@ msgstr "当前指针主题名称"
 msgid "Current pointer size"
 msgstr "当前指针大小"
 
-#: kcmcursortheme.cpp:375
+#: kcmcursortheme.cpp:372
 #, kde-format
 msgid "Unable to create a temporary file."
 msgstr "无法创建临时文件。"
 
-#: kcmcursortheme.cpp:386
+#: kcmcursortheme.cpp:383
 #, kde-format
 msgid "Unable to download the icon theme archive: %1"
 msgstr "无法下载图标主题压缩文件：%1"
 
-#: kcmcursortheme.cpp:400
+#: kcmcursortheme.cpp:397
 #, kde-format
 msgctxt "@info"
 msgid "Unable to open the icon theme archive."
 msgstr "无法打开图标主题压缩文件。"
 
-#: kcmcursortheme.cpp:420
+#: kcmcursortheme.cpp:417
 #, kde-format
 msgid "The file is not a valid icon theme archive."
 msgstr "文件不是一个有效的图标主题压缩文件。"
 
-#: kcmcursortheme.cpp:427
+#: kcmcursortheme.cpp:424
 #, kde-format
 msgid "Failed to create 'icons' folder."
 msgstr "无法创建“icons”文件夹。"
 
-#: kcmcursortheme.cpp:436
+#: kcmcursortheme.cpp:433
 #, kde-format
 msgid ""
 "A theme named %1 already exists in your icon theme folder. Do you want "
 "replace it with this one?"
 msgstr "您的图标主题文件夹中已存在名为 %1 的主题。您想要用此主题替换它吗？"
 
-#: kcmcursortheme.cpp:440
+#: kcmcursortheme.cpp:437
 #, kde-format
 msgid "Overwrite Theme?"
 msgstr "覆盖主题吗？"
 
-#: kcmcursortheme.cpp:464
+#: kcmcursortheme.cpp:461
 #, kde-format
 msgid "Theme installed successfully."
 msgstr "主题安装成功。"
 
 #. i18n: ectx: label, entry (cursorTimeout), group (BusyCursorSettings)
 #. i18n: ectx: label, entry (taskbarTimeout), group (TaskbarButtonSettings)
-#: launchfeedbacksettings.kcfg:19 launchfeedbacksettings.kcfg:33
+#: launchfeedbacksettings.kcfg:22 launchfeedbacksettings.kcfg:36
 #, kde-format
 msgid "Timeout in seconds"
 msgstr "超时秒数"
 
-#: plasma-apply-cursortheme.cpp:38
+#: plasma-apply-cursortheme.cpp:37
 #, kde-format
 msgid ""
 "This tool allows you to set the mouse pointer theme for the current Plasma "
@@ -89,7 +89,7 @@ msgstr ""
 "此工具用于设置当前 Plasma 会话的鼠标指针主题，并避免将其设置为不可用的或已经"
 "设置的主题。"
 
-#: plasma-apply-cursortheme.cpp:42
+#: plasma-apply-cursortheme.cpp:41
 #, kde-format
 msgid ""
 "The name of the pointer theme you wish to set for your current Plasma "
@@ -98,74 +98,74 @@ msgstr ""
 "您想要为当前 Plasma 会话设置的鼠标指针主题的名称 (传递完整路径时将只使用路径"
 "的最后一部分)"
 
-#: plasma-apply-cursortheme.cpp:43
+#: plasma-apply-cursortheme.cpp:42
 #, kde-format
 msgid ""
 "Show all the themes available on the system (and which is the current theme)"
 msgstr "显示系统的所有可用主题 (含当前主题)"
 
-#: plasma-apply-cursortheme.cpp:44
+#: plasma-apply-cursortheme.cpp:43
 #, kde-format
 msgid "Use a specific size, rather than the theme default size"
 msgstr "使用指定的大小，而不是主题的默认大小"
 
-#: plasma-apply-cursortheme.cpp:65
+#: plasma-apply-cursortheme.cpp:64
 #, kde-format
 msgid ""
 "The requested theme “%1” is already set as the theme for the current Plasma "
 "session."
 msgstr "请求的主题“%1”已经是当前的 Plasma 会话的主题。"
 
-#: plasma-apply-cursortheme.cpp:77
+#: plasma-apply-cursortheme.cpp:75
 #, kde-format
 msgid ""
 "Successfully applied the mouse pointer theme %1 to your current Plasma "
 "session"
 msgstr "成功应用鼠标指针主题 %1 到当前 Plasma 会话"
 
-#: plasma-apply-cursortheme.cpp:79
+#: plasma-apply-cursortheme.cpp:77
 #, kde-format
 msgid ""
 "You have to restart the Plasma session for your newly applied mouse pointer "
 "theme to display correctly."
 msgstr "为了使刚刚应用的鼠标指针主题能够正确显示，您必须重启 Plasma 会话。"
 
-#: plasma-apply-cursortheme.cpp:89
+#: plasma-apply-cursortheme.cpp:87
 #, kde-format
 msgid ""
 "Could not find theme “%1”. The theme should be one of the following options: "
 "%2"
 msgstr "无法找到主题“%1”。主题应当是以下选项之一：%2"
 
-#: plasma-apply-cursortheme.cpp:97
+#: plasma-apply-cursortheme.cpp:95
 #, kde-format
 msgid "You have the following mouse pointer themes on your system:"
 msgstr "您的系统已安装以下鼠标指针主题："
 
-#: plasma-apply-cursortheme.cpp:102
+#: plasma-apply-cursortheme.cpp:100
 #, kde-format
 msgid "(Current theme for this Plasma session)"
 msgstr "(此 Plasma 会话的当前主题)"
 
-#: ui/Delegate.qml:48
+#: ui/Delegate.qml:51
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove pointer theme"
 msgstr "移除指针主题"
 
-#: ui/Delegate.qml:50
+#: ui/Delegate.qml:53
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete the active pointer theme"
 msgstr "无法删除已激活的指针主题"
 
-#: ui/Delegate.qml:52
+#: ui/Delegate.qml:55
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete system-installed pointer themes"
 msgstr "无法删除系统安装的指针主题"
 
-#: ui/Delegate.qml:60
+#: ui/Delegate.qml:63
 #, kde-format
 msgid "Don’t delete this pointer theme"
 msgstr "不要删除此指针主题"
@@ -182,55 +182,62 @@ msgctxt "@info:usagetip"
 msgid "Configure the animations played while an application is launching."
 msgstr "配置应用程序启动时的动效。"
 
-#: ui/LaunchFeedbackDialog.qml:49
+#: ui/LaunchFeedbackDialog.qml:50
 #, kde-format
 msgctxt "@label"
 msgid "Pointer feedback:"
 msgstr "指针反馈："
 
-#: ui/LaunchFeedbackDialog.qml:50
+#: ui/LaunchFeedbackDialog.qml:51
 #, kde-format
 msgctxt "@option:radio No pointer feedback when launching apps"
 msgid "None"
 msgstr "无"
 
-#: ui/LaunchFeedbackDialog.qml:59
+#: ui/LaunchFeedbackDialog.qml:60
 #, kde-format
 msgctxt "@option:radio"
 msgid "Static"
 msgstr "静止"
 
-#: ui/LaunchFeedbackDialog.qml:68
+#: ui/LaunchFeedbackDialog.qml:69
 #, kde-format
 msgctxt "@option:radio"
 msgid "Blinking"
 msgstr "闪烁"
 
-#: ui/LaunchFeedbackDialog.qml:77
+#: ui/LaunchFeedbackDialog.qml:78
 #, kde-format
 msgctxt "@option:radio"
 msgid "Bouncing"
 msgstr "跳动"
 
-#: ui/LaunchFeedbackDialog.qml:92
+#: ui/LaunchFeedbackDialog.qml:93
+#, kde-format
+msgctxt ""
+"@option:radio a spinning busy indicator graphic from the pointer theme"
+msgid "Busy spinner"
+msgstr ""
+
+#: ui/LaunchFeedbackDialog.qml:109
 #, kde-format
 msgctxt "@label"
 msgid "Task Manager feedback:"
 msgstr "任务管理器动效："
 
-#: ui/LaunchFeedbackDialog.qml:94
+#: ui/LaunchFeedbackDialog.qml:111
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable animation"
 msgstr "启用动效"
 
-#: ui/LaunchFeedbackDialog.qml:113
+#: ui/LaunchFeedbackDialog.qml:130
 #, kde-format
 msgctxt "@label"
 msgid "Stop animations after:"
 msgstr "动效持续时间："
 
-#: ui/LaunchFeedbackDialog.qml:127 ui/LaunchFeedbackDialog.qml:139
+#: ui/LaunchFeedbackDialog.qml:144 ui/LaunchFeedbackDialog.qml:156
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"

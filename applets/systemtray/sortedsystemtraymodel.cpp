@@ -7,6 +7,7 @@
 #include "sortedsystemtraymodel.h"
 #include "debug.h"
 #include "systemtraymodel.h"
+#include "systemtraysettings.h"
 
 #include <QList>
 
@@ -18,86 +19,84 @@ static const QList<QString> s_categoryOrder = {
     QStringLiteral("Hardware"),
 };
 
-SortedSystemTrayModel::SortedSystemTrayModel(SortingType sorting, QObject *parent)
+SortedSystemTrayModel::SortedSystemTrayModel(QPointer<SystemTraySettings> settings, QObject *parent)
     : QSortFilterProxyModel(parent)
-    , m_sorting(sorting)
+    , m_settings(settings)
 {
     setSortLocaleAware(true);
     sort(0);
+
+    if (m_settings) {
+        connect(m_settings.data(), &SystemTraySettings::itemOrderChanged, this, &SortedSystemTrayModel::invalidate);
+    }
 }
 
 bool SortedSystemTrayModel::lessThan(const QModelIndex &left, const QModelIndex &right) const
 {
-    switch (m_sorting) {
-    case SortedSystemTrayModel::SortingType::ConfigurationPage:
-        return lessThanConfigurationPage(left, right);
-    case SortedSystemTrayModel::SortingType::SystemTray:
-        return lessThanSystemTray(left, right);
-    }
-
-    return QSortFilterProxyModel::lessThan(left, right);
+    return compare(left, right, m_settings && m_settings->isManualItemOrder() ? m_settings->itemOrder() : QStringList()) < 0;
 }
 
-bool SortedSystemTrayModel::lessThanConfigurationPage(const QModelIndex &left, const QModelIndex &right) const
+int SortedSystemTrayModel::compare(const QModelIndex &left, const QModelIndex &right, const QStringList &order)
 {
-    const int categoriesComparison = compareCategoriesAlphabetically(left, right);
-    if (categoriesComparison == 0) {
-        return QSortFilterProxyModel::lessThan(left, right);
+    if (!order.isEmpty()) {
+        const int leftIndex = orderIndex(left, order);
+        const int rightIndex = orderIndex(right, order);
+        if (leftIndex != -1 && rightIndex != -1) {
+            return leftIndex - rightIndex;
+        }
+        if (leftIndex != -1 || rightIndex != -1) {
+            return leftIndex != -1 ? -1 : 1;
+        }
     } else {
-        return categoriesComparison < 0;
+        const bool leftIsNotifications = left.data(static_cast<int>(BaseModel::BaseRole::ItemId)).toString() == QLatin1String("org.kde.plasma.notifications");
+        const bool rightIsNotifications = right.data(static_cast<int>(BaseModel::BaseRole::ItemId)).toString() == QLatin1String("org.kde.plasma.notifications");
+        if (leftIsNotifications != rightIsNotifications) {
+            return leftIsNotifications ? -1 : 1;
+        }
     }
+
+    return compareByCategory(left, right);
 }
 
-bool SortedSystemTrayModel::lessThanSystemTray(const QModelIndex &left, const QModelIndex &right) const
+int SortedSystemTrayModel::compareByCategory(const QModelIndex &left, const QModelIndex &right)
 {
-    QVariant itemIdLeft = left.data(static_cast<int>(BaseModel::BaseRole::ItemId));
-    QVariant itemIdRight = right.data(static_cast<int>(BaseModel::BaseRole::ItemId));
-    if (itemIdRight.toString() == QLatin1String("org.kde.plasma.notifications")) {
-        // return false when at least right is "org.kde.plasma.notifications"
-        return false;
-    } else if (itemIdLeft.toString() == QLatin1String("org.kde.plasma.notifications")) {
-        // return true when only left is "org.kde.plasma.notifications"
-        return true;
+    const int categoriesComparison = s_categoryOrder.indexOf(category(left)) - s_categoryOrder.indexOf(category(right));
+    if (categoriesComparison != 0) {
+        return categoriesComparison;
     }
 
-    const int categoriesComparison = compareCategoriesOrderly(left, right);
-    if (categoriesComparison == 0) {
-        return QSortFilterProxyModel::lessThan(left, right);
-    } else {
-        return categoriesComparison < 0;
-    }
+    return QString::localeAwareCompare(left.data(Qt::DisplayRole).toString(), right.data(Qt::DisplayRole).toString());
 }
 
-int SortedSystemTrayModel::compareCategoriesAlphabetically(const QModelIndex &left, const QModelIndex &right) const
+QString SortedSystemTrayModel::category(const QModelIndex &index)
 {
-    QVariant leftData = left.data(static_cast<int>(BaseModel::BaseRole::Category));
-    QString leftCategory = leftData.isNull() ? QStringLiteral("UnknownCategory") : leftData.toString();
-
-    QVariant rightData = right.data(static_cast<int>(BaseModel::BaseRole::Category));
-    QString rightCategory = rightData.isNull() ? QStringLiteral("UnknownCategory") : rightData.toString();
-
-    return QString::localeAwareCompare(leftCategory, rightCategory);
+    const QString category = index.data(static_cast<int>(BaseModel::BaseRole::Category)).toString();
+    return s_categoryOrder.contains(category) ? category : QStringLiteral("UnknownCategory");
 }
 
-int SortedSystemTrayModel::compareCategoriesOrderly(const QModelIndex &left, const QModelIndex &right) const
+int SortedSystemTrayModel::orderIndex(const QModelIndex &index, const QStringList &order)
 {
-    QVariant leftData = left.data(static_cast<int>(BaseModel::BaseRole::Category));
-    QString leftCategory = leftData.isNull() ? QStringLiteral("UnknownCategory") : leftData.toString();
-
-    QVariant rightData = right.data(static_cast<int>(BaseModel::BaseRole::Category));
-    QString rightCategory = rightData.isNull() ? QStringLiteral("UnknownCategory") : rightData.toString();
-
-    int leftIndex = s_categoryOrder.indexOf(leftCategory);
-    if (leftIndex == -1) {
-        leftIndex = s_categoryOrder.indexOf(QStringLiteral("UnknownCategory"));
+    const QString itemId = index.data(static_cast<int>(BaseModel::BaseRole::ItemId)).toString();
+    if (itemId.isEmpty()) {
+        return -1;
     }
 
-    int rightIndex = s_categoryOrder.indexOf(rightCategory);
-    if (rightIndex == -1) {
-        rightIndex = s_categoryOrder.indexOf(QStringLiteral("UnknownCategory"));
+    int occurrence = 0;
+    for (int row = 0; row < index.row(); ++row) {
+        if (index.model()->index(row, 0, index.parent()).data(static_cast<int>(BaseModel::BaseRole::ItemId)).toString() == itemId) {
+            ++occurrence;
+        }
     }
 
-    return leftIndex - rightIndex;
+    int orderIndex = -1;
+    for (int seen = 0; seen <= occurrence; ++seen) {
+        orderIndex = order.indexOf(itemId, orderIndex + 1);
+        if (orderIndex == -1) {
+            break;
+        }
+    }
+
+    return orderIndex;
 }
 
 #include "moc_sortedsystemtraymodel.cpp"

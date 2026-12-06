@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-16 00:46+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2024-12-20 21:54+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -33,34 +33,34 @@ msgstr "वर्तमान कर्सर विषयस्य नाम"
 msgid "Current pointer size"
 msgstr "वर्तमान कर्सर आकार"
 
-#: kcmcursortheme.cpp:375
+#: kcmcursortheme.cpp:372
 #, kde-format
 msgid "Unable to create a temporary file."
 msgstr "अस्थायीसञ्चिकां निर्मातुं असमर्थः ।"
 
-#: kcmcursortheme.cpp:386
+#: kcmcursortheme.cpp:383
 #, kde-format
 msgid "Unable to download the icon theme archive: %1"
 msgstr "चिह्नविषयसङ्ग्रहं डाउनलोड् कर्तुं असमर्थः: %1"
 
-#: kcmcursortheme.cpp:400
+#: kcmcursortheme.cpp:397
 #, fuzzy, kde-format
 #| msgid "Unable to download the icon theme archive: %1"
 msgctxt "@info"
 msgid "Unable to open the icon theme archive."
 msgstr "चिह्नविषयसङ्ग्रहं डाउनलोड् कर्तुं असमर्थः: %1"
 
-#: kcmcursortheme.cpp:420
+#: kcmcursortheme.cpp:417
 #, kde-format
 msgid "The file is not a valid icon theme archive."
 msgstr "सञ्चिका वैधः चिह्नविषयसङ्ग्रहः नास्ति ।"
 
-#: kcmcursortheme.cpp:427
+#: kcmcursortheme.cpp:424
 #, kde-format
 msgid "Failed to create 'icons' folder."
 msgstr "'icons' पुटस्य निर्माणे असफलम् ।"
 
-#: kcmcursortheme.cpp:436
+#: kcmcursortheme.cpp:433
 #, kde-format
 msgid ""
 "A theme named %1 already exists in your icon theme folder. Do you want "
@@ -69,24 +69,24 @@ msgstr ""
 "%1 इति नामकं विषयवस्तु भवतः चिह्नविषयपुटे पूर्वमेव विद्यते । किं भवन्तः तस्य स्थाने एतेन "
 "प्रतिस्थापयितुं इच्छन्ति ?"
 
-#: kcmcursortheme.cpp:440
+#: kcmcursortheme.cpp:437
 #, kde-format
 msgid "Overwrite Theme?"
 msgstr "विषयं अधिलिखयतु?"
 
-#: kcmcursortheme.cpp:464
+#: kcmcursortheme.cpp:461
 #, kde-format
 msgid "Theme installed successfully."
 msgstr "विषयः सफलतया संस्थापितः।"
 
 #. i18n: ectx: label, entry (cursorTimeout), group (BusyCursorSettings)
 #. i18n: ectx: label, entry (taskbarTimeout), group (TaskbarButtonSettings)
-#: launchfeedbacksettings.kcfg:19 launchfeedbacksettings.kcfg:33
+#: launchfeedbacksettings.kcfg:22 launchfeedbacksettings.kcfg:36
 #, kde-format
 msgid "Timeout in seconds"
 msgstr "सेकेण्ड् मध्ये समयसमाप्तिः"
 
-#: plasma-apply-cursortheme.cpp:38
+#: plasma-apply-cursortheme.cpp:37
 #, fuzzy, kde-format
 #| msgid ""
 #| "This tool allows you to set the mouse cursor theme for the current Plasma "
@@ -100,7 +100,7 @@ msgstr ""
 "एतत् साधनं वर्तमानप्लाज्मासत्रस्य कृते मूषकस्य कर्सरविषयं सेट् कर्तुं शक्नोति, आकस्मिकतया एकं वा "
 "सेट् न कृत्वा यत् वा उपलब्धं नास्ति, अथवा यत् पूर्वमेव सेट् कृतम् अस्ति"
 
-#: plasma-apply-cursortheme.cpp:42
+#: plasma-apply-cursortheme.cpp:41
 #, fuzzy, kde-format
 #| msgid ""
 #| "The name of the cursor theme you wish to set for your current Plasma "
@@ -112,18 +112,18 @@ msgstr ""
 "यस्य कर्सर-विषयस्य नाम भवान् स्वस्य वर्तमान-प्लाज्मा-सत्रस्य कृते सेट् कर्तुम् इच्छति (पूर्णमार्गं "
 "पारयन् केवलं मार्गस्य अन्तिमभागस्य उपयोगं करिष्यति)"
 
-#: plasma-apply-cursortheme.cpp:43
+#: plasma-apply-cursortheme.cpp:42
 #, kde-format
 msgid ""
 "Show all the themes available on the system (and which is the current theme)"
 msgstr "प्रणाल्यां उपलभ्यमानानि सर्वाणि विषयाणि दर्शयन्तु (वर्तमानः विषयः च कः)"
 
-#: plasma-apply-cursortheme.cpp:44
+#: plasma-apply-cursortheme.cpp:43
 #, kde-format
 msgid "Use a specific size, rather than the theme default size"
 msgstr "विषयस्य पूर्वनिर्धारित आकारस्य अपेक्षया, विशिष्टस्य आकारस्य उपयोगं कुर्वन्तु"
 
-#: plasma-apply-cursortheme.cpp:65
+#: plasma-apply-cursortheme.cpp:64
 #, fuzzy, kde-format
 #| msgid ""
 #| "The requested theme \"%1\" is already set as the theme for the current "
@@ -133,7 +133,7 @@ msgid ""
 "session."
 msgstr "अनुरोधितः विषयः \"%1\" पूर्वमेव वर्तमानप्लाज्मासत्रस्य विषयवस्तुरूपेण सेट् कृतः अस्ति ।"
 
-#: plasma-apply-cursortheme.cpp:77
+#: plasma-apply-cursortheme.cpp:75
 #, fuzzy, kde-format
 #| msgid ""
 #| "Successfully applied the mouse cursor theme %1 to your current Plasma "
@@ -143,7 +143,7 @@ msgid ""
 "session"
 msgstr "भवतः वर्तमानप्लाज्मासत्रे %1 इति मूषकस्य कर्सरविषयं सफलतया प्रयुक्तम्"
 
-#: plasma-apply-cursortheme.cpp:79
+#: plasma-apply-cursortheme.cpp:77
 #, fuzzy, kde-format
 #| msgid ""
 #| "You have to restart the Plasma session for your newly applied mouse "
@@ -155,7 +155,7 @@ msgstr ""
 "भवद्भिः स्वस्य नवप्रयुक्तस्य मूषककर्सरविषयस्य कृते Plasma सत्रं पुनः आरभ्यतव्यं यत् सम्यक् "
 "प्रदर्शयितुं शक्यते ।"
 
-#: plasma-apply-cursortheme.cpp:89
+#: plasma-apply-cursortheme.cpp:87
 #, fuzzy, kde-format
 #| msgid ""
 #| "Could not find theme \"%1\". The theme should be one of the following "
@@ -165,39 +165,39 @@ msgid ""
 "%2"
 msgstr "\"%1\" इति विषयः न लब्धः । विषयः निम्नलिखितविकल्पेषु अन्यतमः भवेत्: %2"
 
-#: plasma-apply-cursortheme.cpp:97
+#: plasma-apply-cursortheme.cpp:95
 #, fuzzy, kde-format
 #| msgid "You have the following mouse cursor themes on your system:"
 msgid "You have the following mouse pointer themes on your system:"
 msgstr "भवतः प्रणाल्यां निम्नलिखितमूषककर्सरविषयाणि सन्ति ।"
 
-#: plasma-apply-cursortheme.cpp:102
+#: plasma-apply-cursortheme.cpp:100
 #, kde-format
 msgid "(Current theme for this Plasma session)"
 msgstr "(अस्य प्लाज्मा सत्रस्य वर्तमानः विषयः)"
 
-#: ui/Delegate.qml:48
+#: ui/Delegate.qml:51
 #, fuzzy, kde-format
 #| msgid "Restore Cursor Theme"
 msgctxt "@info:tooltip"
 msgid "Remove pointer theme"
 msgstr "कर्सर विषयवस्तु पुनःस्थापयन्तु"
 
-#: ui/Delegate.qml:50
+#: ui/Delegate.qml:53
 #, fuzzy, kde-format
 #| msgid "Name of the current cursor theme"
 msgctxt "@info:tooltip"
 msgid "Cannot delete the active pointer theme"
 msgstr "वर्तमान कर्सर विषयस्य नाम"
 
-#: ui/Delegate.qml:52
+#: ui/Delegate.qml:55
 #, fuzzy, kde-format
 #| msgid "Name of the current cursor theme"
 msgctxt "@info:tooltip"
 msgid "Cannot delete system-installed pointer themes"
 msgstr "वर्तमान कर्सर विषयस्य नाम"
 
-#: ui/Delegate.qml:60
+#: ui/Delegate.qml:63
 #, fuzzy, kde-format
 #| msgid "Name of the current cursor theme"
 msgid "Don’t delete this pointer theme"
@@ -215,7 +215,7 @@ msgctxt "@info:usagetip"
 msgid "Configure the animations played while an application is launching."
 msgstr "अनुप्रयोगस्य प्रारम्भकाले वाद्यमानानि एनिमेशन्स् विन्यस्यताम् ।"
 
-#: ui/LaunchFeedbackDialog.qml:49
+#: ui/LaunchFeedbackDialog.qml:50
 #, fuzzy, kde-format
 #| msgctxt "@label"
 #| msgid "Cursor feedback:"
@@ -223,7 +223,7 @@ msgctxt "@label"
 msgid "Pointer feedback:"
 msgstr "कर्सर प्रतिक्रिया :"
 
-#: ui/LaunchFeedbackDialog.qml:50
+#: ui/LaunchFeedbackDialog.qml:51
 #, fuzzy, kde-format
 #| msgctxt "@option:radio No cursor feedback when launching apps"
 #| msgid "None"
@@ -231,43 +231,50 @@ msgctxt "@option:radio No pointer feedback when launching apps"
 msgid "None"
 msgstr "न कश्चित्"
 
-#: ui/LaunchFeedbackDialog.qml:59
+#: ui/LaunchFeedbackDialog.qml:60
 #, kde-format
 msgctxt "@option:radio"
 msgid "Static"
 msgstr "स्थिरः"
 
-#: ui/LaunchFeedbackDialog.qml:68
+#: ui/LaunchFeedbackDialog.qml:69
 #, kde-format
 msgctxt "@option:radio"
 msgid "Blinking"
 msgstr "निमिषमाणः"
 
-#: ui/LaunchFeedbackDialog.qml:77
+#: ui/LaunchFeedbackDialog.qml:78
 #, kde-format
 msgctxt "@option:radio"
 msgid "Bouncing"
 msgstr "उच्छ्वासः"
 
-#: ui/LaunchFeedbackDialog.qml:92
+#: ui/LaunchFeedbackDialog.qml:93
+#, kde-format
+msgctxt ""
+"@option:radio a spinning busy indicator graphic from the pointer theme"
+msgid "Busy spinner"
+msgstr ""
+
+#: ui/LaunchFeedbackDialog.qml:109
 #, kde-format
 msgctxt "@label"
 msgid "Task Manager feedback:"
 msgstr "कार्यप्रबन्धकस्य प्रतिक्रियाः"
 
-#: ui/LaunchFeedbackDialog.qml:94
+#: ui/LaunchFeedbackDialog.qml:111
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable animation"
 msgstr "एनिमेशनं सक्षमं कुर्वन्तु"
 
-#: ui/LaunchFeedbackDialog.qml:113
+#: ui/LaunchFeedbackDialog.qml:130
 #, kde-format
 msgctxt "@label"
 msgid "Stop animations after:"
 msgstr "ततः परं एनिमेशनं स्थगयन्तु:"
 
-#: ui/LaunchFeedbackDialog.qml:127 ui/LaunchFeedbackDialog.qml:139
+#: ui/LaunchFeedbackDialog.qml:144 ui/LaunchFeedbackDialog.qml:156
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"

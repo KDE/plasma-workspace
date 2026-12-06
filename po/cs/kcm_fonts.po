@@ -3,21 +3,22 @@
 # SPDX-FileCopyrightText: 2010, 2011, 2012, 2013, 2014, 2017, 2018, 2019, 2020, 2026 Vít Pelčák <vit@pelcak.org>
 # Tomáš Chvátal <tomas.chvatal@gmail.com>, 2013.
 # SPDX-FileCopyrightText: 2021, 2023, 2025 Vit Pelcak <vit@pelcak.org>
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmfonts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-14 00:46+0000\n"
-"PO-Revision-Date: 2026-03-13 14:06+0100\n"
-"Last-Translator:  Vít Pelčák <vit@pelcak.org>\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"PO-Revision-Date: 2026-12-04 02:06+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #. i18n: ectx: label, entry (font), group (General)
 #: fontssettings.kcfg:9
@@ -55,69 +56,69 @@ msgstr "Písmo nabídky"
 msgid "Window title font"
 msgstr "Písmo titulku okna"
 
-#: kxftconfig.cpp:454
+#: kxftconfig.cpp:453
 #, kde-format
 msgctxt "use system subpixel setting"
 msgid "Vendor default"
 msgstr "Výchozí hodnota"
 
-#: kxftconfig.cpp:456
+#: kxftconfig.cpp:455
 #, kde-format
 msgctxt "no subpixel rendering"
 msgid "None"
 msgstr "Nic"
 
-#: kxftconfig.cpp:458
+#: kxftconfig.cpp:457
 #, kde-format
 msgid "RGB"
 msgstr "RGB"
 
-#: kxftconfig.cpp:460
+#: kxftconfig.cpp:459
 #, kde-format
 msgid "BGR"
 msgstr "BGR"
 
-#: kxftconfig.cpp:462
+#: kxftconfig.cpp:461
 #, kde-format
 msgid "Vertical RGB"
 msgstr "Svislý RGB"
 
-#: kxftconfig.cpp:464
+#: kxftconfig.cpp:463
 #, kde-format
 msgid "Vertical BGR"
 msgstr "Svislý BGR"
 
-#: kxftconfig.cpp:492
+#: kxftconfig.cpp:491
 #, kde-format
 msgctxt "use system hinting settings"
 msgid "Vendor default"
 msgstr "Výchozí hodnota"
 
-#: kxftconfig.cpp:494
+#: kxftconfig.cpp:493
 #, kde-format
 msgctxt "medium hinting"
 msgid "Medium"
 msgstr "Střední"
 
-#: kxftconfig.cpp:496
+#: kxftconfig.cpp:495
 #, kde-format
 msgctxt "no hinting"
 msgid "None"
 msgstr "Nic"
 
-#: kxftconfig.cpp:498
+#: kxftconfig.cpp:497
 #, kde-format
 msgctxt "slight hinting"
 msgid "Slight"
 msgstr "Malý"
 
-#: kxftconfig.cpp:500
+#: kxftconfig.cpp:499
 #, kde-format
 msgctxt "full hinting"
 msgid "Full"
 msgstr "Plný"
 
-#: ui/FontWidget.qml:32
+#: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
 "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
@@ -135,11 +136,13 @@ msgstr "Obrazovka"
 
 #: ui/main.qml:44
 #, kde-format
+msgctxt "@action:button"
 msgid "Adjust Global Scale…"
 msgstr "Přizpůsobit globální měřítko..."
 
 #: ui/main.qml:59
 #, kde-format
+msgctxt "@info:usagetip InlineMessage"
 msgid ""
 "Very large fonts may produce odd-looking results. Instead of using a very "
 "large font size, consider adjusting the global screen scale."
@@ -179,82 +182,97 @@ msgstr ""
 "Příliš malá písma nemusí vypadat správně. Místo malého písma zkuste spíše "
 "upravit globální měřítko."
 
-#: ui/main.qml:137
+#: ui/main.qml:134
 #, kde-format
-msgid "&Adjust All Fonts…"
-msgstr "Upr&avit všechna písma…"
-
-#: ui/main.qml:150
-#, kde-format
+msgctxt "@title:group General system font"
 msgid "General:"
 msgstr "Obecné:"
 
-#: ui/main.qml:151
+#: ui/main.qml:135
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select general font"
 msgstr "Vyberte obecné písmo"
 
-#: ui/main.qml:162
+#: ui/main.qml:147
 #, kde-format
+msgctxt "@title:group Fixed width font"
 msgid "Fixed width:"
 msgstr "Pevná šířka:"
 
-#: ui/main.qml:163
+#: ui/main.qml:148
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select fixed width font"
 msgstr "Vyberte písmo s pevnou šířkou"
 
-#: ui/main.qml:174
+#: ui/main.qml:160
 #, kde-format
+msgctxt "@title:group Small font"
 msgid "Small:"
 msgstr "Malé:"
 
-#: ui/main.qml:175
+#: ui/main.qml:161
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select small font"
 msgstr "Vyberte malé písmo"
 
-#: ui/main.qml:186
+#: ui/main.qml:173
 #, kde-format
+msgctxt "@title:group Toolbar font"
 msgid "Toolbar:"
 msgstr "Panel nástrojů:"
 
-#: ui/main.qml:187
+#: ui/main.qml:174
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select toolbar font"
 msgstr "Vyberte písmo pro nástrojový panel"
 
-#: ui/main.qml:198
+#: ui/main.qml:186
 #, kde-format
+msgctxt "@title:group Menu font"
 msgid "Menu:"
 msgstr "Nabídka:"
 
-#: ui/main.qml:199
+#: ui/main.qml:187
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select menu font"
 msgstr "Vyberte písmo nabídky"
 
-#: ui/main.qml:209
+#: ui/main.qml:198
 #, kde-format
+msgctxt "@title:group Window title font"
 msgid "Window title:"
 msgstr "Titulek okna:"
 
-#: ui/main.qml:210
+#: ui/main.qml:199
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select window title font"
 msgstr "Vyberte písmo titulku okna"
 
-#: ui/main.qml:225
+#: ui/main.qml:215
 #, kde-format
+msgctxt "@action:button opens dialog"
+msgid "&Adjust All Fonts…"
+msgstr "Upr&avit všechna písma…"
+
+#: ui/main.qml:231
+#, kde-format
+msgctxt "@title:group"
 msgid "Anti-Aliasing:"
 msgstr "Vyhlazování:"
 
-#: ui/main.qml:230
+#: ui/main.qml:236
 #, kde-format
+msgctxt "@option:check completes Anti-Aliasing: …"
 msgid "Enable"
 msgstr "Povolit"
 
-#: ui/main.qml:234
+#: ui/main.qml:246
 #, kde-kuit-format
 msgctxt "@info:tooltip Anti-Aliasing"
 msgid ""
@@ -270,18 +288,23 @@ msgstr ""
 "emphasis>. Pokud tato volba nezpůsobuje problémy, obecně je lépe ponechat ji "
 "zapnutou."
 
-#: ui/main.qml:248
+#: ui/main.qml:258
 #, kde-format
-msgid "Exclude range from anti-aliasing"
-msgstr "V tomto rozmezí nepožívat vyhlazování"
+msgctxt ""
+"@option:check followed by spinboxes; Exclude from x pt to y pt (from anti-"
+"aliasing)"
+msgid "Exclude range from"
+msgstr "Vyloučit rozsah z"
 
-#: ui/main.qml:267 ui/main.qml:291
+#: ui/main.qml:272 ui/main.qml:297
 #, kde-format
+msgctxt "@label:valuesuffix, font point size"
 msgid "%1 pt"
 msgstr "%1 bodů"
 
-#: ui/main.qml:282
+#: ui/main.qml:287
 #, kde-format
+msgctxt "@label:spinbox, part of Exclude from … to …"
 msgid "to"
 msgstr "do"
 
@@ -291,7 +314,7 @@ msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Sub-pixel rendering:"
 msgstr "Podpixelové vykreslování:"
 
-#: ui/main.qml:352
+#: ui/main.qml:353
 #, kde-kuit-format
 msgctxt "@info:tooltip Sub-pixel rendering"
 msgid ""
@@ -313,13 +336,13 @@ msgstr ""
 "<emphasis>BGR</emphasis> a některé exotické uspořádání nejsou touto funkcí "
 "podporovány. </para>Toto nefunguje u CRT monitorů."
 
-#: ui/main.qml:357
+#: ui/main.qml:358
 #, kde-format
 msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Hinting:"
 msgstr "Hinting:"
 
-#: ui/main.qml:394
+#: ui/main.qml:396
 #, kde-kuit-format
 msgctxt "@info:tooltip Hinting"
 msgid ""

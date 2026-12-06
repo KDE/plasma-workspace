@@ -1,25 +1,25 @@
 # Translation of kcm_fonts.po to Catalan
-# Copyright (C) 1998-2025 This_file_is_part_of_KDE
+# Copyright (C) 1998-2026 This_file_is_part_of_KDE
 # This file is distributed under the license LGPL version 2.1 or
 # version 3 or later versions approved by the membership of KDE e.V.
 #
 # SPDX-FileCopyrightText: 1998-2002, 2004-2006 Sebastià Pla i Sanz <sps@sastia.com>
-# SPDX-FileCopyrightText: 2007-2008, 2010-2012, 2014-2023, 2025 Josep M. Ferrer <txemaq@gmail.com>
+# SPDX-FileCopyrightText: 2007-2008, 2010-2012, 2014-2023, 2025-2026 Josep M. Ferrer <txemaq@gmail.com>
 # SPDX-FileCopyrightText: 2014-2015, 2017, 2020 Antoni Bella Pérez <antonibella5@yahoo.com>
 # SPDX-FileCopyrightText: 2019 Empar Montoro Martín <montoro_mde@gva.es>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-14 00:46+0000\n"
-"PO-Revision-Date: 2025-06-07 10:32+0200\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"PO-Revision-Date: 2026-12-03 13:08+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.04.1\n"
+"X-Generator: Lokalize 25.04.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Accelerator-Marker: &\n"
 
@@ -59,69 +59,69 @@ msgstr "Lletra dels menús"
 msgid "Window title font"
 msgstr "Lletra dels títols de finestra"
 
-#: kxftconfig.cpp:454
+#: kxftconfig.cpp:453
 #, kde-format
 msgctxt "use system subpixel setting"
 msgid "Vendor default"
 msgstr "Predeterminat del fabricant"
 
-#: kxftconfig.cpp:456
+#: kxftconfig.cpp:455
 #, kde-format
 msgctxt "no subpixel rendering"
 msgid "None"
 msgstr "Sense"
 
-#: kxftconfig.cpp:458
+#: kxftconfig.cpp:457
 #, kde-format
 msgid "RGB"
 msgstr "RGB"
 
-#: kxftconfig.cpp:460
+#: kxftconfig.cpp:459
 #, kde-format
 msgid "BGR"
 msgstr "BGR"
 
-#: kxftconfig.cpp:462
+#: kxftconfig.cpp:461
 #, kde-format
 msgid "Vertical RGB"
 msgstr "RGB vertical"
 
-#: kxftconfig.cpp:464
+#: kxftconfig.cpp:463
 #, kde-format
 msgid "Vertical BGR"
 msgstr "BGR vertical"
 
-#: kxftconfig.cpp:492
+#: kxftconfig.cpp:491
 #, kde-format
 msgctxt "use system hinting settings"
 msgid "Vendor default"
 msgstr "Predeterminat del fabricant"
 
-#: kxftconfig.cpp:494
+#: kxftconfig.cpp:493
 #, kde-format
 msgctxt "medium hinting"
 msgid "Medium"
 msgstr "Mitjana"
 
-#: kxftconfig.cpp:496
+#: kxftconfig.cpp:495
 #, kde-format
 msgctxt "no hinting"
 msgid "None"
 msgstr "Sense"
 
-#: kxftconfig.cpp:498
+#: kxftconfig.cpp:497
 #, kde-format
 msgctxt "slight hinting"
 msgid "Slight"
 msgstr "Mínima"
 
-#: kxftconfig.cpp:500
+#: kxftconfig.cpp:499
 #, kde-format
 msgctxt "full hinting"
 msgid "Full"
 msgstr "Completa"
 
-#: ui/FontWidget.qml:32
+#: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
 "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
@@ -139,11 +139,13 @@ msgstr "Display"
 
 #: ui/main.qml:44
 #, kde-format
+msgctxt "@action:button"
 msgid "Adjust Global Scale…"
 msgstr "Ajusta l'escala global…"
 
 #: ui/main.qml:59
 #, kde-format
+msgctxt "@info:usagetip InlineMessage"
 msgid ""
 "Very large fonts may produce odd-looking results. Instead of using a very "
 "large font size, consider adjusting the global screen scale."
@@ -170,8 +172,8 @@ msgid ""
 "Plasma is not designed to be usable with fonts smaller than 4pt. Size has "
 "been reset to 4pt."
 msgstr ""
-"El Plasma no s'ha dissenyat per a que es pugui utilitzar amb lletres "
-"inferiors a 4pt. La mida s'ha restaurat a 4pt."
+"El Plasma no s'ha dissenyat perquè es pugui utilitzar amb lletres inferiors "
+"a 4pt. La mida s'ha restaurat a 4pt."
 
 #: ui/main.qml:111
 #, kde-format
@@ -184,82 +186,97 @@ msgstr ""
 "una mida de lletra molt petita, considereu ajustar l'escala global de la "
 "pantalla."
 
-#: ui/main.qml:137
+#: ui/main.qml:134
 #, kde-format
-msgid "&Adjust All Fonts…"
-msgstr "&Ajusta totes les lletres…"
-
-#: ui/main.qml:150
-#, kde-format
+msgctxt "@title:group General system font"
 msgid "General:"
 msgstr "General:"
 
-#: ui/main.qml:151
+#: ui/main.qml:135
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select general font"
 msgstr "Selecciona la lletra general"
 
-#: ui/main.qml:162
+#: ui/main.qml:147
 #, kde-format
+msgctxt "@title:group Fixed width font"
 msgid "Fixed width:"
 msgstr "Amplada fixa:"
 
-#: ui/main.qml:163
+#: ui/main.qml:148
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select fixed width font"
 msgstr "Selecciona la lletra d'amplada fixa"
 
-#: ui/main.qml:174
+#: ui/main.qml:160
 #, kde-format
+msgctxt "@title:group Small font"
 msgid "Small:"
 msgstr "Petita:"
 
-#: ui/main.qml:175
+#: ui/main.qml:161
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select small font"
 msgstr "Selecciona la lletra petita"
 
-#: ui/main.qml:186
+#: ui/main.qml:173
 #, kde-format
+msgctxt "@title:group Toolbar font"
 msgid "Toolbar:"
 msgstr "Barra d'eines:"
 
-#: ui/main.qml:187
+#: ui/main.qml:174
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select toolbar font"
 msgstr "Selecciona la lletra de les barres d'eines"
 
-#: ui/main.qml:198
+#: ui/main.qml:186
 #, kde-format
+msgctxt "@title:group Menu font"
 msgid "Menu:"
 msgstr "Menú:"
 
-#: ui/main.qml:199
+#: ui/main.qml:187
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select menu font"
 msgstr "Selecciona la lletra dels menús"
 
-#: ui/main.qml:209
+#: ui/main.qml:198
 #, kde-format
+msgctxt "@title:group Window title font"
 msgid "Window title:"
-msgstr "Títol de la finestra:"
+msgstr "Títol de finestres:"
 
-#: ui/main.qml:210
+#: ui/main.qml:199
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select window title font"
 msgstr "Selecciona la lletra dels títols de finestra"
 
-#: ui/main.qml:225
+#: ui/main.qml:215
 #, kde-format
+msgctxt "@action:button opens dialog"
+msgid "&Adjust All Fonts…"
+msgstr "&Ajusta totes les lletres…"
+
+#: ui/main.qml:231
+#, kde-format
+msgctxt "@title:group"
 msgid "Anti-Aliasing:"
 msgstr "Antialiàsing:"
 
-#: ui/main.qml:230
+#: ui/main.qml:236
 #, kde-format
+msgctxt "@option:check completes Anti-Aliasing: …"
 msgid "Enable"
 msgstr "Activa"
 
-#: ui/main.qml:234
+#: ui/main.qml:246
 #, kde-kuit-format
 msgctxt "@info:tooltip Anti-Aliasing"
 msgid ""
@@ -275,18 +292,23 @@ msgstr ""
 "d'<emphasis>antialiàsing</emphasis> per a reduir aquest efecte. En general, "
 "voldreu mantenir aquesta opció habilitada llevat que causi problemes."
 
-#: ui/main.qml:248
+#: ui/main.qml:258
 #, kde-format
-msgid "Exclude range from anti-aliasing"
+msgctxt ""
+"@option:check followed by spinboxes; Exclude from x pt to y pt (from anti-"
+"aliasing)"
+msgid "Exclude range from"
 msgstr "Exclou l'interval de l'antialiàsing"
 
-#: ui/main.qml:267 ui/main.qml:291
+#: ui/main.qml:272 ui/main.qml:297
 #, kde-format
+msgctxt "@label:valuesuffix, font point size"
 msgid "%1 pt"
 msgstr "%1 pt"
 
-#: ui/main.qml:282
+#: ui/main.qml:287
 #, kde-format
+msgctxt "@label:spinbox, part of Exclude from … to …"
 msgid "to"
 msgstr "a"
 
@@ -297,7 +319,7 @@ msgid "Sub-pixel rendering:"
 msgstr "Renderització dels subpíxels:"
 
 # skip-rule: tags-spaces-end
-#: ui/main.qml:352
+#: ui/main.qml:353
 #, kde-kuit-format
 msgctxt "@info:tooltip Sub-pixel rendering"
 msgid ""
@@ -320,13 +342,13 @@ msgstr ""
 "emphasis> i alguns ordenaments exòtics no estan admesos per aquesta "
 "característica.</para>Això no funciona amb els monitors CRT."
 
-#: ui/main.qml:357
+#: ui/main.qml:358
 #, kde-format
 msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Hinting:"
 msgstr "Correcció de les lletres:"
 
-#: ui/main.qml:394
+#: ui/main.qml:396
 #, kde-kuit-format
 msgctxt "@info:tooltip Hinting"
 msgid ""

@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-01-05 00:44+0000\n"
-"PO-Revision-Date: 2022-09-02 07:19+0200\n"
+"POT-Creation-Date: 2026-11-17 13:09+0000\n"
+"PO-Revision-Date: 2026-11-28 04:52+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,37 +16,48 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.1.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #: qml/config.qml:13
 #, kde-format
 msgid "General"
 msgstr "ძირითადი"
 
-#: qml/configGeneral.qml:21
+#: qml/configGeneral.qml:20
 #, kde-format
-msgid "Calendar version:"
-msgstr "კალენდრის ვერსია:"
+msgctxt "@option:check prefix"
+msgid "Full calendar:"
+msgstr "სრული კალენდარი:"
 
 #: qml/configGeneral.qml:23
 #, kde-format
+msgctxt "@option:check"
 msgid "Show week numbers"
-msgstr "კვირის რიცხვის ჩვენება"
+msgstr "კვირის ნომრების ჩვენება"
+
+#: qml/configGeneral.qml:29
+#, kde-format
+msgctxt ""
+"@title group radio button prefix What information is shown in the calendar "
+"icon"
+msgid "Icon:"
+msgstr "ხატულა:"
 
 #: qml/configGeneral.qml:32
 #, kde-format
-msgctxt "What information is shown in the calendar icon"
-msgid "Compact version:"
-msgstr "მოკლე ვერსია:"
-
-#: qml/configGeneral.qml:34
-#, kde-format
-msgctxt "Show the number of the day (eg. 31) in the icon"
+msgctxt "@option: radio Show the number of the day (eg. 31) in the icon"
 msgid "Show day of the month"
 msgstr "დღის რიცხვის ჩვენება"
 
 #: qml/configGeneral.qml:40
 #, kde-format
-msgctxt "Show the week number (eg. 50) in the icon"
+msgctxt "option:radio Show the week number (eg. 50) in the icon"
 msgid "Show week number"
-msgstr "კვირის რიცხვის ჩვენება"
+msgstr "კვირის ნომრის ჩვენება"
+
+#~ msgid "Calendar version:"
+#~ msgstr "კალენდრის ვერსია:"
+
+#~ msgctxt "What information is shown in the calendar icon"
+#~ msgid "Compact version:"
+#~ msgstr "მოკლე ვერსია:"

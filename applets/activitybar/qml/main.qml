@@ -29,7 +29,7 @@ PlasmoidItem {
         id: tabBar
 
         anchors.centerIn: parent
-        rotation: Plasmoid.formFactor === PlasmaCore.Types.Vertical ?  -90 : 0
+        rotation: Plasmoid.formFactor === PlasmaCore.Types.Vertical ?  90 : 0
         transformOrigin: Item.Center
         width: Plasmoid.formFactor === PlasmaCore.Types.Vertical ? parent.height : parent.width
         height: Plasmoid.formFactor === PlasmaCore.Types.Vertical ? parent.width : parent.height
@@ -42,12 +42,19 @@ PlasmoidItem {
 
         position: {
             switch (Plasmoid.location) {
-            case PlasmaCore.Types.LeftEdge:
+            case PlasmaCore.Types.RightEdge:
             case PlasmaCore.Types.TopEdge:
                 return PlasmaComponents.TabBar.Header;
             default:
                 return PlasmaComponents.TabBar.Footer;
             }
+        }
+
+        Component.onCompleted: {
+            // in a panel, the ListView arrow key navigation interacts very badly with the
+            // key navigation that panelview injects, which does the job just fine.
+            const listView = tabBar.contentItem as ListView;
+            listView.keyNavigationEnabled = Plasmoid.location === PlasmaCore.Types.Floating
         }
 
         Repeater {
@@ -88,14 +95,6 @@ PlasmoidItem {
 
                 onClicked: {
                     activityModel.setCurrentActivity(id, function() {});
-                }
-
-                onCheckedChanged: {
-                    if(current) {
-                        if (tabBar.activeFocus) {
-                            forceActiveFocus();
-                        }
-                    }
                 }
             }
         }

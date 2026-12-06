@@ -7,7 +7,6 @@
 #pragma once
 
 #include <QAbstractItemModel>
-#include <QPointer>
 
 #include <KConfigWatcher>
 
@@ -30,7 +29,7 @@ class SystemTray : public Plasma::Containment
 {
     Q_OBJECT
     Q_PROPERTY(QAbstractItemModel *systemTrayModel READ sortedSystemTrayModel CONSTANT)
-    Q_PROPERTY(QAbstractItemModel *configSystemTrayModel READ configSystemTrayModel CONSTANT)
+    Q_PROPERTY(QAbstractItemModel *systemTraySourceModel READ systemTrayModel CONSTANT)
 
 public:
     SystemTray(QObject *parent, const KPluginMetaData &data, const QVariantList &args);
@@ -41,8 +40,6 @@ public:
     void restoreContents(KConfigGroup &group) override;
 
     QAbstractItemModel *sortedSystemTrayModel();
-
-    QAbstractItemModel *configSystemTrayModel();
 
     // Invocable utilities
     /**
@@ -88,20 +85,21 @@ private Q_SLOTS:
 
 private:
     void migrateFromSystrayContainer();
-    SystemTrayModel *systemTrayModel();
+    QAbstractItemModel *systemTrayModel();
     void initSettingsAndRegistry();
+    void initRegistry();
 
-    KConfigWatcher::Ptr m_configWatcher;
-    bool m_xwaylandClientsScale = true;
+    KConfigWatcher::Ptr m_kwinrcConfigWatcher;
+    double m_xwaylandScaleFactor = 1.0;
 
-    QPointer<SystemTraySettings> m_settings;
-    QPointer<PlasmoidRegistry> m_plasmoidRegistry;
+    SystemTraySettings *m_settings = nullptr;
+    PlasmoidRegistry *m_plasmoidRegistry = nullptr;
+    bool m_registryInitialized = false;
 
     PlasmoidModel *m_plasmoidModel = nullptr;
     StatusNotifierModel *m_statusNotifierModel = nullptr;
     SystemTrayModel *m_systemTrayModel = nullptr;
     SortedSystemTrayModel *m_sortedSystemTrayModel = nullptr;
-    SortedSystemTrayModel *m_configSystemTrayModel = nullptr;
 
     QHash<QString /*plugin id*/, int /*config group*/> m_configGroupIds;
 };

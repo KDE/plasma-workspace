@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-20 00:46+0000\n"
-"PO-Revision-Date: 2024-09-25 05:40+0200\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"PO-Revision-Date: 2026-12-03 05:37+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -27,6 +27,24 @@ msgstr "Temuri Doghonadze"
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "Temuri.doghonadze@gmail.com"
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#, kde-format
+msgctxt "@title:notification"
+msgid "Cannot Restart"
+msgstr "გადატვირთვა შეუძლებელია"
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#, kde-format
+msgctxt "@title:notification"
+msgid "Cannot Shut Down"
+msgstr "გამორთვა შეუძლებელია"
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
+#, kde-format
+msgctxt "@info:status"
+msgid "An unknown application is currently preventing it."
+msgstr "ამას ხელს უცნობი აპლიკაცია უშლის."
 
 #: logout.cpp:260
 #, kde-format
@@ -88,13 +106,13 @@ msgstr "შენახული მომხმარებლის სეს�
 msgid "Also allow remote connections"
 msgstr "დაშორებული მიერთებების დაშვება"
 
-#: server.cpp:764
+#: server.cpp:757
 #, kde-format
 msgctxt "@label an unknown executable is using resources"
 msgid "[unknown]"
 msgstr "[უცნობი]"
 
-#: server.cpp:787
+#: server.cpp:780
 #, kde-kuit-format
 msgctxt "@label notification; %1 is a list of executables"
 msgid ""
@@ -106,7 +124,7 @@ msgstr ""
 "ამოიწურა. იხილეთ ჩამონათვალი 3 ყველაზე მეტი რესურსის მხარჯველის:\n"
 "%1"
 
-#: server.cpp:1042
+#: server.cpp:1035
 #, kde-kuit-format
 msgctxt "@label notification; %1 is an executable name"
 msgid ""
@@ -169,9 +187,6 @@ msgstr ""
 
 #~ msgid "Log Out"
 #~ msgstr "გასვლა"
-
-#~ msgid "Shut Down"
-#~ msgstr "გამორთვა"
 
 #~ msgid "Reboot"
 #~ msgstr "გადატვირთვა"

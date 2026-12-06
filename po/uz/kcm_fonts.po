@@ -2,135 +2,126 @@
 # Copyright (C) 2003, 2004, 2005, 2006 Free Software Foundation, Inc.
 #
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
-"Project-Id-Version: kcmfonts\n"
+"Project-Id-Version: kcm_fonts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-14 00:46+0000\n"
-"PO-Revision-Date: 2006-12-17 12:09+0000\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"PO-Revision-Date: 2026-11-20 15:25+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. i18n: ectx: label, entry (font), group (General)
 #: fontssettings.kcfg:9
-#, fuzzy, kde-format
-#| msgid "General"
+#, kde-format
 msgid "General font"
-msgstr "Umumiy"
+msgstr "Umumiy şrift"
 
 #. i18n: ectx: label, entry (fixed), group (General)
 #: fontssettings.kcfg:17
-#, fuzzy, kde-format
-#| msgid "Fixed width"
+#, kde-format
 msgid "Fixed width font"
-msgstr "Eni oʻzgarmaydigan"
+msgstr "Bir xil kenglikdagi şrift"
 
 #. i18n: ectx: label, entry (smallestReadableFont), group (General)
 #: fontssettings.kcfg:25
 #, kde-format
 msgid "Small font"
-msgstr ""
+msgstr "Kiçik şrift"
 
 #. i18n: ectx: label, entry (toolBarFont), group (General)
 #: fontssettings.kcfg:33
-#, fuzzy, kde-format
-#| msgid "Toolbar"
+#, kde-format
 msgid "Tool bar font"
-msgstr "Asboblar paneli"
+msgstr "Asboblar paneli şrifti"
 
 #. i18n: ectx: label, entry (menuFont), group (General)
 #: fontssettings.kcfg:41
 #, kde-format
 msgid "Menu font"
-msgstr ""
+msgstr "Menyu şrifti"
 
 #. i18n: ectx: label, entry (activeFont), group (WM)
 #: fontssettings.kcfg:51
-#, fuzzy, kde-format
-#| msgid "Window title"
+#, kde-format
 msgid "Window title font"
-msgstr "Oyna sarlavhasi"
+msgstr "Oyna sarlavhasi şrifti"
 
-#: kxftconfig.cpp:454
+#: kxftconfig.cpp:453
 #, kde-format
 msgctxt "use system subpixel setting"
 msgid "Vendor default"
-msgstr ""
+msgstr "Işlab çiqaruvçining birlamçi sozlamasi"
 
-#: kxftconfig.cpp:456
-#, fuzzy, kde-format
-#| msgid "None"
+#: kxftconfig.cpp:455
+#, kde-format
 msgctxt "no subpixel rendering"
 msgid "None"
-msgstr "Yoʻq"
+msgstr "Yöq"
 
-#: kxftconfig.cpp:458
+#: kxftconfig.cpp:457
 #, kde-format
 msgid "RGB"
 msgstr "RGB"
 
-#: kxftconfig.cpp:460
+#: kxftconfig.cpp:459
 #, kde-format
 msgid "BGR"
 msgstr "BGR"
 
-#: kxftconfig.cpp:462
+#: kxftconfig.cpp:461
 #, kde-format
 msgid "Vertical RGB"
-msgstr ""
+msgstr "Vertikal RGB"
 
-#: kxftconfig.cpp:464
+#: kxftconfig.cpp:463
 #, kde-format
 msgid "Vertical BGR"
-msgstr ""
+msgstr "Vertikal BGR"
 
-#: kxftconfig.cpp:492
+#: kxftconfig.cpp:491
 #, kde-format
 msgctxt "use system hinting settings"
 msgid "Vendor default"
-msgstr ""
+msgstr "Işlab çiqaruvçining birlamçi sozlamasi"
 
-#: kxftconfig.cpp:494
-#, fuzzy, kde-format
-#| msgid "Medium"
+#: kxftconfig.cpp:493
+#, kde-format
 msgctxt "medium hinting"
 msgid "Medium"
-msgstr "Oʻrtacha"
+msgstr "Örtaça"
 
-#: kxftconfig.cpp:496
-#, fuzzy, kde-format
-#| msgid "None"
+#: kxftconfig.cpp:495
+#, kde-format
 msgctxt "no hinting"
 msgid "None"
-msgstr "Yoʻq"
+msgstr "Yöq"
 
-#: kxftconfig.cpp:498
-#, fuzzy, kde-format
-#| msgid "Slight"
+#: kxftconfig.cpp:497
+#, kde-format
 msgctxt "slight hinting"
 msgid "Slight"
-msgstr "Kam"
+msgstr "Yengil"
 
-#: kxftconfig.cpp:500
-#, fuzzy, kde-format
-#| msgid "Full"
+#: kxftconfig.cpp:499
+#, kde-format
 msgctxt "full hinting"
 msgid "Full"
-msgstr "Toʻliq"
+msgstr "Töliq"
 
-#: ui/FontWidget.qml:32
+#: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
 "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
 "10pt"
 msgid "%1 %2pt"
-msgstr ""
+msgstr "%1 %2pt"
 
 #: ui/main.qml:39
 #, kde-format
@@ -138,20 +129,24 @@ msgctxt ""
 "Sub-string in a font name; 'Display' as in display font — a type of font "
 "inappropriate for computer screens"
 msgid "Display"
-msgstr ""
+msgstr "Displey"
 
 #: ui/main.qml:44
-#, fuzzy, kde-format
-#| msgid "Ad&just All Fonts..."
+#, kde-format
+msgctxt "@action:button"
 msgid "Adjust Global Scale…"
-msgstr "Hamma sh&riftlarni moslash"
+msgstr "Umumiy miqyosni moslaş…"
 
 #: ui/main.qml:59
 #, kde-format
+msgctxt "@info:usagetip InlineMessage"
 msgid ""
 "Very large fonts may produce odd-looking results. Instead of using a very "
 "large font size, consider adjusting the global screen scale."
 msgstr ""
+"Juda katta şriftlar ğalati körinadigan natijalarga olib kelişi mumkin. Juda "
+"katta şrift ölçamidan foydalaniş örniga umumiy ekran miqyosini moslaşni "
+"öylab köring."
 
 #: ui/main.qml:77
 #, kde-kuit-format
@@ -161,6 +156,10 @@ msgid ""
 "Display_typeface'>not intended for use on computer displays</link>, and may "
 "produce odd results. Consider using a different font."
 msgstr ""
+"“Display” şriftlari <link url='https://wikipedia.org/wiki/"
+"Display_typeface'>kompyuter displeylarida foydalaniş uçun möljallanmagan</"
+"link> va ğalati natijalar berişi mumkin. Boşqa şriftdan foydalanişni körib "
+"çiqing."
 
 #: ui/main.qml:95
 #, kde-format
@@ -169,6 +168,8 @@ msgid ""
 "Plasma is not designed to be usable with fonts smaller than 4pt. Size has "
 "been reset to 4pt."
 msgstr ""
+"Plasma 4pt dan kiçik şriftlar bilan foydalaniş uçun möljallanmagan. Hajm 4pt "
+"ga qaytarildi."
 
 #: ui/main.qml:111
 #, kde-format
@@ -177,94 +178,101 @@ msgid ""
 "Very small fonts may produce odd-looking results. Instead of using a very "
 "small font size, consider adjusting the global screen scale."
 msgstr ""
+"Juda kiçik şriftlar ğalati körinişga olib kelişi mumkin. Juda kiçik şrift "
+"hajmidan foydalaniş örniga ekranning umumiy massştabini moslaştirişni körib "
+"çiqing."
 
-#: ui/main.qml:137
-#, fuzzy, kde-format
-#| msgid "Ad&just All Fonts..."
-msgid "&Adjust All Fonts…"
-msgstr "Hamma sh&riftlarni moslash"
-
-#: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgid "General"
+#: ui/main.qml:134
+#, kde-format
+msgctxt "@title:group General system font"
 msgid "General:"
-msgstr "Umumiy"
+msgstr "Umumiy:"
 
-#: ui/main.qml:151
-#, fuzzy, kde-format
-#| msgid "General"
+#: ui/main.qml:135
+#, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select general font"
-msgstr "Umumiy"
+msgstr "Umumiy şriftni tanlaş"
 
-#: ui/main.qml:162
-#, fuzzy, kde-format
-#| msgid "Fixed width"
+#: ui/main.qml:147
+#, kde-format
+msgctxt "@title:group Fixed width font"
 msgid "Fixed width:"
-msgstr "Eni oʻzgarmaydigan"
+msgstr "Qatʼiy enli:"
 
-#: ui/main.qml:163
-#, fuzzy, kde-format
-#| msgid "Fixed width"
+#: ui/main.qml:148
+#, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select fixed width font"
-msgstr "Eni oʻzgarmaydigan"
+msgstr "Qatʼiy enli şriftni tanlaş"
+
+#: ui/main.qml:160
+#, kde-format
+msgctxt "@title:group Small font"
+msgid "Small:"
+msgstr "Kiçik:"
+
+#: ui/main.qml:161
+#, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
+msgid "Select small font"
+msgstr "Kiçik şriftni tanlaş"
+
+#: ui/main.qml:173
+#, kde-format
+msgctxt "@title:group Toolbar font"
+msgid "Toolbar:"
+msgstr "Asboblar paneli:"
 
 #: ui/main.qml:174
 #, kde-format
-msgid "Small:"
-msgstr ""
-
-#: ui/main.qml:175
-#, fuzzy, kde-format
-#| msgid "General"
-msgid "Select small font"
-msgstr "Umumiy"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
+msgid "Select toolbar font"
+msgstr "Asboblar paneli şriftini tanlaş"
 
 #: ui/main.qml:186
-#, fuzzy, kde-format
-#| msgid "Toolbar"
-msgid "Toolbar:"
-msgstr "Asboblar paneli"
+#, kde-format
+msgctxt "@title:group Menu font"
+msgid "Menu:"
+msgstr "Menyu:"
 
 #: ui/main.qml:187
-#, fuzzy, kde-format
-#| msgid "Toolbar"
-msgid "Select toolbar font"
-msgstr "Asboblar paneli"
+#, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
+msgid "Select menu font"
+msgstr "Menyu şriftini tanlaş"
 
 #: ui/main.qml:198
-#, fuzzy, kde-format
-#| msgid "Menu"
-msgid "Menu:"
-msgstr "Menyu"
+#, kde-format
+msgctxt "@title:group Window title font"
+msgid "Window title:"
+msgstr "Oyna sarlavhasi:"
 
 #: ui/main.qml:199
 #, kde-format
-msgid "Select menu font"
-msgstr ""
-
-#: ui/main.qml:209
-#, fuzzy, kde-format
-#| msgid "Window title"
-msgid "Window title:"
-msgstr "Oyna sarlavhasi"
-
-#: ui/main.qml:210
-#, fuzzy, kde-format
-#| msgid "Window title"
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select window title font"
-msgstr "Oyna sarlavhasi"
+msgstr "Oyna sarlavhasi şriftini tanlaş"
 
-#: ui/main.qml:225
-#, fuzzy, kde-format
-msgid "Anti-Aliasing:"
-msgstr "Tekis &shriftlardan foydalanish"
-
-#: ui/main.qml:230
+#: ui/main.qml:215
 #, kde-format
-msgid "Enable"
-msgstr ""
+msgctxt "@action:button opens dialog"
+msgid "&Adjust All Fonts…"
+msgstr "&Barça şriftlarni moslaş…"
 
-#: ui/main.qml:234
+#: ui/main.qml:231
+#, kde-format
+msgctxt "@title:group"
+msgid "Anti-Aliasing:"
+msgstr "Silliqlaş:"
+
+#: ui/main.qml:236
+#, kde-format
+msgctxt "@option:check completes Anti-Aliasing: …"
+msgid "Enable"
+msgstr "Yoqiş"
+
+#: ui/main.qml:246
 #, kde-kuit-format
 msgctxt "@info:tooltip Anti-Aliasing"
 msgid ""
@@ -274,30 +282,39 @@ msgid ""
 "effect. You generally want to keep this option enabled unless it causes "
 "problems."
 msgstr ""
+"Displeylardagi piksellar odatda katak şaklida tekislanadi. Şuning uçun bu "
+"katakka töğri kelmaydigan şrift şakllari bu taʼsirni kamaytiriş uçun "
+"<emphasis>tekislaş (anti-aliasing)</emphasis> usullari qöllanilmasa, ğadir-"
+"budur va notöğri körinadi. Agar muammo tuğdirmasa, uşbu parametrni yoqilgan "
+"holda qoldirişingiz tavsiya etiladi."
 
-#: ui/main.qml:248
+#: ui/main.qml:258
 #, kde-format
-msgid "Exclude range from anti-aliasing"
-msgstr ""
+msgctxt ""
+"@option:check followed by spinboxes; Exclude from x pt to y pt (from anti-"
+"aliasing)"
+msgid "Exclude range from"
+msgstr "Çiqarib taşlanadigan oraliq:"
 
-#: ui/main.qml:267 ui/main.qml:291
+#: ui/main.qml:272 ui/main.qml:297
 #, kde-format
+msgctxt "@label:valuesuffix, font point size"
 msgid "%1 pt"
-msgstr ""
+msgstr "%1 pt"
 
-#: ui/main.qml:282
-#, fuzzy, kde-format
-#| msgid " to "
+#: ui/main.qml:287
+#, kde-format
+msgctxt "@label:spinbox, part of Exclude from … to …"
 msgid "to"
-msgstr " to "
+msgstr "gaça"
 
 #: ui/main.qml:314
 #, kde-format
 msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Sub-pixel rendering:"
-msgstr ""
+msgstr "Sub-piksel renderlaş:"
 
-#: ui/main.qml:352
+#: ui/main.qml:353
 #, kde-kuit-format
 msgctxt "@info:tooltip Sub-pixel rendering"
 msgid ""
@@ -310,14 +327,23 @@ msgid ""
 "have <emphasis>BGR</emphasis> and some exotic orderings are not supported by "
 "this feature.</para>This does not work with CRT monitors."
 msgstr ""
+"<para>TFT yoki LCD ekranlarda har bir piksel aslida uç yoki törtta kiçikroq "
+"monoxrom çiroqlardan iborat böladi. Körsatiladigan şriftlar sifatini yanada "
+"yaxşilaş uçun bu <emphasis>sub-piksellar</emphasis> mustaqil ravişda "
+"özgartirilişi mumkin.</para> <para>Renderlaş sifati faqat tanlov "
+"displeyingizning sub-piksellari tekislangan usuliga mos kelgandagina "
+"yaxşilanadi. Aksariyat displeylar <emphasis>RGB</emphasis> sub-"
+"piksellarining çiziqli tartibiga ega, baʼzilarida <emphasis>BGR</emphasis> "
+"mavjud, baʼzi ğayritabiiy tartiblar esa uşbu xususiyat tomonidan qöllab-"
+"quvvatlanmaydi.</para>Bu CRT monitorlarda işlamaydi."
 
-#: ui/main.qml:357
+#: ui/main.qml:358
 #, kde-format
 msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Hinting:"
-msgstr ""
+msgstr "Xinting (Hinting):"
 
-#: ui/main.qml:394
+#: ui/main.qml:396
 #, kde-kuit-format
 msgctxt "@info:tooltip Hinting"
 msgid ""
@@ -326,85 +352,7 @@ msgid ""
 "leads to sharper edges but the small letters will less closely resemble "
 "their shape at big sizes."
 msgstr ""
-
-#, fuzzy
-#~ msgid ""
-#~ "Some changes such as anti-aliasing or DPI will only affect newly started "
-#~ "applications."
-#~ msgstr ""
-#~ "<p>Siz shriftlarni tekislashga taʼluqli moslamalarni oʻzgartirdingiz. "
-#~ "Kiritilgan oʻzgarishlar faqat yangidan ishga tushirilgan dasturlarga "
-#~ "qoʻllanadi.</p>"
-
-#, fuzzy
-#~ msgid "Font Settings Changed"
-#~ msgstr "Shriftlarni tekislash moslamalari oʻzgardi"
-
-#, fuzzy
-#~ msgid ""
-#~ "<p>Some changes such as DPI will only affect newly started applications.</"
-#~ "p>"
-#~ msgstr ""
-#~ "<p>Siz shriftlarni tekislashga taʼluqli moslamalarni oʻzgartirdingiz. "
-#~ "Kiritilgan oʻzgarishlar faqat yangidan ishga tushirilgan dasturlarga "
-#~ "qoʻllanadi.</p>"
-
-#, fuzzy
-#~| msgid "Configure..."
-#~ msgid "Configure the system fonts"
-#~ msgstr "Moslash"
-
-#~ msgid "Configure Anti-Alias Settings"
-#~ msgstr "Shriftlarni tekislash moslamalari moslash"
-
-#~ msgid "E&xclude range:"
-#~ msgstr "Qoʻl&lanilmasin:"
-
-#, fuzzy
-#~| msgid " pt"
-#~ msgctxt "abbreviation for unit of points"
-#~ msgid " pt"
-#~ msgstr " nuqta"
-
-#~ msgid "Used for normal text (e.g. button labels, list items)."
-#~ msgstr "Oddiy matn (m-n tugma yozuvi, roʻyxat bandlari) uchun ishlatiladi."
-
-#~ msgid "A non-proportional font (i.e. typewriter font)."
-#~ msgstr "Mutanosib emas shrift."
-
-#~ msgid "Used to display text beside toolbar icons."
-#~ msgstr "Nishonchalar yonidagi matn uchun ishlatiladi."
-
-#~ msgid "Used by menu bars and popup menus."
-#~ msgstr "Menyu va kontekst menyusi uchun ishlatiladi."
-
-#~ msgid "Used by the window titlebar."
-#~ msgstr "Oynaning sarlavhasi uchun ishlatiladi."
-
-#~ msgid "Click to change all fonts"
-#~ msgstr "Hamma shriftlarni oʻzgartirish uchun shu yerni bosing"
-
-#, fuzzy
-#~| msgid ""
-#~| "If this option is selected, KDE will smooth the edges of curves in fonts."
-#~ msgid "Select this option to smooth the edges of curves in fonts."
-#~ msgstr ""
-#~ "Agar belgilansa, KDE shriftlardagi harflarning yonlarini tekislaydi."
-
-#, fuzzy
-#~| msgid "Taskbar"
-#~ msgctxt "font usage"
-#~ msgid "Taskbar"
-#~ msgstr "Vazifalar paneli"
-
-#, fuzzy
-#~| msgid "Desktop"
-#~ msgctxt "font usage"
-#~ msgid "Desktop"
-#~ msgstr "Ish stoli"
-
-#~ msgid "Used by the taskbar."
-#~ msgstr "Vazifalar paneli uchun ishlatiladi."
-
-#~ msgid "Used for desktop icons."
-#~ msgstr "Ish stolidagi nishonchalar uchun ishlatiladi."
+"Xinting — bu, ayniqsa, kiçik ölçamlarda renderlaş sifatini oşiriş uçun "
+"şriftga kiritilgan maslahatlardan foydalaniladigan usuldir. Kuçliroq xinting "
+"odatda aniqroq qirralarga olib keladi, lekin kiçik harflar katta ölçamdagi "
+"şakliga kamroq öxşaş böladi."

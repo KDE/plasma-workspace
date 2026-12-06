@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-28 00:48+0000\n"
-"PO-Revision-Date: 2026-04-29 05:44+0200\n"
+"POT-Creation-Date: 2026-12-03 12:13+0000\n"
+"PO-Revision-Date: 2026-12-05 06:10+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,9 +16,9 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
-#: qml/BackgroundAppItem.qml:76
+#: qml/BackgroundAppItem.qml:84
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Quit %1"
@@ -29,56 +29,61 @@ msgstr "%1-დან გასვლა"
 msgid "General"
 msgstr "ძირითადი"
 
-#: qml/ConfigGeneral.qml:45
+#: qml/ConfigGeneral.qml:50
 #, kde-format
 msgctxt "@item:inlistbox Show this System Tray item when relevant"
 msgid "Show when relevant"
 msgstr "გარემოების მიხედვით ჩვენება"
 
-#: qml/ConfigGeneral.qml:49
+#: qml/ConfigGeneral.qml:54
 #, kde-format
 msgctxt "@item:inlistbox Always show this System Tray item"
 msgid "Always show"
 msgstr "ყოველთვის ჩვენება"
 
-#: qml/ConfigGeneral.qml:53
+#: qml/ConfigGeneral.qml:58
 #, kde-format
 msgctxt "@item:inlistbox Show this System Tray item only in the expanded popup"
 msgid "Show only in popup"
 msgstr "მხოლოდ მხტუნარაში ჩვენება"
 
-#: qml/ConfigGeneral.qml:57
+#: qml/ConfigGeneral.qml:62
 #, kde-format
 msgctxt "@item:inlistbox Never show this System Tray item; disable it"
 msgid "Never show (disabled)"
 msgstr "არასდროს ჩვენება (გამორთვა)"
 
-#: qml/ConfigGeneral.qml:128
+#: qml/ConfigGeneral.qml:139
 #, kde-format
+msgctxt "@title:group section title"
 msgid "Application Status"
 msgstr "აპლიკაციის სტატუსი"
 
-#: qml/ConfigGeneral.qml:130
+#: qml/ConfigGeneral.qml:141
 #, kde-format
+msgctxt "@title:group section title"
 msgid "Communications"
 msgstr "კომუნიკაციები"
 
-#: qml/ConfigGeneral.qml:132
+#: qml/ConfigGeneral.qml:143
 #, kde-format
+msgctxt "@title:group section title"
 msgid "System Services"
 msgstr "სისტემური სერვისები"
 
-#: qml/ConfigGeneral.qml:134
+#: qml/ConfigGeneral.qml:145
 #, kde-format
+msgctxt "@title:group section title"
 msgid "Hardware Control"
 msgstr "აპარატურის კონტროლი"
 
-#: qml/ConfigGeneral.qml:137
+#: qml/ConfigGeneral.qml:148
 #, kde-format
+msgctxt "@title:group section title"
 msgid "Miscellaneous"
 msgstr "სხვადასხვა"
 
-#: qml/ConfigGeneral.qml:174
+#: qml/ConfigGeneral.qml:185
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -95,13 +100,13 @@ msgstr ""
 "აკეთებთ და თუ პრობლემები შეგექმნათ, ამის შესახებ KDE-ს ან აპის ავტორს ნუ "
 "მისწერთ."
 
-#: qml/ConfigGeneral.qml:177
+#: qml/ConfigGeneral.qml:188
 #, kde-format
 msgctxt "@action:button"
 msgid "I understand the risks"
 msgstr "მე ვიცი, რას ვაკეთებ"
 
-#: qml/ConfigGeneral.qml:189
+#: qml/ConfigGeneral.qml:200
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -119,7 +124,7 @@ msgstr ""
 "მოწოდებული ბუფერის მმართველის გამოყენებას. ამის მაგიერ იფიქრეთ, გამორთოთ "
 "ბუფერის ისტორია, ან, რომ მან დროის ერთ მომენტში ერთი ელემენტი დაიმახსოვროს."
 
-#: qml/ConfigGeneral.qml:198
+#: qml/ConfigGeneral.qml:209
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -134,19 +139,19 @@ msgstr ""
 "განზრახ ცდილობთ მესამე პირების მიერ მოწოდებული გაფრთხილებების მმართველის "
 "გამოყენებას გაფრთხილებების სამართავად."
 
-#: qml/ConfigGeneral.qml:210
+#: qml/ConfigGeneral.qml:224
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Scale with Panel height"
 msgstr "გადიდება პანელის სიმაღლესთან ერთად"
 
-#: qml/ConfigGeneral.qml:211
+#: qml/ConfigGeneral.qml:225
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Scale with Panel width"
 msgstr "გადიდება პანელის სიგანესთან ერთად"
 
-#: qml/ConfigGeneral.qml:213
+#: qml/ConfigGeneral.qml:227
 #, kde-format
 msgctxt ""
 "@label:listbox Whether the system tray icons in the Panel always stay small "
@@ -154,37 +159,43 @@ msgctxt ""
 msgid "Panel icon size:"
 msgstr "პანელის ხატულების ზომა:"
 
-#: qml/ConfigGeneral.qml:217
+#: qml/ConfigGeneral.qml:235
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Small"
 msgstr "პატარა"
 
-#: qml/ConfigGeneral.qml:237
+#: qml/ConfigGeneral.qml:239
+#, kde-format
+msgctxt "@item:inlistbox Icon size"
+msgid "Tiny"
+msgstr "პაწაწინა"
+
+#: qml/ConfigGeneral.qml:278
 #, kde-format
 msgctxt "@label:listbox The spacing between system tray icons in the Panel"
 msgid "Spacing:"
 msgstr "დაშორება:"
 
-#: qml/ConfigGeneral.qml:241
+#: qml/ConfigGeneral.qml:282
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Small"
 msgstr "პატარა"
 
-#: qml/ConfigGeneral.qml:245
+#: qml/ConfigGeneral.qml:286
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Normal"
 msgstr "ჩვეულებრივი"
 
-#: qml/ConfigGeneral.qml:249
+#: qml/ConfigGeneral.qml:290
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Large"
 msgstr "დიდი"
 
-#: qml/ConfigGeneral.qml:269
+#: qml/ConfigGeneral.qml:311
 #, kde-format
 msgctxt ""
 "@label:listbox Which direction system tray icons in the Panel emerge from "
@@ -192,43 +203,85 @@ msgctxt ""
 msgid "Direction:"
 msgstr "მიმართულება:"
 
-#: qml/ConfigGeneral.qml:283
+#: qml/ConfigGeneral.qml:325
 #, kde-format
+msgctxt "@option:inlistbox tray orientation"
 msgid "Bottom-to-top"
 msgstr "ქვემოდან ზემოთ"
 
-#: qml/ConfigGeneral.qml:284
+#: qml/ConfigGeneral.qml:326
 #, kde-format
+msgctxt "@option:inlistbox tray orientation"
 msgid "Top-to-bottom"
 msgstr "ზემოდან ქვემოთ"
 
-#: qml/ConfigGeneral.qml:289 qml/ConfigGeneral.qml:296
+#: qml/ConfigGeneral.qml:331 qml/ConfigGeneral.qml:338
 #, kde-format
+msgctxt "@option:inlistbox tray orientation"
 msgid "Left-to-right"
 msgstr "მარცხნიდან მარჯვნივ"
 
-#: qml/ConfigGeneral.qml:290 qml/ConfigGeneral.qml:295
+#: qml/ConfigGeneral.qml:332 qml/ConfigGeneral.qml:337
 #, kde-format
+msgctxt "@option:inlistbox tray orientation"
 msgid "Right-to-left"
 msgstr "მარჯვნიდან მარცხნივ"
 
-#: qml/ConfigGeneral.qml:307
+#: qml/ConfigGeneral.qml:346
 #, kde-format
 msgctxt "@info:usagetip under a combobox when Touch Mode is on"
 msgid "Automatically set to Large when in Touch Mode"
 msgstr "შეხების რეჟიმში ავტომატურად დიდი ზომების დაყენება"
 
-#: qml/ConfigGeneral.qml:332
+#: qml/ConfigGeneral.qml:373
 #, kde-format
 msgctxt "@title:column"
 msgid "Entries"
 msgstr "ჩანაწერები"
 
-#: qml/ConfigGeneral.qml:336
+#: qml/ConfigGeneral.qml:378
 #, kde-format
 msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
-msgstr "ყოველთვის ყველაფრის ჩვენება"
+msgstr "ყოველთვის ყველას ჩვენება"
+
+#: qml/ConfigGeneral.qml:390
+#, kde-format
+msgctxt "@action:button"
+msgid "Search"
+msgstr "ძებნა"
+
+#: qml/ConfigGeneral.qml:397
+#, kde-format
+msgctxt "@title:menu Submenu for choosing how System Tray icons are ordered"
+msgid "Icon order"
+msgstr "ხატულების მიმდევრობა"
+
+#: qml/ConfigGeneral.qml:413
+#, kde-format
+msgctxt ""
+"@item:inlistbox Icons are grouped by category and sorted alphabetically "
+"within each category"
+msgid "Alphabetical by category"
+msgstr "ანბანით კატეგორიების მიხედვით"
+
+#: qml/ConfigGeneral.qml:421
+#, kde-format
+msgctxt "@item:inlistbox Icons are freely reordered by the user"
+msgid "Custom order"
+msgstr "მორგებული დალაგება"
+
+#: qml/ConfigGeneral.qml:428
+#, kde-format
+msgctxt "@action:button Clear the user-defined order of System Tray icons"
+msgid "Clear custom order"
+msgstr "მორგებული დალაგების გასუფთავება"
+
+#: qml/ConfigGeneral.qml:552
+#, kde-format
+msgctxt "@info:whatsthis %1 is the name of the system tray entry"
+msgid "Reorder %1"
+msgstr "%1-ის თავიდან დალაგება"
 
 #: qml/ExpandedRepresentation.qml:60
 #, kde-format
@@ -277,6 +330,14 @@ msgstr "ბადე %1 ელემენტით %2 სვეტში"
 msgctxt "Some letters with tall characters, ascenders, descenders, etc"
 msgid "AILlmyjgGJP"
 msgstr "AILlmyjgGJP"
+
+#~ msgctxt "@title:column"
+#~ msgid "Icons"
+#~ msgstr "ხატულები"
+
+#~ msgctxt "@action:button Restore the default order of System Tray icons"
+#~ msgid "Reset order"
+#~ msgstr "დალაგების ჩამოყრა"
 
 #~ msgid "Automatically enabled when in Touch Mode"
 #~ msgstr "შეხების რეჟიმში ავტომატურადაა ჩართული"

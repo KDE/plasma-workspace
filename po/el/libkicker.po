@@ -7,20 +7,21 @@
 # Antonis Geralis <gaantonio@civil.auth.gr>, 2013, 2014.
 # Dimitris Kardarakos <dimkard@gmail.com>, 2014, 2015, 2016, 2017.
 # Dimitrys Meliates <demetresmeliates+i18n@gmail.com>, 2024.
+# SPDX-FileCopyrightText: 2026 Petros Vidalis <pvidalis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-06 00:47+0000\n"
-"PO-Revision-Date: 2024-08-31 14:44+0300\n"
-"Last-Translator: Αντώνης Γέραλης <capoiosct@gmail.com>\n"
-"Language-Team: Greek <kde-i18n-doc@kde.org>\n"
+"POT-Creation-Date: 2026-12-04 13:04+0000\n"
+"PO-Revision-Date: 2026-10-13 19:21+0300\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
+"Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 24.08.0\n"
+"X-Generator: Lokalize 25.12.3\n"
 
 #: actionlist.cpp:93
 #, kde-format
@@ -62,31 +63,31 @@ msgstr "Αγνόηση πρόσφατων αρχείων"
 msgid "Edit Application…"
 msgstr "Επεξεργασία εφαρμογής…"
 
-#: actionlist.cpp:425
+#: actionlist.cpp:466
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
 msgstr "Απεγκατάσταση ή διαχείριση πρόσθετων…"
 
-#: appentry.cpp:410
+#: appentry.cpp:420
 #, kde-format
 msgid "Hide Application"
 msgstr "Απόκρυψη εφαρμογής"
 
-#: appentry.cpp:472
+#: appentry.cpp:482
 #, kde-format
 msgctxt "App name (Comment or Generic name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appentry.cpp:474
+#: appentry.cpp:484
 #, kde-format
 msgctxt "Generic name (App name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:93 computermodel.cpp:220
-#: recentusagemodel.cpp:158 recentusagemodel.cpp:229
+#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:97 computermodel.cpp:224
+#: recentusagemodel.cpp:145 recentusagemodel.cpp:216
 #, kde-format
 msgid "Applications"
 msgstr "Εφαρμογές"
@@ -101,86 +102,220 @@ msgstr "Αναίρεση απόκρυψης εφαρμογών σε αυτό τ�
 msgid "Unhide Applications in '%1'"
 msgstr "Αναίρεση απόκρυψης εφαρμογών στο '%1'"
 
-#: computermodel.cpp:87
+#: computermodel.cpp:91
 #, kde-format
 msgid "Show KRunner"
 msgstr "Εμφάνιση KRunner"
 
-#: computermodel.cpp:91
+#: computermodel.cpp:95
 #, kde-format
 msgid "Search, calculate, or run a command"
 msgstr "Αναζήτηση, υπολογισμός ή εκτέλεση μιας εντολής"
 
-#: computermodel.cpp:142
+#: computermodel.cpp:146
 #, kde-format
 msgid "Computer"
 msgstr "Υπολογιστής"
 
 #. i18n.
-#: kastatsfavoritesmodel.cpp:537 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
+#: kastatsfavoritesmodel.cpp:557 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
 #, kde-format
 msgid "Favorites"
 msgstr "Αγαπημένα"
 
-#: recentusagemodel.cpp:156
+#: qml/FormEntries/AppNameFormatEntry.qml:20
+#, fuzzy, kde-format
+#| msgid "Show applications as:"
+msgctxt "@label:listbox"
+msgid "Show applications as:"
+msgstr "Εμφάνιση εφαρμογών ως:"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:25
+#, fuzzy, kde-format
+#| msgid "Name only"
+msgctxt "@item:inlistbox"
+msgid "Name only"
+msgstr "Μόνο όνομα"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:26
+#, fuzzy, kde-format
+#| msgid "Description only"
+msgctxt "@item:inlistbox"
+msgid "Description only"
+msgstr "Μόνο περιγραφή"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:27
+#, fuzzy, kde-format
+#| msgid "Name (Description)"
+msgctxt "@item:inlistbox"
+msgid "Name (Description)"
+msgstr "Όνομα  (Περιγραφή)"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:28
+#, fuzzy, kde-format
+#| msgid "Description (Name)"
+msgctxt "@item:inlistbox"
+msgid "Description (Name)"
+msgstr "Περιγραφή (όνομα)"
+
+#: qml/FormEntries/HighlightNewEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "All Installed Applications"
+msgctxt "@option:check"
+msgid "Highlight newly-installed applications"
+msgstr "Όλες οι εγκατεστημένες εφαρμογές"
+
+#: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
+#, fuzzy, kde-format
+#| msgid "Icon:"
+msgctxt "@label prefix for icon-only button"
+msgid "Icon:"
+msgstr "Εικονίδιο:"
+
+#: qml/FormEntries/MenuLabelEntry.qml:24
+#, fuzzy, kde-format
+#| msgid "Tab Label:"
+msgctxt "@label:textbox"
+msgid "Text label:"
+msgstr "Ετικέτα καρτέλας:"
+
+#: qml/FormEntries/MenuLabelEntry.qml:29
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Type here to add a text label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:36
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset menu label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:43
+#, kde-format
+msgctxt "@info"
+msgid "A text label cannot be set when the Panel is vertical."
+msgstr ""
+
+#: qml/FormEntries/SortEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "Sort alphabetically"
+msgctxt "@option:check"
+msgid "Sort applications alphabetically"
+msgstr "Ταξινόμηση αλφαβητικά"
+
+#: qml/FormEntries/SortEntry.qml:27
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This doesn't affect how applications are sorted in either search results or "
+"the favorites page."
+msgstr ""
+
+#: qml/IconButton.qml:41
+#, kde-format
+msgctxt "@action:button %1 is widget name"
+msgid "Change %1's icon"
+msgstr ""
+
+#: qml/IconButton.qml:42
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Current icon is %1. Click to open menu to change the current icon or reset "
+"to the default icon."
+msgstr ""
+
+#: qml/IconButton.qml:46
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Icon name is \"%1\""
+msgstr ""
+
+#: qml/IconButton.qml:113
+#, fuzzy, kde-format
+#| msgctxt "@item:inmenu Open icon chooser dialog"
+#| msgid "Choose..."
+msgctxt "@item:inmenu Open icon chooser dialog"
+msgid "Choose…"
+msgstr "Επιλογή..."
+
+#: qml/IconButton.qml:115
+#, fuzzy, kde-format
+#| msgid "Choose an image"
+msgctxt "@info:whatsthis"
+msgid "Choose an icon for %1"
+msgstr "Επιλογή εικόνας"
+
+#: qml/IconButton.qml:119
+#, fuzzy, kde-format
+#| msgid "Restore Tabs to Default"
+msgctxt "@item:inmenu Reset icon to default"
+msgid "Reset to default icon"
+msgstr "Επαναφορά καρτελών στις προκαθορισμένες"
+
+#: qml/IconButton.qml:125
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove icon"
+msgstr ""
+
+#: recentusagemodel.cpp:143
 #, kde-format
 msgid "Recently Used"
 msgstr "Πρόσφατα χρησιμοποιημένα"
 
-#: recentusagemodel.cpp:160
+#: recentusagemodel.cpp:147
 #, kde-format
 msgid "Places"
 msgstr "Τοποθεσίες"
 
-#: recentusagemodel.cpp:163 recentusagemodel.cpp:330
+#: recentusagemodel.cpp:150 recentusagemodel.cpp:320
 #, kde-format
 msgid "Files"
 msgstr "Αρχεία"
 
-#: recentusagemodel.cpp:263
+#: recentusagemodel.cpp:250
 #, kde-format
 msgid "Forget Application"
 msgstr "Αγνόηση εφαρμογής"
 
-#: recentusagemodel.cpp:328
-#, fuzzy, kde-format
-#| msgid "Folder"
+#: recentusagemodel.cpp:318
+#, kde-format
 msgid "Folders"
-msgstr "Φάκελος"
+msgstr "Φάκελοι"
 
-#: recentusagemodel.cpp:375
+#: recentusagemodel.cpp:365
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "Άνοιγμα περιέχοντος φακέλου"
 
-#: recentusagemodel.cpp:380
-#, fuzzy, kde-format
-#| msgid "Forget File"
+#: recentusagemodel.cpp:370
+#, kde-format
 msgid "Forget Folder"
-msgstr "Αγνόηση αρχείου"
+msgstr "Αφαίρεση φακέλου από το ιστορικό"
 
-#: recentusagemodel.cpp:380
+#: recentusagemodel.cpp:370
 #, kde-format
 msgid "Forget File"
 msgstr "Αγνόηση αρχείου"
 
-#: recentusagemodel.cpp:526
+#: recentusagemodel.cpp:516
 #, kde-format
 msgid "Forget All"
 msgstr "Αγνόηση όλων"
 
-#: recentusagemodel.cpp:528
+#: recentusagemodel.cpp:518
 #, kde-format
 msgid "Forget All Applications"
 msgstr "Αγνόηση όλων των εφαρμογών"
 
-#: recentusagemodel.cpp:530
-#, fuzzy, kde-format
-#| msgid "Forget All Files"
+#: recentusagemodel.cpp:520
+#, kde-format
 msgid "Forget All Folders"
-msgstr "Αγνόηση όλων των αρχείων"
+msgstr "Αφαίρεση όλων των φακέλων από το ιστορικό"
 
-#: recentusagemodel.cpp:533
+#: recentusagemodel.cpp:523
 #, kde-format
 msgid "Forget All Files"
 msgstr "Αγνόηση όλων των αρχείων"
@@ -202,16 +337,14 @@ msgstr ""
 "Αυτό δεν θα έπρεπε να είναι ορατό! Χρησιμοποιήστε το KICKER_FAVORITES_MODEL"
 
 #: rootmodel.cpp:581
-#, fuzzy, kde-format
-#| msgid "Recent Files"
+#, kde-format
 msgid "Recent Places"
-msgstr "Πρόσφατα αρχεία"
+msgstr "Πρόσφατες τοποθεσίες"
 
 #: rootmodel.cpp:581
-#, fuzzy, kde-format
-#| msgid "Often Used Files"
+#, kde-format
 msgid "Often Used Places"
-msgstr "Συχνά χρησιμοποιούμενα αρχεία"
+msgstr "Συχνά χρησιμοποιούμενες τοποθεσίες"
 
 #: rootmodel.cpp:590
 #, kde-format
@@ -369,41 +502,14 @@ msgstr "Ενέργειες συστήματος"
 #~ msgid "Show In Favorites"
 #~ msgstr "Αγαπημένα"
 
-#~ msgid "Icon:"
-#~ msgstr "Εικονίδιο:"
-
-#~ msgctxt "@item:inmenu Open icon chooser dialog"
-#~ msgid "Choose..."
-#~ msgstr "Επιλογή..."
-
 #~ msgctxt "@item:inmenu Reset icon to default"
 #~ msgid "Clear Icon"
 #~ msgstr "Καθαρισμός εικονιδίου"
-
-#~ msgid "Show applications as:"
-#~ msgstr "Εμφάνιση εφαρμογών ως:"
-
-#~ msgid "Name only"
-#~ msgstr "Μόνο όνομα"
-
-#~ msgid "Description only"
-#~ msgstr "Μόνο περιγραφή"
-
-#~ msgid "Name (Description)"
-#~ msgstr "Όνομα  (Περιγραφή)"
-
-#~ msgid "Description (Name)"
-#~ msgstr "Περιγραφή (όνομα)"
 
 #, fuzzy
 #~| msgid "Behavior"
 #~ msgid "Behavior:"
 #~ msgstr "Συμπεριφορά"
-
-#, fuzzy
-#~| msgid "Sort alphabetically"
-#~ msgid "Sort applications alphabetically"
-#~ msgstr "Ταξινόμηση αλφαβητικά"
 
 #, fuzzy
 #~| msgid "Flatten menu to a single level"
@@ -533,9 +639,6 @@ msgstr "Ενέργειες συστήματος"
 #~ msgid "Use custom image:"
 #~ msgstr "Χρήση προσαρμοσμένης εικόνας:"
 
-#~ msgid "Choose an image"
-#~ msgstr "Επιλογή εικόνας"
-
 #~ msgid "Image Files (*.png *.jpg *.jpeg *.bmp *.svg *.svgz)"
 #~ msgstr "Αρχεία εικόνας (*.png *.jpg *.jpeg *.bmp *.svg *.svgz)"
 
@@ -561,9 +664,6 @@ msgstr "Ενέργειες συστήματος"
 
 #~ msgid "Browse installed applications by categories"
 #~ msgstr "Περιηγηθείτε στις εγκατεστημένες εφαρμογές με βάση τις κατηγορίες"
-
-#~ msgid "All Installed Applications"
-#~ msgstr "Όλες οι εγκατεστημένες εφαρμογές"
 
 #~ msgid ""
 #~ "List all installed applications in a flat list, grouped by categories"
@@ -750,9 +850,6 @@ msgstr "Ενέργειες συστήματος"
 #~ msgid "Show Desktop Tool Box"
 #~ msgstr "Εμφάνιση εργαλειοθήκης επιφάνειας εργασίας"
 
-#~ msgid "Restore Tabs to Default"
-#~ msgstr "Επαναφορά καρτελών στις προκαθορισμένες"
-
 #~ msgid ""
 #~ "Are you sure you want to restore tabs?\n"
 #~ "Restoring tabs will reset your configuration to the default Homerun "
@@ -788,9 +885,6 @@ msgstr "Ενέργειες συστήματος"
 
 #~ msgid "Broken source '%1'"
 #~ msgstr "Προβληματική πηγή '%1'"
-
-#~ msgid "Tab Label:"
-#~ msgstr "Ετικέτα καρτέλας:"
 
 #~ msgid ""
 #~ "<p><b>Sorry, Homerun failed to load</b></p><p>Do you want to report this "

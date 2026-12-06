@@ -1,12 +1,13 @@
 # Translation of plasma_applet_org.kde.plasma.appmenu.po into Serbian.
 # Chusslove Illich <caslav.ilic@gmx.net>, 2017.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.appmenu\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-03-14 00:46+0000\n"
-"PO-Revision-Date: 2017-09-29 16:44+0200\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"POT-Creation-Date: 2026-11-17 13:09+0000\n"
+"PO-Revision-Date: 2026-11-19 09:26+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
 "MIME-Version: 1.0\n"
@@ -19,38 +20,41 @@ msgstr ""
 "X-Environment: kde\n"
 "X-Associated-UI-Catalogs: kcmstyle systemsettings.desktop\n"
 
-#: appmenumodel.cpp:85
+#: appmenumodel.cpp:86
 #, kde-format
 msgid "Search"
-msgstr ""
+msgstr "Тражи"
 
-#: appmenumodel.cpp:92
+#: appmenumodel.cpp:93
 #, kde-format
 msgid "Search…"
-msgstr ""
+msgstr "Тражи…"
 
 #: qml/config.qml:13
 #, kde-format
 msgid "Appearance"
 msgstr "Изглед"
 
-#: qml/configGeneral.qml:21
+#: qml/configGeneral.qml:24
 #, kde-format
+msgctxt "@option:radio"
 msgid "Use single button for application menu"
 msgstr "Користи једно дугме за мени програма"
 
-#: qml/configGeneral.qml:27
+#: qml/configGeneral.qml:33
 #, kde-format
+msgctxt "@option:radio"
 msgid "Show full application menu"
 msgstr "Прикажи потпуни мени програма"
 
-#: qml/configGeneral.qml:32
+#: qml/configGeneral.qml:42
 #, kde-format
+msgctxt "@option:check"
 msgid "Show menus for apps on different screens"
-msgstr ""
+msgstr "Прикажи меније програма на другим екранима"
 
 #: qml/MenuDelegate.qml:62
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Open a menu"
-msgstr ""
+msgstr "Отвори мени"

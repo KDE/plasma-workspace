@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-06 00:47+0000\n"
+"POT-Creation-Date: 2026-12-04 13:04+0000\n"
 "PO-Revision-Date: 2026-05-07 10:25+0200\n"
 "Last-Translator: Rasmus Rosendahl-Kaa <rasmus@rosendahl-kaa.name>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -58,31 +58,31 @@ msgstr "Glem nylige filer"
 msgid "Edit Application…"
 msgstr "Redigér program..."
 
-#: actionlist.cpp:425
+#: actionlist.cpp:466
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
 msgstr "Afinstallér eller håndtér tilføjelser..."
 
-#: appentry.cpp:410
+#: appentry.cpp:420
 #, kde-format
 msgid "Hide Application"
 msgstr "Skjul program"
 
-#: appentry.cpp:472
+#: appentry.cpp:482
 #, kde-format
 msgctxt "App name (Comment or Generic name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appentry.cpp:474
+#: appentry.cpp:484
 #, kde-format
 msgctxt "Generic name (App name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:93 computermodel.cpp:220
-#: recentusagemodel.cpp:158 recentusagemodel.cpp:229
+#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:97 computermodel.cpp:224
+#: recentusagemodel.cpp:145 recentusagemodel.cpp:216
 #, kde-format
 msgid "Applications"
 msgstr "Programmer"
@@ -97,83 +97,220 @@ msgstr "Stop med at skjule programmer i denne undermenu"
 msgid "Unhide Applications in '%1'"
 msgstr "Stop med at skjule programmer i \"%1\""
 
-#: computermodel.cpp:87
+#: computermodel.cpp:91
 #, kde-format
 msgid "Show KRunner"
 msgstr "Vis KRunner"
 
-#: computermodel.cpp:91
+#: computermodel.cpp:95
 #, kde-format
 msgid "Search, calculate, or run a command"
 msgstr "Søg, udregn eller kør en kommando"
 
-#: computermodel.cpp:142
+#: computermodel.cpp:146
 #, kde-format
 msgid "Computer"
 msgstr "Computer"
 
 #. i18n.
-#: kastatsfavoritesmodel.cpp:537 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
+#: kastatsfavoritesmodel.cpp:557 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
 #, kde-format
 msgid "Favorites"
 msgstr "Favoritter"
 
-#: recentusagemodel.cpp:156
+#: qml/FormEntries/AppNameFormatEntry.qml:20
+#, fuzzy, kde-format
+#| msgid "Show applications as:"
+msgctxt "@label:listbox"
+msgid "Show applications as:"
+msgstr "Vis programmer som:"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:25
+#, fuzzy, kde-format
+#| msgid "Name only"
+msgctxt "@item:inlistbox"
+msgid "Name only"
+msgstr "Kun navn"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:26
+#, fuzzy, kde-format
+#| msgid "Description only"
+msgctxt "@item:inlistbox"
+msgid "Description only"
+msgstr "Kun beskrivelse"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:27
+#, fuzzy, kde-format
+#| msgid "Name (Description)"
+msgctxt "@item:inlistbox"
+msgid "Name (Description)"
+msgstr "Navn (beskrivelse)"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:28
+#, fuzzy, kde-format
+#| msgid "Description (Name)"
+msgctxt "@item:inlistbox"
+msgid "Description (Name)"
+msgstr "Beskrivelse (navn)"
+
+#: qml/FormEntries/HighlightNewEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "All Installed Applications"
+msgctxt "@option:check"
+msgid "Highlight newly-installed applications"
+msgstr "Alle installerede programmer"
+
+#: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
+#, fuzzy, kde-format
+#| msgid "Icon:"
+msgctxt "@label prefix for icon-only button"
+msgid "Icon:"
+msgstr "Ikon:"
+
+#: qml/FormEntries/MenuLabelEntry.qml:24
+#, fuzzy, kde-format
+#| msgid "Tab Label:"
+msgctxt "@label:textbox"
+msgid "Text label:"
+msgstr "Fanebladsetiket:"
+
+#: qml/FormEntries/MenuLabelEntry.qml:29
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Type here to add a text label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:36
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset menu label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:43
+#, kde-format
+msgctxt "@info"
+msgid "A text label cannot be set when the Panel is vertical."
+msgstr ""
+
+#: qml/FormEntries/SortEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "Sort alphabetically"
+msgctxt "@option:check"
+msgid "Sort applications alphabetically"
+msgstr "Sortér alfabetisk"
+
+#: qml/FormEntries/SortEntry.qml:27
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This doesn't affect how applications are sorted in either search results or "
+"the favorites page."
+msgstr ""
+
+#: qml/IconButton.qml:41
+#, kde-format
+msgctxt "@action:button %1 is widget name"
+msgid "Change %1's icon"
+msgstr ""
+
+#: qml/IconButton.qml:42
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Current icon is %1. Click to open menu to change the current icon or reset "
+"to the default icon."
+msgstr ""
+
+#: qml/IconButton.qml:46
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Icon name is \"%1\""
+msgstr ""
+
+#: qml/IconButton.qml:113
+#, fuzzy, kde-format
+#| msgctxt "@item:inmenu Open icon chooser dialog"
+#| msgid "Choose..."
+msgctxt "@item:inmenu Open icon chooser dialog"
+msgid "Choose…"
+msgstr "Vælg..."
+
+#: qml/IconButton.qml:115
+#, fuzzy, kde-format
+#| msgid "Choose an image"
+msgctxt "@info:whatsthis"
+msgid "Choose an icon for %1"
+msgstr "Vælg billede"
+
+#: qml/IconButton.qml:119
+#, fuzzy, kde-format
+#| msgid "Restore Tabs to Default"
+msgctxt "@item:inmenu Reset icon to default"
+msgid "Reset to default icon"
+msgstr "Nulstil faneblade til standard"
+
+#: qml/IconButton.qml:125
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove icon"
+msgstr ""
+
+#: recentusagemodel.cpp:143
 #, kde-format
 msgid "Recently Used"
 msgstr "Nyligt anvendt"
 
-#: recentusagemodel.cpp:160
+#: recentusagemodel.cpp:147
 #, kde-format
 msgid "Places"
 msgstr "Steder"
 
-#: recentusagemodel.cpp:163 recentusagemodel.cpp:330
+#: recentusagemodel.cpp:150 recentusagemodel.cpp:320
 #, kde-format
 msgid "Files"
 msgstr "Filer"
 
-#: recentusagemodel.cpp:263
+#: recentusagemodel.cpp:250
 #, kde-format
 msgid "Forget Application"
 msgstr "Glem program"
 
-#: recentusagemodel.cpp:328
+#: recentusagemodel.cpp:318
 #, kde-format
 msgid "Folders"
 msgstr "Mapper"
 
-#: recentusagemodel.cpp:375
+#: recentusagemodel.cpp:365
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "Åbn indeholdende mappe"
 
-#: recentusagemodel.cpp:380
+#: recentusagemodel.cpp:370
 #, kde-format
 msgid "Forget Folder"
 msgstr "Glem mappe"
 
-#: recentusagemodel.cpp:380
+#: recentusagemodel.cpp:370
 #, kde-format
 msgid "Forget File"
 msgstr "Glem fil"
 
-#: recentusagemodel.cpp:526
+#: recentusagemodel.cpp:516
 #, kde-format
 msgid "Forget All"
 msgstr "Glem alt"
 
-#: recentusagemodel.cpp:528
+#: recentusagemodel.cpp:518
 #, kde-format
 msgid "Forget All Applications"
 msgstr "Glem alle programmer"
 
-#: recentusagemodel.cpp:530
+#: recentusagemodel.cpp:520
 #, kde-format
 msgid "Forget All Folders"
 msgstr "Glem alle mapper"
 
-#: recentusagemodel.cpp:533
+#: recentusagemodel.cpp:523
 #, kde-format
 msgid "Forget All Files"
 msgstr "Glem alle filer"
@@ -361,41 +498,14 @@ msgstr "Systemhandlinger"
 #~ msgid "Show In Favorites"
 #~ msgstr "Vis i favoritter"
 
-#~ msgid "Icon:"
-#~ msgstr "Ikon:"
-
-#~ msgctxt "@item:inmenu Open icon chooser dialog"
-#~ msgid "Choose..."
-#~ msgstr "Vælg..."
-
 #~ msgctxt "@item:inmenu Reset icon to default"
 #~ msgid "Clear Icon"
 #~ msgstr "Ryd ikon"
-
-#~ msgid "Show applications as:"
-#~ msgstr "Vis programmer som:"
-
-#~ msgid "Name only"
-#~ msgstr "Kun navn"
-
-#~ msgid "Description only"
-#~ msgstr "Kun beskrivelse"
-
-#~ msgid "Name (Description)"
-#~ msgstr "Navn (beskrivelse)"
-
-#~ msgid "Description (Name)"
-#~ msgstr "Beskrivelse (navn)"
 
 #, fuzzy
 #~| msgid "Behavior"
 #~ msgid "Behavior:"
 #~ msgstr "Opførsel"
-
-#, fuzzy
-#~| msgid "Sort alphabetically"
-#~ msgid "Sort applications alphabetically"
-#~ msgstr "Sortér alfabetisk"
 
 #, fuzzy
 #~| msgid "Flatten menu to a single level"
@@ -525,9 +635,6 @@ msgstr "Systemhandlinger"
 #~ msgid "Use custom image:"
 #~ msgstr "Anvend brugervalgt billede:"
 
-#~ msgid "Choose an image"
-#~ msgstr "Vælg billede"
-
 #~ msgid "Image Files (*.png *.jpg *.jpeg *.bmp *.svg *.svgz)"
 #~ msgstr "Billedfiler (*.png *.jpg *.jpeg *.bmp *.svg *.svgz)"
 
@@ -553,9 +660,6 @@ msgstr "Systemhandlinger"
 
 #~ msgid "Browse installed applications by categories"
 #~ msgstr "Gennemse installerede programmer efter kategori"
-
-#~ msgid "All Installed Applications"
-#~ msgstr "Alle installerede programmer"
 
 #~ msgid ""
 #~ "List all installed applications in a flat list, grouped by categories"
@@ -733,9 +837,6 @@ msgstr "Systemhandlinger"
 #~ msgid "Show Desktop Tool Box"
 #~ msgstr "Vis skrivebord-værktøjskasse"
 
-#~ msgid "Restore Tabs to Default"
-#~ msgstr "Nulstil faneblade til standard"
-
 #~ msgid ""
 #~ "Are you sure you want to restore tabs?\n"
 #~ "Restoring tabs will reset your configuration to the default Homerun "
@@ -770,9 +871,6 @@ msgstr "Systemhandlinger"
 
 #~ msgid "Broken source '%1'"
 #~ msgstr "Defekt kilde \"%1\""
-
-#~ msgid "Tab Label:"
-#~ msgstr "Fanebladsetiket:"
 
 #~ msgid ""
 #~ "<p><b>Sorry, Homerun failed to load</b></p><p>Do you want to report this "

@@ -21,7 +21,6 @@
 #include <QDBusPendingCall>
 #include <QDBusPendingReply>
 #include <QGuiApplication>
-#include <QProcess>
 #include <QStyle>
 #include <QStyleFactory>
 #include <algorithm>
@@ -93,8 +92,8 @@ KLookAndFeelManager::Contents KLookAndFeelManager::packageContents(const KPackag
         contents.setFlag(BorderSize, configProvides(conf, u"kwinrc/org.kde.kdecoration2"_s, u"BorderSize"_s));
 
         contents.setFlag(Fonts,
-                         configProvides(conf, u"kdeglobals/WM"_s, {u"font"_s, u"fixed"_s, u"smallestReadableFont"_s, u"toolBarFont"_s, u"menuFont"_s})
-                             || configProvides(conf, u"kdeglobals/General"_s, u"activeFont"_s));
+                         configProvides(conf, u"kdeglobals/General"_s, {u"font"_s, u"fixed"_s, u"smallestReadableFont"_s, u"toolBarFont"_s, u"menuFont"_s})
+                             || configProvides(conf, u"kdeglobals/WM"_s, u"activeFont"_s));
 
         contents.setFlag(WindowPlacement, configProvides(conf, u"kwinrc/Windows"_s, u"Placement"_s));
 
@@ -654,8 +653,6 @@ void KLookAndFeelManager::setCursorTheme(const QString themeName)
 
     writeNewDefaults(QStringLiteral("kcminputrc"), QStringLiteral("Mouse"), QStringLiteral("cursorTheme"), themeName, KConfig::Notify);
     if (m_mode == Mode::Apply) {
-        QProcess::startDetached(QStringLiteral(CMAKE_INSTALL_FULL_LIBEXECDIR "/plasma-setup-xwayland"));
-        // Notify all applications that the cursor theme has changed
         notifyKcmChange(GlobalChangeType::CursorChanged);
     }
 

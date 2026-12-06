@@ -136,14 +136,14 @@ void SystemTray::init()
     });
 
     if (KWindowSystem::isPlatformWayland()) {
-        auto config = KSharedConfig::openConfig(QStringLiteral("kdeglobals"), KConfig::NoGlobals);
-        KConfigGroup kscreenGroup = config->group(QStringLiteral("KScreen"));
-        m_xwaylandClientsScale = kscreenGroup.readEntry("XwaylandClientsScale", true);
+        auto kwinrcConfig = KSharedConfig::openConfig(QStringLiteral("kwinrc"), KConfig::NoGlobals);
+        KConfigGroup xwaylandGroup = kwinrcConfig->group(QStringLiteral("Xwayland"));
+        m_xwaylandScaleFactor = xwaylandGroup.readEntry("Scale", 1.0);
 
-        m_configWatcher = KConfigWatcher::create(config);
-        connect(m_configWatcher.data(), &KConfigWatcher::configChanged, this, [this](const KConfigGroup &group, const QByteArrayList &names) {
-            if (group.name() == u"KScreen" && names.contains(QByteArrayLiteral("XwaylandClientsScale"))) {
-                m_xwaylandClientsScale = group.readEntry("XwaylandClientsScale", true);
+        m_kwinrcConfigWatcher = KConfigWatcher::create(kwinrcConfig);
+        connect(m_kwinrcConfigWatcher.data(), &KConfigWatcher::configChanged, this, [this](const KConfigGroup &group) {
+            if (group.name() == u"Xwayland") {
+                m_xwaylandScaleFactor = group.readEntry("Scale", 1.0);
             }
         });
     }
@@ -161,6 +161,14 @@ void SystemTray::initSettingsAndRegistry()
         connect(m_plasmoidRegistry, &PlasmoidRegistry::plasmoidEnabled, this, &SystemTray::startApplet);
         connect(m_plasmoidRegistry, &PlasmoidRegistry::plasmoidStopped, this, &SystemTray::stopApplet);
         connect(m_plasmoidRegistry, &PlasmoidRegistry::plasmoidDisabled, this, &SystemTray::stopApplet);
+    }
+}
+
+void SystemTray::initRegistry()
+{
+    if (m_plasmoidRegistry && !m_registryInitialized) {
+        m_plasmoidRegistry->init();
+        m_registryInitialized = true;
     }
 }
 
@@ -247,7 +255,7 @@ void SystemTray::restoreContents(KConfigGroup &group)
     }
 
     initSettingsAndRegistry();
-    m_plasmoidRegistry->init();
+    initRegistry();
 }
 
 void SystemTray::showPlasmoidMenu(QQuickItem *appletInterface, int x, int y)
@@ -326,19 +334,25 @@ QPointF SystemTray::popupPosition(QQuickItem *visualParent, int x, int y)
         pos = window->mapToGlobal(pos.toPoint());
 
         if (KWindowSystem::isPlatformWayland()) {
-            if (!m_xwaylandClientsScale) {
+            // This is equivalent to the previous '~/kdeglobals':KScreen/XwaylandClientsScale == false check.
+            // NOTE: this comment is left for historical reasons.
+            if (m_xwaylandScaleFactor == 1.0) {
                 return pos;
             }
 
-            const qreal devicePixelRatio = window->devicePixelRatio();
+            // XWayland application operates in its own coordinate space that differs from ours.
+            // QWindow::devicePixelRatio returns a value different from the current system scaling factor
+            // needed to transform 'pos' to the native global position on the current screen.
+            // So let's use a corresponding value from kwinrc.
+            const qreal scaleFactor = m_xwaylandScaleFactor;
 
             if (QGuiApplication::screens().size() == 1) {
-                return pos * devicePixelRatio;
+                return pos * scaleFactor;
             }
 
             const QRect geometry = window->screen()->geometry();
             const QRect nativeGeometry = window->screen()->handle()->geometry();
-            const QPointF nativeGlobalPosOnCurrentScreen = (pos - geometry.topLeft()) * devicePixelRatio;
+            const QPointF nativeGlobalPosOnCurrentScreen = (pos - geometry.topLeft()) * scaleFactor;
 
             return nativeGeometry.topLeft() + nativeGlobalPosOnCurrentScreen;
         }
@@ -355,14 +369,23 @@ bool SystemTray::isSystemTrayApplet(const QString &appletId)
     return false;
 }
 
-SystemTrayModel *SystemTray::systemTrayModel()
+QAbstractItemModel *SystemTray::systemTrayModel()
 {
     if (!m_systemTrayModel) {
+        // Ensure settings and registry are initialized before creating the model.
+        // This can be called from QML property binding before init() completes.
+        initSettingsAndRegistry();
+
         m_systemTrayModel = new SystemTrayModel(this);
 
         m_plasmoidModel = new PlasmoidModel(m_settings, m_plasmoidRegistry, m_systemTrayModel);
         connect(this, &SystemTray::appletAdded, m_plasmoidModel, &PlasmoidModel::addApplet);
         connect(this, &SystemTray::appletRemoved, m_plasmoidModel, &PlasmoidModel::removeApplet);
+
+        // Initialize registry after model is created so signals are properly connected
+        initRegistry();
+
+        // Add any applets that already exist
         for (auto applet : applets()) {
             m_plasmoidModel->addApplet(applet);
         }
@@ -380,19 +403,10 @@ SystemTrayModel *SystemTray::systemTrayModel()
 QAbstractItemModel *SystemTray::sortedSystemTrayModel()
 {
     if (!m_sortedSystemTrayModel) {
-        m_sortedSystemTrayModel = new SortedSystemTrayModel(SortedSystemTrayModel::SortingType::SystemTray, this);
+        m_sortedSystemTrayModel = new SortedSystemTrayModel(m_settings, this);
         m_sortedSystemTrayModel->setSourceModel(systemTrayModel());
     }
     return m_sortedSystemTrayModel;
-}
-
-QAbstractItemModel *SystemTray::configSystemTrayModel()
-{
-    if (!m_configSystemTrayModel) {
-        m_configSystemTrayModel = new SortedSystemTrayModel(SortedSystemTrayModel::SortingType::ConfigurationPage, this);
-        m_configSystemTrayModel->setSourceModel(systemTrayModel());
-    }
-    return m_configSystemTrayModel;
 }
 
 void SystemTray::onEnabledAppletsChanged()

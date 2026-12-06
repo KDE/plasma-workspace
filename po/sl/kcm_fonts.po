@@ -2,7 +2,7 @@
 # Translation of kcmfonts.po to Slovenian
 # KDEBASE TRANSLATION TO SLOVENIAN LANGUAGE.
 # Copyright (C) 2001, 2003, 2004, 2006, 2007 Free Software Foundation, Inc.
-# $Id: kcm_fonts.po 1741297 2026-07-14 01:28:26Z scripty $
+# $Id: kcm_fonts.po 1755132 2026-12-04 01:47:31Z scripty $
 # $Source$
 #
 # Roman Maurer <roman.maurer@amis.net>, 2001.
@@ -15,8 +15,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmfonts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-14 00:46+0000\n"
-"PO-Revision-Date: 2025-07-10 14:16+0200\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"PO-Revision-Date: 2026-12-03 10:21+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -26,7 +26,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Poedit 3.10\n"
 
 #. i18n: ectx: label, entry (font), group (General)
 #: fontssettings.kcfg:9
@@ -64,69 +64,69 @@ msgstr "Pisava menija"
 msgid "Window title font"
 msgstr "Pisava naslova okna"
 
-#: kxftconfig.cpp:454
+#: kxftconfig.cpp:453
 #, kde-format
 msgctxt "use system subpixel setting"
 msgid "Vendor default"
 msgstr "Privzeti prodajalec"
 
-#: kxftconfig.cpp:456
+#: kxftconfig.cpp:455
 #, kde-format
 msgctxt "no subpixel rendering"
 msgid "None"
 msgstr "Brez"
 
-#: kxftconfig.cpp:458
+#: kxftconfig.cpp:457
 #, kde-format
 msgid "RGB"
 msgstr "RGB"
 
-#: kxftconfig.cpp:460
+#: kxftconfig.cpp:459
 #, kde-format
 msgid "BGR"
 msgstr "BGR"
 
-#: kxftconfig.cpp:462
+#: kxftconfig.cpp:461
 #, kde-format
 msgid "Vertical RGB"
 msgstr "Navpični RGB"
 
-#: kxftconfig.cpp:464
+#: kxftconfig.cpp:463
 #, kde-format
 msgid "Vertical BGR"
 msgstr "Navpični BGR"
 
-#: kxftconfig.cpp:492
+#: kxftconfig.cpp:491
 #, kde-format
 msgctxt "use system hinting settings"
 msgid "Vendor default"
 msgstr "Privzeti prodajalec"
 
-#: kxftconfig.cpp:494
+#: kxftconfig.cpp:493
 #, kde-format
 msgctxt "medium hinting"
 msgid "Medium"
 msgstr "Srednje"
 
-#: kxftconfig.cpp:496
+#: kxftconfig.cpp:495
 #, kde-format
 msgctxt "no hinting"
 msgid "None"
 msgstr "Brez"
 
-#: kxftconfig.cpp:498
+#: kxftconfig.cpp:497
 #, kde-format
 msgctxt "slight hinting"
 msgid "Slight"
 msgstr "Malenkostno"
 
-#: kxftconfig.cpp:500
+#: kxftconfig.cpp:499
 #, kde-format
 msgctxt "full hinting"
 msgid "Full"
 msgstr "Polno"
 
-#: ui/FontWidget.qml:32
+#: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
 "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
@@ -144,17 +144,20 @@ msgstr "Zaslon"
 
 #: ui/main.qml:44
 #, kde-format
+msgctxt "@action:button"
 msgid "Adjust Global Scale…"
 msgstr "Prilagodi globalno merilo…"
 
 #: ui/main.qml:59
 #, kde-format
+msgctxt "@info:usagetip InlineMessage"
 msgid ""
 "Very large fonts may produce odd-looking results. Instead of using a very "
 "large font size, consider adjusting the global screen scale."
 msgstr ""
-"Zelo velike pisave dajo lahko čudne rezultate. Namesto uporabe zelo velikih "
-"velikosti pisav, razmislite raje o prilagoditvi globalnega merila zaslona."
+"Zelo velike pisave lahko privedejo do nenavadnega videza. Namesto uporabe "
+"zelo velike velikosti pisave razmislite o prilagoditvi globalnega merila "
+"zaslona."
 
 #: ui/main.qml:77
 #, kde-kuit-format
@@ -188,82 +191,97 @@ msgstr ""
 "Zelo majhne pisave dajo lahko čudne rezultate. Namesto uporabe zelo majhnih "
 "velikosti pisav, razmislite raje o prilagoditvi globalnega merila zaslona."
 
-#: ui/main.qml:137
+#: ui/main.qml:134
 #, kde-format
-msgid "&Adjust All Fonts…"
-msgstr "Pril&agodi vse pisave…"
-
-#: ui/main.qml:150
-#, kde-format
+msgctxt "@title:group General system font"
 msgid "General:"
 msgstr "Splošno:"
 
-#: ui/main.qml:151
+#: ui/main.qml:135
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select general font"
 msgstr "Izberi splošno pisavo"
 
-#: ui/main.qml:162
+#: ui/main.qml:147
 #, kde-format
+msgctxt "@title:group Fixed width font"
 msgid "Fixed width:"
 msgstr "Stalna širina:"
 
-#: ui/main.qml:163
+#: ui/main.qml:148
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select fixed width font"
 msgstr "Izberi pisavo stalne širine"
 
-#: ui/main.qml:174
+#: ui/main.qml:160
 #, kde-format
+msgctxt "@title:group Small font"
 msgid "Small:"
 msgstr "Majhna:"
 
-#: ui/main.qml:175
+#: ui/main.qml:161
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select small font"
 msgstr "Izberi majhno pisavo"
 
-#: ui/main.qml:186
+#: ui/main.qml:173
 #, kde-format
+msgctxt "@title:group Toolbar font"
 msgid "Toolbar:"
-msgstr "Orodna letvica:"
+msgstr "Orodna vrstica:"
 
-#: ui/main.qml:187
+#: ui/main.qml:174
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select toolbar font"
 msgstr "Izberi pisavo orodne vrstice"
 
-#: ui/main.qml:198
+#: ui/main.qml:186
 #, kde-format
+msgctxt "@title:group Menu font"
 msgid "Menu:"
 msgstr "Meni:"
 
-#: ui/main.qml:199
+#: ui/main.qml:187
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select menu font"
 msgstr "Izberi pisavo menija"
 
-#: ui/main.qml:209
+#: ui/main.qml:198
 #, kde-format
+msgctxt "@title:group Window title font"
 msgid "Window title:"
 msgstr "Naslov okna:"
 
-#: ui/main.qml:210
+#: ui/main.qml:199
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select window title font"
 msgstr "Izberi pisavo naslova okna"
 
-#: ui/main.qml:225
+#: ui/main.qml:215
 #, kde-format
+msgctxt "@action:button opens dialog"
+msgid "&Adjust All Fonts…"
+msgstr "Pril&agodi vse pisave…"
+
+#: ui/main.qml:231
+#, kde-format
+msgctxt "@title:group"
 msgid "Anti-Aliasing:"
 msgstr "Glajenje:"
 
-#: ui/main.qml:230
+#: ui/main.qml:236
 #, kde-format
+msgctxt "@option:check completes Anti-Aliasing: …"
 msgid "Enable"
 msgstr "Omogoči"
 
-#: ui/main.qml:234
+#: ui/main.qml:246
 #, kde-kuit-format
 msgctxt "@info:tooltip Anti-Aliasing"
 msgid ""
@@ -279,18 +297,23 @@ msgstr ""
 "emphasis>. Na splošno je bolje, da je ta možnost omogočena, razen če bi to "
 "povzročilo težave."
 
-#: ui/main.qml:248
+#: ui/main.qml:258
 #, kde-format
-msgid "Exclude range from anti-aliasing"
-msgstr "Izvzemi ta obseg iz glajenja"
+msgctxt ""
+"@option:check followed by spinboxes; Exclude from x pt to y pt (from anti-"
+"aliasing)"
+msgid "Exclude range from"
+msgstr "Izloči obseg od"
 
-#: ui/main.qml:267 ui/main.qml:291
+#: ui/main.qml:272 ui/main.qml:297
 #, kde-format
+msgctxt "@label:valuesuffix, font point size"
 msgid "%1 pt"
 msgstr "%1 pt"
 
-#: ui/main.qml:282
+#: ui/main.qml:287
 #, kde-format
+msgctxt "@label:spinbox, part of Exclude from … to …"
 msgid "to"
 msgstr "do"
 
@@ -300,7 +323,7 @@ msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Sub-pixel rendering:"
 msgstr "Vrsta podtočkovnega upodabljanja:"
 
-#: ui/main.qml:352
+#: ui/main.qml:353
 #, kde-kuit-format
 msgctxt "@info:tooltip Sub-pixel rendering"
 msgid ""
@@ -322,13 +345,13 @@ msgstr ""
 "<emphasis>BGR</emphasis> in nekaterih eksotičnih naročil ne podpirajo te "
 "funkcije.</para>To ne deluje pri monitorjih s katodno cevjo."
 
-#: ui/main.qml:357
+#: ui/main.qml:358
 #, kde-format
 msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Hinting:"
-msgstr "Namigi:"
+msgstr "Hinting:"
 
-#: ui/main.qml:394
+#: ui/main.qml:396
 #, kde-kuit-format
 msgctxt "@info:tooltip Hinting"
 msgid ""
@@ -341,6 +364,9 @@ msgstr ""
 "vdelani v kakovost pisave upodabljanja, zlasti pri majhnih velikostih. Na "
 "splošno močnejše glajenje vodi do ostrejših robov, vendar bodo majhne črke "
 "manj podobne njihovi obliki pri velikih velikostih."
+
+#~ msgid "Exclude range from anti-aliasing"
+#~ msgstr "Izvzemi ta obseg iz glajenja"
 
 #~ msgid "Force font DPI on X11"
 #~ msgstr "Vsili ločljivost pisav na X11"
@@ -472,9 +498,6 @@ msgstr ""
 
 #~ msgid "Configure Anti-Alias Settings"
 #~ msgstr "Nastavi glajenje"
-
-#~ msgid "E&xclude range:"
-#~ msgstr "&Obseg izločitve:"
 
 #~ msgctxt "abbreviation for unit of points"
 #~ msgid " pt"

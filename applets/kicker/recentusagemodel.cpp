@@ -56,24 +56,11 @@ InvalidAppsFilterProxy::InvalidAppsFilterProxy(AbstractModel *parentModel, QAbst
     : QSortFilterProxyModel(parentModel)
     , m_parentModel(parentModel)
 {
-    connect(parentModel, &AbstractModel::favoritesModelChanged, this, &InvalidAppsFilterProxy::connectNewFavoritesModel);
-    connectNewFavoritesModel();
-
     sourceModel->setParent(this);
     setSourceModel(sourceModel);
 }
 
 InvalidAppsFilterProxy::~InvalidAppsFilterProxy() = default;
-
-void InvalidAppsFilterProxy::connectNewFavoritesModel()
-{
-    auto *favoritesModel = static_cast<KAStatsFavoritesModel *>(m_parentModel->favoritesModel());
-    if (favoritesModel) {
-        connect(favoritesModel, &KAStatsFavoritesModel::favoritesChanged, this, &QSortFilterProxyModel::invalidate);
-    }
-
-    invalidate();
-}
 
 bool InvalidAppsFilterProxy::filterAcceptsRow(int source_row, const QModelIndex &source_parent) const
 {
@@ -313,7 +300,10 @@ QVariant RecentUsageModel::docData(const QString &resource, int role, const QStr
         if (index.isValid()) {
             return m_placesModel->text(index);
         }
-        return fileItem.text();
+        if (const QString text = fileItem.text(); !text.isEmpty()) {
+            return text;
+        }
+        return url.host().isEmpty() ? url.toDisplayString(QUrl::PreferLocalFile) : url.host();
     } else if (role == Qt::DecorationRole) {
         auto fileItem = getFileItem();
         const auto index = findPlaceForKFileItem(fileItem);

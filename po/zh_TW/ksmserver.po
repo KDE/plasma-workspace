@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-20 00:46+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2024-10-02 17:26+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -40,6 +40,25 @@ msgid "Your emails"
 msgstr ""
 "shyue@sonoma.com.tw, ycheng@slat.org, franklin@goodhorse.idv.tw, "
 "s8321414@gmail.com, pan93412@gmail.com, mail@kisaragi-hiu.com"
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#, kde-format
+msgctxt "@title:notification"
+msgid "Cannot Restart"
+msgstr ""
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#, fuzzy, kde-format
+#| msgid "Shut Down"
+msgctxt "@title:notification"
+msgid "Cannot Shut Down"
+msgstr "關機"
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
+#, kde-format
+msgctxt "@info:status"
+msgid "An unknown application is currently preventing it."
+msgstr ""
 
 #: logout.cpp:260
 #, kde-format
@@ -99,13 +118,13 @@ msgstr "如果可以，回復之前的工作階段"
 msgid "Also allow remote connections"
 msgstr "也允許遠端連接"
 
-#: server.cpp:764
+#: server.cpp:757
 #, kde-format
 msgctxt "@label an unknown executable is using resources"
 msgid "[unknown]"
 msgstr "［未知］"
 
-#: server.cpp:787
+#: server.cpp:780
 #, kde-kuit-format
 msgctxt "@label notification; %1 is a list of executables"
 msgid ""
@@ -117,7 +136,7 @@ msgstr ""
 "三名使用者：\n"
 "%1"
 
-#: server.cpp:1042
+#: server.cpp:1035
 #, kde-kuit-format
 msgctxt "@label notification; %1 is an executable name"
 msgid ""
@@ -175,9 +194,6 @@ msgstr ""
 
 #~ msgid "Log Out"
 #~ msgstr "登出"
-
-#~ msgid "Shut Down"
-#~ msgstr "關機"
 
 #~ msgid "Reboot"
 #~ msgstr "重新啟動"

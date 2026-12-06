@@ -7,7 +7,7 @@
 # Tapio Kautto <eleknader@phnet.fi>, 2004.
 # Ilpo Kantonen <ilpo@iki.fi>, 2005.
 # Niklas Laxström <niklas.laxstrom+kdetrans@gmail.com>, 2006, 2007.
-# SPDX-FileCopyrightText: 2009, 2010, 2018, 2019, 2021, 2022, 2023, 2024, 2025 Tommi Nieminen <translator@legisign.org>
+# SPDX-FileCopyrightText: 2009, 2010, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026 Tommi Nieminen <translator@legisign.org>
 # Jorma Karvonen <karvonen.jorma@gmail.com>, 2010.
 # Lasse Liehu <lasse.liehu@gmail.com>, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017.
 # Copyright © 2002, 2003, 2004, 2005, 2006 Free Software Foundation, Inc.
@@ -19,8 +19,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-17 00:46+0000\n"
-"PO-Revision-Date: 2025-09-11 17:34+0300\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"PO-Revision-Date: 2026-10-06 10:17+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -30,12 +30,12 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 25.04.0\n"
 
-#: configdialog.cpp:83
+#: configdialog.cpp:86
 #, kde-format
 msgid "Clipboard history:"
 msgstr "Leikepöydän historia:"
 
-#: configdialog.cpp:89
+#: configdialog.cpp:92
 #, kde-format
 msgctxt "Number of entries"
 msgid "%v entry"
@@ -43,26 +43,13 @@ msgid_plural "%v entries"
 msgstr[0] "%v tietue"
 msgstr[1] "%v tietuetta"
 
-#: configdialog.cpp:98
+#: configdialog.cpp:101
 #, kde-format
 msgid "Selection and Clipboard:"
 msgstr "Valinta ja leikepöytä:"
 
-#: configdialog.cpp:105
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "When text or an area of the screen is highlighted with the mouse or "
-#| "keyboard, this is the <emphasis>selection</emphasis>. It can be pasted "
-#| "using the middle mouse button.<nl/><nl/>If the selection is explicitly "
-#| "copied using a <interface>Copy</interface> or <interface>Cut</interface> "
-#| "action, it is saved to the <emphasis>clipboard</emphasis>. It can be "
-#| "pasted using a <interface>Paste</interface> action. <nl/><nl/>When turned "
-#| "on this option keeps the selection and the clipboard the same, so that "
-#| "any selection is immediately available to paste by any means. If it is "
-#| "turned off, the selection may still be saved in the clipboard history "
-#| "(subject to the options below), but it can only be pasted using the "
-#| "middle mouse button."
+#: configdialog.cpp:108
+#, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
 "When text or an area of the screen is highlighted with the mouse or "
@@ -78,44 +65,51 @@ msgid ""
 msgstr ""
 "Kun näytöltä on hiirellä tai näppäimistöllä korostettu tekstiä tai alue, "
 "tämä on <emphasis>valinta</emphasis>, jonka voi liittää hiiren "
-"keskipainikkeella.<nl/><nl/>Jos valinta nimenomaisesti kopioidaan "
+"keskipainikkeella.<nl/><nl/>Jos valinta kopioidaan nimenomaisesti "
 "<interface>Kopioi</interface>- tai <interface>Leikkaa</interface>-"
 "toiminnolla, se tallentuu <emphasis>leikepöydälle</emphasis>, josta sen voi "
-"liittää <interface>Liitä</interface>-toiminnolla.<nl/><nl/>"
+"liittää <interface>Liitä</interface>-toiminnolla.<nl/> <nl/>Jos tämä on "
+"valittu, valinta ja leikepöytä pidetään samana, jolloin mikä tahansa valinta "
+"on heti käytettävissä liitettäväksi millä tahansa tavalla. Ellei tätä ole "
+"valittu, valinnan voi yhä tallentaa leikepöytähistoriaan (alla olevan "
+"valinnan mukaisesti), mutta sen voi liittää vain hiiren keskipainikkeella."
 
-#: configdialog.cpp:124
+#: configdialog.cpp:127
 #, kde-format
 msgctxt "@option:check Part of the setting 'Include in history:'"
 msgid "Text selected with the pointer or keyboard"
-msgstr ""
+msgstr "Osoittimella tai näppäimistöllä valittu teksti"
 
-#: configdialog.cpp:126
-#, fuzzy, kde-format
-#| msgid "Always save in history"
+#: configdialog.cpp:129
+#, kde-format
 msgctxt "Followed e.g. by 'Text selected with the pointer or keyboard'"
 msgid "Include in history:"
-msgstr "Tallenna aina historiaan"
+msgstr "Sisällytä historiaan:"
 
-#: configdialog.cpp:128
+#: configdialog.cpp:131
 #, kde-format
 msgid ""
 "Text copied explicitly is always saved unless it is marked as a password."
 msgstr ""
+"Nimenomaisesti kopioitu teksti tallennetaan aina, ellei sitä ole merkitty "
+"salasanaksi."
 
-#: configdialog.cpp:133
+#: configdialog.cpp:136
 #, kde-format
 msgctxt "@option:check Part of the setting 'Include in history:'"
 msgid "Image data copied explicitly"
-msgstr ""
+msgstr "Kopioitiin nimenomaisesti kuvadata"
 
-#: configdialog.cpp:137
+#: configdialog.cpp:140
 #, kde-format
 msgid ""
 "For example, layers and selections copied in image editors like Krita or "
 "GIMP.<br/><a href=\"1\">More about images in the clipboard.</a>"
 msgstr ""
+"Esimerkiksi Kritan tai GIMPin tapaisista kuvakäsittelyohjelmista kopioidut "
+"tasot ja valinnat.<br/><a href=\"1\">Lisää kuvista leikepöydällä</a>."
 
-#: configdialog.cpp:146
+#: configdialog.cpp:149
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -127,21 +121,45 @@ msgid ""
 "clipboard. Any application that sends both text and image will also ignore "
 "it."
 msgstr ""
+"Leikepöytä sallii aina kuvatiedostojen kopioimisen tiedostoniminä ja näyttää "
+"niiden pienoiskuvat. Tämä asetus koskee tapauksia, joissa kuvat on "
+"talletettu suoraan datana. Jotkin sovellukset tukevat kumpaakin, mutta "
+"toiset hyväksyvät vain kuvadatan.<nl/><nl/>Huomaa myös, että Spectacle-"
+"kuvakaappaustyökalu sivuuttaa tämän asetuksen, kun se on asetettu "
+"tallentamaan kuvakaappaukset leikepöydälle. Myös sovellukset, jotka "
+"lähettävät niin tekstiä kuin kuvaa, sivuuttavat sen."
 
-#: configdialog.cpp:171
+#: configdialog.cpp:173
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"On the <interface>Actions Configuration</interface> page, enable the "
+"<interface>Offer applications for copied links and files</interface> setting "
+"or enable at least one action to make settings on this page have any effect."
+msgstr ""
+
+#: configdialog.cpp:194
 #, kde-format
 msgid "Show action popup menu:"
 msgstr "Näytä toimintoponnahdusvalikko:"
 
-#: configdialog.cpp:181
-#, kde-kuit-format
+#: configdialog.cpp:211
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info"
+#| msgid ""
+#| "When text that matches an action pattern is selected or is chosen from "
+#| "the clipboard history, automatically show the popup menu with applicable "
+#| "actions. If the automatic menu is turned off here, or it is not shown for "
+#| "an excluded window, then it can be shown by using the <shortcut>%1</"
+#| "shortcut> key shortcut."
 msgctxt "@info"
 msgid ""
-"When text that matches an action pattern is selected or is chosen from the "
-"clipboard history, automatically show the popup menu with applicable "
-"actions. If the automatic menu is turned off here, or it is not shown for an "
-"excluded window, then it can be shown by using the <shortcut>%1</shortcut> "
-"key shortcut."
+"When text that matches an action pattern is copied, selected or chosen from "
+"the clipboard history, automatically show the popup menu with applicable "
+"actions. For files, this only applies when they are copied or chosen from "
+"history.<nl/><nl/>The menu can also be reached by using the <shortcut>%1</"
+"shortcut> key shortcut or with a button for each matching entry in the "
+"history."
 msgstr ""
 "Kun toimintokuviota vastaava teksti on valittu tai valitaan leikepöydän "
 "historiasta, näytä automaattisesti toimintoponnahdusvalikko. Jos "
@@ -149,7 +167,7 @@ msgstr ""
 "suljetulle ikkunalle, sen saa näkyviin pikanäppäimellä <shortcut>%1</"
 "shortcut>."
 
-#: configdialog.cpp:193
+#: configdialog.cpp:228
 #, kde-format
 msgctxt "Unit of time"
 msgid "%v second"
@@ -157,55 +175,47 @@ msgid_plural "%v seconds"
 msgstr[0] "%v sekunti"
 msgstr[1] "%v sekuntia"
 
-#: configdialog.cpp:194
+#: configdialog.cpp:229
 #, kde-format
 msgctxt "No timeout"
 msgid "None"
 msgstr "Ei mitään"
 
-#: configdialog.cpp:203
+#: configdialog.cpp:238
 #, kde-format
 msgid "Options:"
 msgstr "Valinnat:"
 
-#: configdialog.cpp:228
+#: configdialog.cpp:270
 #, kde-format
 msgctxt "@title:column"
 msgid "Match pattern and commands"
 msgstr "Sovituskuviot ja komennot"
 
-#: configdialog.cpp:228
+#: configdialog.cpp:270
 #, kde-format
 msgctxt "@title:column"
 msgid "Description"
 msgstr "Kuvaus"
 
-#: configdialog.cpp:234
-#, kde-format
-msgid "Add Action..."
+#: configdialog.cpp:276
+#, fuzzy, kde-format
+#| msgid "Add Action..."
+msgid "Add Action…"
 msgstr "Lisää toiminto…"
 
-#: configdialog.cpp:238
-#, kde-format
-msgid "Edit Action..."
+#: configdialog.cpp:280
+#, fuzzy, kde-format
+#| msgid "Edit Action..."
+msgid "Edit Action…"
 msgstr "Muokkaa toimintoa…"
 
-#: configdialog.cpp:243
+#: configdialog.cpp:285
 #, kde-format
 msgid "Delete Action"
 msgstr "Poista toiminto"
 
-#: configdialog.cpp:250
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"These actions appear in the popup menu which can be configured on the "
-"<interface>Action Menu</interface> page."
-msgstr ""
-"Nämä toiminnot näkyvät ponnahdusvalikossa, jonka voi määrittää "
-"<interface>toimintovalikon</interface> sivulla."
-
-#: configdialog.cpp:445
+#: configdialog.cpp:470
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -215,142 +225,165 @@ msgstr ""
 "Poistetaanko valittu toiminto <resource>%1</resource><nl/>kaikkine "
 "komentoineen?"
 
-#: configdialog.cpp:446
+#: configdialog.cpp:471
 #, kde-format
 msgid "Confirm Delete Action"
 msgstr "Vahvista poistamistoiminto"
 
-#: configdialog.cpp:499
+#: configdialog.cpp:529
 #, kde-format
 msgctxt "General Config"
 msgid "General"
 msgstr "Perusasetukset"
 
-#: configdialog.cpp:499
+#: configdialog.cpp:529
 #, kde-format
 msgid "General Configuration"
 msgstr "Perusasetukset"
 
-#: configdialog.cpp:500
-#, kde-format
-msgctxt "Popup Menu Config"
-msgid "Action Menu"
-msgstr "Toimintovalikko"
-
-#: configdialog.cpp:500
-#, kde-format
-msgid "Action Menu"
-msgstr "Toimintovalikko"
-
-#: configdialog.cpp:501
+#: configdialog.cpp:530
 #, kde-format
 msgctxt "Actions Config"
 msgid "Actions Configuration"
 msgstr "Toimintoasetukset"
 
-#: configdialog.cpp:501
+#: configdialog.cpp:530
 #, kde-format
 msgid "Actions Configuration"
 msgstr "Toimintoasetukset"
 
-#: configdialog.cpp:508
+#: configdialog.cpp:531
+#, kde-format
+msgctxt "Popup Menu Config"
+msgid "Action Menu"
+msgstr "Toimintovalikko"
+
+#: configdialog.cpp:531
+#, kde-format
+msgid "Action Menu"
+msgstr "Toimintovalikko"
+
+#: configdialog.cpp:538
 #, kde-format
 msgctxt "Shortcuts Config"
 msgid "Shortcuts"
 msgstr "Pikanäppäimet"
 
-#: configdialog.cpp:508
+#: configdialog.cpp:538
 #, kde-format
 msgid "Shortcuts Configuration"
 msgstr "Pikanäppäinasetukset"
 
-#: declarative/qml/BarcodePage.qml:48
+#: declarative/qml/BarcodePage.qml:43
 #, kde-format
 msgid "Return to Clipboard"
 msgstr "Palaa leikepöydälle"
 
-#: declarative/qml/BarcodePage.qml:72
+#: declarative/qml/BarcodePage.qml:67
 #, kde-format
 msgctxt "@action:button Copy to clipboard"
 msgid "Copy"
 msgstr "Kopioi"
 
-#: declarative/qml/BarcodePage.qml:78
+#: declarative/qml/BarcodePage.qml:73
 #, kde-format
 msgctxt "@info:status"
 msgid "An image of the QR code has been copied to clipboard"
 msgstr "QR-koodin kuva kopioitiin leikepöydälle"
 
-#: declarative/qml/BarcodePage.qml:81
+#: declarative/qml/BarcodePage.qml:76
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy QR code image to clipboard"
 msgstr "Kopioi QR-koodin kuva leikepöydälle"
 
-#: declarative/qml/BarcodePage.qml:116
+#: declarative/qml/BarcodePage.qml:111
 #, kde-format
 msgid "QR Code"
 msgstr "QR-koodi"
 
-#: declarative/qml/BarcodePage.qml:165
+#: declarative/qml/BarcodePage.qml:161
 #, kde-format
 msgid ""
 "There is not enough space to display the QR code. Try resizing this applet."
 msgstr ""
 "Tila ei riitä QR-koodin näyttämiseen. Kokeile sovelman koon muuttamista."
 
-#: declarative/qml/BarcodePage.qml:165
+#: declarative/qml/BarcodePage.qml:161
 #, kde-format
 msgid "Creating QR code failed"
 msgstr "QR-koodin luominen epäonnistui"
 
-#: declarative/qml/ClipboardItemDelegate.qml:203
+#: declarative/qml/ClipboardItemDelegate.qml:222
 #, kde-format
 msgctxt "@action:button"
 msgid "Collapse"
 msgstr "Supista"
 
-#: declarative/qml/ClipboardItemDelegate.qml:203
+#: declarative/qml/ClipboardItemDelegate.qml:222
 #, kde-format
 msgctxt "@action:button"
 msgid "Expand"
 msgstr "Laajenna"
 
-#: declarative/qml/ClipboardMenu.qml:288
+#: declarative/qml/ClipboardMenu.qml:297
 #, kde-format
 msgid "Clear History"
 msgstr "Tyhjennä historia"
 
-#: declarative/qml/ClipboardMenu.qml:343
+#: declarative/qml/ClipboardMenu.qml:316
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "&Configure Klipper…"
+msgid "Configure Clipboard…"
+msgstr "&Klipperin asetukset…"
+
+#: declarative/qml/ClipboardMenu.qml:367
 #, kde-format
 msgid "All History"
 msgstr "Kaikki historia"
 
-#: declarative/qml/ClipboardMenu.qml:348
+#: declarative/qml/ClipboardMenu.qml:372
 #, kde-format
 msgid "Starred Only"
 msgstr "Vain tähdykälliset"
 
-#: declarative/qml/ClipboardMenu.qml:353
+#: declarative/qml/ClipboardMenu.qml:381
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The clipboard and the selection currently hold a sensitive piece of data "
+"that will not be stored in history."
+msgstr ""
+
+#: declarative/qml/ClipboardMenu.qml:383
 #, kde-format
 msgctxt "@info"
 msgid ""
 "The clipboard currently holds a sensitive piece of data that will not be "
-"stored in the history."
+"stored in history."
 msgstr ""
 
-#: declarative/qml/ClipboardMenu.qml:362
+#: declarative/qml/ClipboardMenu.qml:385
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The selection currently holds a sensitive piece of data that will not be "
+"stored in history."
+msgstr ""
+
+#: declarative/qml/ClipboardMenu.qml:397
 #, kde-format
 msgctxt "@action:button"
 msgid "Clear Secret Data"
-msgstr ""
+msgstr "Tyhjennä salatieto"
 
-#: declarative/qml/ClipboardMenu.qml:478
+#: declarative/qml/ClipboardMenu.qml:532
 #, kde-format
 msgid "No matches"
 msgstr "Ei osumia"
 
-#: declarative/qml/ClipboardMenu.qml:478
+#: declarative/qml/ClipboardMenu.qml:532
 #, kde-format
 msgid "Clipboard is empty"
 msgstr "Leikepöytä on tyhjä"
@@ -385,25 +418,25 @@ msgstr "Poista tähdykkä"
 msgid "Star"
 msgstr "Tähdykkä"
 
-#: declarative/qml/EditPage.qml:63
+#: declarative/qml/EditPage.qml:61
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Text edit area"
 msgstr "Tekstimuokkausalue"
 
-#: declarative/qml/EditPage.qml:81
+#: declarative/qml/EditPage.qml:77
 #, kde-format
 msgctxt "@action:button"
 msgid "Save"
 msgstr "Tallenna"
 
-#: declarative/qml/EditPage.qml:89
+#: declarative/qml/EditPage.qml:85
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "Peru"
 
-#: declarative/qml/UrlItemDelegate.qml:99
+#: declarative/qml/UrlItemDelegate.qml:100
 #, kde-format
 msgctxt ""
 "Indicator that there are more urls in the clipboard than previews shown"
@@ -513,13 +546,15 @@ msgstr ""
 "jos käyttäjä avaa sen itse <shortcut>%1</shortcut>-pikanäppäimellä."
 
 #: editactiondialog.cpp:269
-#, kde-format
-msgid "Add Command..."
+#, fuzzy, kde-format
+#| msgid "Add Command..."
+msgid "Add Command…"
 msgstr "Lisää komento…"
 
 #: editactiondialog.cpp:274
-#, kde-format
-msgid "Edit Command..."
+#, fuzzy, kde-format
+#| msgid "Edit Command..."
+msgid "Edit Command…"
 msgstr "Muokkaa komentoa…"
 
 #: editactiondialog.cpp:280
@@ -554,22 +589,16 @@ msgid "Command:"
 msgstr "Komento:"
 
 #: editcommanddialog.cpp:73
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "A <placeholder>&#37;s</placeholder> in the command will be replaced by "
-#| "the complete clipboard contents. <placeholder>&#37;0</placeholder> "
-#| "through <placeholder>&#37;9</placeholder> will be replaced by the "
-#| "corresponding captured texts from the match pattern."
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "A <b>&#37;s</b> in the command will be replaced by the complete clipboard "
 "contents. <b>&#37;0</b> through <b>&#37;9</b> will be replaced by the "
 "corresponding captured texts from the match pattern."
 msgstr ""
-"<placeholder>&#37;</placeholder> komennossa korvataan leikepöydän koko "
-"sisällöllä. <placeholder>&#37;0</placeholder>–<placeholder>&#37;9</"
-"placeholder> korvataan sovituskuvion vastaavalla tekstikaappauksella."
+"Komennossa <b>&#37;</b>:t komennossa korvataan leikepöydän koko sisällöllä. "
+"<b>&#37;0</b>–<b>&#37;9</b> korvataan sovituskuvion vastaavilla "
+"tekstikaappauksilla."
 
 #: editcommanddialog.cpp:83
 #, kde-format
@@ -606,99 +635,116 @@ msgstr "Palauta komennon kuvake oletuksekseen"
 msgid "Icon:"
 msgstr "Kuvake:"
 
-#: historymodel.cpp:282
+#: historymodel.cpp:378
 #, kde-format
 msgid "Do you really want to clear and delete the entire clipboard history?"
 msgstr "Haluatko varmasti tyhjentää ja poistaa leikepöydän koko historian?"
 
-#: historymodel.cpp:283
+#: historymodel.cpp:380
 #, kde-format
 msgid "Clear Clipboard History"
 msgstr "Tyhjennä leikepöydän historia"
 
-#: historymodel.cpp:364
+#: historymodel.cpp:382 historymodel.cpp:705
+#, kde-format
+msgctxt "@option:check"
+msgid "Do not ask again"
+msgstr "Älä kysy uudelleen"
+
+#: historymodel.cpp:500
 #, kde-format
 msgctxt "@info:tooltip width x height"
 msgid "%1x%2"
 msgstr "%1 x %2"
 
-#: historymodel.cpp:546
+#: historymodel.cpp:701
 #, kde-format
 msgid "This item is starred. Do you really want to remove it from history?"
 msgstr "Merkinnässä on tähdykkä. Haluatko varmasti poistaa sen historiasta?"
 
-#: historymodel.cpp:547
+#: historymodel.cpp:703
 #, kde-format
 msgid "Remove Starred Item"
 msgstr "Poista tähdykällinen kohde"
 
+#: klipper.cpp:69
+#, fuzzy, kde-format
+#| msgid "Clipboard Popup"
+msgctxt "@title shortcut group"
+msgid "Clipboard"
+msgstr "Leikepöydän ponnahdusvalikko"
+
 #: klipper.cpp:73
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu Toggle automatic action"
+#| msgid "Automatic Action Popup Menu"
 msgctxt "@action:inmenu Toggle automatic action"
-msgid "Automatic Action Popup Menu"
+msgid "Toggle Automatic Popping Up of Action Menu"
 msgstr "Automaattinen toimintoponnahdusvalikko"
 
-#: klipper.cpp:91
+#: klipper.cpp:96
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "C&lear Clipboard History"
 msgstr "T&yhjennä leikepöydän historia"
 
-#: klipper.cpp:96
+#: klipper.cpp:101
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manually Invoke Action on Current Clipboard"
 msgstr "Valitse toiminto nykyiselle leikepöydän sisällölle"
 
-#: klipper.cpp:104
+#: klipper.cpp:111
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit Contents…"
 msgstr "Muokkaa &sisältöä…"
 
-#: klipper.cpp:112
+#: klipper.cpp:119
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show Barcode…"
 msgstr "Näytä &viivakoodi…"
 
-#: klipper.cpp:121
+#: klipper.cpp:128
 #, kde-format
 msgctxt "@action:inmenu"
-msgid "Next History Item"
-msgstr "Seuraava historiatietue"
-
-#: klipper.cpp:126
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Previous History Item"
-msgstr "Edellinen historiatietue"
+msgid "Rotate History Down"
+msgstr ""
 
 #: klipper.cpp:133
+#, fuzzy, kde-format
+#| msgid "Clear History"
+msgctxt "@action:inmenu"
+msgid "Rotate History Up"
+msgstr "Tyhjennä historia"
+
+#: klipper.cpp:140
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Clipboard Items at Mouse Position"
 msgstr "Näytä leikepöytäkohteet hiiriosoittimen kohdalla"
 
-#: klipper.cpp:395 klipper.cpp:404
+#: klipper.cpp:402 klipper.cpp:412
 #, kde-format
 msgid "Clipboard history"
 msgstr "Leikepöydän historia"
 
-#: klipper.cpp:421
-#, kde-format
-msgid "up"
-msgstr "ylemmäs"
-
 #: klipper.cpp:428
 #, kde-format
-msgid "current"
-msgstr "nykyinen"
+msgid "Newer: "
+msgstr ""
 
 #: klipper.cpp:435
+#, fuzzy, kde-format
+#| msgid "current"
+msgid "Current: "
+msgstr "nykyinen"
+
+#: klipper.cpp:442
 #, kde-format
-msgid "down"
-msgstr "alemmas"
+msgid "Older: "
+msgstr ""
 
 #. i18n: ectx: label, entry (Version), group (General)
 #: klipper.kcfg:10
@@ -738,138 +784,140 @@ msgstr ""
 "Älä salli tyhjentää leikepöytää (esimerkiksi sovelluksen sulkeutuessa)."
 
 #. i18n: ectx: label, entry (SyncClipboards), group (General)
-#: klipper.kcfg:27
+#: klipper.kcfg:23
 #, kde-format
 msgid "Keep the selection and clipboard the same"
 msgstr "Pidä valinta ja leikepöytä samoina"
 
 #. i18n: ectx: whatsthis, entry (SyncClipboards), group (General)
-#: klipper.kcfg:29
-#, fuzzy, kde-format
-#| msgid ""
-#| "Content selected with the cursor is automatically copied to the clipboard "
-#| "so that it can be pasted with either a Paste action or a middle-click.<br/"
-#| "><a href=\"1\">More about the selection and clipboard</a>."
+#: klipper.kcfg:25
+#, kde-format
 msgid ""
 "Content selected with the pointer is automatically copied to the clipboard "
 "so that it can be pasted with either a <i>Paste</i> action or a middle-click."
 "<br/><a href=\"1\">More about the selection and clipboard</a>."
 msgstr ""
-"Kohdistimella valittu sisältö kopioituu automaattisesti leikepöydälle, josta "
-"sen voi liittää joko Liitä-toiminnolla tai hiiren keskipainikkeella.<br/><a "
-"href=\"1\">Lisätietoa valinnasta ja leikepöydästä</a>."
+"Osoittimella valittu sisältö kopioituu automaattisesti leikepöydälle, josta "
+"sen voi liittää joko <i>Liitä</i>-toiminnolla tai hiiren keskipainikkeella."
+"<br/><a href=\"1\">Lisätietoa valinnasta ja leikepöydästä</a>."
 
 #. i18n: ectx: label, entry (SaveSelection), group (General)
-#: klipper.kcfg:32
-#, fuzzy, kde-format
-#| msgid "Ignore the selection"
+#: klipper.kcfg:28
+#, kde-format
 msgid "Save the selection"
-msgstr "Sivuuta valinta"
+msgstr "Tallenna valinta"
 
 #. i18n: ectx: whatsthis, entry (SaveSelection), group (General)
-#: klipper.kcfg:34
-#, fuzzy, kde-format
-#| msgid ""
-#| "Content selected with the cursor but not explicitly copied to the "
-#| "clipboard is not automatically stored in the clipboard history, and can "
-#| "only be pasted using a middle-click."
+#: klipper.kcfg:30
+#, kde-format
 msgid ""
 "Content selected with the pointer but not explicitly copied to the clipboard "
 "is automatically stored in the clipboard history."
 msgstr ""
-"Kohdistimella valittu sisältö, jota ei ole kopioitu, ei automaattisesti "
-"tallennu leikepöytähistoriaan, ja sen voi liittää vain hiiren "
-"keskipainikkeella."
+"Osoittimella valittua sisältöä, jota ei nimenomaisesti kopioida "
+"leikepöydälle, ei automaattisesti talleteta leikepöytähistoriaan."
 
 #. i18n: ectx: label, entry (SaveImages), group (General)
-#: klipper.kcfg:37
+#: klipper.kcfg:33
 #, kde-format
 msgid "Save images"
-msgstr ""
+msgstr "Tallenna kuvat"
 
 #. i18n: ectx: whatsthis, entry (SaveImages), group (General)
-#: klipper.kcfg:39
-#, fuzzy, kde-format
-#| msgid "Whether text selections are saved in the clipboard history."
+#: klipper.kcfg:35
+#, kde-format
 msgid "Store images in the clipboard history."
-msgstr "Tallentuvatko tekstivalinnat leikepöytähistoriaan."
+msgstr "Talleta kuvat leikepöytähistoriaan."
 
 #. i18n: ectx: label, entry (URLGrabberEnabled), group (General)
-#: klipper.kcfg:42
+#: klipper.kcfg:38
 #, kde-format
-msgid "Immediately on selection"
-msgstr "Heti valittaessa"
+msgid "When text or a file is copied"
+msgstr ""
 
 #. i18n: ectx: tooltip, entry (URLGrabberEnabled), group (General)
-#: klipper.kcfg:43
-#, kde-format
-msgid ""
-"Show the popup menu of applicable actions as soon as a selection is made."
+#: klipper.kcfg:39
+#, fuzzy, kde-format
+#| msgid ""
+#| "Show the popup menu of applicable actions as soon as a selection is made."
+msgid "Show the popup menu as soon as text or file is copied."
 msgstr ""
 "Näytä käytettävissä olevien komentojen ponnahdusvalikko heti, kun valinta on "
 "tehty."
 
+#. i18n: ectx: label, entry (ActionOnSelection), group (General)
+#: klipper.kcfg:43
+#, fuzzy, kde-format
+#| msgid "Non-text selection:"
+msgid "When text is selected"
+msgstr "Ei-tekstivalinta:"
+
+#. i18n: ectx: tooltip, entry (ActionOnSelection), group (General)
+#: klipper.kcfg:44
+#, kde-format
+msgid ""
+"Show the popup menu as soon as text is selected, without waiting for it to "
+"be copied."
+msgstr ""
+
 #. i18n: ectx: label, entry (TimeoutForActionPopups), group (General)
-#: klipper.kcfg:47
+#: klipper.kcfg:48
 #, kde-format
 msgid "Automatic action menu time:"
 msgstr "Automaattisen toimintovalikon aika:"
 
 #. i18n: ectx: tooltip, entry (TimeoutForActionPopups), group (General)
-#: klipper.kcfg:51
+#: klipper.kcfg:52
 #, kde-format
 msgid "Display the automatic action popup menu for this time."
 msgstr "Näytä automaattinen toimintoponnahdusvalikko näin kauan."
 
 #. i18n: ectx: label, entry (MaxClipItems), group (General)
-#: klipper.kcfg:54
+#: klipper.kcfg:55
 #, kde-format
 msgid "History size:"
 msgstr "Historian koko:"
 
 #. i18n: ectx: tooltip, entry (MaxClipItems), group (General)
-#: klipper.kcfg:58
+#: klipper.kcfg:59
 #, kde-format
-msgid "The clipboard history will store up to this many items."
-msgstr "Leikepöytähistoria tallentaa enintään näin monta tietuetta."
+msgid ""
+"The clipboard history will store up to this many items. Maximum is 2048."
+msgstr ""
+"Leikepöytähistoria tallettaa enintään näin monta tietuetta. Enimmäisarvo on "
+"2048."
 
 #. i18n: ectx: label, entry (ActionList), group (General)
-#: klipper.kcfg:61
+#: klipper.kcfg:62
 #, kde-format
 msgid "Dummy entry for indicating changes in an action's tree widget"
 msgstr "Tyhjä tietue (osoittaa toiminnon puusovelman muutoksia)"
 
 #. i18n: ectx: label, entry (StripWhiteSpace), group (Actions)
-#: klipper.kcfg:71
-#, fuzzy, kde-format
-#| msgid "Trim whitespace from selection"
+#: klipper.kcfg:69
+#, kde-format
 msgid "Trim whitespace"
-msgstr "Poista valinnasta tyhjemerkit"
+msgstr "Poista tyhjemerkit"
 
 #. i18n: ectx: whatsthis, entry (StripWhiteSpace), group (Actions)
-#: klipper.kcfg:73
-#, fuzzy, kde-format
-#| msgid ""
-#| "Remove any whitespace from the start and end of selected text, before "
-#| "performing an action. For example, this ensures that a URL pasted in a "
-#| "browser is interpreted as expected. The text saved on the clipboard is "
-#| "not affected."
+#: klipper.kcfg:71
+#, kde-format
 msgid ""
 "Remove any whitespace from the start and end of the text passed to an "
 "action. The text saved in history is not affected."
 msgstr ""
-"Poista tyhjemerkit valitun tekstin alusta ja lopusta ennen toiminnon "
-"suorittamista. Tällä voi esimerkiksi varmistaa, että selaimeen liitetty "
-"verkko-osoite toimii oikein. Leikepöydälle tallennettua tekstiä ei muuteta."
+"Poista toiminnolle välitetystä tekstistä tyhjemerkit alusta ja lopusta. "
+"Historiaan tallennettuun tekstiin ei kajota."
 
 #. i18n: ectx: label, entry (ReplayActionInHistory), group (Actions)
-#: klipper.kcfg:76
-#, kde-format
-msgid "For an item chosen from history"
+#: klipper.kcfg:74
+#, fuzzy, kde-format
+#| msgid "For an item chosen from history"
+msgid "When an item is chosen from history"
 msgstr "Historiasta valitulle tietueelle"
 
 #. i18n: ectx: tooltip, entry (ReplayActionInHistory), group (Actions)
-#: klipper.kcfg:78
+#: klipper.kcfg:76
 #, kde-format
 msgid ""
 "Show the popup menu of applicable actions if an entry is chosen from the "
@@ -879,38 +927,63 @@ msgstr ""
 "historiasta valitaan tietue."
 
 #. i18n: ectx: label, entry (EnableMagicMimeActions), group (Actions)
-#: klipper.kcfg:81
+#: klipper.kcfg:79
 #, kde-format
 msgid "Offer applications for copied links and files"
-msgstr ""
+msgstr "Tarjoa kopioiduille linkeille ja tiedostoille sovelluksia"
 
 #. i18n: ectx: whatsthis, entry (EnableMagicMimeActions), group (Actions)
-#: klipper.kcfg:83
+#: klipper.kcfg:81
 #, kde-format
 msgid ""
 "For a link starting with <i>http://</i> or <i>https://</i> or for files, "
 "applications that can open them will be offered alongside your matching "
 "actions, if any."
 msgstr ""
+"Tiedostoille ja linkeille, jotka alkavat <i>http://</i> tai <i>https://</i>, "
+"tarjotaan mahdollisten muiden soveltuvien toimenpiteiden ohella sovelluksia, "
+"jotka voivat avata ne."
 
-#: klipperpopup.cpp:38
+#: klipperpopup.cpp:36
 #, kde-format
 msgid "Clipboard Popup"
 msgstr "Leikepöydän ponnahdusvalikko"
 
-#: urlgrabber.cpp:221
+#: urlgrabber.cpp:216
 #, kde-format
 msgid "&Cancel"
 msgstr "&Peru"
+
+#~ msgid "Immediately on selection"
+#~ msgstr "Heti valittaessa"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Next History Item"
+#~ msgstr "Seuraava historiatietue"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Previous History Item"
+#~ msgstr "Edellinen historiatietue"
+
+#~ msgid "up"
+#~ msgstr "ylemmäs"
+
+#~ msgid "down"
+#~ msgstr "alemmas"
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "These actions appear in the popup menu which can be configured on the "
+#~ "<interface>Action Menu</interface> page."
+#~ msgstr ""
+#~ "Nämä toiminnot näkyvät ponnahdusvalikossa, jonka voi määrittää "
+#~ "<interface>toimintovalikon</interface> sivulla."
 
 #~ msgid "Text selection:"
 #~ msgstr "Tekstivalinta:"
 
 #~ msgid "Only when explicitly copied"
 #~ msgstr "Vain kun on kopioitu"
-
-#~ msgid "Non-text selection:"
-#~ msgstr "Ei-tekstivalinta:"
 
 #~ msgid "Never save in history"
 #~ msgstr "Älä koskaan tallenna historiaan"
@@ -1044,10 +1117,6 @@ msgstr "&Peru"
 
 #~ msgid "No actions for WM_CLASS"
 #~ msgstr "Ei toimintoja WM_CLASSille"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "&Configure Klipper…"
-#~ msgstr "&Klipperin asetukset…"
 
 #~ msgctxt "@info"
 #~ msgid ""

@@ -6,20 +6,20 @@
 # Andriy Rysin <rysin@kde.org>, 2002, 2003, 2006.
 # Eugene Onischenko <oneugene@ukr.net>, 2003, 2004, 2005.
 # Ivan Petrouchtchak <fr.ivan@ukrainian-orthodox.org>, 2004, 2006, 2007, 2008.
-# Yuri Chornoivan <yurchor@ukr.net>, 2008, 2009, 2010, 2011, 2012, 2014, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2025.
+# SPDX-FileCopyrightText: 2008, 2009, 2010, 2011, 2012, 2014, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2025, 2026 Yuri Chornoivan <yurchor@ukr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcm_fonts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-14 00:46+0000\n"
-"PO-Revision-Date: 2025-06-07 18:09+0300\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"PO-Revision-Date: 2026-12-03 09:10+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 23.04.3\n"
+"X-Generator: Lokalize 25.12.1\n"
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 
@@ -59,69 +59,69 @@ msgstr "Шрифт меню"
 msgid "Window title font"
 msgstr "Шрифт заголовку вікна"
 
-#: kxftconfig.cpp:454
+#: kxftconfig.cpp:453
 #, kde-format
 msgctxt "use system subpixel setting"
 msgid "Vendor default"
 msgstr "Визначене виробником"
 
-#: kxftconfig.cpp:456
+#: kxftconfig.cpp:455
 #, kde-format
 msgctxt "no subpixel rendering"
 msgid "None"
 msgstr "Немає"
 
-#: kxftconfig.cpp:458
+#: kxftconfig.cpp:457
 #, kde-format
 msgid "RGB"
 msgstr "RGB"
 
-#: kxftconfig.cpp:460
+#: kxftconfig.cpp:459
 #, kde-format
 msgid "BGR"
 msgstr "BGR"
 
-#: kxftconfig.cpp:462
+#: kxftconfig.cpp:461
 #, kde-format
 msgid "Vertical RGB"
 msgstr "Вертикальне RGB"
 
-#: kxftconfig.cpp:464
+#: kxftconfig.cpp:463
 #, kde-format
 msgid "Vertical BGR"
 msgstr "Вертикальне BGR"
 
-#: kxftconfig.cpp:492
+#: kxftconfig.cpp:491
 #, kde-format
 msgctxt "use system hinting settings"
 msgid "Vendor default"
 msgstr "Визначений виробником"
 
-#: kxftconfig.cpp:494
+#: kxftconfig.cpp:493
 #, kde-format
 msgctxt "medium hinting"
 msgid "Medium"
 msgstr "Середнє"
 
-#: kxftconfig.cpp:496
+#: kxftconfig.cpp:495
 #, kde-format
 msgctxt "no hinting"
 msgid "None"
 msgstr "Немає"
 
-#: kxftconfig.cpp:498
+#: kxftconfig.cpp:497
 #, kde-format
 msgctxt "slight hinting"
 msgid "Slight"
 msgstr "Легке"
 
-#: kxftconfig.cpp:500
+#: kxftconfig.cpp:499
 #, kde-format
 msgctxt "full hinting"
 msgid "Full"
 msgstr "Повне"
 
-#: ui/FontWidget.qml:32
+#: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
 "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
@@ -139,11 +139,13 @@ msgstr "Дисплей"
 
 #: ui/main.qml:44
 #, kde-format
+msgctxt "@action:button"
 msgid "Adjust Global Scale…"
 msgstr "Скоригувати загальний масштаб…"
 
 #: ui/main.qml:59
 #, kde-format
+msgctxt "@info:usagetip InlineMessage"
 msgid ""
 "Very large fonts may produce odd-looking results. Instead of using a very "
 "large font size, consider adjusting the global screen scale."
@@ -186,82 +188,97 @@ msgstr ""
 "наслідків. Замість встановлення дуже малого розміру шрифту, вам варто "
 "скоригувати загальний масштаб екрана."
 
-#: ui/main.qml:137
+#: ui/main.qml:134
 #, kde-format
-msgid "&Adjust All Fonts…"
-msgstr "&Відкоригувати всі шрифти…"
-
-#: ui/main.qml:150
-#, kde-format
+msgctxt "@title:group General system font"
 msgid "General:"
-msgstr "Звичайний:"
+msgstr "Загальне:"
 
-#: ui/main.qml:151
+#: ui/main.qml:135
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select general font"
 msgstr "Виберіть загальний шрифт"
 
-#: ui/main.qml:162
+#: ui/main.qml:147
 #, kde-format
+msgctxt "@title:group Fixed width font"
 msgid "Fixed width:"
 msgstr "Фіксованої ширини:"
 
-#: ui/main.qml:163
+#: ui/main.qml:148
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select fixed width font"
 msgstr "Виберіть моноширинний шрифт"
 
-#: ui/main.qml:174
+#: ui/main.qml:160
 #, kde-format
+msgctxt "@title:group Small font"
 msgid "Small:"
-msgstr "Малий:"
+msgstr "Малий"
 
-#: ui/main.qml:175
+#: ui/main.qml:161
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select small font"
 msgstr "Виберіть маленький шрифт"
 
-#: ui/main.qml:186
+#: ui/main.qml:173
 #, kde-format
+msgctxt "@title:group Toolbar font"
 msgid "Toolbar:"
-msgstr "Панель інструментів:"
+msgstr "Панель інструментів"
 
-#: ui/main.qml:187
+#: ui/main.qml:174
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select toolbar font"
 msgstr "Виберіть шрифт панелі інструментів"
 
-#: ui/main.qml:198
+#: ui/main.qml:186
 #, kde-format
+msgctxt "@title:group Menu font"
 msgid "Menu:"
 msgstr "Меню:"
 
-#: ui/main.qml:199
+#: ui/main.qml:187
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select menu font"
 msgstr "Виберіть шрифт меню"
 
-#: ui/main.qml:209
+#: ui/main.qml:198
 #, kde-format
+msgctxt "@title:group Window title font"
 msgid "Window title:"
 msgstr "Заголовок вікна:"
 
-#: ui/main.qml:210
+#: ui/main.qml:199
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select window title font"
 msgstr "Виберіть шрифт заголовків вікон"
 
-#: ui/main.qml:225
+#: ui/main.qml:215
 #, kde-format
+msgctxt "@action:button opens dialog"
+msgid "&Adjust All Fonts…"
+msgstr "&Відкоригувати всі шрифти…"
+
+#: ui/main.qml:231
+#, kde-format
+msgctxt "@title:group"
 msgid "Anti-Aliasing:"
 msgstr "Згладжування:"
 
-#: ui/main.qml:230
+#: ui/main.qml:236
 #, kde-format
+msgctxt "@option:check completes Anti-Aliasing: …"
 msgid "Enable"
 msgstr "Увімкнути"
 
-#: ui/main.qml:234
+#: ui/main.qml:246
 #, kde-kuit-format
 msgctxt "@info:tooltip Anti-Aliasing"
 msgid ""
@@ -277,18 +294,23 @@ msgstr ""
 "яка зменшує наслідки блоковості зображення. Зазвичай, не варто вимикати "
 "згладжування, якщо вигляд символів шрифтів є задовільним."
 
-#: ui/main.qml:248
+#: ui/main.qml:258
 #, kde-format
-msgid "Exclude range from anti-aliasing"
-msgstr "Виключити діапазон зі згладжування"
+msgctxt ""
+"@option:check followed by spinboxes; Exclude from x pt to y pt (from anti-"
+"aliasing)"
+msgid "Exclude range from"
+msgstr "За винятком діапазону від"
 
-#: ui/main.qml:267 ui/main.qml:291
+#: ui/main.qml:272 ui/main.qml:297
 #, kde-format
+msgctxt "@label:valuesuffix, font point size"
 msgid "%1 pt"
 msgstr "%1 пт"
 
-#: ui/main.qml:282
+#: ui/main.qml:287
 #, kde-format
+msgctxt "@label:spinbox, part of Exclude from … to …"
 msgid "to"
 msgstr "до"
 
@@ -298,7 +320,7 @@ msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Sub-pixel rendering:"
 msgstr "Субпіксельне згладжування:"
 
-#: ui/main.qml:352
+#: ui/main.qml:353
 #, kde-kuit-format
 msgctxt "@info:tooltip Sub-pixel rendering"
 msgid ""
@@ -323,13 +345,13 @@ msgstr ""
 "не передбачено.</para>Цей параметр не працює для моніторів з електронно-"
 "променевими трубками."
 
-#: ui/main.qml:357
+#: ui/main.qml:358
 #, kde-format
 msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Hinting:"
 msgstr "Гінтинґ:"
 
-#: ui/main.qml:394
+#: ui/main.qml:396
 #, kde-kuit-format
 msgctxt "@info:tooltip Hinting"
 msgid ""
@@ -342,6 +364,9 @@ msgstr ""
 "шрифту, для удосконалення якості показу символів, особливо для малих "
 "розмірів. Жорсткіший гінтинґ, зазвичай, призводить до різкіших країв, хоча "
 "малі літери при цьому стають менше схожими на свої більші аналоги."
+
+#~ msgid "Exclude range from anti-aliasing"
+#~ msgstr "Виключити діапазон зі згладжування"
 
 #~ msgid "Force font DPI on X11"
 #~ msgstr "Задати роздільність шрифтів у X11"
@@ -471,9 +496,6 @@ msgstr ""
 
 #~ msgid "Configure Anti-Alias Settings"
 #~ msgstr "Налаштувати параметри згладжування"
-
-#~ msgid "E&xclude range:"
-#~ msgstr "За ви&нятком діапазону:"
 
 #~ msgctxt "abbreviation for unit of points"
 #~ msgid " pt"

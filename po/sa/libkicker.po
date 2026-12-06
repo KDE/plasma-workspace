@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-06 00:47+0000\n"
+"POT-Creation-Date: 2026-12-04 13:04+0000\n"
 "PO-Revision-Date: 2025-03-02 14:52+0530\n"
 "Last-Translator: Shreekant Kalwar <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -59,31 +59,31 @@ msgstr "Recent Files विस्मरन्तु"
 msgid "Edit Application…"
 msgstr "अनुप्रयोग सम्पादयतु..."
 
-#: actionlist.cpp:425
+#: actionlist.cpp:466
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
 msgstr "Add-Ons विस्थापयन्तु अथवा प्रबन्धयन्तु..."
 
-#: appentry.cpp:410
+#: appentry.cpp:420
 #, kde-format
 msgid "Hide Application"
 msgstr "अनुप्रयोगं गोपयन्तु"
 
-#: appentry.cpp:472
+#: appentry.cpp:482
 #, kde-format
 msgctxt "App name (Comment or Generic name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appentry.cpp:474
+#: appentry.cpp:484
 #, kde-format
 msgctxt "Generic name (App name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:93 computermodel.cpp:220
-#: recentusagemodel.cpp:158 recentusagemodel.cpp:229
+#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:97 computermodel.cpp:224
+#: recentusagemodel.cpp:145 recentusagemodel.cpp:216
 #, kde-format
 msgid "Applications"
 msgstr "अनुप्रयोगाः"
@@ -98,85 +98,210 @@ msgstr "अस्मिन् उपमेनूमध्ये अनुप्�
 msgid "Unhide Applications in '%1'"
 msgstr "'%1' इत्यस्मिन् अनुप्रयोगाः अनगोपयन्तु ।"
 
-#: computermodel.cpp:87
+#: computermodel.cpp:91
 #, kde-format
 msgid "Show KRunner"
 msgstr "KRunner इति दर्शयतु"
 
-#: computermodel.cpp:91
+#: computermodel.cpp:95
 #, kde-format
 msgid "Search, calculate, or run a command"
 msgstr "आदेशं अन्वेष्टुम्, गणनां कुर्वन्तु, चालयन्तु वा"
 
-#: computermodel.cpp:142
+#: computermodel.cpp:146
 #, kde-format
 msgid "Computer"
 msgstr "संगणक"
 
 #. i18n.
-#: kastatsfavoritesmodel.cpp:537 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
+#: kastatsfavoritesmodel.cpp:557 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
 #, kde-format
 msgid "Favorites"
 msgstr "प्रियाः"
 
-#: recentusagemodel.cpp:156
+#: qml/FormEntries/AppNameFormatEntry.qml:20
+#, fuzzy, kde-format
+#| msgid "Applications"
+msgctxt "@label:listbox"
+msgid "Show applications as:"
+msgstr "अनुप्रयोगाः"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:25
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Name only"
+msgstr ""
+
+#: qml/FormEntries/AppNameFormatEntry.qml:26
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Description only"
+msgstr ""
+
+#: qml/FormEntries/AppNameFormatEntry.qml:27
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Name (Description)"
+msgstr ""
+
+#: qml/FormEntries/AppNameFormatEntry.qml:28
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Description (Name)"
+msgstr ""
+
+#: qml/FormEntries/HighlightNewEntry.qml:22
+#, kde-format
+msgctxt "@option:check"
+msgid "Highlight newly-installed applications"
+msgstr ""
+
+#: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
+#, kde-format
+msgctxt "@label prefix for icon-only button"
+msgid "Icon:"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:24
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Text label:"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:29
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Type here to add a text label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:36
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset menu label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:43
+#, kde-format
+msgctxt "@info"
+msgid "A text label cannot be set when the Panel is vertical."
+msgstr ""
+
+#: qml/FormEntries/SortEntry.qml:22
+#, kde-format
+msgctxt "@option:check"
+msgid "Sort applications alphabetically"
+msgstr ""
+
+#: qml/FormEntries/SortEntry.qml:27
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This doesn't affect how applications are sorted in either search results or "
+"the favorites page."
+msgstr ""
+
+#: qml/IconButton.qml:41
+#, kde-format
+msgctxt "@action:button %1 is widget name"
+msgid "Change %1's icon"
+msgstr ""
+
+#: qml/IconButton.qml:42
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Current icon is %1. Click to open menu to change the current icon or reset "
+"to the default icon."
+msgstr ""
+
+#: qml/IconButton.qml:46
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Icon name is \"%1\""
+msgstr ""
+
+#: qml/IconButton.qml:113
+#, kde-format
+msgctxt "@item:inmenu Open icon chooser dialog"
+msgid "Choose…"
+msgstr ""
+
+#: qml/IconButton.qml:115
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Choose an icon for %1"
+msgstr ""
+
+#: qml/IconButton.qml:119
+#, kde-format
+msgctxt "@item:inmenu Reset icon to default"
+msgid "Reset to default icon"
+msgstr ""
+
+#: qml/IconButton.qml:125
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove icon"
+msgstr ""
+
+#: recentusagemodel.cpp:143
 #, kde-format
 msgid "Recently Used"
 msgstr "सद्यः प्रयुक्तः"
 
-#: recentusagemodel.cpp:160
+#: recentusagemodel.cpp:147
 #, kde-format
 msgid "Places"
 msgstr ""
 
-#: recentusagemodel.cpp:163 recentusagemodel.cpp:330
+#: recentusagemodel.cpp:150 recentusagemodel.cpp:320
 #, kde-format
 msgid "Files"
 msgstr "सञ्चिकाः"
 
-#: recentusagemodel.cpp:263
+#: recentusagemodel.cpp:250
 #, kde-format
 msgid "Forget Application"
 msgstr "आवेदनं विस्मरतु"
 
-#: recentusagemodel.cpp:328
+#: recentusagemodel.cpp:318
 #, kde-format
 msgid "Folders"
 msgstr "सञ्चयाः"
 
-#: recentusagemodel.cpp:375
+#: recentusagemodel.cpp:365
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "Containing Folder उद्घाटयन्तु"
 
-#: recentusagemodel.cpp:380
+#: recentusagemodel.cpp:370
 #, fuzzy, kde-format
 #| msgid "Forget File"
 msgid "Forget Folder"
 msgstr "सञ्चिकां विस्मरतु"
 
-#: recentusagemodel.cpp:380
+#: recentusagemodel.cpp:370
 #, kde-format
 msgid "Forget File"
 msgstr "सञ्चिकां विस्मरतु"
 
-#: recentusagemodel.cpp:526
+#: recentusagemodel.cpp:516
 #, kde-format
 msgid "Forget All"
 msgstr "सर्वं विस्मरतु"
 
-#: recentusagemodel.cpp:528
+#: recentusagemodel.cpp:518
 #, kde-format
 msgid "Forget All Applications"
 msgstr "सर्वाणि अनुप्रयोगाः विस्मरन्तु"
 
-#: recentusagemodel.cpp:530
+#: recentusagemodel.cpp:520
 #, fuzzy, kde-format
 #| msgid "Forget All Files"
 msgid "Forget All Folders"
 msgstr "सर्वाणि सञ्चिकाः विस्मरन्तु"
 
-#: recentusagemodel.cpp:533
+#: recentusagemodel.cpp:523
 #, kde-format
 msgid "Forget All Files"
 msgstr "सर्वाणि सञ्चिकाः विस्मरन्तु"

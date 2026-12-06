@@ -1,21 +1,21 @@
 # Copyright (C) 2023 This file is copyright:
 # This file is distributed under the same license as the plasma-desktop package.
 #
-# SPDX-FileCopyrightText: 2020, 2021, 2023, 2024, 2025 A S Alam <aalam.yellow@gmail.com>
+# SPDX-FileCopyrightText: 2020-2021, 2023-2026 A S Alam <aalam.yellow@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-04 00:47+0000\n"
-"PO-Revision-Date: 2025-09-15 10:02-0500\n"
-"Last-Translator: A S Alam <aalam@punlinux.org>\n"
-"Language-Team: Punjabi <kde-i18n-doc@kde.org>\n"
+"POT-Creation-Date: 2026-12-01 11:44+0000\n"
+"PO-Revision-Date: 2026-11-25 11:23-0500\n"
+"Last-Translator: A S Alam <aman@punlinux.org>\n"
+"Language-Team: pa\n"
 "Language: pa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.08.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: src/fingerprintmodel.cpp:144 src/fingerprintmodel.cpp:228
 #, kde-format
@@ -64,10 +64,10 @@ msgstr "ਡਿਵਾਈਸ ਡਿਸ-ਕਨੈਕਟ ਸੀ।"
 msgid "An unknown error has occurred."
 msgstr "ਅਣਪਛਾਤੀ ਗਲਤੀ ਆਈ ਹੈ।"
 
-#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:228
+#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:249
 #, kde-format
 msgid "Change Password"
-msgstr "ਪਾਸਵਰਡ ਬਦਲੋ"
+msgstr "ਪਾਸਵਰਡ ਨੂੰ ਬਦਲੋ"
 
 #: src/ui/ChangePassword.qml:35
 #, kde-format
@@ -82,9 +82,9 @@ msgstr "ਪਾਸਵਰਡ"
 #: src/ui/ChangePassword.qml:71
 #, kde-format
 msgid "Confirm password"
-msgstr "ਪਾਸਵਰਡ ਤਸਦੀਕ ਕਰੋ"
+msgstr "ਪਾਸਵਰਡ ਨੂੰ ਤਸਦੀਕ ਕਰੋ"
 
-#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:114
+#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:102
 #, kde-format
 msgid "Passwords must match"
 msgstr "ਪਾਸਵਰਡ ਮਿਲਦੇ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ"
@@ -107,7 +107,7 @@ msgstr ""
 #: src/ui/ChangeWalletPassword.qml:35
 #, kde-format
 msgid "What is KWallet?"
-msgstr "ਕੇਵਾਲਿਟ ਕੀ ਹੈ?"
+msgstr "ਕੇ-ਵਾਲਟ ਕੀ ਹੈ?"
 
 #: src/ui/ChangeWalletPassword.qml:45
 #, kde-format
@@ -126,7 +126,7 @@ msgstr ""
 #: src/ui/ChangeWalletPassword.qml:60
 #, kde-format
 msgid "Change Wallet Password"
-msgstr "ਵਾਲਿਟ ਪਾਸਵਰਡ ਬਦਲੋ"
+msgstr "ਵਾਲਟ ਦੇ ਪਾਸਵਰਡ ਨੂੰ ਬਦਲੋ"
 
 #: src/ui/ChangeWalletPassword.qml:69
 #, kde-format
@@ -138,17 +138,17 @@ msgstr "ਨਾ-ਬਦਲਿਆ ਹੀ ਛੱਡੋ"
 msgid "Create User"
 msgstr "ਵਰਤੋਂਕਾਰ ਬਣਾਓ"
 
-#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:165
+#: src/ui/CreateUser.qml:38 src/ui/UserDetailsPage.qml:200
 #, kde-format
 msgid "Name:"
 msgstr "ਨਾਂ:"
 
-#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:171
+#: src/ui/CreateUser.qml:43 src/ui/UserDetailsPage.qml:182
 #, kde-format
 msgid "Username:"
 msgstr "ਵਰਤੋਂਕਾਰ-ਨਾਂ:"
 
-#: src/ui/CreateUser.qml:82
+#: src/ui/CreateUser.qml:80
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -156,46 +156,47 @@ msgid ""
 "characters were removed."
 msgstr ""
 
-#: src/ui/CreateUser.qml:84
+#: src/ui/CreateUser.qml:82
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
 "Usernames must be lowercase. Uppercase characters were converted to "
 "lowercase."
 msgstr ""
+"ਵਰਤੋਂਕਾਰ-ਨਾਂ ਅੰਗਰੇਜ਼ੀ ਦੇ ਛੋਟੇ ਅੱਖਰਾਂ 'ਚ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ। ਵੱਡੇ ਅੱਖਰਾਂ ਨੂੰ ਛੋਟਿਆਂ ਵਿੱਚ ਬਦਲਿਆ ਜਾਵੇਗਾ।"
 
-#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:203
-#, kde-format
-msgid "Standard"
-msgstr "ਸਟੈਂਡਰਡ"
-
-#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:204
-#, kde-format
-msgid "Administrator"
-msgstr "ਪਰਸ਼ਾਸ਼ਕ"
-
-#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:193
-#, kde-format
-msgid "Account type:"
-msgstr "ਖਾਤੇ ਦੀ ਕਿਸਮ:"
-
-#: src/ui/CreateUser.qml:102
+#: src/ui/CreateUser.qml:88
 #, kde-format
 msgid "Password:"
 msgstr "ਪਾਸਵਰਡ:"
 
-#: src/ui/CreateUser.qml:107
+#: src/ui/CreateUser.qml:94
 #, kde-format
 msgid "Confirm password:"
 msgstr "ਪਾਸਵਰਡ ਤਸਦੀਕ ਕਰੋ:"
 
-#: src/ui/CreateUser.qml:129
+#: src/ui/CreateUser.qml:112 src/ui/UserDetailsPage.qml:220
+#, kde-format
+msgid "Account type:"
+msgstr "ਖਾਤੇ ਦੀ ਕਿਸਮ:"
+
+#: src/ui/CreateUser.qml:119 src/ui/UserDetailsPage.qml:228
+#, kde-format
+msgid "Standard"
+msgstr "ਸਟੈਂਡਰਡ"
+
+#: src/ui/CreateUser.qml:123 src/ui/UserDetailsPage.qml:229
+#, kde-format
+msgid "Administrator"
+msgstr "ਪਰਸ਼ਾਸ਼ਕ"
+
+#: src/ui/CreateUser.qml:132
 #, kde-format
 msgctxt "@action:button Create a new user"
 msgid "Create"
 msgstr "ਬਣਾਓ"
 
-#: src/ui/CreateUser.qml:152
+#: src/ui/CreateUser.qml:148
 #, kde-format
 msgctxt "@action:button Cancel creating new user"
 msgid "Cancel"
@@ -334,15 +335,28 @@ msgstr "ਫਿੰਗਰ-ਪਰਿੰਟ ਸੈਂਸਰ ਉੱਤੇ ਆਪਣ�
 msgid "Configure Fingerprints"
 msgstr "ਫਿੰਗਰਪਰਿੰਟਾਂ ਦੀ ਸੰਰਚਨਾ"
 
-#: src/ui/FingerprintDialog.qml:39
+#: src/ui/FingerprintDialog.qml:37
 #, kde-format
 msgid "Add"
 msgstr "ਜੋੜੋ"
 
-#: src/ui/FingerprintDialog.qml:52
+#: src/ui/FingerprintDialog.qml:50
 #, kde-format
 msgid "Done"
 msgstr "ਮੁਕੰਮਲ"
+
+#: src/ui/FingerprintDialog.qml:104
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Fingerprints can be used in place of a password when unlocking the screen "
+"and providing administrator permissions to applications and command-line "
+"programs that request them.<nl/><nl/>Logging into the system with your "
+"fingerprint is not yet supported."
+msgstr ""
+"ਸਕਰੀਨ ਨੂੰ ਅਣ-ਲਾਕ ਕਰਨ ਅਤੇ ਐਪਲੀਕੇਸ਼ਨਾਂ ਤੇ ਕਮਾਂਡ ਲਾਈਨ ਪਰੋਗਰਾਮਾਂ ਵਲੋਂ ਮੰਗ ਕਰਨ ਉੱਤੇ ਉਹਨਾਂ ਨੂੰ "
+"ਪਰਸ਼ਾਸ਼ਕੀ ਇਜਾਜ਼ਤਾਂ ਦੇਣ ਲਈ ਪਾਸਵਰਡ ਦੀ ਥਾਂ ਉੱਤੇ ਫਿੰਗਰ-ਪਰਿੰਟਾਂ ਨੂੰ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ।<nl/><nl/"
+">ਸਿਸਟਮ ਵਿੱਚ ਤੁਹਾਡੇ ਫਿੰਗਰਪਰਿੰਟ ਨਾਲ ਲਾਗਇਨ ਕਰਨਾ ਹਾਲੇ ਸਹਾਇਕ ਨਹੀਂ ਹੈ।"
 
 #: src/ui/FingerprintList.qml:47
 #, kde-format
@@ -359,24 +373,24 @@ msgstr "ਫਿੰਗਰ-ਪਰਿੰਟ ਹਟਾਓ"
 msgid "No fingerprints added"
 msgstr "ਕੋਈ ਫਿੰਗਰ-ਪਰਿੰਟ ਨਹੀਂ ਜੋੜੇ"
 
-#: src/ui/main.qml:20
+#: src/ui/main.qml:19
 #, kde-format
 msgid "Users"
 msgstr "ਵਰਤੋਂਕਾਰ"
 
-#: src/ui/main.qml:31
+#: src/ui/main.qml:34
 #, kde-format
 msgctxt "@action:button As in, 'add new user'"
 msgid "Add New…"
 msgstr "ਨਵਾਂ ਜੋੜੋ…"
 
-#: src/ui/main.qml:32
+#: src/ui/main.qml:35
 #, kde-format
 msgctxt "@action:button"
 msgid "Add New User…"
 msgstr "ਨਵਾਂ ਵਰਤੋਂਕਾਰ ਜੋੜੋ…"
 
-#: src/ui/main.qml:137
+#: src/ui/main.qml:135
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Press Space to edit the user profile"
@@ -513,13 +527,13 @@ msgctxt "@action:button"
 msgid "Choose File…"
 msgstr "…ਫਾਇਲ ਚੁਣੋ"
 
-#: src/ui/PicturesSheet.qml:140
+#: src/ui/PicturesSheet.qml:149
 #, kde-format
 msgctxt "@title"
 msgid "Choose a picture"
 msgstr "ਤਸਵੀਰ ਚੁਣੋ"
 
-#: src/ui/PicturesSheet.qml:144
+#: src/ui/PicturesSheet.qml:153
 #, kde-format
 msgctxt ""
 "@option file type (mime type) for avif, bmp, gif, jp2, jpeg, jpg, pbm, pgm, "
@@ -533,31 +547,31 @@ msgstr ""
 "ਚਿੱਤਰ ਫਾਇਲਾਂ (ਸਾਰੀਆਂ ਆਮ ਫਾਇਲ ਕਿਸਮਾਂ) (*.avif *.bmp *.gif *.jp2 *.jpeg *.jpg *."
 "pbm *.pgm *.png *.ppm *.tiff *.wbmp *.webp *.xbm *.xpm)"
 
-#: src/ui/PicturesSheet.qml:201
+#: src/ui/PicturesSheet.qml:202
 #, kde-format
 msgctxt "@action:button"
 msgid "Placeholder Icon"
 msgstr "ਪਲੇਸਹੋਲਡਰ ਆਈਕਾਨ"
 
-#: src/ui/PicturesSheet.qml:290
+#: src/ui/PicturesSheet.qml:291
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "User avatar placeholder icon"
 msgstr "ਵਰਤੋਂਕਾਰ ਅਵਤਾਰ ਥਾਂ ਆਈਕਾਨ"
 
-#: src/ui/UserDetailsPage.qml:114
+#: src/ui/UserDetailsPage.qml:113
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User Without Deleting Files?"
 msgstr "ਬਿਨਾਂ ਫ਼ਾਇਲਾਂ ਨੂੰ ਹਟਾਏ ਲਾਗਇਨ ਹੋਏ ਵਰਤੋਂਕਾਰ ਨੂੰ ਹਟਾਉਣਾ ਹੈ?"
 
-#: src/ui/UserDetailsPage.qml:115
+#: src/ui/UserDetailsPage.qml:114
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User?"
 msgstr "ਲਾਗਇਨ ਕੀਤੇ ਵਰਤੋਂਕਾਰ ਨੂੰ ਹਟਾਉਣਾ ਹੈ?"
 
-#: src/ui/UserDetailsPage.qml:117
+#: src/ui/UserDetailsPage.qml:116
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -566,7 +580,7 @@ msgid ""
 "may experience strange behaviors until they log out."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:118
+#: src/ui/UserDetailsPage.qml:117
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -574,18 +588,18 @@ msgid ""
 "in again, and they may experience strange behaviors until they log out."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:125
+#: src/ui/UserDetailsPage.qml:124
 #, kde-format
 msgctxt "@action: button"
 msgid "Delete %1"
 msgstr "%1 ਨੂੰ ਹਟਾਓ"
 
-#: src/ui/UserDetailsPage.qml:144
+#: src/ui/UserDetailsPage.qml:160
 #, kde-format
 msgid "Change avatar"
 msgstr "ਅਵਤਾਰ ਨੂੰ ਬਦਲੋ"
 
-#: src/ui/UserDetailsPage.qml:185
+#: src/ui/UserDetailsPage.qml:193
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -593,7 +607,7 @@ msgid ""
 "another user to change this account’s username."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:186
+#: src/ui/UserDetailsPage.qml:194
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -601,7 +615,12 @@ msgid ""
 "out first."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:214
+#: src/ui/UserDetailsPage.qml:209
+#, kde-format
+msgid "Email address:"
+msgstr "ਈਮੇਲ ਐਡਰੈਸ:"
+
+#: src/ui/UserDetailsPage.qml:236
 #, kde-format
 msgid ""
 "Cannot change the account type to Standard unless there is at least one "
@@ -609,51 +628,35 @@ msgid ""
 "become impossible or require the insecure use of the root password."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:222
-#, kde-format
-msgid "Email address:"
-msgstr "ਈਮੇਲ ਐਡਰੈਸ:"
-
-#: src/ui/UserDetailsPage.qml:254
-#, kde-format
-msgid "Delete files"
-msgstr "ਫ਼ਾਇਲਾਂ ਨੂੰ ਹਟਾਓ"
-
-#: src/ui/UserDetailsPage.qml:261
-#, kde-format
-msgid "Keep files"
-msgstr "ਫਾਇਲਾਂ ਨੂੰ ਰੱਖੋ"
-
 #: src/ui/UserDetailsPage.qml:268
+#, kde-format
+msgid "Configure Fingerprint Authentication…"
+msgstr "…ਫਿੰਗਰ-ਪਰਿੰਟ ਪਰਮਾਣਕਿਤਾ ਦੀ ਸੰਰਚਨਾ"
+
+#: src/ui/UserDetailsPage.qml:290
 #, kde-format
 msgid "Delete User…"
 msgstr "…ਵਰਤੋਂਕਾਰ ਨੂੰ ਹਟਾਓ"
 
-#: src/ui/UserDetailsPage.qml:274
+#: src/ui/UserDetailsPage.qml:300
+#, kde-format
+msgid "Keep files"
+msgstr "ਫਾਇਲਾਂ ਨੂੰ ਰੱਖੋ"
+
+#: src/ui/UserDetailsPage.qml:307
+#, kde-format
+msgid "Delete files"
+msgstr "ਫ਼ਾਇਲਾਂ ਨੂੰ ਹਟਾਓ"
+
+#: src/ui/UserDetailsPage.qml:315
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
 "Cannot delete yourself! Log out and then log in as another user to delete "
 "this user account."
 msgstr ""
-
-#: src/ui/UserDetailsPage.qml:286
-#, kde-format
-msgid "Configure Fingerprint Authentication…"
-msgstr "…ਫਿੰਗਰ-ਪਰਿੰਟ ਪਰਮਾਣਕਿਤਾ ਦੀ ਸੰਰਚਨਾ"
-
-#: src/ui/UserDetailsPage.qml:318
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"Fingerprints can be used in place of a password when unlocking the screen "
-"and providing administrator permissions to applications and command-line "
-"programs that request them.<nl/><nl/>Logging into the system with your "
-"fingerprint is not yet supported."
-msgstr ""
-"ਸਕਰੀਨ ਨੂੰ ਅਣ-ਲਾਕ ਕਰਨ ਅਤੇ ਐਪਲੀਕੇਸ਼ਨਾਂ ਤੇ ਕਮਾਂਡ ਲਾਈਨ ਪਰੋਗਰਾਮਾਂ ਵਲੋਂ ਮੰਗ ਕਰਨ ਉੱਤੇ ਉਹਨਾਂ ਨੂੰ "
-"ਪਰਸ਼ਾਸ਼ਕੀ ਇਜਾਜ਼ਤਾਂ ਦੇਣ ਲਈ ਪਾਸਵਰਡ ਦੀ ਥਾਂ ਉੱਤੇ ਫਿੰਗਰ-ਪਰਿੰਟਾਂ ਨੂੰ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ।<nl/><nl/"
-">ਸਿਸਟਮ ਵਿੱਚ ਤੁਹਾਡੇ ਫਿੰਗਰਪਰਿੰਟ ਨਾਲ ਲਾਗਇਨ ਕਰਨਾ ਹਾਲੇ ਸਹਾਇਕ ਨਹੀਂ ਹੈ।"
+"ਖੁਦ ਦੇ ਖਾਤੇ ਨੂੰ ਹਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਦਾ ਹੈ! ਲਾਗ ਆਉਟ ਕਰੋ ਅਤੇ ਫੇਰ ਇਸ ਵਰਤੋਂਕਾਰ ਖਾਤੇ ਨੂੰ ਹਟਾਉਣ ਲਈ ਹੋਰ "
+"ਵਰਤੋਂਕਾਰ ਵਜੋਂ ਲਾਗਇਨ ਕਰੋ।"
 
 #: src/user.cpp:141
 #, kde-format

@@ -105,6 +105,10 @@ KCM.GridViewKCM {
         readonly property var theme : modelData
 
         text: theme.name
+        opacity: modelData.pendingDeletion ? 0.3 : 1
+        Behavior on opacity {
+            NumberAnimation { duration: Kirigami.Units.longDuration }
+        }
 
         thumbnailAvailable: true
         thumbnail: GridLayout {
@@ -125,9 +129,12 @@ KCM.GridViewKCM {
                 textFormat: Text.PlainText
                 opacity: 0.75
                 wrapMode: Text.WordWrap
+                maximumLineCount: 3 - basedOn.visible
+                elide: Text.ElideRight
                 Layout.fillWidth: true
             }
             QQC2.Label {
+                id: basedOn
                 visible: theme.inherits.length > 0
                 // We add a plural translation in case some language requires different strings
                 text: i18ncp("%2 is a theme name or a list of theme names that the current theme inherits from",
@@ -193,6 +200,28 @@ KCM.GridViewKCM {
                 Layout.fillHeight: true
             }
         }
+
+        actions: [
+            Kirigami.Action {
+                icon.name: "edit-delete"
+                tooltip: if (enabled) {
+                    return i18nc("@info:tooltip", "Remove sound theme");
+                } else if (delegate.GridView.isCurrentItem) {
+                    return i18nc("@info:tooltip", "Cannot delete the active sound theme");
+                } else {
+                    return i18nc("@info:tooltip", "Cannot delete system-installed sound themes");
+                }
+                enabled: modelData.isWritable && !delegate.GridView.isCurrentItem
+                visible: !modelData.pendingDeletion
+                onTriggered: modelData.pendingDeletion = true
+            },
+            Kirigami.Action {
+                icon.name: "edit-undo"
+                tooltip: i18nc("@info:tooltip", "Don’t delete this sound theme")
+                visible: modelData.pendingDeletion
+                onTriggered: modelData.pendingDeletion = false
+            }
+        ]
 
         onClicked: kcm.settings.theme = theme.id
         onDoubleClicked: {

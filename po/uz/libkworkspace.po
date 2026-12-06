@@ -1,0 +1,85 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: libkworkspace\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-02 09:56+0000\n"
+"PO-Revision-Date: 2026-11-20 15:25+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: kdisplaymanager.cpp:767
+#, kde-format
+msgctxt "user: …"
+msgid "%1: TTY login"
+msgstr "%1: TTY orqali kiriş"
+
+#: kdisplaymanager.cpp:772
+#, kde-format
+msgctxt "… location (TTY or X display)"
+msgid "Unused"
+msgstr "Boş"
+
+#: kdisplaymanager.cpp:773
+#, kde-format
+msgid "X login on remote host"
+msgstr "Masofaviy xostda X orqali kiriş"
+
+#: kdisplaymanager.cpp:773
+#, kde-format
+msgctxt "… host"
+msgid "X login on %1"
+msgstr "%1 da X orqali kiriş"
+
+#: kdisplaymanager.cpp:775
+#, kde-format
+msgctxt "user: session type"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: kdisplaymanager.cpp:786
+#, kde-format
+msgctxt "session (location)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: sessionmanagement.cpp:156
+#, kde-format
+msgctxt "@info:status %1 is an application name"
+msgid "%1 is currently blocking shutdown."
+msgstr "%1 hozirda öçirişga tösqinlik qilmoqda."
+
+#: sessionmanagement.cpp:159
+#, kde-format
+msgctxt ""
+"@info:status %1 is an application name, %2 is the reason it gives for "
+"blocking shutdown"
+msgid "%1 is currently blocking shutdown: %2"
+msgstr "%1 hozirda öçirişga tösqinlik qilmoqda: %2"
+
+#: sessionmanagement.cpp:170
+#, kde-format
+msgctxt ""
+"@item %1 is an application name, %2 is the reason it gives for blocking "
+"shutdown"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: sessionmanagement.cpp:175
+#, kde-format
+msgctxt ""
+"@info:status %1 is a list of applications and their reasons, one per line"
+msgid ""
+"The following applications are currently blocking shutdown:\n"
+"%1"
+msgstr ""
+"Quyidagi ilovalar hozirda öçirişga tösqinlik qilmoqda:\n"
+"%1"

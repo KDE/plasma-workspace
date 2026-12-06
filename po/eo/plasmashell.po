@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-17 00:46+0000\n"
+"POT-Creation-Date: 2026-11-20 01:14+0000\n"
 "PO-Revision-Date: 2025-02-12 07:01+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-eo@kde.org>\n"
@@ -151,52 +151,52 @@ msgctxt "@title:window"
 msgid "Hide Preview Banner?"
 msgstr "Ĉu Kaŝi Antaŭrigardan Rubandon?"
 
-#: desktopview.cpp:520 desktopview.cpp:536
+#: desktopview.cpp:522 desktopview.cpp:538
 #, kde-format
 msgid "Enter Edit Mode"
 msgstr "Eniri Redaktan Reĝimon"
 
-#: desktopview.cpp:534
+#: desktopview.cpp:536
 #, kde-format
 msgid "Exit Edit Mode"
 msgstr "Eliri Redaktan Reĝimon"
 
-#: main.cpp:108
+#: main.cpp:132
 #, kde-format
 msgid "Plasma Shell"
 msgstr "Plasma-Ŝelo"
 
-#: main.cpp:121
+#: main.cpp:145
 #, kde-format
 msgid "Enable QML Javascript debugger"
 msgstr "Ebligi QML-Javascript-erarsermilon"
 
-#: main.cpp:124
+#: main.cpp:148
 #, kde-format
 msgid "Do not restart plasma-shell automatically after a crash"
 msgstr "Ne rekomenci plasma-shell aŭtomate post paneo"
 
-#: main.cpp:127
+#: main.cpp:151
 #, kde-format
 msgid "Force loading the given shell plugin"
 msgstr "Devigi ŝargadon de la donita ŝela kromaĵo"
 
-#: main.cpp:131
+#: main.cpp:155
 #, kde-format
 msgid "Replace an existing instance"
 msgstr "Anstataŭigi ekzistantan instancon"
 
-#: main.cpp:134
+#: main.cpp:158
 #, kde-format
 msgid "Lists the available options for user feedback"
 msgstr "Listigas la disponeblajn opciojn por uzant-sugestoj"
 
-#: main.cpp:190
+#: main.cpp:214
 #, kde-format
 msgid "Plasma Failed To Start"
 msgstr "Plasma Malsukcesis Starti"
 
-#: main.cpp:191
+#: main.cpp:215
 #, kde-format
 msgid ""
 "Plasma is unable to start as it could not correctly use OpenGL 2 or software "
@@ -325,13 +325,13 @@ msgctxt "Power profile was changed to performance mode, keep short"
 msgid "Performance Mode"
 msgstr "Komput-Efikeca Reĝimo"
 
-#: panelview.cpp:1066
+#: panelview.cpp:1075
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Hide Panel Configuration"
 msgstr "Kaŝi Panelagordon"
 
-#: panelview.cpp:1068
+#: panelview.cpp:1077
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Panel Configuration"
@@ -353,53 +353,53 @@ msgstr ""
 msgid "Disconnected Screen %1"
 msgstr "Malkonektita Ekrano %1"
 
-#: shellcorona.cpp:174 shellcorona.cpp:176
+#: shellcorona.cpp:182 shellcorona.cpp:184
 #, kde-format
 msgid "Show Desktop"
 msgstr "Montri labortablon"
 
-#: shellcorona.cpp:176
+#: shellcorona.cpp:184
 #, kde-format
 msgid "Hide Desktop"
 msgstr "Kaŝi Labortablo"
 
-#: shellcorona.cpp:192
+#: shellcorona.cpp:200
 #, kde-format
 msgid "Activate Application Launcher"
 msgstr "Aktivigi Aplikaĵ-Lanĉilon"
 
-#: shellcorona.cpp:200
+#: shellcorona.cpp:208
 #, kde-format
 msgid "Show Activity Switcher"
 msgstr "Montri Aktivecan Ŝaltilon"
 
-#: shellcorona.cpp:209
+#: shellcorona.cpp:217
 #, kde-format
 msgid "Switch to Previous Activity"
 msgstr "Ŝanĝi al Antaŭa Agado"
 
-#: shellcorona.cpp:217
+#: shellcorona.cpp:225
 #, kde-format
 msgid "Switch to Next Activity"
 msgstr "Ŝanĝi al Sekva Agado"
 
-#: shellcorona.cpp:248
+#: shellcorona.cpp:261
 #, kde-format
 msgctxt "@action:button"
 msgid "Manage Desktops and Panels…"
 msgstr "Administri Labortablojn kaj Panelojn…"
 
-#: shellcorona.cpp:270
+#: shellcorona.cpp:283
 #, kde-format
 msgid "Move keyboard focus between panels"
 msgstr "Movi klavaran fokuson inter paneloj"
 
-#: shellcorona.cpp:2282
+#: shellcorona.cpp:2299
 #, kde-format
 msgid "Add Panel"
 msgstr "Aldoni Panelon"
 
-#: shellcorona.cpp:2369
+#: shellcorona.cpp:2386
 #, kde-format
 msgctxt "Creates an empty containment (%1 is the containment name)"
 msgid "Empty %1"

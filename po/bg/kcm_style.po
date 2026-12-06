@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmstyle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:49+0000\n"
-"PO-Revision-Date: 2026-09-14 00:38+0200\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"PO-Revision-Date: 2026-11-29 12:01+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -17,9 +17,9 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Lokalize 26.08.3\n"
 
-#: gtkpage.cpp:57
+#: gtkpage.cpp:83
 #, kde-format
 msgid "%1 is not a valid GTK Theme archive."
 msgstr "%1 не е валиден архив на GTK тема."
@@ -250,14 +250,20 @@ msgstr "Показване на икони на бутоните"
 msgid "Show icons in menus"
 msgstr "Показване на икони в менютата"
 
+#. i18n: ectx: label, entry (colorizeAdwaita), group (KDE)
+#: stylesettings.kcfg:25
+#, kde-format
+msgid "Colorize Adwaita apps"
+msgstr "Оцветяване на приложения с Adwaita"
+
 #. i18n: ectx: label, entry (toolButtonStyle), group (Toolbar style)
-#: stylesettings.kcfg:27
+#: stylesettings.kcfg:31
 #, kde-format
 msgid "Main toolbar label"
 msgstr "Етикет на основната лента с инструменти"
 
 #. i18n: ectx: label, entry (toolButtonStyleOtherToolbars), group (Toolbar style)
-#: stylesettings.kcfg:31
+#: stylesettings.kcfg:35
 #, kde-format
 msgid "Secondary toolbar label"
 msgstr "Етикет на вторичната лента с инструменти"
@@ -313,40 +319,87 @@ msgstr "Под иконата"
 msgid "Secondary toolbar label:"
 msgstr "Етикет на вторичната лента с инструменти:"
 
-#: ui/GtkStylePage.qml:17
-#, kde-format
+#: ui/GtkStylePage.qml:19
+#, fuzzy, kde-format
+#| msgid "GNOME/GTK Application Style"
+msgctxt "@title:window page title"
 msgid "GNOME/GTK Application Style"
 msgstr "Стил на приложение на GNOME/GTK"
 
-#: ui/GtkStylePage.qml:38
+#: ui/GtkStylePage.qml:44
+#, kde-format
+msgctxt "@info %1 is a list of GTK versions"
+msgid ""
+"This theme does not support GTK %1. Applications built with those versions "
+"will fall back to GTK defaults."
+msgstr ""
+"Тази тема не поддържа GTK %1. Приложенията, изградени с тези версии, ще се "
+"върнат към стандартните настройки на GTK."
+
+#: ui/GtkStylePage.qml:51
 #, kde-format
 msgctxt "@action:button"
 msgid "Install from File…"
 msgstr "Инсталиране от файл…"
 
-#: ui/GtkStylePage.qml:43
+#: ui/GtkStylePage.qml:56
 #, kde-format
 msgctxt "@action:button"
 msgid "Get New…"
 msgstr "Изтегляне на нови…"
 
-#: ui/GtkStylePage.qml:60
-#, kde-format
+#: ui/GtkStylePage.qml:69
+#, fuzzy, kde-format
+#| msgid "GTK theme:"
+msgctxt "@label:listbox with trailing buttons"
 msgid "GTK theme:"
 msgstr "GTK тема:"
 
-#: ui/GtkStylePage.qml:85
+#: ui/GtkStylePage.qml:100
 #, kde-format
+msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
+msgid "GTK %1"
+msgstr "GTK %1"
+
+#: ui/GtkStylePage.qml:111
+#, kde-format
+msgctxt "@action:button icon only remove theme"
+msgid "Remove Theme"
+msgstr ""
+
+#: ui/GtkStylePage.qml:126
+#, fuzzy, kde-format
+#| msgid "Preview…"
+msgctxt "@action:button opens gtk preview window"
 msgid "Preview…"
 msgstr "Преглед…"
 
-#: ui/GtkStylePage.qml:104
-#, kde-format
+#: ui/GtkStylePage.qml:132
+#, fuzzy, kde-format
+#| msgid "Preview supports GTK4 themes only"
+msgctxt "@info:tooltip for disabled preview button"
+msgid "Preview supports GTK4 themes only"
+msgstr "Предварителен преглед поддържа само теми на GTK4"
+
+#: ui/GtkStylePage.qml:140
+#, fuzzy, kde-format
+#| msgid "Apply the Plasma color-scheme to Adwaita styled GTK 4 apps."
+msgctxt "@option:check"
+msgid "Apply Plasma color scheme to Adwaita applications"
+msgstr ""
+"Прилагане на цветовата схема на Plasma към GTK 4приложения със стил Adwaita."
+
+#: ui/GtkStylePage.qml:157
+#, fuzzy, kde-format
+#| msgid "Select GTK Theme Archive"
+msgctxt "@title:window dialog title"
 msgid "Select GTK Theme Archive"
 msgstr "Избиране на архив с теми на GTK"
 
-#: ui/GtkStylePage.qml:106
-#, kde-format
+#: ui/GtkStylePage.qml:159
+#, fuzzy, kde-format
+#| msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
+msgctxt "@label file type filter, don't translate extensions"
 msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
 msgstr "Архив с теми на GTK (*.tar.xz *.tar.gz *.tar.bz2)"
 

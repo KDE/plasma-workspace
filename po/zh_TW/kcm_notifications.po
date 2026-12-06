@@ -4,13 +4,13 @@
 # This file is distributed under the same license as the plasma-desktop package.
 #
 # pan93412 <pan93412@gmail.com>, 2019, 2020.
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025, 2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
+# SPDX-FileCopyrightText: 2022-2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-06 00:45+0000\n"
-"PO-Revision-Date: 2026-01-15 01:04+0900\n"
+"POT-Creation-Date: 2026-11-29 10:57+0000\n"
+"PO-Revision-Date: 2026-12-02 18:28+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 26.03.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #: kcm.cpp:64
 #, kde-format
@@ -30,65 +30,97 @@ msgstr "切換請勿打擾"
 msgid "Other Applications"
 msgstr "其他應用程式"
 
-#: ui/ApplicationConfiguration.qml:105
+#: ui/ApplicationConfiguration.qml:106
 #, kde-format
+msgctxt "@option:check"
 msgid "Show popups"
 msgstr "顯示彈出通知"
 
-#: ui/ApplicationConfiguration.qml:119
+#: ui/ApplicationConfiguration.qml:120
 #, kde-format
+msgctxt "@option:check"
 msgid "Show in do not disturb mode"
 msgstr "在「請勿打擾」模式中顯示"
 
-#: ui/ApplicationConfiguration.qml:132 ui/main.qml:208
+#: ui/ApplicationConfiguration.qml:133
 #, kde-format
+msgctxt "@option:check"
 msgid "Show in history"
 msgstr "在歷史記錄中顯示"
 
-#: ui/ApplicationConfiguration.qml:143
+#: ui/ApplicationConfiguration.qml:145
 #, kde-format
+msgctxt "@option:check"
 msgid "Show notification badges"
 msgstr "顯示通知徽章"
 
-#: ui/ApplicationConfiguration.qml:180
+#: ui/ApplicationConfiguration.qml:184
 #, kde-format
 msgctxt "@title:table Configure individual notification events in an app"
 msgid "Configure Events"
 msgstr "設定事件"
 
-#: ui/ApplicationConfiguration.qml:188
+#: ui/ApplicationConfiguration.qml:192
 #, kde-format
+msgctxt "@info PlaceholderMessage if no events are registered"
 msgid ""
 "This application does not support configuring notifications on a per-event "
 "basis"
 msgstr "此應用程式不支援對每個事件個別設定通知"
 
-#: ui/ApplicationConfiguration.qml:282
+#: ui/ApplicationConfiguration.qml:254
 #, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will be shown as a popup"
+msgstr "這個通知會彈出顯示"
+
+#: ui/ApplicationConfiguration.qml:254
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will not be shown as a popup"
+msgstr "這個通知不會彈出顯示"
+
+#: ui/ApplicationConfiguration.qml:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will play a sound"
+msgstr "這個通知會播放音效"
+
+#: ui/ApplicationConfiguration.qml:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will not play a sound"
+msgstr "這個通知不會播放音效"
+
+#: ui/ApplicationConfiguration.qml:310
+#, kde-format
+msgctxt "option:check"
 msgid "Show a message in a pop-up"
 msgstr "在彈出視窗裡顯示訊息"
 
-#: ui/ApplicationConfiguration.qml:291
+#: ui/ApplicationConfiguration.qml:319
 #, kde-format
+msgctxt "@option:check"
 msgid "Play a sound"
 msgstr "播放音效"
 
-#: ui/ApplicationConfiguration.qml:302
+#: ui/ApplicationConfiguration.qml:330
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound"
 msgstr "預覽聲音"
 
-#: ui/ApplicationConfiguration.qml:328
+#: ui/ApplicationConfiguration.qml:356
 #, kde-format
 msgctxt "Reset the notification sound to a default one"
 msgid "Reset"
 msgstr "重設"
 
-#: ui/ApplicationConfiguration.qml:340
+#: ui/ApplicationConfiguration.qml:368
 #, kde-format
-msgid "Choose sound file"
-msgstr "選擇音效檔"
+msgctxt "@action:button opens file dialog"
+msgid "Choose sound file…"
+msgstr "選擇音效檔…"
 
 # 原文是 implicitly "configure [notifications] for system"，把通知放進去因為「設定系統」沒有同樣效果
 # --Kisaragi
@@ -106,6 +138,7 @@ msgstr "調整應用程式通知設定…"
 
 #: ui/main.qml:96
 #, kde-format
+msgctxt "@info:usagetip Inline message"
 msgid ""
 "Could not find a 'Notifications' widget, which is required for displaying "
 "notifications. Make sure that it is enabled either in your System Tray or as "
@@ -120,8 +153,11 @@ msgctxt "Vendor and product name"
 msgid "Notifications are currently provided by '%1 %2' instead of Plasma."
 msgstr "通知目前由「%1 %2」而非 Plasma 提供。"
 
-#: ui/main.qml:111
+#: ui/main.qml:112
 #, kde-format
+msgctxt ""
+"@info:status InlineMessage another notification provider is running but we "
+"don't have info which one"
 msgid "Notifications are currently not provided by Plasma."
 msgstr "通知目前不由 Plasma 提供。"
 
@@ -131,19 +167,19 @@ msgctxt "@title:group"
 msgid "Do Not Disturb mode"
 msgstr "請勿打擾模式"
 
-#: ui/main.qml:131
+#: ui/main.qml:128
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
 msgid "Enable automatically:"
 msgstr "自動啟用："
 
-#: ui/main.qml:132
+#: ui/main.qml:130
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
 msgid "When screens are mirrored"
 msgstr "鏡像螢幕時啟用"
 
-#: ui/main.qml:144
+#: ui/main.qml:143
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode during screen sharing"
 msgid "During screen sharing"
@@ -163,39 +199,49 @@ msgctxt "Keyboard shortcut to turn Do Not Disturb mode on and off"
 msgid "Manually toggle with shortcut:"
 msgstr "手動以快捷鍵切換："
 
-#: ui/main.qml:177
+#: ui/main.qml:179
 #, kde-format
 msgctxt "@title:group"
 msgid "Visibility conditions"
 msgstr "可見狀態"
 
-#: ui/main.qml:182
+#: ui/main.qml:181
 #, kde-format
+msgctxt "@option:check prefix, completes … Show in Do Not Disturb mode"
 msgid "Critical notifications:"
 msgstr "嚴重通知："
 
 #: ui/main.qml:183
 #, kde-format
+msgctxt "@option:check for Critical notifications"
 msgid "Show in Do Not Disturb mode"
 msgstr "在「請勿打擾」模式中顯示"
 
 #: ui/main.qml:195
 #, kde-format
+msgctxt "@title:group"
 msgid "Low priority notifications:"
 msgstr "低優先級通知："
 
-#: ui/main.qml:196
+#: ui/main.qml:197
 #, kde-format
+msgctxt "option:check for low priority notifications"
 msgid "Show popup"
 msgstr "顯示彈出通知"
 
-#: ui/main.qml:225
+#: ui/main.qml:210
+#, kde-format
+msgctxt "option:check for low priority notifications"
+msgid "Show in history"
+msgstr "在歷史記錄中顯示"
+
+#: ui/main.qml:223
 #, kde-format
 msgctxt "@title:group As in: 'notification popups'"
 msgid "Popups"
 msgstr "彈出視窗："
 
-#: ui/main.qml:231
+#: ui/main.qml:229
 #, kde-format
 msgctxt "@label"
 msgid "Location:"
@@ -207,61 +253,65 @@ msgctxt "Popup position near notification plasmoid"
 msgid "Near notification icon"
 msgstr "通知圖示附近"
 
-#: ui/main.qml:269
+#: ui/main.qml:270
 #, kde-format
 msgctxt "@action:button choose custom notification position"
 msgid "Choose…"
 msgstr "選擇…"
 
-#: ui/main.qml:278 ui/main.qml:294
+#: ui/main.qml:279 ui/main.qml:295
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"
 msgstr[0] "%1 秒"
 
-#: ui/main.qml:283
+#: ui/main.qml:282
 #, kde-format
 msgctxt "Part of a sentence like, 'Hide popup after n seconds'"
 msgid "Hide after:"
 msgstr "隱藏間隔："
 
-#: ui/main.qml:306
+#: ui/main.qml:308
 #, kde-format
 msgctxt ""
 "@option:check Show progress bar on notifications indicating when it will hide"
 msgid "Show timeout indicator"
 msgstr "顯示逾時指示器"
 
-#: ui/main.qml:318
+#: ui/main.qml:321
 #, kde-format
 msgctxt "@title:group"
 msgid "Additional feedback"
 msgstr "額外回饋"
 
-#: ui/main.qml:324
+#: ui/main.qml:323
 #, kde-format
-msgctxt "Show application jobs in notification widget"
-msgid "Show in notifications"
-msgstr "在通知中顯示"
-
-#: ui/main.qml:325
-#, kde-format
+msgctxt "@title:group:"
 msgid "Application progress:"
 msgstr "應用程式進度："
 
-#: ui/main.qml:339
+#: ui/main.qml:326
 #, kde-format
-msgctxt "Keep application job popup open for entire duration of job"
+msgctxt "@option:check Show application jobs in notification widget"
+msgid "Show in notifications"
+msgstr "在通知中顯示"
+
+#: ui/main.qml:340
+#, kde-format
+msgctxt ""
+"@option:check Keep application job popup open for entire duration of job"
 msgid "Keep popup open during progress"
 msgstr "進行時保持彈出視窗為開啟狀態"
 
 #: ui/main.qml:352
 #, kde-format
+msgctxt "@option:check prefix, completes …Show in task manager"
 msgid "Notification badges:"
 msgstr "通知徽章："
 
-#: ui/main.qml:353
+#: ui/main.qml:354
 #, kde-format
+msgctxt "@option:check completes Notification badges: …"
 msgid "Show in task manager"
 msgstr "在工作管理員顯示"
 

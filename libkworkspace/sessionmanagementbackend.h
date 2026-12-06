@@ -8,11 +8,21 @@
 
 #include <KConfigWatcher>
 #include <QObject>
+#include <QVariant>
+
+#include <functional>
+#include <optional>
 
 #include "kworkspace_export.h"
+#include "loginddbustypes.h"
 #include "sessionmanagement.h"
 
 class OrgFreedesktopLogin1ManagerInterface;
+
+struct ShutdownInhibition {
+    bool inhibited = false;
+    QList<ShutdownInhibitor> inhibitors;
+};
 
 /**
  * Performs direct system actions that could kill the session
@@ -45,6 +55,15 @@ public:
 
     virtual bool canSwitchUser() const;
 
+    enum class PowerAction {
+        PowerOff,
+        Reboot,
+    };
+
+    virtual void checkInhibition(PowerAction action, QObject *context, const std::function<void(const ShutdownInhibition &)> &callback);
+
+    virtual QList<ShutdownInhibitor> shutdownInhibitors() const;
+
     bool confirmLogout() const;
 
 Q_SIGNALS:
@@ -55,6 +74,7 @@ Q_SIGNALS:
     void canHybridSuspendChanged();
     void canHibernateChanged();
     void canSuspendThenHibernateChanged();
+    void shutdownInhibitorsChanged();
 
     void aboutToSuspend();
     void resumingFromSuspend();
@@ -92,9 +112,22 @@ public:
     bool canHibernate() const override;
     bool canSuspendThenHibernate() const override;
     bool canSwitchUser() const override;
+    void checkInhibition(PowerAction action, QObject *context, const std::function<void(const ShutdownInhibition &)> &callback) override;
+    QList<ShutdownInhibitor> shutdownInhibitors() const override;
+
+private Q_SLOTS:
+    void onLogin1PropertiesChanged(const QString &interface, const QVariantMap &changed, const QStringList &invalidated);
+
+private:
+    void updateShutdownInhibitors();
+    void markReadyIfLoaded();
+    void queryBlockLocksApplyToOwner(QObject *context, const std::function<void(bool)> &callback);
 
 private:
     OrgFreedesktopLogin1ManagerInterface *m_login1;
+    QList<ShutdownInhibitor> m_shutdownInhibitors;
+    quint64 m_shutdownInhibitorsGeneration = 0;
+    std::optional<bool> m_blockLocksApplyToOwner;
     SessionManagement::State m_state = SessionManagement::State::Loading;
     bool m_canShutdown = false;
     bool m_canReboot = false;
@@ -103,6 +136,7 @@ private:
     bool m_canHibernate = false;
     bool m_canSuspendThenHibernate = false;
     uint m_pendingJobs = 0;
+    bool m_shutdownInhibitorsLoaded = false;
 };
 
 class DummySessionBackend : public SessionBackend

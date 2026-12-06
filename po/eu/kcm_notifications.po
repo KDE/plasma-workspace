@@ -1,7 +1,7 @@
 # Translation for kcm_notifications.po to Euskara/Basque (eu).
 # Copyright (C) 2019-2026 This file is copyright:
 # This file is distributed under the same license as the plasma-workspace package.
-# SPDX-FileCopyrightText: 2024, 2025, 2026 KDE euskaratzeko proiektuaren arduraduna <xalba@ni.eus>
+# SPDX-FileCopyrightText: 2024-2026 KDE euskaratzeko proiektuko arduraduna <xalba@ni.eus>
 #
 # Translators:
 # Iñigo Salvador Azurmendi <xalba@ni.eus>, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026.
@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-06 00:45+0000\n"
-"PO-Revision-Date: 2026-02-11 17:44+0100\n"
+"POT-Creation-Date: 2026-11-29 10:57+0000\n"
+"PO-Revision-Date: 2026-10-11 23:21+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
 "Language: eu\n"
@@ -18,46 +18,58 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.12.2\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #: kcm.cpp:64
 #, kde-format
 msgid "Toggle do not disturb"
-msgstr "Txandakatu «zaratarik ez»"
+msgstr "«Zaratarik ez» txandakatu"
 
 #: sourcesmodel.cpp:404
 #, kde-format
 msgid "Other Applications"
 msgstr "Beste aplikazio batzuk"
 
-#: ui/ApplicationConfiguration.qml:105
-#, kde-format
+#: ui/ApplicationConfiguration.qml:106
+#, fuzzy, kde-format
+#| msgid "Show popups"
+msgctxt "@option:check"
 msgid "Show popups"
-msgstr "Erakutsi mezu gainerakorrak"
+msgstr "Mezu gainerakorrak erakutsi"
 
-#: ui/ApplicationConfiguration.qml:119
-#, kde-format
+#: ui/ApplicationConfiguration.qml:120
+#, fuzzy, kde-format
+#| msgid "Show in do not disturb mode"
+msgctxt "@option:check"
 msgid "Show in do not disturb mode"
-msgstr "Erakutsi «zaratarik ez» modua"
+msgstr "«Zaratarik ez» moduan erakutsi"
 
-#: ui/ApplicationConfiguration.qml:132 ui/main.qml:208
-#, kde-format
+#: ui/ApplicationConfiguration.qml:133
+#, fuzzy, kde-format
+#| msgid "Show in history"
+msgctxt "@option:check"
 msgid "Show in history"
-msgstr "Erakutsi historian"
+msgstr "Historian erakutsi"
 
-#: ui/ApplicationConfiguration.qml:143
-#, kde-format
+#: ui/ApplicationConfiguration.qml:145
+#, fuzzy, kde-format
+#| msgid "Show notification badges"
+msgctxt "@option:check"
 msgid "Show notification badges"
-msgstr "Erakutsi jakinarazpen ikur txikiak"
+msgstr "Jakinarazpen ikur txikiak erakutsi"
 
-#: ui/ApplicationConfiguration.qml:180
+#: ui/ApplicationConfiguration.qml:184
 #, kde-format
 msgctxt "@title:table Configure individual notification events in an app"
 msgid "Configure Events"
-msgstr "Konfiguratu gertaerak"
+msgstr "Gertaerak konfiguratu"
 
-#: ui/ApplicationConfiguration.qml:188
-#, kde-format
+#: ui/ApplicationConfiguration.qml:192
+#, fuzzy, kde-format
+#| msgid ""
+#| "This application does not support configuring notifications on a per-"
+#| "event basis"
+msgctxt "@info PlaceholderMessage if no events are registered"
 msgid ""
 "This application does not support configuring notifications on a per-event "
 "basis"
@@ -65,47 +77,82 @@ msgstr ""
 "Aplikazio honek ez du onartzen gertaera bakoitzeko jakinarazpenak "
 "konfiguratzea"
 
-#: ui/ApplicationConfiguration.qml:282
+#: ui/ApplicationConfiguration.qml:254
 #, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will be shown as a popup"
+msgstr "Jakinarazpen hau gainerakor gisa erakutsiko da"
+
+#: ui/ApplicationConfiguration.qml:254
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will not be shown as a popup"
+msgstr "Jakinarazpen hau ez da gainerakor gisa erakutsiko"
+
+#: ui/ApplicationConfiguration.qml:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will play a sound"
+msgstr "Jakinarazpen honek soinu bat joko du"
+
+#: ui/ApplicationConfiguration.qml:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will not play a sound"
+msgstr "Jakinarazpen honek ez du soinurik joko"
+
+#: ui/ApplicationConfiguration.qml:310
+#, fuzzy, kde-format
+#| msgid "Show a message in a pop-up"
+msgctxt "option:check"
 msgid "Show a message in a pop-up"
-msgstr "Erakutsi mezu bat leiho-gainerakor batean"
+msgstr "Mezu bat leiho-gainerakor batean erakutsi"
 
-#: ui/ApplicationConfiguration.qml:291
-#, kde-format
+#: ui/ApplicationConfiguration.qml:319
+#, fuzzy, kde-format
+#| msgid "Play a sound"
+msgctxt "@option:check"
 msgid "Play a sound"
-msgstr "Jo soinu bat"
+msgstr "Soinu bat jo"
 
-#: ui/ApplicationConfiguration.qml:302
+#: ui/ApplicationConfiguration.qml:330
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound"
-msgstr "Aurrez entzun soinua"
+msgstr "Soinua aurrez entzun"
 
-#: ui/ApplicationConfiguration.qml:328
+#: ui/ApplicationConfiguration.qml:356
 #, kde-format
 msgctxt "Reset the notification sound to a default one"
 msgid "Reset"
 msgstr "Berrezarri"
 
-#: ui/ApplicationConfiguration.qml:340
-#, kde-format
-msgid "Choose sound file"
-msgstr "Hautatu soinu-fitxategia"
+#: ui/ApplicationConfiguration.qml:368
+#, fuzzy, kde-format
+#| msgid "Choose sound file"
+msgctxt "@action:button opens file dialog"
+msgid "Choose sound file…"
+msgstr "Soinu-fitxategia hautatu"
 
 #: ui/main.qml:47
 #, kde-format
 msgctxt "@action:button Plasma-specific notifications"
 msgid "Configure for System…"
-msgstr "Konfiguratu sistemarako…"
+msgstr "Sistemarako konfiguratu…"
 
 #: ui/main.qml:53
 #, kde-format
 msgctxt "@action:button Application-specific notifications"
 msgid "Configure for Applications…"
-msgstr "Konfiguratu aplikazioetarako…"
+msgstr "Aplikazioetarako konfiguratu…"
 
 #: ui/main.qml:96
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Could not find a 'Notifications' widget, which is required for displaying "
+#| "notifications. Make sure that it is enabled either in your System Tray or "
+#| "as a standalone widget."
+msgctxt "@info:usagetip Inline message"
 msgid ""
 "Could not find a 'Notifications' widget, which is required for displaying "
 "notifications. Make sure that it is enabled either in your System Tray or as "
@@ -123,8 +170,12 @@ msgstr ""
 "Jakinarazpenak une honetan Plasmaren ordez beste honek hornitzen ditu, '%1 "
 "%2'."
 
-#: ui/main.qml:111
-#, kde-format
+#: ui/main.qml:112
+#, fuzzy, kde-format
+#| msgid "Notifications are currently not provided by Plasma."
+msgctxt ""
+"@info:status InlineMessage another notification provider is running but we "
+"don't have info which one"
 msgid "Notifications are currently not provided by Plasma."
 msgstr "Jakinarazpenak une honetan ez ditu Plasmak hornitzen."
 
@@ -134,19 +185,19 @@ msgctxt "@title:group"
 msgid "Do Not Disturb mode"
 msgstr "«Zaratarik ez» modua"
 
-#: ui/main.qml:131
+#: ui/main.qml:128
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
 msgid "Enable automatically:"
-msgstr "Gaitu automatikoki:"
+msgstr "Automatikoki gaitu:"
 
-#: ui/main.qml:132
+#: ui/main.qml:130
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
 msgid "When screens are mirrored"
 msgstr "Pantailak ispilatuta daudenean"
 
-#: ui/main.qml:144
+#: ui/main.qml:143
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode during screen sharing"
 msgid "During screen sharing"
@@ -166,39 +217,54 @@ msgctxt "Keyboard shortcut to turn Do Not Disturb mode on and off"
 msgid "Manually toggle with shortcut:"
 msgstr "Eskuz txandakatu lasterbidea erabiliz:"
 
-#: ui/main.qml:177
+#: ui/main.qml:179
 #, kde-format
 msgctxt "@title:group"
 msgid "Visibility conditions"
 msgstr "Ikusgaitasun baldintzak"
 
-#: ui/main.qml:182
-#, kde-format
+#: ui/main.qml:181
+#, fuzzy, kde-format
+#| msgid "Critical notifications:"
+msgctxt "@option:check prefix, completes … Show in Do Not Disturb mode"
 msgid "Critical notifications:"
 msgstr "Jakinarazpen larriak:"
 
 #: ui/main.qml:183
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Show in Do Not Disturb mode"
+msgctxt "@option:check for Critical notifications"
 msgid "Show in Do Not Disturb mode"
-msgstr "Erakutsi «zaratarik ez» moduan"
+msgstr "«Zaratarik ez» moduan erakutsi"
 
 #: ui/main.qml:195
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Low priority notifications:"
+msgctxt "@title:group"
 msgid "Low priority notifications:"
 msgstr "Lehentasun txikiko jakinarazpenak:"
 
-#: ui/main.qml:196
-#, kde-format
+#: ui/main.qml:197
+#, fuzzy, kde-format
+#| msgid "Show popup"
+msgctxt "option:check for low priority notifications"
 msgid "Show popup"
-msgstr "Erakutsi mezu gainerakorra"
+msgstr "Mezu gainerakorra erakutsi"
 
-#: ui/main.qml:225
+#: ui/main.qml:210
+#, fuzzy, kde-format
+#| msgid "Show in history"
+msgctxt "option:check for low priority notifications"
+msgid "Show in history"
+msgstr "Historian erakutsi"
+
+#: ui/main.qml:223
 #, kde-format
 msgctxt "@title:group As in: 'notification popups'"
 msgid "Popups"
 msgstr "Gainerakorrak"
 
-#: ui/main.qml:231
+#: ui/main.qml:229
 #, kde-format
 msgctxt "@label"
 msgid "Location:"
@@ -210,64 +276,75 @@ msgctxt "Popup position near notification plasmoid"
 msgid "Near notification icon"
 msgstr "Jakinarazpen ikonotik hurbil"
 
-#: ui/main.qml:269
+#: ui/main.qml:270
 #, kde-format
 msgctxt "@action:button choose custom notification position"
 msgid "Choose…"
 msgstr "Hautatu…"
 
-#: ui/main.qml:278 ui/main.qml:294
+#: ui/main.qml:279 ui/main.qml:295
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"
 msgstr[0] "segundo %1"
 msgstr[1] "%1 segundo"
 
-#: ui/main.qml:283
+#: ui/main.qml:282
 #, kde-format
 msgctxt "Part of a sentence like, 'Hide popup after n seconds'"
 msgid "Hide after:"
-msgstr "Ezkutatu … ondoren:"
+msgstr "Igarotakoan ezkutatu:"
 
-#: ui/main.qml:306
+#: ui/main.qml:308
 #, kde-format
 msgctxt ""
 "@option:check Show progress bar on notifications indicating when it will hide"
 msgid "Show timeout indicator"
-msgstr "Erakutsi denbora-muga adierazlea"
+msgstr "Denbora-muga adierazlea erakutsi"
 
-#: ui/main.qml:318
+#: ui/main.qml:321
 #, kde-format
 msgctxt "@title:group"
 msgid "Additional feedback"
 msgstr "Erreakzio osagarriak"
 
-#: ui/main.qml:324
-#, kde-format
-msgctxt "Show application jobs in notification widget"
-msgid "Show in notifications"
-msgstr "Erakutsi jakinarazpenetan"
-
-#: ui/main.qml:325
-#, kde-format
+#: ui/main.qml:323
+#, fuzzy, kde-format
+#| msgid "Application progress:"
+msgctxt "@title:group:"
 msgid "Application progress:"
 msgstr "Aplikazioaren aurrerapena:"
 
-#: ui/main.qml:339
-#, kde-format
-msgctxt "Keep application job popup open for entire duration of job"
+#: ui/main.qml:326
+#, fuzzy, kde-format
+#| msgctxt "Show application jobs in notification widget"
+#| msgid "Show in notifications"
+msgctxt "@option:check Show application jobs in notification widget"
+msgid "Show in notifications"
+msgstr "Jakinarazpenetan erakutsi"
+
+#: ui/main.qml:340
+#, fuzzy, kde-format
+#| msgctxt "Keep application job popup open for entire duration of job"
+#| msgid "Keep popup open during progress"
+msgctxt ""
+"@option:check Keep application job popup open for entire duration of job"
 msgid "Keep popup open during progress"
-msgstr "Eduki mezu gainerakorra irekita aurrera egin ahala"
+msgstr "Aurreratu bitartean mezu gainerakorra irekita mantendu"
 
 #: ui/main.qml:352
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Notification badges:"
+msgctxt "@option:check prefix, completes …Show in task manager"
 msgid "Notification badges:"
 msgstr "Jakinarazpen ikur txikiak:"
 
-#: ui/main.qml:353
-#, kde-format
+#: ui/main.qml:354
+#, fuzzy, kde-format
+#| msgid "Show in task manager"
+msgctxt "@option:check completes Notification badges: …"
 msgid "Show in task manager"
-msgstr "Erakutsi ataza kudeatzailean"
+msgstr "Ataza kudeatzailean erakutsi"
 
 #: ui/PopupPositionDialog.qml:15
 #, kde-format
@@ -303,7 +380,7 @@ msgid ""
 "Select an application from the list to configure its notification settings "
 "and behavior"
 msgstr ""
-"Hautatu aplikazio bat zerrendatik bere jakinarazpen ezarpenak eta jokabidea "
+"Zerrendako aplikazio bat hautatu bere jakinarazpen ezarpenak eta jokabidea "
 "konfiguratzeko"
 
 #~ msgctxt "@action:button Plasma-specific notifications"

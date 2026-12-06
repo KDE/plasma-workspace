@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_containmentactions_contextmenu\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-11-29 07:24+0000\n"
 "PO-Revision-Date: 2025-06-29 09:04+0300\n"
 "Last-Translator: Emir SARI <emir_sari@îcloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -19,54 +19,54 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Lokalize 25.04.2\n"
 
-#: menu.cpp:107
+#: menu.cpp:110
 #, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "Show KRunner"
 msgstr "K Çalıştır’ı Göster"
 
-#: menu.cpp:112
+#: menu.cpp:115
 #, kde-format
 msgid "Open Terminal"
 msgstr "Uçbirimi Aç"
 
-#: menu.cpp:116
+#: menu.cpp:119
 #, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "Lock Screen"
 msgstr "Ekranı Kilitle"
 
-#: menu.cpp:125
+#: menu.cpp:128
 #, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "Show Logout Screen"
 msgstr "Oturumu Kapat Ekranını Göster"
 
-#: menu.cpp:130
+#: menu.cpp:133
 #, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "Display Configuration"
 msgstr "Görüntü Yapılandırması"
 
-#: menu.cpp:278
+#: menu.cpp:300
 #, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "Configure Contextual Menu Plugin"
 msgstr "Sağ Tık Menüsü Eklentisini Yapılandır"
 
-#: menu.cpp:288
+#: menu.cpp:310
 #, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "[Other Actions]"
 msgstr "[Diğer Eylemler]"
 
-#: menu.cpp:291
+#: menu.cpp:313
 #, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "Wallpaper Actions"
 msgstr "Duvar Kâğıdı Eylemleri"
 
-#: menu.cpp:295
+#: menu.cpp:317
 #, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "[Separator]"

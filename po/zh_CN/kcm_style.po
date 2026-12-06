@@ -1,8 +1,9 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:49+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -11,13 +12,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Crowdin-Project: kdeorg\n"
-"X-Crowdin-Project-ID: 269464\n"
-"X-Crowdin-Language: zh-CN\n"
 "X-Crowdin-File: /kf6-trunk/messages/plasma-workspace/kcm_style.pot\n"
 "X-Crowdin-File-ID: 43787\n"
+"X-Crowdin-Language: zh-CN\n"
+"X-Crowdin-Project: kdeorg\n"
+"X-Crowdin-Project-ID: 269464\n"
 
-#: gtkpage.cpp:57
+#: gtkpage.cpp:83
 #, kde-format
 msgid "%1 is not a valid GTK Theme archive."
 msgstr "%1 不是有效的 GTK 应用程序外观样式包。"
@@ -128,7 +129,7 @@ msgstr "无法卸载样式：\n"
 #, kde-format
 msgctxt "@info:status"
 msgid "Successfully uninstalled “%1” but could not uninstall others:\n"
-msgstr ""
+msgstr "已成功卸载“%1”，但无法卸载其他样式：\n"
 
 #: kcmstyle.cpp:229
 #, kde-format
@@ -136,20 +137,20 @@ msgctxt "@info:status"
 msgid "Successfully uninstalled %1 style but could not uninstall others:\n"
 msgid_plural ""
 "Successfully uninstalled %1 styles but could not uninstall others:\n"
-msgstr[0] ""
+msgstr[0] "已成功卸载 %1 个样式，但无法卸载其他样式：\n"
 
 #: kcmstyle.cpp:240
 #, kde-format
 msgctxt "@info:status"
 msgid "Successfully uninstalled “%1”."
-msgstr ""
+msgstr "已成功卸载“%1”。"
 
 #: kcmstyle.cpp:242
 #, kde-format
 msgctxt "@info:status"
 msgid "Successfully uninstalled %1 style"
 msgid_plural "Successfully uninstalled %1 styles."
-msgstr[0] ""
+msgstr[0] "已成功卸载 %1 个样式。"
 
 #: kcmstyle.cpp:306 kcmstyle.cpp:313
 #, kde-format
@@ -239,14 +240,20 @@ msgstr "按钮显示图标"
 msgid "Show icons in menus"
 msgstr "菜单项显示图标"
 
+#. i18n: ectx: label, entry (colorizeAdwaita), group (KDE)
+#: stylesettings.kcfg:25
+#, kde-format
+msgid "Colorize Adwaita apps"
+msgstr "为 Adwaita 样式应用着色"
+
 #. i18n: ectx: label, entry (toolButtonStyle), group (Toolbar style)
-#: stylesettings.kcfg:27
+#: stylesettings.kcfg:31
 #, kde-format
 msgid "Main toolbar label"
 msgstr "主工具栏项文本标签"
 
 #. i18n: ectx: label, entry (toolButtonStyleOtherToolbars), group (Toolbar style)
-#: stylesettings.kcfg:31
+#: stylesettings.kcfg:35
 #, kde-format
 msgid "Secondary toolbar label"
 msgstr "副工具栏项文本标签"
@@ -302,40 +309,84 @@ msgstr "显示在图标下方"
 msgid "Secondary toolbar label:"
 msgstr "副工具栏文本标签："
 
-#: ui/GtkStylePage.qml:17
-#, kde-format
+#: ui/GtkStylePage.qml:19
+#, fuzzy, kde-format
+#| msgid "GNOME/GTK Application Style"
+msgctxt "@title:window page title"
 msgid "GNOME/GTK Application Style"
 msgstr "GNOME/GTK 应用程序外观样式"
 
-#: ui/GtkStylePage.qml:38
+#: ui/GtkStylePage.qml:44
+#, kde-format
+msgctxt "@info %1 is a list of GTK versions"
+msgid ""
+"This theme does not support GTK %1. Applications built with those versions "
+"will fall back to GTK defaults."
+msgstr "此主题不支持 GTK %1。用这些版本构建的应用程序将回退到 GTK 默认主题。"
+
+#: ui/GtkStylePage.qml:51
 #, kde-format
 msgctxt "@action:button"
 msgid "Install from File…"
 msgstr "安装样式主题文件…"
 
-#: ui/GtkStylePage.qml:43
+#: ui/GtkStylePage.qml:56
 #, kde-format
 msgctxt "@action:button"
 msgid "Get New…"
 msgstr "获取新样式主题文件…"
 
-#: ui/GtkStylePage.qml:60
-#, kde-format
+#: ui/GtkStylePage.qml:69
+#, fuzzy, kde-format
+#| msgid "GTK theme:"
+msgctxt "@label:listbox with trailing buttons"
 msgid "GTK theme:"
 msgstr "GTK 应用程序外观样式："
 
-#: ui/GtkStylePage.qml:85
+#: ui/GtkStylePage.qml:100
 #, kde-format
+msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
+msgid "GTK %1"
+msgstr "GTK %1"
+
+#: ui/GtkStylePage.qml:111
+#, kde-format
+msgctxt "@action:button icon only remove theme"
+msgid "Remove Theme"
+msgstr ""
+
+#: ui/GtkStylePage.qml:126
+#, fuzzy, kde-format
+#| msgid "Preview…"
+msgctxt "@action:button opens gtk preview window"
 msgid "Preview…"
 msgstr "预览…"
 
-#: ui/GtkStylePage.qml:104
-#, kde-format
+#: ui/GtkStylePage.qml:132
+#, fuzzy, kde-format
+#| msgid "Preview supports GTK4 themes only"
+msgctxt "@info:tooltip for disabled preview button"
+msgid "Preview supports GTK4 themes only"
+msgstr "预览仅支持 GTK4 主题"
+
+#: ui/GtkStylePage.qml:140
+#, fuzzy, kde-format
+#| msgid "Apply the Plasma color-scheme to Adwaita styled GTK 4 apps."
+msgctxt "@option:check"
+msgid "Apply Plasma color scheme to Adwaita applications"
+msgstr "将 Plasma 配色方案应用到 Adwaita 样式的 GTK 4 应用中。"
+
+#: ui/GtkStylePage.qml:157
+#, fuzzy, kde-format
+#| msgid "Select GTK Theme Archive"
+msgctxt "@title:window dialog title"
 msgid "Select GTK Theme Archive"
 msgstr "选择 GTK 应用程序外观样式包"
 
-#: ui/GtkStylePage.qml:106
-#, kde-format
+#: ui/GtkStylePage.qml:159
+#, fuzzy, kde-format
+#| msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
+msgctxt "@label file type filter, don't translate extensions"
 msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
 msgstr "GTK 应用程序外观样式包 (*.tar.xz *.tar.gz *.tar.bz2)"
 

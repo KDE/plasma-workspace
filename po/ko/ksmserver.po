@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-20 00:46+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2024-11-28 23:45+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -28,6 +28,25 @@ msgstr "박신조"
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "kde@peremen.name"
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#, kde-format
+msgctxt "@title:notification"
+msgid "Cannot Restart"
+msgstr ""
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#, fuzzy, kde-format
+#| msgid "Shut Down"
+msgctxt "@title:notification"
+msgid "Cannot Shut Down"
+msgstr "컴퓨터 끄기"
+
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
+#, kde-format
+msgctxt "@info:status"
+msgid "An unknown application is currently preventing it."
+msgstr ""
 
 #: logout.cpp:260
 #, kde-format
@@ -89,13 +108,13 @@ msgstr "사용 가능한 경우 저장된 사용자 세션 복구"
 msgid "Also allow remote connections"
 msgstr "원격 접속을 허용합니다"
 
-#: server.cpp:764
+#: server.cpp:757
 #, kde-format
 msgctxt "@label an unknown executable is using resources"
 msgid "[unknown]"
 msgstr "[알 수 없음]"
 
-#: server.cpp:787
+#: server.cpp:780
 #, kde-kuit-format
 msgctxt "@label notification; %1 is a list of executables"
 msgid ""
@@ -107,7 +126,7 @@ msgstr ""
 "사용하는 상위 앱 중 3개입니다.\n"
 "%1"
 
-#: server.cpp:1042
+#: server.cpp:1035
 #, kde-kuit-format
 msgctxt "@label notification; %1 is an executable name"
 msgid ""
@@ -169,9 +188,6 @@ msgstr ""
 
 #~ msgid "Log Out"
 #~ msgstr "로그아웃"
-
-#~ msgid "Shut Down"
-#~ msgstr "컴퓨터 끄기"
 
 #~ msgid "Reboot"
 #~ msgstr "다시 시작"

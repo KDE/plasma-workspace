@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasmashellprivateplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-12 00:47+0000\n"
-"PO-Revision-Date: 2026-09-13 00:50+0100\n"
+"POT-Creation-Date: 2026-12-06 01:10+0000\n"
+"PO-Revision-Date: 2026-11-11 11:42+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -29,16 +29,58 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "ecuadra@eloihr.net"
 
-#: batterycontrol/batteriesnamesmonitor_p.cpp:45
+#: batterycontrol/batteriesnamesmonitor_p.cpp:49
 #, kde-format
 msgctxt "Placeholder is the battery number"
 msgid "Battery %1"
 msgstr "Batería %1"
 
-#: batterycontrol/batteriesnamesmonitor_p.cpp:47
+#: batterycontrol/batteriesnamesmonitor_p.cpp:51
 #, kde-format
 msgid "Battery"
 msgstr "Batería"
+
+#: batterycontrol/upowerbattery_p.cpp:59
+#, kde-format
+msgctxt "battery technology"
+msgid "Lithium Ion"
+msgstr "Ion de litio"
+
+#: batterycontrol/upowerbattery_p.cpp:61
+#, kde-format
+msgctxt "battery technology"
+msgid "Lithium Polymer"
+msgstr "Polímero de litio"
+
+#: batterycontrol/upowerbattery_p.cpp:63
+#, kde-format
+msgctxt "battery technology"
+msgid "Lithium Iron Phosphate"
+msgstr "Ferrofosfato de litio"
+
+#: batterycontrol/upowerbattery_p.cpp:65
+#, kde-format
+msgctxt "battery technology"
+msgid "Lead Acid"
+msgstr "Plomo y ácido"
+
+#: batterycontrol/upowerbattery_p.cpp:67
+#, kde-format
+msgctxt "battery technology"
+msgid "Nickel Cadmium"
+msgstr "Níquel-cadmio"
+
+#: batterycontrol/upowerbattery_p.cpp:69
+#, kde-format
+msgctxt "battery technology"
+msgid "Nickel Metal Hydride"
+msgstr "Níquel-metalhidruro"
+
+#: batterycontrol/upowerbattery_p.cpp:163
+#, kde-format
+msgctxt "%1 is battery technology"
+msgid "%1 Battery"
+msgstr "Batería de %1"
 
 #: calendar/eventdatadecorator.cpp:50
 #, kde-format
@@ -64,81 +106,81 @@ msgctxt "Means 'Other calendar items'"
 msgid "Other"
 msgstr "Otros"
 
-#: calendar/qml/DayDelegate.qml:97
+#: calendar/qml/DayDelegate.qml:100
 #, kde-format
 msgid "%1 event"
 msgid_plural "%1 events"
 msgstr[0] "%1 evento"
 msgstr[1] "%1 eventos"
 
-#: calendar/qml/DayDelegate.qml:98
+#: calendar/qml/DayDelegate.qml:101
 #, kde-format
 msgid "No events"
 msgstr "No hay eventos"
 
-#: calendar/qml/MonthViewHeader.qml:74
+#: calendar/qml/MonthViewHeader.qml:76
 #, kde-format
 msgctxt "Format: month year"
 msgid "%1 %2"
 msgstr "%1 %2"
 
-#: calendar/qml/MonthViewHeader.qml:145
+#: calendar/qml/MonthViewHeader.qml:160
 #, kde-format
 msgid "Days"
 msgstr "Días"
 
-#: calendar/qml/MonthViewHeader.qml:153
+#: calendar/qml/MonthViewHeader.qml:168
 #, kde-format
 msgid "Months"
 msgstr "Meses"
 
-#: calendar/qml/MonthViewHeader.qml:162
+#: calendar/qml/MonthViewHeader.qml:177
 #, kde-format
 msgid "Years"
 msgstr "Años"
 
-#: calendar/qml/MonthViewHeader.qml:206
+#: calendar/qml/MonthViewHeader.qml:221
 #, kde-format
 msgid "Previous Month"
 msgstr "Mes anterior"
 
-#: calendar/qml/MonthViewHeader.qml:208
+#: calendar/qml/MonthViewHeader.qml:223
 #, kde-format
 msgid "Previous Year"
 msgstr "Año anterior"
 
-#: calendar/qml/MonthViewHeader.qml:210
+#: calendar/qml/MonthViewHeader.qml:225
 #, kde-format
 msgid "Previous Decade"
 msgstr "Década anterior"
 
-#: calendar/qml/MonthViewHeader.qml:229
+#: calendar/qml/MonthViewHeader.qml:244
 #, kde-format
 msgctxt "Reset calendar to today"
 msgid "Today"
 msgstr "Hoy"
 
-#: calendar/qml/MonthViewHeader.qml:230
+#: calendar/qml/MonthViewHeader.qml:245
 #, kde-format
 msgid "Reset calendar to today"
 msgstr "Reiniciar el calendario a hoy"
 
-#: calendar/qml/MonthViewHeader.qml:243
+#: calendar/qml/MonthViewHeader.qml:258
 #, kde-format
 msgid "Next Month"
 msgstr "Mes siguiente"
 
-#: calendar/qml/MonthViewHeader.qml:245
+#: calendar/qml/MonthViewHeader.qml:260
 #, kde-format
 msgid "Next Year"
 msgstr "Año siguiente"
 
-#: calendar/qml/MonthViewHeader.qml:247
+#: calendar/qml/MonthViewHeader.qml:262
 #, kde-format
 msgid "Next Decade"
 msgstr "Década siguiente"
 
-#: calendar/qml/MonthViewHeader.qml:306
+#: calendar/qml/MonthViewHeader.qml:321
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Keep Open"
@@ -189,7 +231,7 @@ msgstr "Nueva sesión"
 msgid "Filters"
 msgstr "Filtros"
 
-#: shellprivate/plasmaappletitemmodel.cpp:199
+#: shellprivate/plasmaappletitemmodel.cpp:177
 #, kde-format
 msgid ""
 "This widget was written for an unknown older version of Plasma and is not "
@@ -200,7 +242,7 @@ msgstr ""
 "de Plasma y no es compatible con Plasma %1. Póngase en contacto con el autor "
 "del elemento gráfico para obtener una versión actualizada."
 
-#: shellprivate/plasmaappletitemmodel.cpp:203
+#: shellprivate/plasmaappletitemmodel.cpp:181
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with Plasma %2. "
@@ -210,7 +252,7 @@ msgstr ""
 "Plasma %2. Póngase en contacto con el autor del elemento gráfico para "
 "obtener una versión actualizada."
 
-#: shellprivate/plasmaappletitemmodel.cpp:207
+#: shellprivate/plasmaappletitemmodel.cpp:185
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with Plasma %2. "
@@ -219,7 +261,7 @@ msgstr ""
 "Este elemento gráfico se escribió para Plasma %1 y no es compatible con "
 "Plasma %2. Actualice Plasma para poder usar este elemento gráfico."
 
-#: shellprivate/plasmaappletitemmodel.cpp:212
+#: shellprivate/plasmaappletitemmodel.cpp:190
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with the older "
@@ -387,29 +429,68 @@ msgstr "Descargar nuevos elementos gráficos de Plasma"
 msgid "Install Widget From Local File…"
 msgstr "Instalar elemento gráfico desde un archivo local…"
 
-#: shellprivate/widgetexplorer.cpp:484
+#: shellprivate/widgetexplorer.cpp:500
 #, kde-format
 msgctxt "@title:window"
 msgid "Get New Widgets"
 msgstr "Obtener nuevos elementos gráficos"
 
-#: shellprivate/widgetexplorer.cpp:503
+#: shellprivate/widgetexplorer.cpp:519
 #, kde-format
 msgid "Select Plasmoid File"
 msgstr "Seleccionar archivo de plasmoide"
 
-#: shellprivate/widgetexplorer.cpp:519
+#: shellprivate/widgetexplorer.cpp:535
 #, kde-format
 msgctxt "%1 is the name of an applet, %2 is an error message"
 msgid "Installing the package %1 failed: %2."
 msgstr "La instalación del paquete %1 ha fallado: %2."
 
-#: shellprivate/widgetexplorer.cpp:520
+#: shellprivate/widgetexplorer.cpp:536
 #, kde-format
 msgid "Installation Failure"
 msgstr "Fallo de instalación"
 
-#: timezoneselector/TimezoneSelector.qml:107
+#: timezoneselector/TimeZoneMapView.qml:211
+#, kde-format
+msgctxt "@info:credit"
+msgid "© OpenStreetMap contributors"
+msgstr ""
+
+#: timezoneselector/TimeZoneMapView.qml:230
+#, kde-format
+msgctxt "@action:button"
+msgid "Zoom in"
+msgstr "Ampliar"
+
+#: timezoneselector/TimeZoneMapView.qml:249
+#, kde-format
+msgctxt "@action:button"
+msgid "Zoom out"
+msgstr "Reducir"
+
+#: timezoneselector/TimezoneSelector.qml:117
+#: timezoneselector/TimezoneSelector.qml:258
+#, kde-format
+msgctxt "Placeholder for empty time zone combobox selector"
+msgid "Choose…"
+msgstr "Escoger…"
+
+#: timezoneselector/TimezoneSelector.qml:119
+#: timezoneselector/TimezoneSelector.qml:249
+#, kde-format
+msgctxt "@label:listbox In the context of time zone selection"
+msgid "Region:"
+msgstr "Región:"
+
+#: timezoneselector/TimezoneSelector.qml:141
+#: timezoneselector/TimezoneSelector.qml:282
+#, kde-format
+msgctxt "@label:listbox In the context of time zone selection"
+msgid "Time zone:"
+msgstr "Zona horaria:"
+
+#: timezoneselector/TimezoneSelector.qml:193
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -418,45 +499,12 @@ msgid ""
 msgstr ""
 "La zona horaria seleccionada no está disponible para mostrarla en este mapa"
 
-#: timezoneselector/TimezoneSelector.qml:122
-#: timezoneselector/TimezoneSelector.qml:340
-#, kde-format
-msgctxt "Placeholder for empty time zone combobox selector"
-msgid "Choose…"
-msgstr "Escoger…"
-
-#: timezoneselector/TimezoneSelector.qml:124
-#: timezoneselector/TimezoneSelector.qml:332
-#, kde-format
-msgctxt "@label:listbox In the context of time zone selection"
-msgid "Region:"
-msgstr "Región:"
-
-#: timezoneselector/TimezoneSelector.qml:151
-#: timezoneselector/TimezoneSelector.qml:369
-#, kde-format
-msgctxt "@label:listbox In the context of time zone selection"
-msgid "Time zone:"
-msgstr "Zona horaria:"
-
-#: timezoneselector/TimezoneSelector.qml:287
-#, kde-format
-msgctxt "@action:button"
-msgid "Zoom in"
-msgstr "Ampliar"
-
-#: timezoneselector/TimezoneSelector.qml:303
-#, kde-format
-msgctxt "@action:button"
-msgid "Zoom out"
-msgstr "Reducir"
-
-#: timezoneselector/TimezoneSelector.qml:344
+#: timezoneselector/TimezoneSelector.qml:262
 #, kde-format
 msgid "Timezone region selector"
 msgstr "Selector de región de zona horaria"
 
-#: timezoneselector/TimezoneSelector.qml:380
+#: timezoneselector/TimezoneSelector.qml:294
 #, kde-format
 msgid "Timezone location selector"
 msgstr "Selector de ubicación de zona horaria"

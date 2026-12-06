@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdebase-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:49+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2009-05-22 12:39+0000\n"
 "Last-Translator: Vilson Gjeci <vilsongjeci@gmail.com>\n"
 "Language-Team: Albanian <sq@li.org>\n"
@@ -19,7 +19,7 @@ msgstr ""
 "X-Generator: Launchpad (build 12959)\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: gtkpage.cpp:57
+#: gtkpage.cpp:83
 #, kde-format
 msgid "%1 is not a valid GTK Theme archive."
 msgstr ""
@@ -247,14 +247,20 @@ msgstr ""
 msgid "Show icons in menus"
 msgstr ""
 
+#. i18n: ectx: label, entry (colorizeAdwaita), group (KDE)
+#: stylesettings.kcfg:25
+#, kde-format
+msgid "Colorize Adwaita apps"
+msgstr ""
+
 #. i18n: ectx: label, entry (toolButtonStyle), group (Toolbar style)
-#: stylesettings.kcfg:27
+#: stylesettings.kcfg:31
 #, kde-format
 msgid "Main toolbar label"
 msgstr ""
 
 #. i18n: ectx: label, entry (toolButtonStyleOtherToolbars), group (Toolbar style)
-#: stylesettings.kcfg:31
+#: stylesettings.kcfg:35
 #, kde-format
 msgid "Secondary toolbar label"
 msgstr ""
@@ -312,41 +318,79 @@ msgstr ""
 msgid "Secondary toolbar label:"
 msgstr ""
 
-#: ui/GtkStylePage.qml:17
-#, kde-format
+#: ui/GtkStylePage.qml:19
+#, fuzzy, kde-format
+#| msgid "Configure %1"
+msgctxt "@title:window page title"
 msgid "GNOME/GTK Application Style"
+msgstr "Konfiguro %1"
+
+#: ui/GtkStylePage.qml:44
+#, kde-format
+msgctxt "@info %1 is a list of GTK versions"
+msgid ""
+"This theme does not support GTK %1. Applications built with those versions "
+"will fall back to GTK defaults."
 msgstr ""
 
-#: ui/GtkStylePage.qml:38
+#: ui/GtkStylePage.qml:51
 #, kde-format
 msgctxt "@action:button"
 msgid "Install from File…"
 msgstr ""
 
-#: ui/GtkStylePage.qml:43
+#: ui/GtkStylePage.qml:56
 #, kde-format
 msgctxt "@action:button"
 msgid "Get New…"
 msgstr ""
 
-#: ui/GtkStylePage.qml:60
+#: ui/GtkStylePage.qml:69
 #, kde-format
+msgctxt "@label:listbox with trailing buttons"
 msgid "GTK theme:"
 msgstr ""
 
-#: ui/GtkStylePage.qml:85
+#: ui/GtkStylePage.qml:100
+#, kde-format
+msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
+msgid "GTK %1"
+msgstr ""
+
+#: ui/GtkStylePage.qml:111
+#, kde-format
+msgctxt "@action:button icon only remove theme"
+msgid "Remove Theme"
+msgstr ""
+
+#: ui/GtkStylePage.qml:126
 #, fuzzy, kde-format
 #| msgid "Preview"
+msgctxt "@action:button opens gtk preview window"
 msgid "Preview…"
 msgstr "Parapamje"
 
-#: ui/GtkStylePage.qml:104
+#: ui/GtkStylePage.qml:132
 #, kde-format
+msgctxt "@info:tooltip for disabled preview button"
+msgid "Preview supports GTK4 themes only"
+msgstr ""
+
+#: ui/GtkStylePage.qml:140
+#, kde-format
+msgctxt "@option:check"
+msgid "Apply Plasma color scheme to Adwaita applications"
+msgstr ""
+
+#: ui/GtkStylePage.qml:157
+#, kde-format
+msgctxt "@title:window dialog title"
 msgid "Select GTK Theme Archive"
 msgstr ""
 
-#: ui/GtkStylePage.qml:106
+#: ui/GtkStylePage.qml:159
 #, kde-format
+msgctxt "@label file type filter, don't translate extensions"
 msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
 msgstr ""
 
@@ -505,11 +549,6 @@ msgstr ""
 #, fuzzy
 #~| msgid "Configure %1"
 #~ msgid "Download New GNOME/GTK2 Application Styles..."
-#~ msgstr "Konfiguro %1"
-
-#, fuzzy
-#~| msgid "Configure %1"
-#~ msgid "GNOME/GTK2 Application Styles"
 #~ msgstr "Konfiguro %1"
 
 #, fuzzy

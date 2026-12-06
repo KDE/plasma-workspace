@@ -3,21 +3,22 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 # Youssef Chahibi <chahibi@gmail.com>, 2007.
-# zayed <zayed.alsaidi@gmail.com>, 2008, 2021.
+# SPDX-FileCopyrightText: 2008, 2021, 2026 zayed <zayed.alsaidi@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: libkworkspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2021-06-22 14:08+0400\n"
+"POT-Creation-Date: 2026-12-02 09:56+0000\n"
+"PO-Revision-Date: 2026-12-04 16:14+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
-"Language-Team: Arabic <kde-i18n-ar@kde.org>\n"
+"Language-Team: ar\n"
 "Language: ar\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #: kdisplaymanager.cpp:767
 #, kde-format
@@ -53,6 +54,39 @@ msgstr "%1: %2"
 msgctxt "session (location)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
+
+#: sessionmanagement.cpp:156
+#, kde-format
+msgctxt "@info:status %1 is an application name"
+msgid "%1 is currently blocking shutdown."
+msgstr "%1 يعيق إيقاف التشغيل حاليًا."
+
+#: sessionmanagement.cpp:159
+#, kde-format
+msgctxt ""
+"@info:status %1 is an application name, %2 is the reason it gives for "
+"blocking shutdown"
+msgid "%1 is currently blocking shutdown: %2"
+msgstr "%1 يعيق إيقاف التشغيل حاليًا: %2"
+
+#: sessionmanagement.cpp:170
+#, kde-format
+msgctxt ""
+"@item %1 is an application name, %2 is the reason it gives for blocking "
+"shutdown"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: sessionmanagement.cpp:175
+#, kde-format
+msgctxt ""
+"@info:status %1 is a list of applications and their reasons, one per line"
+msgid ""
+"The following applications are currently blocking shutdown:\n"
+"%1"
+msgstr ""
+"التطبيقات التالية تعيق إيقاف التشغيل حاليًا:\n"
+"%1"
 
 #~ msgctxt ""
 #~ "Action that reorganizes the windows to try to have them less cluttered"

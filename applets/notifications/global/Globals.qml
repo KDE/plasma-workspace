@@ -39,7 +39,7 @@ QtObject {
 
         if (!inhibited) {
             const urgency = notificationSettings.lowPriorityHistory ? NotificationManager.Notifications.LowUrgency : NotificationManager.Notifications.NormalUrgency;
-            popupNotificationsModel.showInhibitionSummary(urgency, notificationSettings.historyBlacklistedApplications, notificationSettings.historyBlacklistedServices);
+            popupNotificationsModel.showInhibitionSummary(urgency, notificationSettings.popupBlacklistedApplications, notificationSettings.popupBlacklistedServices);
         }
 
         var pa = pulseAudio.item;
@@ -642,8 +642,8 @@ QtObject {
                     const behavior = resident ? NotificationManager.Notifications.None : NotificationManager.Notifications.Close;
                     globals.popupNotificationsModel.reply(globals.popupNotificationsModel.index(index, 0), text, behavior);
                 }
-                onOpenUrl: url => {
-                    Qt.openUrlExternally(url);
+                onOpenUrl: (url, mimeType) => {
+                    plasmoid.openUrl(url, mimeType);
                     // Client isn't informed of this action, so we always hide the popup
                     if (resident) {
                         model.expired = true;
@@ -658,10 +658,6 @@ QtObject {
                     } else {
                         model.expired = true;
                     }
-                }
-                onForceActiveFocusRequested: {
-                    // NOTE this is our "plasmoid" property from above, don't port this to Plasmoid attached property!
-                    globals.plasmoid.forceActivateWindow(popup);
                 }
 
                 onSuspendJobClicked: globals.popupNotificationsModel.suspendJob(globals.popupNotificationsModel.index(index, 0))

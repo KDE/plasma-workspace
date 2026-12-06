@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-04 00:47+0000\n"
+"POT-Creation-Date: 2026-12-01 11:44+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -64,7 +64,7 @@ msgstr "设备已断开连接。"
 msgid "An unknown error has occurred."
 msgstr "发生未知错误。"
 
-#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:228
+#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:249
 #, kde-format
 msgid "Change Password"
 msgstr "修改密码"
@@ -84,7 +84,7 @@ msgstr "密码"
 msgid "Confirm password"
 msgstr "确认密码"
 
-#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:114
+#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:102
 #, kde-format
 msgid "Passwords must match"
 msgstr "两次输入的密码必须一致。"
@@ -137,17 +137,17 @@ msgstr "保持不变"
 msgid "Create User"
 msgstr "创建用户"
 
-#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:165
+#: src/ui/CreateUser.qml:38 src/ui/UserDetailsPage.qml:200
 #, kde-format
 msgid "Name:"
 msgstr "名称："
 
-#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:171
+#: src/ui/CreateUser.qml:43 src/ui/UserDetailsPage.qml:182
 #, kde-format
 msgid "Username:"
 msgstr "用户名："
 
-#: src/ui/CreateUser.qml:82
+#: src/ui/CreateUser.qml:80
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -155,7 +155,7 @@ msgid ""
 "characters were removed."
 msgstr "仅允许使用小写字母、数字、连字符和下划线。无效字符已被移除。"
 
-#: src/ui/CreateUser.qml:84
+#: src/ui/CreateUser.qml:82
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -163,38 +163,38 @@ msgid ""
 "lowercase."
 msgstr "用户名必须是小写。大写字符已转换为小写。"
 
-#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:203
-#, kde-format
-msgid "Standard"
-msgstr "标准"
-
-#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:204
-#, kde-format
-msgid "Administrator"
-msgstr "管理员"
-
-#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:193
-#, kde-format
-msgid "Account type:"
-msgstr "账户类型："
-
-#: src/ui/CreateUser.qml:102
+#: src/ui/CreateUser.qml:88
 #, kde-format
 msgid "Password:"
 msgstr "密码："
 
-#: src/ui/CreateUser.qml:107
+#: src/ui/CreateUser.qml:94
 #, kde-format
 msgid "Confirm password:"
 msgstr "确认密码："
 
-#: src/ui/CreateUser.qml:129
+#: src/ui/CreateUser.qml:112 src/ui/UserDetailsPage.qml:220
+#, kde-format
+msgid "Account type:"
+msgstr "账户类型："
+
+#: src/ui/CreateUser.qml:119 src/ui/UserDetailsPage.qml:228
+#, kde-format
+msgid "Standard"
+msgstr "标准"
+
+#: src/ui/CreateUser.qml:123 src/ui/UserDetailsPage.qml:229
+#, kde-format
+msgid "Administrator"
+msgstr "管理员"
+
+#: src/ui/CreateUser.qml:132
 #, kde-format
 msgctxt "@action:button Create a new user"
 msgid "Create"
 msgstr "创建"
 
-#: src/ui/CreateUser.qml:152
+#: src/ui/CreateUser.qml:148
 #, kde-format
 msgctxt "@action:button Cancel creating new user"
 msgid "Cancel"
@@ -333,15 +333,27 @@ msgstr "请在指纹传感器上重复划过您的左拇指。"
 msgid "Configure Fingerprints"
 msgstr "配置指纹"
 
-#: src/ui/FingerprintDialog.qml:39
+#: src/ui/FingerprintDialog.qml:37
 #, kde-format
 msgid "Add"
 msgstr "添加"
 
-#: src/ui/FingerprintDialog.qml:52
+#: src/ui/FingerprintDialog.qml:50
 #, kde-format
 msgid "Done"
 msgstr "完成"
+
+#: src/ui/FingerprintDialog.qml:104
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Fingerprints can be used in place of a password when unlocking the screen "
+"and providing administrator permissions to applications and command-line "
+"programs that request them.<nl/><nl/>Logging into the system with your "
+"fingerprint is not yet supported."
+msgstr ""
+"指纹可以用于替代密码来解除锁屏，或在应用程序和命令行程序请求管理员权限时进行"
+"身份验证。<nl/><nl/>目前暂不支持使用指纹登录系统。"
 
 #: src/ui/FingerprintList.qml:47
 #, kde-format
@@ -358,24 +370,24 @@ msgstr "删除指纹"
 msgid "No fingerprints added"
 msgstr "未添加指纹"
 
-#: src/ui/main.qml:20
+#: src/ui/main.qml:19
 #, kde-format
 msgid "Users"
 msgstr "用户"
 
-#: src/ui/main.qml:31
+#: src/ui/main.qml:34
 #, kde-format
 msgctxt "@action:button As in, 'add new user'"
 msgid "Add New…"
 msgstr "新增…"
 
-#: src/ui/main.qml:32
+#: src/ui/main.qml:35
 #, kde-format
 msgctxt "@action:button"
 msgid "Add New User…"
 msgstr "新增用户…"
 
-#: src/ui/main.qml:137
+#: src/ui/main.qml:135
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Press Space to edit the user profile"
@@ -512,13 +524,13 @@ msgctxt "@action:button"
 msgid "Choose File…"
 msgstr "选择文件…"
 
-#: src/ui/PicturesSheet.qml:140
+#: src/ui/PicturesSheet.qml:149
 #, kde-format
 msgctxt "@title"
 msgid "Choose a picture"
 msgstr "选择图片"
 
-#: src/ui/PicturesSheet.qml:144
+#: src/ui/PicturesSheet.qml:153
 #, kde-format
 msgctxt ""
 "@option file type (mime type) for avif, bmp, gif, jp2, jpeg, jpg, pbm, pgm, "
@@ -532,31 +544,31 @@ msgstr ""
 "图像文件 (所有主要文件类型) (*.avif *.bmp *.gif *.jp2 *.jpeg *.jpg *.pbm *."
 "pgm *.png *.ppm *.tiff *.wbmp *.webp *.xbm *.xpm)"
 
-#: src/ui/PicturesSheet.qml:201
+#: src/ui/PicturesSheet.qml:202
 #, kde-format
 msgctxt "@action:button"
 msgid "Placeholder Icon"
 msgstr "占位图标"
 
-#: src/ui/PicturesSheet.qml:290
+#: src/ui/PicturesSheet.qml:291
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "User avatar placeholder icon"
 msgstr "用户头像占位图标"
 
-#: src/ui/UserDetailsPage.qml:114
+#: src/ui/UserDetailsPage.qml:113
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User Without Deleting Files?"
 msgstr "删除已登录用户而不删除文件？"
 
-#: src/ui/UserDetailsPage.qml:115
+#: src/ui/UserDetailsPage.qml:114
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User?"
 msgstr "删除已登录用户？"
 
-#: src/ui/UserDetailsPage.qml:117
+#: src/ui/UserDetailsPage.qml:116
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -567,7 +579,7 @@ msgstr ""
 "%1 当前已登录，因此无法删除其文件。仅删除该账户吗？<nl/><nl/>这将使 %1 无法再"
 "次登录，并且在他们注销之前可能会遭遇系统异常。"
 
-#: src/ui/UserDetailsPage.qml:118
+#: src/ui/UserDetailsPage.qml:117
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -577,18 +589,18 @@ msgstr ""
 "%1 当前已登录。删除该账户将使他们无法再次登录，并且在他们注销之前可能会遭遇系"
 "统异常。"
 
-#: src/ui/UserDetailsPage.qml:125
+#: src/ui/UserDetailsPage.qml:124
 #, kde-format
 msgctxt "@action: button"
 msgid "Delete %1"
 msgstr "删除 %1"
 
-#: src/ui/UserDetailsPage.qml:144
+#: src/ui/UserDetailsPage.qml:160
 #, kde-format
 msgid "Change avatar"
 msgstr "更改头像"
 
-#: src/ui/UserDetailsPage.qml:185
+#: src/ui/UserDetailsPage.qml:193
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -598,7 +610,7 @@ msgstr ""
 "您无法在登录时更改自己的用户名；请注销并登录为另一个用户以更改此账户的用户"
 "名。"
 
-#: src/ui/UserDetailsPage.qml:186
+#: src/ui/UserDetailsPage.qml:194
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -606,7 +618,12 @@ msgid ""
 "out first."
 msgstr "无法更改己登录用户的用户名；请在该用户注销后再进行更改。"
 
-#: src/ui/UserDetailsPage.qml:214
+#: src/ui/UserDetailsPage.qml:209
+#, kde-format
+msgid "Email address:"
+msgstr "电子邮件地址："
+
+#: src/ui/UserDetailsPage.qml:236
 #, kde-format
 msgid ""
 "Cannot change the account type to Standard unless there is at least one "
@@ -617,50 +634,33 @@ msgstr ""
 "系统中不存在任何管理员账户，您将无法为需要管理员权限的操作进行身份验证，或者"
 "必须使用根密码进行身份验证 (这是不安全的)。"
 
-#: src/ui/UserDetailsPage.qml:222
-#, kde-format
-msgid "Email address:"
-msgstr "电子邮件地址："
-
-#: src/ui/UserDetailsPage.qml:254
-#, kde-format
-msgid "Delete files"
-msgstr "删除文件"
-
-#: src/ui/UserDetailsPage.qml:261
-#, kde-format
-msgid "Keep files"
-msgstr "保留文件"
-
 #: src/ui/UserDetailsPage.qml:268
+#, kde-format
+msgid "Configure Fingerprint Authentication…"
+msgstr "配置指纹身份验证…"
+
+#: src/ui/UserDetailsPage.qml:290
 #, kde-format
 msgid "Delete User…"
 msgstr "删除用户…"
 
-#: src/ui/UserDetailsPage.qml:274
+#: src/ui/UserDetailsPage.qml:300
+#, kde-format
+msgid "Keep files"
+msgstr "保留文件"
+
+#: src/ui/UserDetailsPage.qml:307
+#, kde-format
+msgid "Delete files"
+msgstr "删除文件"
+
+#: src/ui/UserDetailsPage.qml:315
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
 "Cannot delete yourself! Log out and then log in as another user to delete "
 "this user account."
 msgstr "您无法删除自己的账户。请注销并登录为另一个用户以删除此用户账户。"
-
-#: src/ui/UserDetailsPage.qml:286
-#, kde-format
-msgid "Configure Fingerprint Authentication…"
-msgstr "配置指纹身份验证…"
-
-#: src/ui/UserDetailsPage.qml:318
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"Fingerprints can be used in place of a password when unlocking the screen "
-"and providing administrator permissions to applications and command-line "
-"programs that request them.<nl/><nl/>Logging into the system with your "
-"fingerprint is not yet supported."
-msgstr ""
-"指纹可以用于替代密码来解除锁屏，或在应用程序和命令行程序请求管理员权限时进行"
-"身份验证。<nl/><nl/>目前暂不支持使用指纹登录系统。"
 
 #: src/user.cpp:141
 #, kde-format

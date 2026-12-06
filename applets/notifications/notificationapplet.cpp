@@ -12,12 +12,13 @@
 #include <QQuickWindow>
 #include <QScreen>
 
-#include <KX11Extras>
-
 #include <Plasma/Containment>
 #include <PlasmaQuick/AppletQuickItem>
 #include <PlasmaQuick/Dialog>
 #include <PlasmaQuick/PlasmaWindow>
+
+#include <KIO/OpenUrlJob>
+#include <KNotificationJobUiDelegate>
 
 void InputDisabler::makeTransparentForInput(QQuickItem *item)
 {
@@ -82,22 +83,15 @@ QQuickItem *NotificationApplet::systemTrayRepresentation() const
     return PlasmaQuick::AppletQuickItem::itemForApplet(c);
 }
 
-bool NotificationApplet::isPrimaryScreen(const QRect &rect) const
+void NotificationApplet::openUrl(const QUrl &url, const QString &mimeType) const
 {
-    QScreen *screen = QGuiApplication::primaryScreen();
-    if (!screen) {
-        return false;
+    if (!url.isValid()) {
+        return;
     }
 
-    // HACK
-    return rect == screen->geometry();
-}
-
-void NotificationApplet::forceActivateWindow(QWindow *window)
-{
-    if (window && window->winId()) {
-        KX11Extras::forceActiveWindow(window->winId());
-    }
+    auto *job = new KIO::OpenUrlJob(url, mimeType);
+    job->setUiDelegate(new KNotificationJobUiDelegate(KJobUiDelegate::AutoErrorHandlingEnabled));
+    job->start();
 }
 
 K_PLUGIN_CLASS_WITH_JSON(NotificationApplet, "metadata.json")

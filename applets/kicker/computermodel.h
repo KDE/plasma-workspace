@@ -69,6 +69,7 @@ class ComputerModel : public ForwardingModel
     Q_PROPERTY(int appNameFormat READ appNameFormat WRITE setAppNameFormat NOTIFY appNameFormatChanged)
     Q_PROPERTY(QObject *appletInterface READ appletInterface WRITE setAppletInterface NOTIFY appletInterfaceChanged)
     Q_PROPERTY(QStringList systemApplications READ systemApplications WRITE setSystemApplications NOTIFY systemApplicationsChanged)
+    Q_PROPERTY(bool isLaptop READ isLaptop CONSTANT FINAL)
 
 public:
     explicit ComputerModel(QObject *parent = nullptr);
@@ -88,6 +89,8 @@ public:
     QVariant data(const QModelIndex &index, int role = Qt::DisplayRole) const override;
 
     Q_INVOKABLE bool trigger(int row, const QString &actionId, const QVariant &argument) override;
+
+    bool isLaptop() const;
 
 Q_SIGNALS:
     void appNameFormatChanged() const;

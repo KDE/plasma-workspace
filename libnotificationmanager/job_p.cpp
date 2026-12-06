@@ -12,7 +12,9 @@
 #include <QDebug>
 
 #include <KFilePlacesModel>
+#include <KIO/StatJob>
 #include <KLocalizedString>
+#include <KProtocolInfo>
 #include <KShell>
 
 #include <kio/global.h>
@@ -28,6 +30,9 @@ JobPrivate::JobPrivate(uint id, QObject *parent)
 {
     m_showTimer.setSingleShot(true);
     connect(&m_showTimer, &QTimer::timeout, this, &JobPrivate::requestShow);
+
+    // Readings are timed from here, so the first one carries how long the job took to reach it.
+    m_progressTimer.start();
 
     m_objectPath.setPath(QStringLiteral("/org/kde/notificationmanager/jobs/JobView_%1").arg(id));
 
@@ -81,9 +86,50 @@ QString JobPrivate::linkify(const QUrl &url, const QString &caption)
     return QStringLiteral("<a href=\"%1\">%2</a>").arg(url.toString(QUrl::PrettyDecoded), caption.toHtmlEscaped());
 }
 
+QUrl JobPrivate::mostLocalDestUrl() const
+{
+    return m_mostLocalDestUrl.isValid() ? m_mostLocalDestUrl : m_destUrl;
+}
+
+void JobPrivate::setDestUrlInternal(const QUrl &destUrl)
+{
+    if (m_destUrl == destUrl) {
+        return;
+    }
+
+    m_mostLocalDestUrl.clear();
+    updateField(destUrl, m_destUrl, &Job::destUrlChanged);
+
+    resolveMostLocalDestUrl();
+}
+
+void JobPrivate::resolveMostLocalDestUrl()
+{
+    const QUrl destUrl = m_destUrl;
+
+    if (!destUrl.isValid() || destUrl.isLocalFile() || destUrl.scheme() == QLatin1String("trash")
+        || KProtocolInfo::protocolClass(destUrl.scheme()) != QLatin1String(":local")) {
+        return;
+    }
+
+    const auto job = KIO::mostLocalUrl(destUrl, KIO::HideProgressInfo);
+    job->addMetaData(QStringLiteral("no-auth-prompt"), QStringLiteral("true"));
+    connect(job, &KJob::result, this, [this, job, destUrl] {
+        if (job->error() || m_destUrl != destUrl) {
+            return;
+        }
+
+        const auto mostLocalUrl = job->mostLocalUrl();
+        if (mostLocalUrl.isLocalFile() && mostLocalUrl != m_mostLocalDestUrl) {
+            m_mostLocalDestUrl = mostLocalUrl;
+            Q_EMIT mostLocalDestUrlChanged();
+        }
+    });
+}
+
 QUrl JobPrivate::destUrl() const
 {
-    QUrl url = m_destUrl;
+    QUrl url = mostLocalDestUrl();
     // In case of a single file and no destUrl, try using the second label (most likely "Destination")...
     if (!url.isValid() && m_totalFiles == 1) {
         url = localFileOrUrl(m_descriptionValue2).adjusted(QUrl::RemoveFilename | QUrl::StripTrailingSlash);
@@ -145,14 +191,13 @@ void JobPrivate::updateHasDetails()
 {
     // clang-format off
     const bool hasDetails = m_totalBytes > 0
-        // No point in showing details for "1 of 1 files/dirs/items" when there's no description.
-        || m_totalFiles > 1
+        // No point in showing details for "1 of 1 files/dirs/items" when there's no description,
+        // also JobDetails skips the amount when it is in the text, so only offer details
+        // when it has both.
+        || ((m_totalFiles > 1 || m_processedFiles > 1) && (m_totalItems > 1 || m_processedItems > 1))
         || m_totalDirectories > 1
-        || m_totalItems > 1
         || m_processedBytes > 1
-        || m_processedFiles > 1
         || m_processedDirectories > 1
-        || m_processedItems > 1
         || !m_descriptionValue1.isEmpty()
         || !m_descriptionValue2.isEmpty()
         || m_speed > 0
@@ -163,6 +208,24 @@ void JobPrivate::updateHasDetails()
         m_hasDetails = hasDetails;
         Q_EMIT static_cast<Job *>(parent())->hasDetailsChanged();
     }
+}
+
+Job::AmountType JobPrivate::amountType() const
+{
+    if (!m_errorText.isEmpty() || !m_infoMessage.isEmpty()) {
+        // Those are the text, and neither carries an amount.
+        return Job::AmountTypeNone;
+    }
+
+    if (m_totalFiles > 1) {
+        return Job::AmountTypeFiles;
+    }
+
+    if (m_totalItems > 1) {
+        return Job::AmountTypeItems;
+    }
+
+    return Job::AmountTypeNone;
 }
 
 QString JobPrivate::text() const
@@ -184,7 +247,9 @@ QString JobPrivate::text() const
         destUrlString = linkify(destUrl, prettyDestUrl);
     }
 
-    if (m_totalFiles > 1) {
+    const Job::AmountType amount = amountType();
+
+    if (amount == Job::AmountTypeFiles) {
         if (!destUrlString.isEmpty()) {
             if (m_processedFiles > 0 && m_processedFiles <= m_totalFiles) {
                 return i18ncp("Copying n of m files to locaton", "%2 of %1 file to %3", "%2 of %1 files to %3", m_totalFiles, m_processedFiles, destUrlString);
@@ -201,7 +266,7 @@ QString JobPrivate::text() const
         }
 
         return i18ncp("Copying n files", "%1 file", "%1 files", m_processedFiles > 0 ? m_processedFiles : m_totalFiles);
-    } else if (m_totalItems > 1) {
+    } else if (amount == Job::AmountTypeItems) {
         // TODO support destUrl text as well (once someone actually uses that)
 
         if (m_processedItems > 0 && m_processedItems <= m_totalItems) {
@@ -215,6 +280,14 @@ QString JobPrivate::text() const
         if (!destUrlString.isEmpty()) {
             const QString currentFileName = url.fileName().toHtmlEscaped();
             if (!currentFileName.isEmpty()) {
+                // Magic URL fragment that lets Dolphin highlight that file within the given folder.
+                QUrl highlightUrl = destUrl;
+                highlightUrl.setFragment(QStringLiteral("select=%1").arg(currentFileName));
+
+                // Use title attribute with original URL to avoid "#select=..." gibberish in the tooltip (Qt 6.13).
+                destUrlString = QStringLiteral("<a href=\"%1\" title=\"%2\">%3</a>")
+                                    .arg(highlightUrl.toString(QUrl::PrettyDecoded), destUrl.toString(QUrl::PrettyDecoded), prettyDestUrl);
+
                 return i18nc("Copying file to location", "%1 to %2", currentFileName, destUrlString);
             } else {
                 if (m_totalItems) {
@@ -310,6 +383,11 @@ void JobPrivate::finish()
         m_killTimer->stop();
     }
 
+    // The destination may not have existed when the job started, e.g. the file of a single file copy.
+    if (!m_mostLocalDestUrl.isValid()) {
+        resolveMostLocalDestUrl();
+    }
+
     Job *job = static_cast<Job *>(parent());
     // update timestamp
     job->resetUpdated();
@@ -339,7 +417,10 @@ void JobPrivate::setSuspended(bool suspended)
 void JobPrivate::setTotalAmount(quint64 amount, const QString &unit)
 {
     if (unit == QLatin1String("bytes")) {
-        updateField(amount, m_totalBytes, &Job::totalBytesChanged);
+        if (updateField(amount, m_totalBytes, &Job::totalBytesChanged)) {
+            // A different total spreads the same readings differently.
+            Q_EMIT static_cast<Job *>(parent())->speedHistoryChanged();
+        }
     } else if (unit == QLatin1String("files")) {
         updateField(amount, m_totalFiles, &Job::totalFilesChanged);
     } else if (unit == QLatin1String("dirs")) {
@@ -353,7 +434,9 @@ void JobPrivate::setTotalAmount(quint64 amount, const QString &unit)
 void JobPrivate::setProcessedAmount(quint64 amount, const QString &unit)
 {
     if (unit == QLatin1String("bytes")) {
-        updateField(amount, m_processedBytes, &Job::processedBytesChanged);
+        if (updateField(amount, m_processedBytes, &Job::processedBytesChanged)) {
+            recordProgressSample();
+        }
     } else if (unit == QLatin1String("files")) {
         updateField(amount, m_processedFiles, &Job::processedFilesChanged);
     } else if (unit == QLatin1String("dirs")) {
@@ -377,6 +460,20 @@ void JobPrivate::setSpeed(quint64 bytesPerSecond)
 {
     updateField(bytesPerSecond, m_speed, &Job::speedChanged);
     updateHasDetails();
+}
+
+void JobPrivate::recordProgressSample()
+{
+    // The chart has a hundred points to fill, so past this every second reading goes.
+    constexpr int maximumSamples = 512;
+    if (m_progressSamples.count() >= maximumSamples) {
+        for (int i = m_progressSamples.count() - 2; i > 0; i -= 2) {
+            m_progressSamples.removeAt(i);
+        }
+    }
+
+    m_progressSamples.append({m_progressTimer.elapsed(), m_processedBytes});
+    Q_EMIT static_cast<Job *>(parent())->speedHistoryChanged();
 }
 
 void JobPrivate::setElapsedTime(qint64 elapsedTime)
@@ -424,7 +521,7 @@ void JobPrivate::setDestUrl(const QDBusVariant &urlVariant)
         destUrl.setScheme(QStringLiteral("file"));
     }
 
-    updateField(destUrl, m_destUrl, &Job::destUrlChanged);
+    setDestUrlInternal(destUrl);
 }
 
 void JobPrivate::setError(uint errorCode)
@@ -477,7 +574,7 @@ void JobPrivate::update(const QVariantMap &properties)
     it = properties.find(QStringLiteral("destUrl"));
     if (it != end) {
         const QUrl destUrl = QUrl(it->toUrl().adjusted(QUrl::StripTrailingSlash)); // urgh
-        updateField(destUrl, m_destUrl, &Job::destUrlChanged);
+        setDestUrlInternal(destUrl);
     }
 
     it = properties.find(QStringLiteral("speed"));
@@ -491,12 +588,16 @@ void JobPrivate::update(const QVariantMap &properties)
     }
 
     updateFieldFromProperties(properties, QStringLiteral("processedFiles"), m_processedFiles, &Job::processedFilesChanged);
-    updateFieldFromProperties(properties, QStringLiteral("processedBytes"), m_processedBytes, &Job::processedBytesChanged);
+    // KIO's own tracker reports this way, so readings are noted here too. The chart is told once
+    // the whole update is applied: bytes and total arrive together, and one asked in between sees
+    // no total, draws nothing and is torn down and rebuilt.
+    const bool recordReading = updateFieldFromProperties(properties, QStringLiteral("processedBytes"), m_processedBytes, &Job::processedBytesChanged);
     updateFieldFromProperties(properties, QStringLiteral("processedDirectories"), m_processedDirectories, &Job::processedDirectoriesChanged);
     updateFieldFromProperties(properties, QStringLiteral("processedItems"), m_processedItems, &Job::processedItemsChanged);
 
     updateFieldFromProperties(properties, QStringLiteral("totalFiles"), m_totalFiles, &Job::totalFilesChanged);
-    updateFieldFromProperties(properties, QStringLiteral("totalBytes"), m_totalBytes, &Job::totalBytesChanged);
+    // As in setTotalAmount.
+    const bool widthChanged = updateFieldFromProperties(properties, QStringLiteral("totalBytes"), m_totalBytes, &Job::totalBytesChanged);
     updateFieldFromProperties(properties, QStringLiteral("totalDirectories"), m_totalDirectories, &Job::totalDirectoriesChanged);
     updateFieldFromProperties(properties, QStringLiteral("totalItems"), m_totalItems, &Job::totalItemsChanged);
 
@@ -508,6 +609,12 @@ void JobPrivate::update(const QVariantMap &properties)
     it = properties.find(QStringLiteral("suspended"));
     if (it != end) {
         setSuspended(it->toBool());
+    }
+
+    if (recordReading) {
+        recordProgressSample();
+    } else if (widthChanged) {
+        Q_EMIT static_cast<Job *>(parent())->speedHistoryChanged();
     }
 
     updateHasDetails();

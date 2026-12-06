@@ -10,14 +10,17 @@ ecm_add_qml_module(timezoneplugin
 )
 
 target_sources(timezoneplugin PRIVATE
+    timezonemap.h
+    timezonemap.cpp
     timezoneutils.h
     timezoneutils.cpp
 )
 
 ecm_target_qml_sources(timezoneplugin SOURCES
     TimezoneSelector.qml
-    GeoJsonDelegate.qml
 )
+
+ecm_target_qml_sources(timezoneplugin PRIVATE SOURCES TimeZoneMapView.qml)
 
 target_link_libraries(timezoneplugin PRIVATE
     Qt6::Quick
@@ -27,10 +30,8 @@ target_link_libraries(timezoneplugin PRIVATE
 
 ecm_finalize_qml_module(timezoneplugin)
 
-install(FILES timezones.json DESTINATION ${KDE_INSTALL_DATADIR}/timezonefiles)
-
 qt_add_resources(
     timezoneplugin "timezone_files"
     PREFIX "plasma-workspace/timezone"
-    FILES "offline_tiles/"
+    FILES locations.json world.png zones.png
 )

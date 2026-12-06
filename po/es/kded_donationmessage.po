@@ -1,14 +1,14 @@
 # Spanish translations for kded_donationmessage.po package.
-# Copyright (C) 2024-2025 This file is copyright:
+# Copyright (C) 2024-2026 This file is copyright:
 # This file is distributed under the same license as the plasma-workspace package.
 #
-# SPDX-FileCopyrightText: 2024, 2025 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2024-2026 Eloy Cuadra <ecuadra@eloihr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: kded_donationmessage\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-12-02 00:43+0000\n"
-"PO-Revision-Date: 2025-12-04 01:08+0100\n"
+"POT-Creation-Date: 2026-12-01 21:35+0000\n"
+"PO-Revision-Date: 2026-12-02 11:23+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.08.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: donationmessage.cpp:80
 #, kde-format
@@ -29,7 +29,7 @@ msgstr "Hacer un donativo a KDE"
 msgctxt "@info body text of a system notification"
 msgid ""
 "KDE needs your help! Donations fund development and infrastructure important "
-"for KDE's continued existence."
+"for KDE’s continued existence."
 msgstr ""
 "KDE necesita su ayuda. Los donativos financian el desarrollo y la "
 "infraestructura importante para la existencia continuada de KDE."

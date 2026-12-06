@@ -22,6 +22,7 @@
 #include <QMimeData>
 #include <QQuickItem>
 #include <QQuickWindow>
+#include <QScreen> // Despite what Qt docs say, QWaylandScreen is not in <QWaylandScreen>.
 #include <QSet>
 #include <QTimer>
 #include <QUrl>
@@ -67,6 +68,7 @@ public:
     QList<QString> activities;
     quint32 pid;
     QString resourceName;
+    QString resourceClass;
     QPointer<PlasmaWindow> parentWindow;
     bool wasUnmapped = false;
     bool wasMapped = false;
@@ -136,7 +138,10 @@ protected:
         }
         get_icon(pipeFds[1]);
         ::close(pipeFds[1]);
-        auto readIcon = [uuid = uuid](int fd) {
+        // Deserializing a QIcon may create QPixmaps, which requires a live QGuiApplication in the
+        // main thread. Only read the raw bytes in the worker thread and deserialize them once the
+        // result is delivered back to the main thread.
+        auto readIconData = [uuid = uuid](int fd) {
             auto closeGuard = qScopeGuard([fd]() {
                 ::close(fd);
             });
@@ -148,34 +153,41 @@ protected:
                 int ready = poll(&pollFd, 1, 1000);
                 if (ready < 0 && errno != EINTR) {
                     qCWarning(TASKMANAGER_DEBUG) << "polling for icon of window" << uuid << "failed";
-                    return QIcon();
+                    return QByteArray();
                 } else if (ready == 0) {
                     qCWarning(TASKMANAGER_DEBUG) << "time out polling for icon of window" << uuid;
-                    return QIcon();
+                    return QByteArray();
                 } else {
                     char buffer[4096];
                     int n = read(fd, buffer, sizeof(buffer));
                     if (n < 0) {
                         qCWarning(TASKMANAGER_DEBUG) << "error reading icon of window" << uuid;
-                        return QIcon();
+                        return QByteArray();
                     } else if (n > 0) {
                         data.append(buffer, n);
                     } else {
-                        QIcon icon;
-                        QDataStream ds(data);
-                        ds >> icon;
-                        return icon;
+                        return data;
                     }
                 }
             }
         };
-        QFuture<QIcon> future = QtConcurrent::run(readIcon, pipeFds[0]);
-        auto watcher = new QFutureWatcher<QIcon>();
-        connect(watcher, &QFutureWatcher<QIcon>::finished, this, [this, watcher] {
-            icon = watcher->future().result();
+        QFuture<QByteArray> future = QtConcurrent::run(readIconData, pipeFds[0]);
+        auto watcher = new QFutureWatcher<QByteArray>(this);
+        connect(watcher, &QFutureWatcher<QByteArray>::finished, this, [this, watcher] {
+            if (!QGuiApplication::instance() || QGuiApplication::closingDown()) {
+                return;
+            }
+            const QByteArray data = watcher->future().result();
+            if (data.isEmpty()) {
+                return;
+            }
+            QDataStream ds(data);
+            QIcon icon;
+            ds >> icon;
+            this->icon = icon;
             Q_EMIT iconChanged();
         });
-        connect(watcher, &QFutureWatcher<QIcon>::finished, watcher, &QObject::deleteLater);
+        connect(watcher, &QFutureWatcher<QByteArray>::finished, watcher, &QObject::deleteLater);
         watcher->setFuture(future);
     }
     void org_kde_plasma_window_themed_icon_name_changed(const QString &name) override
@@ -308,6 +320,10 @@ protected:
     {
         resourceName = resource_name;
     }
+    void org_kde_plasma_window_resource_class_changed(const QString &resource_class) override
+    {
+        resourceClass = resource_class;
+    }
     void org_kde_plasma_window_parent_window(::org_kde_plasma_window *parent) override
     {
         PlasmaWindow *parentWindow = nullptr;
@@ -380,7 +396,7 @@ class PlasmaWindowManagement : public QWaylandClientExtensionTemplate<PlasmaWind
 {
     Q_OBJECT
 public:
-    static constexpr int s_version = 21;
+    static constexpr int s_version = 23;
     PlasmaWindowManagement()
         : QWaylandClientExtensionTemplate(s_version)
     {
@@ -818,7 +834,7 @@ const AppData &WaylandTasksModel::Private::appData(PlasmaWindow *window)
         return *it;
     }
 
-    const auto service = serviceFromMetadata(window->appId, window->pid, window->resourceName);
+    const auto service = serviceFromMetadata(window->appId, window->pid, window->resourceName, window->resourceClass);
     return *appDataCache.emplace(window, appDataFromService(service));
 }
 
@@ -1035,7 +1051,7 @@ void WaylandTasksModel::requestNewInstance(const QModelIndex &index)
 
     const auto service = d->appData(d->windows.at(index.row()).get()).service;
 
-    if (service) {
+    if (service && !service->exec().isEmpty()) {
         runApp(service);
     }
 }
@@ -1263,7 +1279,7 @@ void WaylandTasksModel::requestActivities(const QModelIndex &index, const QStrin
     }
 }
 
-void WaylandTasksModel::requestPublishDelegateGeometry(const QModelIndex &index, const QRect &geometry, QObject *delegate)
+void WaylandTasksModel::requestPublishDelegateGeometry(const QModelIndex &index, QObject *delegate)
 {
     /*
     FIXME: This introduces the dependency on Qt::Quick. I might prefer
@@ -1272,8 +1288,6 @@ void WaylandTasksModel::requestPublishDelegateGeometry(const QModelIndex &index,
     rather than hand delegate items into the lib, keeping the lib more UI-
     agnostic.
     */
-
-    Q_UNUSED(geometry)
 
     if (!checkIndex(index, QAbstractItemModel::CheckIndexOption::IndexIsValid | QAbstractItemModel::CheckIndexOption::DoNotUseParent)) {
         return;
@@ -1303,6 +1317,25 @@ void WaylandTasksModel::requestPublishDelegateGeometry(const QModelIndex &index,
     auto &window = d->windows.at(index.row());
 
     window->set_minimized_geometry(waylandWindow->surface(), rect.x(), rect.y(), rect.width(), rect.height());
+}
+
+void WaylandTasksModel::requestSendToOutput(const QModelIndex &index, QScreen *output)
+{
+    if (!checkIndex(index, QAbstractItemModel::CheckIndexOption::IndexIsValid | QAbstractItemModel::CheckIndexOption::DoNotUseParent)) {
+        return;
+    }
+
+    if (!output) {
+        return;
+    }
+
+    auto waylandOutput = output->nativeInterface<QNativeInterface::QWaylandScreen>();
+
+    if (!waylandOutput || !waylandOutput->output()) {
+        return;
+    }
+
+    d->windows.at(index.row())->send_to_output(waylandOutput->output());
 }
 
 QUuid WaylandTasksModel::winIdFromMimeData(const QMimeData *mimeData, bool *ok)

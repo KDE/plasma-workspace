@@ -12,6 +12,7 @@
 
 #include <QImage>
 #include <QSize>
+#include <QString>
 #include <QUrl>
 
 class Thumbnailer : public QObject, public QQmlParserStatus
@@ -28,6 +29,7 @@ class Thumbnailer : public QObject, public QQmlParserStatus
     Q_PROPERTY(QImage image READ image NOTIFY imageChanged)
 
     Q_PROPERTY(QString iconName READ iconName NOTIFY iconNameChanged)
+    Q_PROPERTY(QString mimeType READ mimeType NOTIFY mimeTypeChanged)
 
     Q_PROPERTY(bool menuVisible READ menuVisible NOTIFY menuVisibleChanged)
 
@@ -47,6 +49,8 @@ public:
 
     QString iconName() const;
 
+    QString mimeType() const;
+
     bool menuVisible() const;
 
     void classBegin() override;
@@ -60,9 +64,11 @@ Q_SIGNALS:
     void busyChanged();
     void imageChanged();
     void iconNameChanged();
+    void mimeTypeChanged();
 
 private:
     void generatePreview();
+    void setMimeType(const QString &mimeType);
 
     bool m_inited = false;
 
@@ -76,4 +82,5 @@ private:
     QImage m_image;
 
     QString m_iconName;
+    QString m_mimeType;
 };

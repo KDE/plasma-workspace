@@ -9,13 +9,24 @@
 #pragma once
 
 #include <QObject>
-#include <kworkspace.h>
+#include <memory>
+
+class KNotification;
+struct ShutdownInhibition;
+
+enum ShutdownType {
+    ShutdownTypeNone = 0,
+    ShutdownTypeReboot = 1,
+    ShutdownTypeHalt = 2,
+    ShutdownTypeLogout = 3,
+};
 
 class Shutdown : public QObject
 {
     Q_OBJECT
 public:
     Shutdown(QObject *parent = nullptr);
+    ~Shutdown() override;
     void logout();
     void logoutAndShutdown();
     void logoutAndReboot();
@@ -26,8 +37,12 @@ private Q_SLOTS:
     void ksmServerComplete();
 
 private:
-    void startLogout(KWorkSpace::ShutdownType shutdownType);
+    bool prepareLogout(ShutdownType shutdownType);
+    void startLogout();
+    void notifyShutdownInhibited(ShutdownType shutdownType, const ShutdownInhibition &inhibition);
     void runShutdownScripts();
+    void closeWindows();
     bool usingSystemdManagedSession();
-    KWorkSpace::ShutdownType m_shutdownType;
+    ShutdownType m_shutdownType = ShutdownTypeNone;
+    std::unique_ptr<KNotification> m_inhibitedNotification;
 };

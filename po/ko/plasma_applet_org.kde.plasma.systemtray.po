@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-28 00:48+0000\n"
-"PO-Revision-Date: 2026-05-25 22:01+0200\n"
+"POT-Creation-Date: 2026-12-03 12:13+0000\n"
+"PO-Revision-Date: 2026-11-21 22:09+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
 "Language: ko\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Lokalize 25.12.3\n"
 
-#: qml/BackgroundAppItem.qml:76
+#: qml/BackgroundAppItem.qml:84
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Quit %1"
@@ -29,56 +29,61 @@ msgstr "%1 끝내기"
 msgid "General"
 msgstr "일반"
 
-#: qml/ConfigGeneral.qml:45
+#: qml/ConfigGeneral.qml:50
 #, kde-format
 msgctxt "@item:inlistbox Show this System Tray item when relevant"
 msgid "Show when relevant"
 msgstr "필요할 때 표시"
 
-#: qml/ConfigGeneral.qml:49
+#: qml/ConfigGeneral.qml:54
 #, kde-format
 msgctxt "@item:inlistbox Always show this System Tray item"
 msgid "Always show"
 msgstr "항상 표시"
 
-#: qml/ConfigGeneral.qml:53
+#: qml/ConfigGeneral.qml:58
 #, kde-format
 msgctxt "@item:inlistbox Show this System Tray item only in the expanded popup"
 msgid "Show only in popup"
 msgstr "팝업으로만 표시"
 
-#: qml/ConfigGeneral.qml:57
+#: qml/ConfigGeneral.qml:62
 #, kde-format
 msgctxt "@item:inlistbox Never show this System Tray item; disable it"
 msgid "Never show (disabled)"
 msgstr "표시하지 않음(비활성화)"
 
-#: qml/ConfigGeneral.qml:128
+#: qml/ConfigGeneral.qml:139
 #, kde-format
+msgctxt "@title:group section title"
 msgid "Application Status"
 msgstr "앱 상태"
 
-#: qml/ConfigGeneral.qml:130
+#: qml/ConfigGeneral.qml:141
 #, kde-format
+msgctxt "@title:group section title"
 msgid "Communications"
 msgstr "통신"
 
-#: qml/ConfigGeneral.qml:132
+#: qml/ConfigGeneral.qml:143
 #, kde-format
+msgctxt "@title:group section title"
 msgid "System Services"
 msgstr "시스템 서비스"
 
-#: qml/ConfigGeneral.qml:134
+#: qml/ConfigGeneral.qml:145
 #, kde-format
+msgctxt "@title:group section title"
 msgid "Hardware Control"
 msgstr "하드웨어 제어"
 
-#: qml/ConfigGeneral.qml:137
+#: qml/ConfigGeneral.qml:148
 #, kde-format
+msgctxt "@title:group section title"
 msgid "Miscellaneous"
 msgstr "기타"
 
-#: qml/ConfigGeneral.qml:174
+#: qml/ConfigGeneral.qml:185
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -94,13 +99,13 @@ msgstr ""
 "수도 있습니다.<nl/><nl/>이 설정을 사용하는 것은 본인의 책임이며, KDE나 앱 개"
 "발자에게 문제를 보고하지 마십시오."
 
-#: qml/ConfigGeneral.qml:177
+#: qml/ConfigGeneral.qml:188
 #, kde-format
 msgctxt "@action:button"
 msgid "I understand the risks"
 msgstr "이해했고 위험성을 받아들임"
 
-#: qml/ConfigGeneral.qml:189
+#: qml/ConfigGeneral.qml:200
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -117,7 +122,7 @@ msgstr ""
 "오. 그렇지 않다면 클립보드 과거 기록을 비활성화하거나 최근 1개 항목만 기억하"
 "게 하는 것을 추천합니다."
 
-#: qml/ConfigGeneral.qml:198
+#: qml/ConfigGeneral.qml:209
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -130,19 +135,19 @@ msgstr ""
 "니다.<nl/><nl/>다른 곳에서 독립적인 알림 위젯을 추가했거나, 알림을 처리할 수 "
 "있는 제3자 알림 관리자를 사용 중인 경우에만 비활성화하십시오."
 
-#: qml/ConfigGeneral.qml:210
+#: qml/ConfigGeneral.qml:224
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Scale with Panel height"
 msgstr "패널 높이에 따라 크기 조정"
 
-#: qml/ConfigGeneral.qml:211
+#: qml/ConfigGeneral.qml:225
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Scale with Panel width"
 msgstr "패널 너비에 따라 크기 조정"
 
-#: qml/ConfigGeneral.qml:213
+#: qml/ConfigGeneral.qml:227
 #, kde-format
 msgctxt ""
 "@label:listbox Whether the system tray icons in the Panel always stay small "
@@ -150,37 +155,43 @@ msgctxt ""
 msgid "Panel icon size:"
 msgstr "패널 아이콘 크기:"
 
-#: qml/ConfigGeneral.qml:217
+#: qml/ConfigGeneral.qml:235
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Small"
 msgstr "작게"
 
-#: qml/ConfigGeneral.qml:237
+#: qml/ConfigGeneral.qml:239
+#, kde-format
+msgctxt "@item:inlistbox Icon size"
+msgid "Tiny"
+msgstr "매우 작게"
+
+#: qml/ConfigGeneral.qml:278
 #, kde-format
 msgctxt "@label:listbox The spacing between system tray icons in the Panel"
 msgid "Spacing:"
 msgstr "간격:"
 
-#: qml/ConfigGeneral.qml:241
+#: qml/ConfigGeneral.qml:282
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Small"
 msgstr "작게"
 
-#: qml/ConfigGeneral.qml:245
+#: qml/ConfigGeneral.qml:286
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Normal"
 msgstr "일반"
 
-#: qml/ConfigGeneral.qml:249
+#: qml/ConfigGeneral.qml:290
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Large"
 msgstr "크게"
 
-#: qml/ConfigGeneral.qml:269
+#: qml/ConfigGeneral.qml:311
 #, kde-format
 msgctxt ""
 "@label:listbox Which direction system tray icons in the Panel emerge from "
@@ -188,43 +199,87 @@ msgctxt ""
 msgid "Direction:"
 msgstr "방향:"
 
-#: qml/ConfigGeneral.qml:283
+#: qml/ConfigGeneral.qml:325
 #, kde-format
+msgctxt "@option:inlistbox tray orientation"
 msgid "Bottom-to-top"
 msgstr "아래에서 위로"
 
-#: qml/ConfigGeneral.qml:284
+#: qml/ConfigGeneral.qml:326
 #, kde-format
+msgctxt "@option:inlistbox tray orientation"
 msgid "Top-to-bottom"
 msgstr "위에서 아래로"
 
-#: qml/ConfigGeneral.qml:289 qml/ConfigGeneral.qml:296
+#: qml/ConfigGeneral.qml:331 qml/ConfigGeneral.qml:338
 #, kde-format
+msgctxt "@option:inlistbox tray orientation"
 msgid "Left-to-right"
 msgstr "왼쪽에서 오른쪽으로"
 
-#: qml/ConfigGeneral.qml:290 qml/ConfigGeneral.qml:295
+#: qml/ConfigGeneral.qml:332 qml/ConfigGeneral.qml:337
 #, kde-format
+msgctxt "@option:inlistbox tray orientation"
 msgid "Right-to-left"
 msgstr "오른쪽에서 왼쪽으로"
 
-#: qml/ConfigGeneral.qml:307
+#: qml/ConfigGeneral.qml:346
 #, kde-format
 msgctxt "@info:usagetip under a combobox when Touch Mode is on"
 msgid "Automatically set to Large when in Touch Mode"
 msgstr "터치 모드에서 자동으로 크게 설정"
 
-#: qml/ConfigGeneral.qml:332
+#: qml/ConfigGeneral.qml:373
 #, kde-format
 msgctxt "@title:column"
 msgid "Entries"
 msgstr "항목"
 
-#: qml/ConfigGeneral.qml:336
-#, kde-format
+#: qml/ConfigGeneral.qml:378
+#, fuzzy, kde-format
+#| msgctxt "@option:check, This is referring to system tray entries"
+#| msgid "Always show all"
 msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
 msgstr "항상 모두 표시"
+
+#: qml/ConfigGeneral.qml:390
+#, kde-format
+msgctxt "@action:button"
+msgid "Search"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:397
+#, kde-format
+msgctxt "@title:menu Submenu for choosing how System Tray icons are ordered"
+msgid "Icon order"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:413
+#, kde-format
+msgctxt ""
+"@item:inlistbox Icons are grouped by category and sorted alphabetically "
+"within each category"
+msgid "Alphabetical by category"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:421
+#, kde-format
+msgctxt "@item:inlistbox Icons are freely reordered by the user"
+msgid "Custom order"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:428
+#, kde-format
+msgctxt "@action:button Clear the user-defined order of System Tray icons"
+msgid "Clear custom order"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:552
+#, kde-format
+msgctxt "@info:whatsthis %1 is the name of the system tray entry"
+msgid "Reorder %1"
+msgstr ""
 
 #: qml/ExpandedRepresentation.qml:60
 #, kde-format

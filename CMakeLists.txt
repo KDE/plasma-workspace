@@ -59,7 +59,7 @@ set_package_properties(AccountsService PROPERTIES
 )
 
 find_package(Qt6 ${QT_MIN_VERSION} CONFIG REQUIRED COMPONENTS
-                    Concurrent DBus Location Network Positioning Quick QuickWidgets
+                    Concurrent DBus Network Positioning Quick QuickWidgets
                     ShaderTools Sql Svg Widgets)
 
 find_package(Qt6GuiPrivate ${REQUIRED_QT_VERSION} REQUIRED NO_MODULE)
@@ -192,15 +192,11 @@ if(WITH_X11)
     check_X11_lib(Xtst)
 
     set(HAVE_X11 1)
-    set(HAVE_XCURSOR 1)
-    set(HAVE_XFIXES 1)
 
-    find_package(XCB MODULE REQUIRED COMPONENTS AUX XCB CURSOR RANDR IMAGE)
+    find_package(XCB MODULE REQUIRED COMPONENTS AUX XCB CURSOR RANDR IMAGE XFIXES)
     set_package_properties(XCB PROPERTIES TYPE REQUIRED)
 else()
     set(HAVE_X11 0)
-    set(HAVE_XCURSOR 0)
-    set(HAVE_XFIXES 0)
 endif()
 
 # FreeBSD systems might have libxcrypt but their shadow equivalent doesn't use it
@@ -212,7 +208,7 @@ if(CMAKE_SYSTEM_NAME MATCHES "Linux")
 endif()
 
 find_package(Qt6WaylandClient COMPONENTS Private)
-find_package(PlasmaWaylandProtocols 1.22.0 REQUIRED)
+find_package(PlasmaWaylandProtocols 1.23.0 REQUIRED)
 find_package(Wayland REQUIRED COMPONENTS Client Server) # Server is used in autotests
 
 if(FONTCONFIG_FOUND)
@@ -359,7 +355,7 @@ set_package_properties(KIOFuse PROPERTIES DESCRIPTION "Provide KIO support to le
 
 find_package(KNightTime ${PROJECT_DEP_VERSION} CONFIG REQUIRED)
 
-find_package(Union ${PROJECT_VERSION} CONFIG REQUIRED)
+find_package(Union ${PROJECT_DEP_VERSION} CONFIG REQUIRED)
 
 # Clipboard applet
 ecm_find_qmlmodule(org.kde.prison 1.0)
@@ -428,6 +424,10 @@ add_subdirectory(statusnotifierwatcher)
 add_subdirectory(startkde)
 add_subdirectory(themes)
 
+if(FONTCONFIG_FOUND)
+    add_subdirectory(kfontinst)
+endif()
+
 add_subdirectory(kcms)
 
 add_subdirectory(containmentactions)
@@ -468,6 +468,10 @@ add_subdirectory(appiumtests)
 add_subdirectory(devicenotifications)
 
 add_subdirectory(ksecretprompter)
+
+if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
+    add_subdirectory(systemdaskpassword)
+endif()
 
 ki18n_install(po)
 

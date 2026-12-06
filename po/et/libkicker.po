@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-06 00:47+0000\n"
+"POT-Creation-Date: 2026-12-04 13:04+0000\n"
 "PO-Revision-Date: 2020-09-28 01:43+0200\n"
 "Last-Translator: Mihkel Tõnnov <mihhkel@gmail.com>\n"
 "Language-Team: Estonian <>\n"
@@ -59,7 +59,7 @@ msgstr "Unusta viimati kasutatud failid"
 msgid "Edit Application…"
 msgstr "Muuda rakendust..."
 
-#: actionlist.cpp:425
+#: actionlist.cpp:466
 #, fuzzy, kde-format
 #| msgctxt "@action opens a software center with the application"
 #| msgid "Uninstall or Manage Add-Ons..."
@@ -67,12 +67,12 @@ msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
 msgstr "Eemalda või halda lisandeid ..."
 
-#: appentry.cpp:410
+#: appentry.cpp:420
 #, kde-format
 msgid "Hide Application"
 msgstr "Peida rakendus"
 
-#: appentry.cpp:472
+#: appentry.cpp:482
 #, fuzzy, kde-format
 #| msgctxt "App name (Generic name)"
 #| msgid "%1 (%2)"
@@ -80,14 +80,14 @@ msgctxt "App name (Comment or Generic name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appentry.cpp:474
+#: appentry.cpp:484
 #, kde-format
 msgctxt "Generic name (App name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:93 computermodel.cpp:220
-#: recentusagemodel.cpp:158 recentusagemodel.cpp:229
+#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:97 computermodel.cpp:224
+#: recentusagemodel.cpp:145 recentusagemodel.cpp:216
 #, kde-format
 msgid "Applications"
 msgstr "Rakendused"
@@ -102,86 +102,220 @@ msgstr "Näita taas alammenüü peidetud rakendusi"
 msgid "Unhide Applications in '%1'"
 msgstr "Näita taas \"%1\" peidetud rakendusi"
 
-#: computermodel.cpp:87
+#: computermodel.cpp:91
 #, kde-format
 msgid "Show KRunner"
 msgstr "KRunneri näitamine"
 
-#: computermodel.cpp:91
+#: computermodel.cpp:95
 #, kde-format
 msgid "Search, calculate, or run a command"
 msgstr "Otsimine, arvutamine või käsu käivitamine"
 
-#: computermodel.cpp:142
+#: computermodel.cpp:146
 #, kde-format
 msgid "Computer"
 msgstr "Arvuti"
 
 #. i18n.
-#: kastatsfavoritesmodel.cpp:537 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
+#: kastatsfavoritesmodel.cpp:557 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
 #, kde-format
 msgid "Favorites"
 msgstr "Lemmikud"
 
-#: recentusagemodel.cpp:156
+#: qml/FormEntries/AppNameFormatEntry.qml:20
+#, fuzzy, kde-format
+#| msgid "Show applications as:"
+msgctxt "@label:listbox"
+msgid "Show applications as:"
+msgstr "Rakenduste kuvamine:"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:25
+#, fuzzy, kde-format
+#| msgid "Name only"
+msgctxt "@item:inlistbox"
+msgid "Name only"
+msgstr "Ainult nimi"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:26
+#, fuzzy, kde-format
+#| msgid "Description only"
+msgctxt "@item:inlistbox"
+msgid "Description only"
+msgstr "Ainult kirjeldus"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:27
+#, fuzzy, kde-format
+#| msgid "Name (Description)"
+msgctxt "@item:inlistbox"
+msgid "Name (Description)"
+msgstr "Nimi (kirjeldus)"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:28
+#, fuzzy, kde-format
+#| msgid "Description (Name)"
+msgctxt "@item:inlistbox"
+msgid "Description (Name)"
+msgstr "Kirjeldus (nimi)"
+
+#: qml/FormEntries/HighlightNewEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "All Installed Applications"
+msgctxt "@option:check"
+msgid "Highlight newly-installed applications"
+msgstr "Kõik paigaldatud rakendused"
+
+#: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
+#, fuzzy, kde-format
+#| msgid "Icon"
+msgctxt "@label prefix for icon-only button"
+msgid "Icon:"
+msgstr "Lisa lemmikute sekka"
+
+#: qml/FormEntries/MenuLabelEntry.qml:24
+#, fuzzy, kde-format
+#| msgid "Tab Label:"
+msgctxt "@label:textbox"
+msgid "Text label:"
+msgstr "Kaardi pealdis:"
+
+#: qml/FormEntries/MenuLabelEntry.qml:29
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Type here to add a text label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:36
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset menu label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:43
+#, kde-format
+msgctxt "@info"
+msgid "A text label cannot be set when the Panel is vertical."
+msgstr ""
+
+#: qml/FormEntries/SortEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "Show applications as:"
+msgctxt "@option:check"
+msgid "Sort applications alphabetically"
+msgstr "Rakenduste kuvamine:"
+
+#: qml/FormEntries/SortEntry.qml:27
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This doesn't affect how applications are sorted in either search results or "
+"the favorites page."
+msgstr ""
+
+#: qml/IconButton.qml:41
+#, kde-format
+msgctxt "@action:button %1 is widget name"
+msgid "Change %1's icon"
+msgstr ""
+
+#: qml/IconButton.qml:42
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Current icon is %1. Click to open menu to change the current icon or reset "
+"to the default icon."
+msgstr ""
+
+#: qml/IconButton.qml:46
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Icon name is \"%1\""
+msgstr ""
+
+#: qml/IconButton.qml:113
+#, kde-format
+msgctxt "@item:inmenu Open icon chooser dialog"
+msgid "Choose…"
+msgstr ""
+
+#: qml/IconButton.qml:115
+#, fuzzy, kde-format
+#| msgid "Choose an image"
+msgctxt "@info:whatsthis"
+msgid "Choose an icon for %1"
+msgstr "Pildi valimine"
+
+#: qml/IconButton.qml:119
+#, kde-format
+msgctxt "@item:inmenu Reset icon to default"
+msgid "Reset to default icon"
+msgstr ""
+
+#: qml/IconButton.qml:125
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove icon"
+msgstr ""
+
+#: recentusagemodel.cpp:143
 #, kde-format
 msgid "Recently Used"
 msgstr "Viimati kasutatud"
 
-#: recentusagemodel.cpp:160
+#: recentusagemodel.cpp:147
 #, kde-format
 msgid "Places"
 msgstr "Asukohad"
 
-#: recentusagemodel.cpp:163 recentusagemodel.cpp:330
+#: recentusagemodel.cpp:150 recentusagemodel.cpp:320
 #, kde-format
 msgid "Files"
 msgstr "Failid"
 
-#: recentusagemodel.cpp:263
+#: recentusagemodel.cpp:250
 #, kde-format
 msgid "Forget Application"
 msgstr "Unusta rakendus"
 
-#: recentusagemodel.cpp:328
+#: recentusagemodel.cpp:318
 #, fuzzy, kde-format
 #| msgid "Folder"
 msgid "Folders"
 msgstr "Kataloog"
 
-#: recentusagemodel.cpp:375
+#: recentusagemodel.cpp:365
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "Ava sisaldav kataloog"
 
-#: recentusagemodel.cpp:380
+#: recentusagemodel.cpp:370
 #, fuzzy, kde-format
 #| msgid "Forget File"
 msgid "Forget Folder"
 msgstr "Unusta fail"
 
-#: recentusagemodel.cpp:380
+#: recentusagemodel.cpp:370
 #, kde-format
 msgid "Forget File"
 msgstr "Unusta fail"
 
-#: recentusagemodel.cpp:526
+#: recentusagemodel.cpp:516
 #, kde-format
 msgid "Forget All"
 msgstr "Unusta kõik"
 
-#: recentusagemodel.cpp:528
+#: recentusagemodel.cpp:518
 #, kde-format
 msgid "Forget All Applications"
 msgstr "Unusta kõik rakendused"
 
-#: recentusagemodel.cpp:530
+#: recentusagemodel.cpp:520
 #, fuzzy, kde-format
 #| msgid "Forget All Files"
 msgid "Forget All Folders"
 msgstr "Unusta kõik failid"
 
-#: recentusagemodel.cpp:533
+#: recentusagemodel.cpp:523
 #, kde-format
 msgid "Forget All Files"
 msgstr "Unusta kõik failid"
@@ -370,40 +504,15 @@ msgstr "Süsteemi toimingud"
 #~ msgstr "Lemmikud"
 
 #, fuzzy
-#~| msgid "Icon"
-#~ msgid "Icon:"
-#~ msgstr "Lisa lemmikute sekka"
-
-#, fuzzy
 #~| msgid "Tab Icon:"
 #~ msgctxt "@item:inmenu Reset icon to default"
 #~ msgid "Clear Icon"
 #~ msgstr "Kaardi ikoon:"
 
-#~ msgid "Show applications as:"
-#~ msgstr "Rakenduste kuvamine:"
-
-#~ msgid "Name only"
-#~ msgstr "Ainult nimi"
-
-#~ msgid "Description only"
-#~ msgstr "Ainult kirjeldus"
-
-#~ msgid "Name (Description)"
-#~ msgstr "Nimi (kirjeldus)"
-
-#~ msgid "Description (Name)"
-#~ msgstr "Kirjeldus (nimi)"
-
 #, fuzzy
 #~| msgid "Behavior"
 #~ msgid "Behavior:"
 #~ msgstr "Käitumine"
-
-#, fuzzy
-#~| msgid "Show applications as:"
-#~ msgid "Sort applications alphabetically"
-#~ msgstr "Rakenduste kuvamine:"
 
 #, fuzzy
 #~| msgid "Flatten menu to a single level"
@@ -530,9 +639,6 @@ msgstr "Süsteemi toimingud"
 #~ msgid "Use custom image:"
 #~ msgstr "Kohandatud pilt:"
 
-#~ msgid "Choose an image"
-#~ msgstr "Pildi valimine"
-
 #~ msgid "Image Files (*.png *.jpg *.jpeg *.bmp *.svg *.svgz)"
 #~ msgstr "Pildifailid (*.png *.jpg *.jpeg *.bmp *.svg *.svgz)"
 
@@ -557,9 +663,6 @@ msgstr "Süsteemi toimingud"
 
 #~ msgid "Browse installed applications by categories"
 #~ msgstr "Paigaldatud rakenduste sirvimine kategooriate järgi"
-
-#~ msgid "All Installed Applications"
-#~ msgstr "Kõik paigaldatud rakendused"
 
 #~ msgid ""
 #~ "List all installed applications in a flat list, grouped by categories"
@@ -665,9 +768,6 @@ msgstr "Süsteemi toimingud"
 
 #~ msgid "About %1"
 #~ msgstr "Teave %1 kohta"
-
-#~ msgid "Tab Label:"
-#~ msgstr "Kaardi pealdis:"
 
 #~ msgid "Log focused item (for debug purposes)"
 #~ msgstr "Fookuses elemendi logimine (silumise huvides)"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-04 00:47+0000\n"
+"POT-Creation-Date: 2026-12-01 11:44+0000\n"
 "PO-Revision-Date: 2026-08-10 12:46+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -65,7 +65,7 @@ msgstr "الجهاز مفصول."
 msgid "An unknown error has occurred."
 msgstr "حدث خطأ مجهول."
 
-#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:228
+#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:249
 #, kde-format
 msgid "Change Password"
 msgstr "غيّر كلمة السر"
@@ -85,7 +85,7 @@ msgstr "كلمة السر"
 msgid "Confirm password"
 msgstr "أكد كلمة السر"
 
-#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:114
+#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:102
 #, kde-format
 msgid "Passwords must match"
 msgstr "يجب أن تتطابق كلمتي السر"
@@ -139,17 +139,17 @@ msgstr "اتركه دون تعديل"
 msgid "Create User"
 msgstr "أنشئ مستخدِم"
 
-#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:165
+#: src/ui/CreateUser.qml:38 src/ui/UserDetailsPage.qml:200
 #, kde-format
 msgid "Name:"
 msgstr "الاسم:"
 
-#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:171
+#: src/ui/CreateUser.qml:43 src/ui/UserDetailsPage.qml:182
 #, kde-format
 msgid "Username:"
 msgstr "اسم المستخدم:"
 
-#: src/ui/CreateUser.qml:82
+#: src/ui/CreateUser.qml:80
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -159,7 +159,7 @@ msgstr ""
 "لا يُسمح إلا بالأحرف الصغيرة والأرقام والشرطات والشرطات السفلية. وقد حُذفت "
 "الأحرف غير الصالحة."
 
-#: src/ui/CreateUser.qml:84
+#: src/ui/CreateUser.qml:82
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -169,38 +169,38 @@ msgstr ""
 "يجب أن تكون أسماء المستخدمين بأحرف صغيرة. وقد حُوّلت الأحرف الكبيرة إلى أحرف "
 "صغيرة."
 
-#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:203
-#, kde-format
-msgid "Standard"
-msgstr "عادي"
-
-#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:204
-#, kde-format
-msgid "Administrator"
-msgstr "إداري"
-
-#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:193
-#, kde-format
-msgid "Account type:"
-msgstr "نوع الحساب:"
-
-#: src/ui/CreateUser.qml:102
+#: src/ui/CreateUser.qml:88
 #, kde-format
 msgid "Password:"
 msgstr "كلمة السر:"
 
-#: src/ui/CreateUser.qml:107
+#: src/ui/CreateUser.qml:94
 #, kde-format
 msgid "Confirm password:"
 msgstr "أكد كلمة السر:"
 
-#: src/ui/CreateUser.qml:129
+#: src/ui/CreateUser.qml:112 src/ui/UserDetailsPage.qml:220
+#, kde-format
+msgid "Account type:"
+msgstr "نوع الحساب:"
+
+#: src/ui/CreateUser.qml:119 src/ui/UserDetailsPage.qml:228
+#, kde-format
+msgid "Standard"
+msgstr "عادي"
+
+#: src/ui/CreateUser.qml:123 src/ui/UserDetailsPage.qml:229
+#, kde-format
+msgid "Administrator"
+msgstr "إداري"
+
+#: src/ui/CreateUser.qml:132
 #, kde-format
 msgctxt "@action:button Create a new user"
 msgid "Create"
 msgstr "أنشئ"
 
-#: src/ui/CreateUser.qml:152
+#: src/ui/CreateUser.qml:148
 #, kde-format
 msgctxt "@action:button Cancel creating new user"
 msgid "Cancel"
@@ -339,15 +339,28 @@ msgstr "الرجاء امحُ بالإبهام الأيسر بشكل متكرر 
 msgid "Configure Fingerprints"
 msgstr "اضبط البصمات"
 
-#: src/ui/FingerprintDialog.qml:39
+#: src/ui/FingerprintDialog.qml:37
 #, kde-format
 msgid "Add"
 msgstr "أضف"
 
-#: src/ui/FingerprintDialog.qml:52
+#: src/ui/FingerprintDialog.qml:50
 #, kde-format
 msgid "Done"
 msgstr "تمّ"
+
+#: src/ui/FingerprintDialog.qml:104
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Fingerprints can be used in place of a password when unlocking the screen "
+"and providing administrator permissions to applications and command-line "
+"programs that request them.<nl/><nl/>Logging into the system with your "
+"fingerprint is not yet supported."
+msgstr ""
+"يمكن استخدام بصمات الأصابع بدلًا من كلمة السر عند إلغاء قفل الشاشة وتوفير "
+"أذونات المسؤول للتطبيقات وبرامج سطر الأوامر التي تطلبها. <nl/><nl/> الولوج "
+"إلى النظام باستخدام البصمة غير مدعوم لحد الآن."
 
 #: src/ui/FingerprintList.qml:47
 #, kde-format
@@ -364,24 +377,24 @@ msgstr "احذف بصمة"
 msgid "No fingerprints added"
 msgstr "لم يضف أي بصمة"
 
-#: src/ui/main.qml:20
+#: src/ui/main.qml:19
 #, kde-format
 msgid "Users"
 msgstr "المستخدمين"
 
-#: src/ui/main.qml:31
+#: src/ui/main.qml:34
 #, kde-format
 msgctxt "@action:button As in, 'add new user'"
 msgid "Add New…"
 msgstr "أضف جديد…"
 
-#: src/ui/main.qml:32
+#: src/ui/main.qml:35
 #, kde-format
 msgctxt "@action:button"
 msgid "Add New User…"
 msgstr "أضف مستخدم جديد…"
 
-#: src/ui/main.qml:137
+#: src/ui/main.qml:135
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Press Space to edit the user profile"
@@ -518,13 +531,13 @@ msgctxt "@action:button"
 msgid "Choose File…"
 msgstr "اختر ملف..."
 
-#: src/ui/PicturesSheet.qml:140
+#: src/ui/PicturesSheet.qml:149
 #, kde-format
 msgctxt "@title"
 msgid "Choose a picture"
 msgstr "اختر صورة"
 
-#: src/ui/PicturesSheet.qml:144
+#: src/ui/PicturesSheet.qml:153
 #, kde-format
 msgctxt ""
 "@option file type (mime type) for avif, bmp, gif, jp2, jpeg, jpg, pbm, pgm, "
@@ -538,31 +551,31 @@ msgstr ""
 "ملفّات الصّور (كافة أنواع الملفات الرئيسة) (*.avif *.bmp *.gif *.jp2 *.jpeg *."
 "jpg *.pbm *.pgm *.png *.ppm *.tiff *.wbmp *.webp *.xbm *.xpm)"
 
-#: src/ui/PicturesSheet.qml:201
+#: src/ui/PicturesSheet.qml:202
 #, kde-format
 msgctxt "@action:button"
 msgid "Placeholder Icon"
 msgstr "مكان صورة تعبيرية"
 
-#: src/ui/PicturesSheet.qml:290
+#: src/ui/PicturesSheet.qml:291
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "User avatar placeholder icon"
 msgstr "صورة تعبيرية للمستخدم"
 
-#: src/ui/UserDetailsPage.qml:114
+#: src/ui/UserDetailsPage.qml:113
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User Without Deleting Files?"
 msgstr "هل أحذف مستخدم والج في النظام دون حذف الملفات؟"
 
-#: src/ui/UserDetailsPage.qml:115
+#: src/ui/UserDetailsPage.qml:114
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User?"
 msgstr "هل أحذف مستخدم والج في النظام؟"
 
-#: src/ui/UserDetailsPage.qml:117
+#: src/ui/UserDetailsPage.qml:116
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -574,7 +587,7 @@ msgstr ""
 "><nl/>سيؤدي هذا إلى عدم قدرة %1 على الولوج مرة أخرى، وقد يواجه سلوكيات غريبة "
 "حتى يخرج."
 
-#: src/ui/UserDetailsPage.qml:118
+#: src/ui/UserDetailsPage.qml:117
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -584,18 +597,18 @@ msgstr ""
 "%1 والج في النظام حاليًا. سيؤدي حذف الحساب إلى عدم تمكنه من الولوج مرة أخرى، "
 "وقد يواجه سلوكيات غريبة حتى يخرج."
 
-#: src/ui/UserDetailsPage.qml:125
+#: src/ui/UserDetailsPage.qml:124
 #, kde-format
 msgctxt "@action: button"
 msgid "Delete %1"
 msgstr "احذف %1"
 
-#: src/ui/UserDetailsPage.qml:144
+#: src/ui/UserDetailsPage.qml:160
 #, kde-format
 msgid "Change avatar"
 msgstr "غيّر الصورة"
 
-#: src/ui/UserDetailsPage.qml:185
+#: src/ui/UserDetailsPage.qml:193
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -605,7 +618,7 @@ msgstr ""
 "لا يمكنك تغيير اسم المستخدم عند ولوجك في النظام بذاك الاسم، اخرج ثم لج "
 "كمستخدم آخر لتغيير اسم مستخدم هذا الحساب."
 
-#: src/ui/UserDetailsPage.qml:186
+#: src/ui/UserDetailsPage.qml:194
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -615,7 +628,12 @@ msgstr ""
 "لا يمكن تغيير اسم المستخدم لمستخدم ولج في النظام؛ انتظر حتى يقوم هذا "
 "المستخدم بالخروج أولًا."
 
-#: src/ui/UserDetailsPage.qml:214
+#: src/ui/UserDetailsPage.qml:209
+#, kde-format
+msgid "Email address:"
+msgstr "عنوان البريد الإلكتروني:"
+
+#: src/ui/UserDetailsPage.qml:236
 #, kde-format
 msgid ""
 "Cannot change the account type to Standard unless there is at least one "
@@ -626,51 +644,33 @@ msgstr ""
 "الأقل على النظام. دون هذا الحساب، يصبح الاستيثاق مستحيل أو يتطلب استخدام "
 "كلمة سر الجذر بشكل غير آمن."
 
-#: src/ui/UserDetailsPage.qml:222
-#, kde-format
-msgid "Email address:"
-msgstr "عنوان البريد الإلكتروني:"
-
-#: src/ui/UserDetailsPage.qml:254
-#, kde-format
-msgid "Delete files"
-msgstr "احذف الملفات"
-
-#: src/ui/UserDetailsPage.qml:261
-#, kde-format
-msgid "Keep files"
-msgstr "احتفظ بالملفات"
-
 #: src/ui/UserDetailsPage.qml:268
+#, kde-format
+msgid "Configure Fingerprint Authentication…"
+msgstr "اضبط عملية الاستيثاق بالبصمة..."
+
+#: src/ui/UserDetailsPage.qml:290
 #, kde-format
 msgid "Delete User…"
 msgstr "احذف المستخدم..."
 
-#: src/ui/UserDetailsPage.qml:274
+#: src/ui/UserDetailsPage.qml:300
+#, kde-format
+msgid "Keep files"
+msgstr "احتفظ بالملفات"
+
+#: src/ui/UserDetailsPage.qml:307
+#, kde-format
+msgid "Delete files"
+msgstr "احذف الملفات"
+
+#: src/ui/UserDetailsPage.qml:315
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
 "Cannot delete yourself! Log out and then log in as another user to delete "
 "this user account."
 msgstr "لا يمكنك حذف نفسك! اخرج ثم لج كمستخدم آخر لحذف اسم مستخدم هذا الحساب."
-
-#: src/ui/UserDetailsPage.qml:286
-#, kde-format
-msgid "Configure Fingerprint Authentication…"
-msgstr "اضبط عملية الاستيثاق بالبصمة..."
-
-#: src/ui/UserDetailsPage.qml:318
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"Fingerprints can be used in place of a password when unlocking the screen "
-"and providing administrator permissions to applications and command-line "
-"programs that request them.<nl/><nl/>Logging into the system with your "
-"fingerprint is not yet supported."
-msgstr ""
-"يمكن استخدام بصمات الأصابع بدلًا من كلمة السر عند إلغاء قفل الشاشة وتوفير "
-"أذونات المسؤول للتطبيقات وبرامج سطر الأوامر التي تطلبها. <nl/><nl/> الولوج "
-"إلى النظام باستخدام البصمة غير مدعوم لحد الآن."
 
 #: src/user.cpp:141
 #, kde-format

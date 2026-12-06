@@ -29,6 +29,8 @@ private Q_SLOTS:
     void parse();
 
     void compressNotificationRemoval();
+    void discardedNotificationsAreClosed();
+
 private:
     QTemporaryDir m_tempDir ;
 };
@@ -92,6 +94,7 @@ void NotificationTest::parse_data()
     QTest::newRow("image remote URL space in element name") << "This is < img src=\"http://foo.com/boo.png\" alt=\"cheese\" /> and more text" << "This is &lt; img src=&quot;http://foo.com/boo.png&quot; alt=&quot;cheese&quot; /&gt; and more text";
 
     QTest::newRow("link") << "This is a link <a href=\"http://foo.com/boo\"/> and more text" << "This is a link <a href=\"http://foo.com/boo\"/> and more text";
+    QTest::newRow("link with single quotes") << "This is a link <a href='http://foo.com/boo'>kde</a> and more text" << "This is a link <a href=\"http://foo.com/boo\">kde</a> and more text";
 
     QTest::newRow("text with lessThan symbol inside of it") << "i <3 KDE" << "i &lt;3 KDE";
     QTest::newRow("text with url and less than and greater than symbol") << "<a href=\"http://foo.com/boo\">kde</a> <3>" << "<a href=\"http://foo.com/boo\">kde</a> &lt;3&gt;";
@@ -165,6 +168,35 @@ void NotificationTest::compressNotificationRemoval()
     QCOMPARE(rowsRemovedSpy.at(0).at(1), 0); // from
     QCOMPARE(rowsRemovedSpy.at(0).at(2), 0); // to
     QCOMPARE(model->rowCount(), 0);
+}
+
+void NotificationTest::discardedNotificationsAreClosed()
+{
+    // When the history is full, the oldest half is discarded. The applications must be told,
+    // otherwise their next update re-creates the notification and it pops up again.
+    const uint limit = 1000;
+
+    auto model = NotificationsModel::createNotificationsModel();
+    QSignalSpy removedSpy(&Server::self(), &Server::notificationRemoved);
+    QVERIFY(removedSpy.isValid());
+
+    for (uint i = 1; i <= limit; ++i) {
+        model->onNotificationAdded(Notification{i});
+    }
+    QCOMPARE(model->rowCount(), int(limit));
+    QCOMPARE(removedSpy.count(), 0);
+
+    model->onNotificationAdded(Notification{limit + 1});
+
+    QCOMPARE(model->rowCount(), int(limit / 2 + 1));
+    QCOMPARE(removedSpy.count(), int(limit / 2));
+    for (int i = 0; i < removedSpy.count(); ++i) {
+        QCOMPARE(removedSpy.at(i).at(0).toUInt(), uint(i + 1));
+        QCOMPARE(removedSpy.at(i).at(1).value<Server::CloseReason>(), Server::CloseReason::Expired);
+    }
+    // The newest ones are still there
+    QCOMPARE(model->rowOfNotification(limit + 1), int(limit / 2));
+    QCOMPARE(model->rowOfNotification(limit / 2), -1);
 }
 
 } // namespace NotificationManager

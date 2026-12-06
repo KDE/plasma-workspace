@@ -1,21 +1,21 @@
 # Spanish translations for kcm_fonts.po package.
-# Copyright (C) 2000-2025 This file is copyright:
+# Copyright (C) 2000-2026 This file is copyright:
 # This file is distributed under the same license as the plasma-workspace package.
 #
 # SPDX-FileCopyrightText: 2000-2002 Pablo de Vicente <vicente@oan.es>
-# SPDX-FileCopyrightText: 2003, 2005, 2007, 2008 Jaime Robles <jaime@kde.org>
-# SPDX-FileCopyrightText: 2003, 2004 Miguel Revilla Rodríguez <yo@miguelrevilla.com>
+# SPDX-FileCopyrightText: 2003, 2005, 2007-2008 Jaime Robles <jaime@kde.org>
+# SPDX-FileCopyrightText: 2003-2004 Miguel Revilla Rodríguez <yo@miguelrevilla.com>
 # SPDX-FileCopyrightText: 2006 Pablo de Vicente <pablo.devicente@gmail.com>
 # SPDX-FileCopyrightText: 2007 Pablo de Vicente <p.devicente@oan.es>
 # SPDX-FileCopyrightText: 2007 Enrique Matias Sanchez (aka Quique) <cronopios@gmail.com>
-# SPDX-FileCopyrightText: 2008, 2010, 2012, 2014, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2025 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2008, 2010, 2012, 2014, 2017-2023, 2025-2026 Eloy Cuadra <ecuadra@eloihr.net>
 # SPDX-FileCopyrightText: 2012 Javier Vinal <fjvinal@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcm_fonts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-14 00:46+0000\n"
-"PO-Revision-Date: 2025-06-07 12:12+0200\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"PO-Revision-Date: 2026-12-03 23:50+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -23,7 +23,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "First-Translator: Valux (Manuel Soriano) <manu@valux.org>\n"
-"X-Generator: Lokalize 25.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #. i18n: ectx: label, entry (font), group (General)
@@ -62,69 +62,69 @@ msgstr "Tipo de letra para menús"
 msgid "Window title font"
 msgstr "Tipo de letra para título de ventana"
 
-#: kxftconfig.cpp:454
+#: kxftconfig.cpp:453
 #, kde-format
 msgctxt "use system subpixel setting"
 msgid "Vendor default"
 msgstr "Por omisión del vendedor"
 
-#: kxftconfig.cpp:456
+#: kxftconfig.cpp:455
 #, kde-format
 msgctxt "no subpixel rendering"
 msgid "None"
 msgstr "Ninguna"
 
-#: kxftconfig.cpp:458
+#: kxftconfig.cpp:457
 #, kde-format
 msgid "RGB"
 msgstr "RGB"
 
-#: kxftconfig.cpp:460
+#: kxftconfig.cpp:459
 #, kde-format
 msgid "BGR"
 msgstr "BGR"
 
-#: kxftconfig.cpp:462
+#: kxftconfig.cpp:461
 #, kde-format
 msgid "Vertical RGB"
 msgstr "RGB vertical"
 
-#: kxftconfig.cpp:464
+#: kxftconfig.cpp:463
 #, kde-format
 msgid "Vertical BGR"
 msgstr "BGR vertical"
 
-#: kxftconfig.cpp:492
+#: kxftconfig.cpp:491
 #, kde-format
 msgctxt "use system hinting settings"
 msgid "Vendor default"
 msgstr "Por omisión del vendedor"
 
-#: kxftconfig.cpp:494
+#: kxftconfig.cpp:493
 #, kde-format
 msgctxt "medium hinting"
 msgid "Medium"
 msgstr "Media"
 
-#: kxftconfig.cpp:496
+#: kxftconfig.cpp:495
 #, kde-format
 msgctxt "no hinting"
 msgid "None"
 msgstr "Ninguna"
 
-#: kxftconfig.cpp:498
+#: kxftconfig.cpp:497
 #, kde-format
 msgctxt "slight hinting"
 msgid "Slight"
 msgstr "Suave"
 
-#: kxftconfig.cpp:500
+#: kxftconfig.cpp:499
 #, kde-format
 msgctxt "full hinting"
 msgid "Full"
 msgstr "Completa"
 
-#: ui/FontWidget.qml:32
+#: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
 "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
@@ -142,11 +142,13 @@ msgstr "Pantalla"
 
 #: ui/main.qml:44
 #, kde-format
+msgctxt "@action:button"
 msgid "Adjust Global Scale…"
 msgstr "Ajustar el escalado global…"
 
 #: ui/main.qml:59
 #, kde-format
+msgctxt "@info:usagetip InlineMessage"
 msgid ""
 "Very large fonts may produce odd-looking results. Instead of using a very "
 "large font size, consider adjusting the global screen scale."
@@ -189,82 +191,97 @@ msgstr ""
 "lugar de usar tipos de letra muy pequeños, considere ajustar el escalado "
 "global de la pantalla."
 
-#: ui/main.qml:137
+#: ui/main.qml:134
 #, kde-format
-msgid "&Adjust All Fonts…"
-msgstr "&Ajustar todos los tipos de letra…"
-
-#: ui/main.qml:150
-#, kde-format
+msgctxt "@title:group General system font"
 msgid "General:"
 msgstr "General:"
 
-#: ui/main.qml:151
+#: ui/main.qml:135
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select general font"
 msgstr "Seleccionar tipo de letra general"
 
-#: ui/main.qml:162
+#: ui/main.qml:147
 #, kde-format
+msgctxt "@title:group Fixed width font"
 msgid "Fixed width:"
 msgstr "Anchura fija:"
 
-#: ui/main.qml:163
+#: ui/main.qml:148
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select fixed width font"
 msgstr "Seleccionar tipo de letra de anchura fija"
 
-#: ui/main.qml:174
+#: ui/main.qml:160
 #, kde-format
+msgctxt "@title:group Small font"
 msgid "Small:"
 msgstr "Pequeña:"
 
-#: ui/main.qml:175
+#: ui/main.qml:161
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select small font"
 msgstr "Seleccionar tipo de letra pequeña"
 
-#: ui/main.qml:186
+#: ui/main.qml:173
 #, kde-format
+msgctxt "@title:group Toolbar font"
 msgid "Toolbar:"
 msgstr "Barra de herramientas:"
 
-#: ui/main.qml:187
+#: ui/main.qml:174
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select toolbar font"
 msgstr "Seleccionar tipo de letra para barras de herramientas"
 
-#: ui/main.qml:198
+#: ui/main.qml:186
 #, kde-format
+msgctxt "@title:group Menu font"
 msgid "Menu:"
 msgstr "Menú:"
 
-#: ui/main.qml:199
+#: ui/main.qml:187
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select menu font"
 msgstr "Seleccionar tipo de letra para menús"
 
-#: ui/main.qml:209
+#: ui/main.qml:198
 #, kde-format
+msgctxt "@title:group Window title font"
 msgid "Window title:"
 msgstr "Título de la ventana:"
 
-#: ui/main.qml:210
+#: ui/main.qml:199
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select window title font"
 msgstr "Seleccionar tipo de letra para títulos de ventana"
 
-#: ui/main.qml:225
+#: ui/main.qml:215
 #, kde-format
+msgctxt "@action:button opens dialog"
+msgid "&Adjust All Fonts…"
+msgstr "&Ajustar todos los tipos de letra…"
+
+#: ui/main.qml:231
+#, kde-format
+msgctxt "@title:group"
 msgid "Anti-Aliasing:"
 msgstr "Suavizado de bordes:"
 
-#: ui/main.qml:230
+#: ui/main.qml:236
 #, kde-format
+msgctxt "@option:check completes Anti-Aliasing: …"
 msgid "Enable"
 msgstr "Activar"
 
-#: ui/main.qml:234
+#: ui/main.qml:246
 #, kde-kuit-format
 msgctxt "@info:tooltip Anti-Aliasing"
 msgid ""
@@ -280,18 +297,23 @@ msgstr ""
 "<emphasis>suavizado de bordes</emphasis> para reducir este efecto. "
 "Seguramente querrá que esta opción esté activada, excepto si causa problemas."
 
-#: ui/main.qml:248
+#: ui/main.qml:258
 #, kde-format
-msgid "Exclude range from anti-aliasing"
-msgstr "Intervalo a excluir del suavizado de bordes"
+msgctxt ""
+"@option:check followed by spinboxes; Exclude from x pt to y pt (from anti-"
+"aliasing)"
+msgid "Exclude range from"
+msgstr "Excluir intervalo desde"
 
-#: ui/main.qml:267 ui/main.qml:291
+#: ui/main.qml:272 ui/main.qml:297
 #, kde-format
+msgctxt "@label:valuesuffix, font point size"
 msgid "%1 pt"
 msgstr "%1 pt"
 
-#: ui/main.qml:282
+#: ui/main.qml:287
 #, kde-format
+msgctxt "@label:spinbox, part of Exclude from … to …"
 msgid "to"
 msgstr "a"
 
@@ -301,7 +323,7 @@ msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Sub-pixel rendering:"
 msgstr "Representación con subpíxeles:"
 
-#: ui/main.qml:352
+#: ui/main.qml:353
 #, kde-kuit-format
 msgctxt "@info:tooltip Sub-pixel rendering"
 msgid ""
@@ -325,13 +347,13 @@ msgstr ""
 "sistemas de ordenación más raros no funcionan con esta funcionalidad.</"
 "para>Esto no funciona con monitores CRT."
 
-#: ui/main.qml:357
+#: ui/main.qml:358
 #, kde-format
 msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Hinting:"
 msgstr "Optimización de renderizado:"
 
-#: ui/main.qml:394
+#: ui/main.qml:396
 #, kde-kuit-format
 msgctxt "@info:tooltip Hinting"
 msgid ""
@@ -345,41 +367,3 @@ msgstr ""
 "representación, especialmente en tamaños pequeños. Una optimización más "
 "fuerte de este tipo suele ocasionar bordes afilados, aunque las letras "
 "pequeñas se parecerán algo menos a su forma con tamaños grandes."
-
-#~ msgid "Force font DPI on X11"
-#~ msgstr "Forzar PPP de los tipos de letra en X11"
-
-#~ msgid ""
-#~ "Some changes such as anti-aliasing or DPI will only affect newly started "
-#~ "applications."
-#~ msgstr ""
-#~ "Algunos cambios, como el suavizado de bordes o DPI, solo afectan a las "
-#~ "aplicaciones que inicie a partir de este momento."
-
-#~ msgid ""
-#~ "The recommended way to scale the user interface is using the global "
-#~ "screen scaling feature."
-#~ msgstr ""
-#~ "El modo recomendado de escalar la interfaz del usuario es el uso de la "
-#~ "funcionalidad de escalado global de la pantalla."
-
-#~ msgid "Force font DPI:"
-#~ msgstr "Forzar PPP de los tipos de letra:"
-
-#~ msgctxt "@info:tooltip Force fonts DPI"
-#~ msgid ""
-#~ "<para>Enter your screen's DPI here to make on-screen fonts match their "
-#~ "physical sizes when printed. Changing this option from its default value "
-#~ "will conflict with many apps; some icons and images may not scale as "
-#~ "expected.</para><para>To increase text size, change the size of the fonts "
-#~ "above. To scale everything, use the scaling slider on the "
-#~ "<interface>Display & Monitor</interface> page.</para>"
-#~ msgstr ""
-#~ "<para>Introduzca aquí los PPP de su pantalla para hacer que los tipos de "
-#~ "letra de la pantalla coincidan con su tamaño físico al imprimirlos. El "
-#~ "cambio del valor predeterminado de esta opción creará conflictos con "
-#~ "muchas aplicaciones: es posible que algunos iconos e imágenes no se "
-#~ "escalen como se espera.</para><para>Para aumentar el tamaño del texto, "
-#~ "cambie el tamaño de los tipos de letra superiores. Para escalar todo, use "
-#~ "el control de escalado en la página <interface>Pantalla y monitor</"
-#~ "interface>.</para>"

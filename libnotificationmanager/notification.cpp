@@ -88,8 +88,8 @@ QString Notification::Private::sanitize(const QString &text)
     // We then replace the match with the corresponding symbol, and add the captured bit back.
     static const QRegularExpression ltExpr(QStringLiteral("<([^\\/,a-zA-Z])"));
     t.replace(ltExpr, QLatin1String("&lt;\\1"));
-    // Check for " in case the item is something like <img src="bla">
-    static const QRegularExpression gtExpr(QStringLiteral("([^\\/,a-zA-Z,\"])>"));
+    // Check for " and ' in case the item is something like <img src="bla"> or <a href='bla'>
+    static const QRegularExpression gtExpr(QStringLiteral("([^\\/,a-zA-Z,\"'])>"));
     t.replace(gtExpr, QLatin1String("\\1&gt;"));
 
     // Don't bother adding some HTML structure if the body is now empty
@@ -376,11 +376,15 @@ void Notification::Private::setDesktopEntry(const QString &desktopEntry)
         configurableNotifyRc = !config.groupList().filter(regexp).isEmpty();
     }
 
-    // For default events we try to show the application name from the desktop entry if possible
-    // This will have us show e.g. "Dr Konqi" instead of generic "Plasma Desktop"
-    // The application may not send an applicationName. Use the name from the desktop entry then
-    if ((isDefaultEvent || applicationName.isEmpty()) && !serviceName.isEmpty()) {
-        applicationName = serviceName;
+    // For default events we try to show the application name from the desktop entry.
+    // This will have us show e.g. "Dr Konqi" instead of generic "Plasma Desktop", however in
+    // case of a hidden service (e.g. KDED) the user cannot see on the application menu otherwise,
+    // keep the application name.
+    // The application may also not send an applicationName in the first place.
+    if (!serviceName.isEmpty()) {
+        if (applicationName.isEmpty() || (isDefaultEvent && !service->noDisplay())) {
+            applicationName = serviceName;
+        }
     }
 }
 

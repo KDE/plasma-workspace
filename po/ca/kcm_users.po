@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-04 00:47+0000\n"
+"POT-Creation-Date: 2026-12-01 11:44+0000\n"
 "PO-Revision-Date: 2026-08-04 09:17+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -71,7 +71,7 @@ msgstr "S'ha desconnectat el dispositiu."
 msgid "An unknown error has occurred."
 msgstr "S'ha produït un error desconegut."
 
-#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:228
+#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:249
 #, kde-format
 msgid "Change Password"
 msgstr "Canvi de contrasenya"
@@ -91,7 +91,7 @@ msgstr "Contrasenya"
 msgid "Confirm password"
 msgstr "Confirma la contrasenya"
 
-#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:114
+#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:102
 #, kde-format
 msgid "Passwords must match"
 msgstr "Cal que les contrasenyes coincideixin"
@@ -146,17 +146,17 @@ msgstr "Deixa sense canviar"
 msgid "Create User"
 msgstr "Creació d'un usuari"
 
-#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:165
+#: src/ui/CreateUser.qml:38 src/ui/UserDetailsPage.qml:200
 #, kde-format
 msgid "Name:"
 msgstr "Nom:"
 
-#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:171
+#: src/ui/CreateUser.qml:43 src/ui/UserDetailsPage.qml:182
 #, kde-format
 msgid "Username:"
 msgstr "Nom d'usuari:"
 
-#: src/ui/CreateUser.qml:82
+#: src/ui/CreateUser.qml:80
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -166,7 +166,7 @@ msgstr ""
 "Només es permeten lletres en minúscules, dígits, guions i subratllats. Els "
 "caràcters no vàlid s'eliminen."
 
-#: src/ui/CreateUser.qml:84
+#: src/ui/CreateUser.qml:82
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -176,38 +176,38 @@ msgstr ""
 "Els noms d'usuaris cal que siguin minúscules. Els caràcters en majúscules es "
 "convertiran a minúscules."
 
-#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:203
-#, kde-format
-msgid "Standard"
-msgstr "Estàndard"
-
-#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:204
-#, kde-format
-msgid "Administrator"
-msgstr "Administrador"
-
-#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:193
-#, kde-format
-msgid "Account type:"
-msgstr "Tipus de compte:"
-
-#: src/ui/CreateUser.qml:102
+#: src/ui/CreateUser.qml:88
 #, kde-format
 msgid "Password:"
 msgstr "Contrasenya:"
 
-#: src/ui/CreateUser.qml:107
+#: src/ui/CreateUser.qml:94
 #, kde-format
 msgid "Confirm password:"
 msgstr "Confirma la contrasenya:"
 
-#: src/ui/CreateUser.qml:129
+#: src/ui/CreateUser.qml:112 src/ui/UserDetailsPage.qml:220
+#, kde-format
+msgid "Account type:"
+msgstr "Tipus de compte:"
+
+#: src/ui/CreateUser.qml:119 src/ui/UserDetailsPage.qml:228
+#, kde-format
+msgid "Standard"
+msgstr "Estàndard"
+
+#: src/ui/CreateUser.qml:123 src/ui/UserDetailsPage.qml:229
+#, kde-format
+msgid "Administrator"
+msgstr "Administrador"
+
+#: src/ui/CreateUser.qml:132
 #, kde-format
 msgctxt "@action:button Create a new user"
 msgid "Create"
 msgstr "Crea"
 
-#: src/ui/CreateUser.qml:152
+#: src/ui/CreateUser.qml:148
 #, kde-format
 msgctxt "@action:button Cancel creating new user"
 msgid "Cancel"
@@ -380,15 +380,29 @@ msgstr ""
 msgid "Configure Fingerprints"
 msgstr "Configuració de les empremtes dactilars"
 
-#: src/ui/FingerprintDialog.qml:39
+#: src/ui/FingerprintDialog.qml:37
 #, kde-format
 msgid "Add"
 msgstr "Afegeix"
 
-#: src/ui/FingerprintDialog.qml:52
+#: src/ui/FingerprintDialog.qml:50
 #, kde-format
 msgid "Done"
 msgstr "Fet"
+
+#: src/ui/FingerprintDialog.qml:104
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Fingerprints can be used in place of a password when unlocking the screen "
+"and providing administrator permissions to applications and command-line "
+"programs that request them.<nl/><nl/>Logging into the system with your "
+"fingerprint is not yet supported."
+msgstr ""
+"Les empremtes dactilars es poden usar en lloc d'una contrasenya per a "
+"desblocar la pantalla i proporcionar permís d'administrador a les "
+"aplicacions i als programes de la línia d'ordres que el requereixin.<nl/><nl/"
+">Encara no s'admet l'inici de sessió en el sistema amb l'empremta dactilar."
 
 #: src/ui/FingerprintList.qml:47
 #, kde-format
@@ -405,24 +419,24 @@ msgstr "Suprimeix l'empremta dactilar"
 msgid "No fingerprints added"
 msgstr "No s'ha afegit cap empremta dactilar"
 
-#: src/ui/main.qml:20
+#: src/ui/main.qml:19
 #, kde-format
 msgid "Users"
 msgstr "Usuaris"
 
-#: src/ui/main.qml:31
+#: src/ui/main.qml:34
 #, kde-format
 msgctxt "@action:button As in, 'add new user'"
 msgid "Add New…"
 msgstr "Afegeix nou…"
 
-#: src/ui/main.qml:32
+#: src/ui/main.qml:35
 #, kde-format
 msgctxt "@action:button"
 msgid "Add New User…"
 msgstr "Afegeix un usuari nou…"
 
-#: src/ui/main.qml:137
+#: src/ui/main.qml:135
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Press Space to edit the user profile"
@@ -559,13 +573,13 @@ msgctxt "@action:button"
 msgid "Choose File…"
 msgstr "Tria un fitxer…"
 
-#: src/ui/PicturesSheet.qml:140
+#: src/ui/PicturesSheet.qml:149
 #, kde-format
 msgctxt "@title"
 msgid "Choose a picture"
 msgstr "Escull una imatge"
 
-#: src/ui/PicturesSheet.qml:144
+#: src/ui/PicturesSheet.qml:153
 #, kde-format
 msgctxt ""
 "@option file type (mime type) for avif, bmp, gif, jp2, jpeg, jpg, pbm, pgm, "
@@ -579,31 +593,31 @@ msgstr ""
 "Fitxers d'imatge (Tots els tipus de fitxers principals) (*.avif *.bmp *.gif "
 "*.jp2 *.jpeg *.jpg *.pbm *.pgm *.png *.ppm *.tiff *.wbmp *.webp *.xbm *.xpm)"
 
-#: src/ui/PicturesSheet.qml:201
+#: src/ui/PicturesSheet.qml:202
 #, kde-format
 msgctxt "@action:button"
 msgid "Placeholder Icon"
 msgstr "Icona de substitució"
 
-#: src/ui/PicturesSheet.qml:290
+#: src/ui/PicturesSheet.qml:291
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "User avatar placeholder icon"
 msgstr "Icona de substitució de l'avatar d'usuari"
 
-#: src/ui/UserDetailsPage.qml:114
+#: src/ui/UserDetailsPage.qml:113
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User Without Deleting Files?"
 msgstr "Suprimeixo l'usuari connectat sense suprimir els fitxers?"
 
-#: src/ui/UserDetailsPage.qml:115
+#: src/ui/UserDetailsPage.qml:114
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User?"
 msgstr "Suprimeixo l'usuari connectat?"
 
-#: src/ui/UserDetailsPage.qml:117
+#: src/ui/UserDetailsPage.qml:116
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -616,7 +630,7 @@ msgstr ""
 "tornar a iniciar la sessió, i pot experimentar comportaments estranys fins "
 "que surti."
 
-#: src/ui/UserDetailsPage.qml:118
+#: src/ui/UserDetailsPage.qml:117
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -626,18 +640,18 @@ msgstr ""
 "%1 està connectat actualment. Suprimir el compte farà que no pugui tornar a "
 "iniciar la sessió, i pot experimentar comportaments estranys fins que surti."
 
-#: src/ui/UserDetailsPage.qml:125
+#: src/ui/UserDetailsPage.qml:124
 #, kde-format
 msgctxt "@action: button"
 msgid "Delete %1"
 msgstr "Suprimeix %1"
 
-#: src/ui/UserDetailsPage.qml:144
+#: src/ui/UserDetailsPage.qml:160
 #, kde-format
 msgid "Change avatar"
 msgstr "Canvia l'avatar"
 
-#: src/ui/UserDetailsPage.qml:185
+#: src/ui/UserDetailsPage.qml:193
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -648,7 +662,7 @@ msgstr ""
 "sessió i després inicieu la sessió com un altre usuari per a canviar el nom "
 "d'usuari d'aquest compte."
 
-#: src/ui/UserDetailsPage.qml:186
+#: src/ui/UserDetailsPage.qml:194
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -658,7 +672,12 @@ msgstr ""
 "No es pot canviar el nom d'usuari d'un usuari amb la sessió iniciada; abans "
 "espereu fins que aquest usuari surti de la sessió."
 
-#: src/ui/UserDetailsPage.qml:214
+#: src/ui/UserDetailsPage.qml:209
+#, kde-format
+msgid "Email address:"
+msgstr "Adreça de correu electrònic:"
+
+#: src/ui/UserDetailsPage.qml:236
 #, kde-format
 msgid ""
 "Cannot change the account type to Standard unless there is at least one "
@@ -669,27 +688,27 @@ msgstr ""
 "mínim un altre compte d'administrador al sistema. Sense ell, l'autenticació "
 "seria impossible o requeriria l'ús insegur de la contrasenya arrel."
 
-#: src/ui/UserDetailsPage.qml:222
-#, kde-format
-msgid "Email address:"
-msgstr "Adreça de correu electrònic:"
-
-#: src/ui/UserDetailsPage.qml:254
-#, kde-format
-msgid "Delete files"
-msgstr "Suprimeix els fitxers"
-
-#: src/ui/UserDetailsPage.qml:261
-#, kde-format
-msgid "Keep files"
-msgstr "Conserva els fitxers"
-
 #: src/ui/UserDetailsPage.qml:268
+#, kde-format
+msgid "Configure Fingerprint Authentication…"
+msgstr "Configura l'autenticació d'empremtes dactilars…"
+
+#: src/ui/UserDetailsPage.qml:290
 #, kde-format
 msgid "Delete User…"
 msgstr "Suprimeix l'usuari…"
 
-#: src/ui/UserDetailsPage.qml:274
+#: src/ui/UserDetailsPage.qml:300
+#, kde-format
+msgid "Keep files"
+msgstr "Conserva els fitxers"
+
+#: src/ui/UserDetailsPage.qml:307
+#, kde-format
+msgid "Delete files"
+msgstr "Suprimeix els fitxers"
+
+#: src/ui/UserDetailsPage.qml:315
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -698,25 +717,6 @@ msgid ""
 msgstr ""
 "No us podeu esborrar! Tanqueu la sessió i després inicieu la sessió amb un "
 "altre usuari per a suprimir aquest compte d'usuari."
-
-#: src/ui/UserDetailsPage.qml:286
-#, kde-format
-msgid "Configure Fingerprint Authentication…"
-msgstr "Configura l'autenticació d'empremtes dactilars…"
-
-#: src/ui/UserDetailsPage.qml:318
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"Fingerprints can be used in place of a password when unlocking the screen "
-"and providing administrator permissions to applications and command-line "
-"programs that request them.<nl/><nl/>Logging into the system with your "
-"fingerprint is not yet supported."
-msgstr ""
-"Les empremtes dactilars es poden usar en lloc d'una contrasenya per a "
-"desblocar la pantalla i proporcionar permís d'administrador a les "
-"aplicacions i als programes de la línia d'ordres que el requereixin.<nl/><nl/"
-">Encara no s'admet l'inici de sessió en el sistema amb l'empremta dactilar."
 
 #: src/user.cpp:141
 #, kde-format

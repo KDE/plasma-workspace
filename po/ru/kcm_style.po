@@ -21,22 +21,22 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmstyle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:49+0000\n"
-"PO-Revision-Date: 2026-09-06 15:47+0200\n"
-"Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"PO-Revision-Date: 2026-12-03 07:47+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.1\n"
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Environment: kde\n"
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
 
-#: gtkpage.cpp:57
+#: gtkpage.cpp:83
 #, kde-format
 msgid "%1 is not a valid GTK Theme archive."
 msgstr "«%1» не является архивом оформления приложений GTK."
@@ -149,21 +149,13 @@ msgid "Could not uninstall styles:\n"
 msgstr "Не удалось удалить оформления:\n"
 
 #: kcmstyle.cpp:226
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Successfully uninstalled “%2” but could not uninstall others:\n"
-#| msgid_plural ""
-#| "Successfully uninstalled %1 styles but could not uninstall others:\n"
+#, kde-format
 msgctxt "@info:status"
 msgid "Successfully uninstalled “%1” but could not uninstall others:\n"
-msgstr "Удалено %1 оформление, остальные удалить не удалось:\n"
+msgstr "Оформление «%1» удалено, но остальные удалить не удалось:\n"
 
 #: kcmstyle.cpp:229
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Successfully uninstalled “%2” but could not uninstall others:\n"
-#| msgid_plural ""
-#| "Successfully uninstalled %1 styles but could not uninstall others:\n"
+#, kde-format
 msgctxt "@info:status"
 msgid "Successfully uninstalled %1 style but could not uninstall others:\n"
 msgid_plural ""
@@ -174,26 +166,20 @@ msgstr[2] "Удалено %1 оформлений, остальные удали
 msgstr[3] "Удалено %1 оформление, остальные удалить не удалось:\n"
 
 #: kcmstyle.cpp:240
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Successfully uninstalled “%2”."
-#| msgid_plural "Successfully uninstalled %1 styles."
+#, kde-format
 msgctxt "@info:status"
 msgid "Successfully uninstalled “%1”."
-msgstr "Удалено %1 оформление."
+msgstr "Оформление «%1» удалено."
 
 #: kcmstyle.cpp:242
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Successfully uninstalled “%2”."
-#| msgid_plural "Successfully uninstalled %1 styles."
+#, kde-format
 msgctxt "@info:status"
 msgid "Successfully uninstalled %1 style"
 msgid_plural "Successfully uninstalled %1 styles."
-msgstr[0] "Удалено %1 оформление."
-msgstr[1] "Удалено %1 оформления."
-msgstr[2] "Удалено %1 оформлений."
-msgstr[3] "Удалено %1 оформление."
+msgstr[0] "Успешно удалено %1 оформление"
+msgstr[1] "Успешно удалено %1 оформления"
+msgstr[2] "Успешно удалено %1 оформлений"
+msgstr[3] "Успешно удалено %1 оформление"
 
 #: kcmstyle.cpp:306 kcmstyle.cpp:313
 #, kde-format
@@ -283,14 +269,20 @@ msgstr "Показывать значки на кнопках"
 msgid "Show icons in menus"
 msgstr "Показывать значки в меню"
 
+#. i18n: ectx: label, entry (colorizeAdwaita), group (KDE)
+#: stylesettings.kcfg:25
+#, kde-format
+msgid "Colorize Adwaita apps"
+msgstr "Раскрашивать приложения Adwaita"
+
 #. i18n: ectx: label, entry (toolButtonStyle), group (Toolbar style)
-#: stylesettings.kcfg:27
+#: stylesettings.kcfg:31
 #, kde-format
 msgid "Main toolbar label"
 msgstr "Положение текста на основной панели инструментов"
 
 #. i18n: ectx: label, entry (toolButtonStyleOtherToolbars), group (Toolbar style)
-#: stylesettings.kcfg:31
+#: stylesettings.kcfg:35
 #, kde-format
 msgid "Secondary toolbar label"
 msgstr "Положение текста на дополнительной панели инструментов"
@@ -346,40 +338,79 @@ msgstr "Подписи под значками"
 msgid "Secondary toolbar label:"
 msgstr "Положение текста на дополнительной панели инструментов:"
 
-#: ui/GtkStylePage.qml:17
+#: ui/GtkStylePage.qml:19
 #, kde-format
+msgctxt "@title:window page title"
 msgid "GNOME/GTK Application Style"
 msgstr "Оформление приложений GNOME/GTK"
 
-#: ui/GtkStylePage.qml:38
+#: ui/GtkStylePage.qml:44
+#, kde-format
+msgctxt "@info %1 is a list of GTK versions"
+msgid ""
+"This theme does not support GTK %1. Applications built with those versions "
+"will fall back to GTK defaults."
+msgstr ""
+"Эта тема не поддерживает GTK %1. Приложения, созданные с этими версиями, "
+"будут использовать стандартное оформление GTK."
+
+#: ui/GtkStylePage.qml:51
 #, kde-format
 msgctxt "@action:button"
 msgid "Install from File…"
 msgstr "Установить из файла…"
 
-#: ui/GtkStylePage.qml:43
+#: ui/GtkStylePage.qml:56
 #, kde-format
 msgctxt "@action:button"
 msgid "Get New…"
 msgstr "Загрузить…"
 
-#: ui/GtkStylePage.qml:60
+#: ui/GtkStylePage.qml:69
 #, kde-format
+msgctxt "@label:listbox with trailing buttons"
 msgid "GTK theme:"
-msgstr "Стиль программ GTK:"
+msgstr "Оформление программ GTK:"
 
-#: ui/GtkStylePage.qml:85
+#: ui/GtkStylePage.qml:100
 #, kde-format
+msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
+msgid "GTK %1"
+msgstr "GTK %1"
+
+#: ui/GtkStylePage.qml:111
+#, kde-format
+msgctxt "@action:button icon only remove theme"
+msgid "Remove Theme"
+msgstr "Удалить оформление"
+
+#: ui/GtkStylePage.qml:126
+#, kde-format
+msgctxt "@action:button opens gtk preview window"
 msgid "Preview…"
-msgstr "Просмотр..."
+msgstr "Просмотр…"
 
-#: ui/GtkStylePage.qml:104
+#: ui/GtkStylePage.qml:132
 #, kde-format
+msgctxt "@info:tooltip for disabled preview button"
+msgid "Preview supports GTK4 themes only"
+msgstr "Предварительный просмотр поддерживает только оформления GTK 4"
+
+#: ui/GtkStylePage.qml:140
+#, kde-format
+msgctxt "@option:check"
+msgid "Apply Plasma color scheme to Adwaita applications"
+msgstr "Применять цветовую схему Plasma к приложениям в стиле Adwaita"
+
+#: ui/GtkStylePage.qml:157
+#, kde-format
+msgctxt "@title:window dialog title"
 msgid "Select GTK Theme Archive"
 msgstr "Выбор файла оформления программ GTK"
 
-#: ui/GtkStylePage.qml:106
+#: ui/GtkStylePage.qml:159
 #, kde-format
+msgctxt "@label file type filter, don't translate extensions"
 msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
 msgstr "Архивы оформления программ GTK (*.tar.xz *.tar.gz *.tar.bz2)"
 
@@ -406,9 +437,9 @@ msgid ""
 "This style is using the Union style engine which is still under development. "
 "Some things may look or behave incorrectly when using this style."
 msgstr ""
-"Это оформление использует движок оформлений Union, который всё ещё находится "
-"в разработке. При использовании этого оформления некоторые элементы могут "
-"показываться или работать неправильно."
+"Это оформление использует механизм оформления Union, который всё ещё "
+"находится в разработке. При использовании этого оформления некоторые "
+"элементы могут показываться или работать неправильно."
 
 #: ui/main.qml:174
 #, kde-format
@@ -502,7 +533,7 @@ msgstr "Текстовое поле"
 #, kde-format
 msgctxt "@item:inrange Progress bar value"
 msgid "%1%"
-msgstr "%1%"
+msgstr "%1 %"
 
 #~ msgid "Get New GNOME/GTK Application Styles…"
 #~ msgstr "Загрузить стили программ GNOME/GTK..."

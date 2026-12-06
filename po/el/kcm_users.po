@@ -3,20 +3,21 @@
 #
 # SPDX-FileCopyrightText: 2024 Dimitrys Meliates <demetresmeliates+i18n@gmail.com>
 # SPDX-FileCopyrightText: 2024 Antonis Geralis <capoiosct@gmail.com>
+# SPDX-FileCopyrightText: 2026 Petros Vidalis <pvidalis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-04 00:47+0000\n"
-"PO-Revision-Date: 2024-09-21 13:07+0300\n"
-"Last-Translator: Δημήτρης Μηλιάτης <demetresmeliates+i18n@gmail.com>\n"
+"POT-Creation-Date: 2026-12-01 11:44+0000\n"
+"PO-Revision-Date: 2026-10-12 18:05+0300\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 24.08.0\n"
+"X-Generator: Lokalize 25.12.3\n"
 
 #: src/fingerprintmodel.cpp:144 src/fingerprintmodel.cpp:228
 #, kde-format
@@ -67,7 +68,7 @@ msgstr "Η συσκευή αποσυνδέθηκε."
 msgid "An unknown error has occurred."
 msgstr "Προέκυψε ένα άγνωστο σφάλμα."
 
-#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:228
+#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:249
 #, kde-format
 msgid "Change Password"
 msgstr "Αλλαγή κωδικού πρόσβασης"
@@ -87,7 +88,7 @@ msgstr "Κωδικός πρόσβασης"
 msgid "Confirm password"
 msgstr "Επιβεβαίωση κωδικού"
 
-#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:114
+#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:102
 #, kde-format
 msgid "Passwords must match"
 msgstr "Οι κωδικοί πρόσβασης πρέπει να ταιριάζουν"
@@ -98,19 +99,15 @@ msgid "Change Wallet Password?"
 msgstr "Αλλαγή κωδικού πορτοφολιού;"
 
 #: src/ui/ChangeWalletPassword.qml:29
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Now that you have changed your login password, you may also want to "
-#| "change the password on your default KWallet to match it."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Now that you have changed your login password, consider changing the "
 "password on your default KWallet to match it."
 msgstr ""
-"Τώρα που αλλάξατε τον κωδικό πρόσβασης σας, ίσως θελήσετε να αλλάξετε και "
-"τον κωδικό πρόσβασης στο προεπιλεγμένο πορτοφόλι KWallet για να ταιριάζει με "
-"αυτόν."
+"Τώρα που αλλάξατε τον κωδικό σύνδεσής σας, εξετάστε το ενδεχόμενο να "
+"αλλάξετε και τον κωδικό πρόσβασης του προεπιλεγμένου πορτοφολιού KWallet, "
+"ώστε να είναι ίδιος."
 
 #: src/ui/ChangeWalletPassword.qml:35
 #, kde-format
@@ -148,67 +145,69 @@ msgstr "Διατήρηση αμετάβλητο"
 msgid "Create User"
 msgstr "Δημιουργία χρήστη"
 
-#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:165
+#: src/ui/CreateUser.qml:38 src/ui/UserDetailsPage.qml:200
 #, kde-format
 msgid "Name:"
 msgstr "Όνομα:"
 
-#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:171
+#: src/ui/CreateUser.qml:43 src/ui/UserDetailsPage.qml:182
 #, kde-format
 msgid "Username:"
 msgstr "Όνομα χρήστη:"
 
-#: src/ui/CreateUser.qml:82
+#: src/ui/CreateUser.qml:80
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
 "Only lowercase letters, digits, dashes, and underscores are allowed. Invalid "
 "characters were removed."
 msgstr ""
+"Επιτρέπονται μόνο πεζά γράμματα, ψηφία, παύλες και κάτω παύλες. Οι μη "
+"έγκυροι χαρακτήρες αφαιρέθηκαν."
 
-#: src/ui/CreateUser.qml:84
+#: src/ui/CreateUser.qml:82
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
 "Usernames must be lowercase. Uppercase characters were converted to "
 "lowercase."
 msgstr ""
+"Τα ονόματα χρηστών πρέπει να περιέχουν πεζά γράμματα. Οι κεφαλαίοι "
+"χαρακτήρες μετατράπηκαν σε πεζούς."
 
-#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:203
-#, kde-format
-msgid "Standard"
-msgstr "Τυπικός"
-
-#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:204
-#, kde-format
-msgid "Administrator"
-msgstr "Διαχειριστής"
-
-#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:193
-#, kde-format
-msgid "Account type:"
-msgstr "Τύπος λογαριασμού:"
-
-#: src/ui/CreateUser.qml:102
+#: src/ui/CreateUser.qml:88
 #, kde-format
 msgid "Password:"
 msgstr "Κωδικός πρόσβασης:"
 
-#: src/ui/CreateUser.qml:107
+#: src/ui/CreateUser.qml:94
 #, kde-format
 msgid "Confirm password:"
 msgstr "Επιβεβαίωση κωδικού:"
 
-#: src/ui/CreateUser.qml:129
-#, fuzzy, kde-format
-#| msgid "Create"
+#: src/ui/CreateUser.qml:112 src/ui/UserDetailsPage.qml:220
+#, kde-format
+msgid "Account type:"
+msgstr "Τύπος λογαριασμού:"
+
+#: src/ui/CreateUser.qml:119 src/ui/UserDetailsPage.qml:228
+#, kde-format
+msgid "Standard"
+msgstr "Τυπικός"
+
+#: src/ui/CreateUser.qml:123 src/ui/UserDetailsPage.qml:229
+#, kde-format
+msgid "Administrator"
+msgstr "Διαχειριστής"
+
+#: src/ui/CreateUser.qml:132
+#, kde-format
 msgctxt "@action:button Create a new user"
 msgid "Create"
 msgstr "Δημιουργία"
 
-#: src/ui/CreateUser.qml:152
-#, fuzzy, kde-format
-#| msgid "Cancel"
+#: src/ui/CreateUser.qml:148
+#, kde-format
 msgctxt "@action:button Cancel creating new user"
 msgid "Cancel"
 msgstr "Ακύρωση"
@@ -386,15 +385,30 @@ msgstr ""
 msgid "Configure Fingerprints"
 msgstr "Διαμόρφωση αποτυπωμάτων"
 
-#: src/ui/FingerprintDialog.qml:39
+#: src/ui/FingerprintDialog.qml:37
 #, kde-format
 msgid "Add"
 msgstr "Προσθήκη"
 
-#: src/ui/FingerprintDialog.qml:52
+#: src/ui/FingerprintDialog.qml:50
 #, kde-format
 msgid "Done"
 msgstr "Έγινε"
+
+#: src/ui/FingerprintDialog.qml:104
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Fingerprints can be used in place of a password when unlocking the screen "
+"and providing administrator permissions to applications and command-line "
+"programs that request them.<nl/><nl/>Logging into the system with your "
+"fingerprint is not yet supported."
+msgstr ""
+"Τα δακτυλικά αποτυπώματα μπορούν να χρησιμοποιηθούν αντί για κωδικό "
+"πρόσβασης κατά το ξεκλείδωμα της οθόνης και την παροχή δικαιωμάτων "
+"διαχειριστή σε εφαρμογές και προγράμματα γραμμής εντολών που τα ζητούν.<nl/"
+"><nl/>Η είσοδος στο σύστημα με το δακτυλικό σας αποτύπωμα δεν υποστηρίζεται "
+"ακόμη."
 
 #: src/ui/FingerprintList.qml:47
 #, kde-format
@@ -411,24 +425,24 @@ msgstr "Διαγραφή αποτυπώματος"
 msgid "No fingerprints added"
 msgstr "Δεν έχουν προστεθεί δακτυλικά αποτυπώματα"
 
-#: src/ui/main.qml:20
+#: src/ui/main.qml:19
 #, kde-format
 msgid "Users"
 msgstr "Χρήστες"
 
-#: src/ui/main.qml:31
+#: src/ui/main.qml:34
 #, kde-format
 msgctxt "@action:button As in, 'add new user'"
 msgid "Add New…"
 msgstr "Προσθήκη νέου…"
 
-#: src/ui/main.qml:32
+#: src/ui/main.qml:35
 #, kde-format
 msgctxt "@action:button"
 msgid "Add New User…"
 msgstr "Προσθήκη νέου χρήστη…"
 
-#: src/ui/main.qml:137
+#: src/ui/main.qml:135
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Press Space to edit the user profile"
@@ -565,13 +579,13 @@ msgctxt "@action:button"
 msgid "Choose File…"
 msgstr "Επιλογή Αρχείου..."
 
-#: src/ui/PicturesSheet.qml:140
+#: src/ui/PicturesSheet.qml:149
 #, kde-format
 msgctxt "@title"
 msgid "Choose a picture"
 msgstr "Επιλογή εικόνας"
 
-#: src/ui/PicturesSheet.qml:144
+#: src/ui/PicturesSheet.qml:153
 #, kde-format
 msgctxt ""
 "@option file type (mime type) for avif, bmp, gif, jp2, jpeg, jpg, pbm, pgm, "
@@ -585,32 +599,31 @@ msgstr ""
 "Αρχεία εικόνας (Όλοι οι κύριοι τύποι αρχείων) (*.avif *.bmp *.gif *.jp2 *."
 "jpeg *.jpg *.pbm *.pgm *.png *.ppm *.tiff *.wbmp *.webp *.xbm *.xpm)"
 
-#: src/ui/PicturesSheet.qml:201
+#: src/ui/PicturesSheet.qml:202
 #, kde-format
 msgctxt "@action:button"
 msgid "Placeholder Icon"
 msgstr "Εικονίδιο Κάτοχου"
 
-#: src/ui/PicturesSheet.qml:290
+#: src/ui/PicturesSheet.qml:291
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "User avatar placeholder icon"
 msgstr "Εικονίδιο προσωρινής εικόνας χρήστη"
 
-#: src/ui/UserDetailsPage.qml:114
+#: src/ui/UserDetailsPage.qml:113
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User Without Deleting Files?"
-msgstr ""
+msgstr "Διαγραφή συνδεδεμένου χρήστη χωρίς διαγραφή αρχείων;"
 
-#: src/ui/UserDetailsPage.qml:115
-#, fuzzy, kde-format
-#| msgid "Delete User…"
+#: src/ui/UserDetailsPage.qml:114
+#, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User?"
-msgstr "Διαγραφή Χρήστη…"
+msgstr "Διαγραφή συνδεδεμένου χρήστη;"
 
-#: src/ui/UserDetailsPage.qml:117
+#: src/ui/UserDetailsPage.qml:116
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -618,44 +631,60 @@ msgid ""
 "account instead?<nl/><nl/>This will make %1 unable to log in again, and they "
 "may experience strange behaviors until they log out."
 msgstr ""
+"Ο χρήστης %1 είναι συνδεδεμένος αυτή τη στιγμή, επομένως τα αρχεία του δεν "
+"μπορούν να διαγραφούν. Να διαγραφεί μόνο ο λογαριασμός;<nl/><nl/>Μετά τη "
+"διαγραφή, ο χρήστης %1 δεν θα μπορεί να συνδεθεί ξανά και ενδέχεται να "
+"παρουσιαστεί ασυνήθιστη συμπεριφορά μέχρι να αποσυνδεθεί."
 
-#: src/ui/UserDetailsPage.qml:118
+#: src/ui/UserDetailsPage.qml:117
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
 "%1 is currently logged in. Deleting the account will make them unable to log "
 "in again, and they may experience strange behaviors until they log out."
 msgstr ""
+"Ο χρήστης %1 είναι συνδεδεμένος αυτή τη στιγμή. Αν διαγραφεί ο λογαριασμός "
+"του, δεν θα μπορεί να συνδεθεί ξανά και ενδέχεται να παρουσιαστεί ασυνήθιστη "
+"συμπεριφορά μέχρι να αποσυνδεθεί."
 
-#: src/ui/UserDetailsPage.qml:125
-#, fuzzy, kde-format
-#| msgid "Delete files"
+#: src/ui/UserDetailsPage.qml:124
+#, kde-format
 msgctxt "@action: button"
 msgid "Delete %1"
-msgstr "Διαγραφή αρχείων"
+msgstr "Διαγραφή του %1"
 
-#: src/ui/UserDetailsPage.qml:144
+#: src/ui/UserDetailsPage.qml:160
 #, kde-format
 msgid "Change avatar"
 msgstr "Αλλαγή εικόνας"
 
-#: src/ui/UserDetailsPage.qml:185
+#: src/ui/UserDetailsPage.qml:193
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
 "Cannot change your own username while logged in; log out and then log in as "
 "another user to change this account’s username."
 msgstr ""
+"Δεν μπορείτε να αλλάξετε το δικό σας όνομα χρήστη όσο είστε συνδεδεμένοι. "
+"Αποσυνδεθείτε και συνδεθείτε ως άλλος χρήστης για να αλλάξετε το όνομα "
+"χρήστη αυτού του λογαριασμού."
 
-#: src/ui/UserDetailsPage.qml:186
+#: src/ui/UserDetailsPage.qml:194
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
 "Cannot change the username of a logged-in user; wait until this user logs "
 "out first."
 msgstr ""
+"Δεν μπορείτε να αλλάξετε το όνομα χρήστη ενός συνδεδεμένου χρήστη. "
+"Περιμένετε πρώτα να αποσυνδεθεί."
 
-#: src/ui/UserDetailsPage.qml:214
+#: src/ui/UserDetailsPage.qml:209
+#, kde-format
+msgid "Email address:"
+msgstr "Διεύθυνση ηλ. ταχυδρομείου:"
+
+#: src/ui/UserDetailsPage.qml:236
 #, kde-format
 msgid ""
 "Cannot change the account type to Standard unless there is at least one "
@@ -667,59 +696,41 @@ msgstr ""
 "αυτόν, ο έλεγχος ταυτότητας θα ήταν αδύνατος ή θα απαιτούσε την ανασφαλή "
 "χρήση του κωδικού πρόσβασης ρίζας."
 
-#: src/ui/UserDetailsPage.qml:222
-#, kde-format
-msgid "Email address:"
-msgstr "Διεύθυνση ηλ. ταχυδρομείου:"
-
-#: src/ui/UserDetailsPage.qml:254
-#, kde-format
-msgid "Delete files"
-msgstr "Διαγραφή αρχείων"
-
-#: src/ui/UserDetailsPage.qml:261
-#, kde-format
-msgid "Keep files"
-msgstr "Διατήρηση αρχείων"
-
 #: src/ui/UserDetailsPage.qml:268
+#, kde-format
+msgid "Configure Fingerprint Authentication…"
+msgstr "Διαμόρφωση ταυτοποίησης με δακτυλικό αποτύπωμα…"
+
+#: src/ui/UserDetailsPage.qml:290
 #, kde-format
 msgid "Delete User…"
 msgstr "Διαγραφή Χρήστη…"
 
-#: src/ui/UserDetailsPage.qml:274
+#: src/ui/UserDetailsPage.qml:300
+#, kde-format
+msgid "Keep files"
+msgstr "Διατήρηση αρχείων"
+
+#: src/ui/UserDetailsPage.qml:307
+#, kde-format
+msgid "Delete files"
+msgstr "Διαγραφή αρχείων"
+
+#: src/ui/UserDetailsPage.qml:315
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
 "Cannot delete yourself! Log out and then log in as another user to delete "
 "this user account."
 msgstr ""
-
-#: src/ui/UserDetailsPage.qml:286
-#, kde-format
-msgid "Configure Fingerprint Authentication…"
-msgstr "Διαμόρφωση ταυτοποίησης με δακτυλικό αποτύπωμα…"
-
-#: src/ui/UserDetailsPage.qml:318
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"Fingerprints can be used in place of a password when unlocking the screen "
-"and providing administrator permissions to applications and command-line "
-"programs that request them.<nl/><nl/>Logging into the system with your "
-"fingerprint is not yet supported."
-msgstr ""
-"Τα δακτυλικά αποτυπώματα μπορούν να χρησιμοποιηθούν αντί για κωδικό "
-"πρόσβασης κατά το ξεκλείδωμα της οθόνης και την παροχή δικαιωμάτων "
-"διαχειριστή σε εφαρμογές και προγράμματα γραμμής εντολών που τα ζητούν.<nl/"
-"><nl/>Η είσοδος στο σύστημα με το δακτυλικό σας αποτύπωμα δεν υποστηρίζεται "
-"ακόμη."
+"Δεν μπορείτε να διαγράψετε τον δικό σας λογαριασμό! Αποσυνδεθείτε και "
+"συνδεθείτε ως άλλος χρήστης για να τον διαγράψετε."
 
 #: src/user.cpp:141
 #, kde-format
 msgctxt "@info"
 msgid "Failed to crop image: %1"
-msgstr ""
+msgstr "Αποτυχία περικοπής εικόνας: %1"
 
 #: src/user.cpp:337
 #, kde-format

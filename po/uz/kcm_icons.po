@@ -3,42 +3,41 @@
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
 # Nurali Abdurahmonov <mavnur@gmail.com>, 2006.
 #
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
-"Project-Id-Version: kcmicons\n"
+"Project-Id-Version: kcm_icons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-06-13 00:46+0000\n"
-"PO-Revision-Date: 2006-12-16 15:28+0000\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-20 15:25+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. i18n: ectx: label, entry (Theme), group (Icons)
 #: iconssettingsbase.kcfg:9
 #, kde-format
 msgid "Name of the current icon theme"
-msgstr ""
+msgstr "Joriy nişonçalar mavzusi nomi"
 
 #: main.cpp:147
 #, kde-format
 msgid "Unable to create a temporary file."
-msgstr ""
+msgstr "Vaqtinçalik fayl yaratib bölmadi."
 
 #: main.cpp:158
-#, fuzzy, kde-format
-#| msgid "Unable to find the icon theme archive %1."
+#, kde-format
 msgid "Unable to download the icon theme archive: %1"
-msgstr "Nishonchalar mavzusining %1 arxivi topilmadi."
+msgstr "Nişonçalar mavzusi arxivini yuklab olib bölmadi: %1"
 
 #: main.cpp:172
 #, kde-format
 msgid "The file is not a valid icon theme archive."
-msgstr "Fayl nishonchalar mavzusining arxivi emas."
+msgstr "Fayl nişonçalar mavzusining arxivi emas."
 
 #: main.cpp:177
 #, kde-format
@@ -46,247 +45,64 @@ msgid ""
 "A problem occurred during the installation process; however, most of the "
 "themes in the archive have been installed"
 msgstr ""
-"Oʻrnatish davomida xato roʻy berdi. Shunday boʻlsa ham, arxivdagi "
-"mavzulardan koʻpisi oʻrnatildi"
+"Örnatiş davomida xato röy berdi. Şunday bölsa ham, arxivdagi mavzulardan "
+"köpisi örnatildi"
 
 #: main.cpp:181
 #, kde-format
 msgid "Theme installed successfully."
-msgstr ""
+msgstr "Mavzu muvaffaqiyatli örnatildi."
 
 #: main.cpp:227
-#, fuzzy, kde-format
-#| msgid "Installing icon themes"
+#, kde-format
 msgid "Installing icon themes…"
-msgstr "Nishonchalar mavzusi oʻrnatilmoqda"
+msgstr "Nişonçalar mavzulari örnatilmoqda…"
 
 #: main.cpp:239
-#, fuzzy, kde-format
-#| msgid "Installing icon themes"
+#, kde-format
 msgid "Installing %1 theme…"
-msgstr "Nishonchalar mavzusi oʻrnatilmoqda"
+msgstr "%1 mavzusi örnatilmoqda…"
 
 #: ui/main.qml:67
-#, fuzzy, kde-format
-#| msgid "Install New Theme..."
+#, kde-format
 msgid "Install from File…"
-msgstr "Yangi mavzuni oʻrnatish"
+msgstr "Fayldan örnatiş…"
 
 #: ui/main.qml:72
-#, fuzzy, kde-format
-#| msgid "Install New Theme..."
+#, kde-format
 msgid "Get New…"
-msgstr "Yangi mavzuni oʻrnatish"
+msgstr "Yangilarini oliş…"
 
 #: ui/main.qml:189
-#, fuzzy, kde-format
-#| msgid "Remove Theme"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove icon theme"
-msgstr "Mavzuni olib tashlash"
+msgstr "Nişonçalar mavzusini olib taşlaş"
 
 #: ui/main.qml:191
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete the active icon theme"
-msgstr ""
+msgstr "Faol nişonçalar mavzusini öçirib bölmaydi"
 
 #: ui/main.qml:193
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete system-installed icon themes"
-msgstr ""
+msgstr "Tizim tomonidan örnatilgan nişonçalar mavzularini öçirib bölmaydi"
 
 #: ui/main.qml:201
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Don’t delete this icon theme"
-msgstr ""
+msgstr "Uşbu nişonçalar mavzusini öçirmaslik"
 
 #: ui/main.qml:250
-#, fuzzy, kde-format
-#| msgid "Remove Theme"
+#, kde-format
 msgid "Open Theme"
-msgstr "Mavzuni olib tashlash"
+msgstr "Mavzuni oçiş"
 
 #: ui/main.qml:252
 #, kde-format
 msgid "Theme Files (*.tar.gz *.tar.bz2)"
-msgstr ""
-
-#, fuzzy
-#~| msgid "Remove Theme"
-#~ msgid "Restore Icon Theme"
-#~ msgstr "Mavzuni olib tashlash"
-
-#, fuzzy
-#~ msgid "Main Toolbar"
-#~ msgstr "Asboblar paneli"
-
-#, fuzzy
-#~| msgid "&Second color:"
-#~ msgid "Secondary Toolbars"
-#~ msgstr "&Ikkinchi rang:"
-
-#~ msgid "Small Icons"
-#~ msgstr "Kichik nishonchalar"
-
-#, fuzzy
-#~ msgid "Main toolbar icons size"
-#~ msgstr "Asboblar paneli"
-
-#, fuzzy
-#~| msgid "Small Icons"
-#~ msgid "Small icons size"
-#~ msgstr "Kichik nishonchalar"
-
-#, fuzzy
-#~| msgid "Size:"
-#~ msgctxt "@label:slider"
-#~ msgid "Size:"
-#~ msgstr "Oʻlchami:"
-
-#~ msgid "Toolbar"
-#~ msgstr "Asboblar paneli"
-
-#~ msgid "Panel"
-#~ msgstr "Panel"
-
-#~ msgctxt "NAME OF TRANSLATORS"
-#~ msgid "Your names"
-#~ msgstr "Mashrab Quvatov, Nurali Abdurahmonov"
-
-#~ msgctxt "EMAIL OF TRANSLATORS"
-#~ msgid "Your emails"
-#~ msgstr "kmashrab@uni-bremen.de, mavnur@gmail.com"
-
-#~ msgid "Icons"
-#~ msgstr "Nishonchalar"
-
-#~ msgid "Icons Control Panel Module"
-#~ msgstr "Nishonchalar uchun boshqaruv moduli"
-
-#~ msgid "(c) 2000-2003 Geert Jansen"
-#~ msgstr "(c) 2000-2003 Gert Yansen (Geert Jansen)"
-
-#, fuzzy
-#~| msgid "(c) 2000-2003 Geert Jansen"
-#~ msgid "Geert Jansen"
-#~ msgstr "(c) 2000-2003 Gert Yansen (Geert Jansen)"
-
-#~ msgid "Use of Icon"
-#~ msgstr "Nishonchadan foydalanish"
-
-#, fuzzy
-#~| msgid "Active"
-#~ msgctxt "@label The icon rendered as active"
-#~ msgid "Active"
-#~ msgstr "Aktiv"
-
-#, fuzzy
-#~| msgid "Disabled"
-#~ msgctxt "@label The icon rendered as disabled"
-#~ msgid "Disabled"
-#~ msgstr "Oʻchirilgan"
-
-#~ msgid "Set Effect..."
-#~ msgstr "Effektni moslash"
-
-#~ msgid "All Icons"
-#~ msgstr "Hamma nishonchalar"
-
-#~ msgid "Setup Default Icon Effect"
-#~ msgstr "Andoza nishoncha effektini moslash"
-
-#~ msgid "Setup Active Icon Effect"
-#~ msgstr "Aktiv nishoncha effektini moslash"
-
-#~ msgid "Setup Disabled Icon Effect"
-#~ msgstr "Aktiv emas nishoncha effektini moslash"
-
-#~ msgid "&Effect:"
-#~ msgstr "&Effekt:"
-
-#~ msgid "No Effect"
-#~ msgstr "Effektsiz"
-
-#~ msgid "To Gray"
-#~ msgstr "Oq-qora"
-
-#~ msgid "Colorize"
-#~ msgstr "Boʻyash"
-
-#~ msgid "Gamma"
-#~ msgstr "Gamma"
-
-#~ msgid "To Monochrome"
-#~ msgstr "Monoxrom"
-
-#~ msgid "&Semi-transparent"
-#~ msgstr "Yarim sha&ffof"
-
-#~ msgid "Preview"
-#~ msgstr "Koʻrib chiqish"
-
-#~ msgid "Effect Parameters"
-#~ msgstr "Effekt parametrlari"
-
-#~ msgid "&Amount:"
-#~ msgstr "&Miqdori:"
-
-#~ msgid "Co&lor:"
-#~ msgstr "&Rangi:"
-
-#~ msgid "Name"
-#~ msgstr "Nomi"
-
-#~ msgid "Description"
-#~ msgstr "Taʼrifi"
-
-# i guess it is an imput field so it is obvious that
-# one can use dnd.
-#~ msgid "Drag or Type Theme URL"
-#~ msgstr "Mavzuning manzilini (URL) kiriting"
-
-#~ msgid ""
-#~ "Unable to download the icon theme archive;\n"
-#~ "please check that address %1 is correct."
-#~ msgstr ""
-#~ "Nishonchalar mavzusining arxivini yozib olib boʻlmadi.\n"
-#~ "Iltimos %1 manzili toʻgʻriligini tekshiring."
-
-#~ msgid "<qt>Installing <strong>%1</strong> theme</qt>"
-#~ msgstr "<qt><strong>%1</strong> nishonchalar mavzusi oʻrnatilmoqda</qt>"
-
-#, fuzzy
-#~| msgid ""
-#~| "<qt>Are you sure you want to remove the <strong>%1</strong> icon theme?"
-#~| "<br><br>This will delete the files installed by this theme.</qt>"
-#~ msgid ""
-#~ "<qt>Are you sure you want to remove the <strong>%1</strong> icon theme?"
-#~ "<br /><br />This will delete the files installed by this theme.</qt>"
-#~ msgstr ""
-#~ "<qt><strong>%1</strong> nishonchalar mavzusini olib tashlashga "
-#~ "ishonchingiz komilmi?<br><br>Bu mavzuga tegishli hamma fayllar "
-#~ "oʻchiriladi.</qt>"
-
-#~ msgid "Confirmation"
-#~ msgstr "Tasdiqlash"
-
-#~ msgid "&Theme"
-#~ msgstr "Ma&vzu"
-
-#~ msgid "Ad&vanced"
-#~ msgstr "Qoʻshimch&a"
-
-#~ msgid "Animate icons"
-#~ msgstr "Animatsiyalik nishonchalar"
-
-#~ msgid "Select the icon theme you want to use:"
-#~ msgstr "Nishonchalar mavzusini tanlang:"
-
-#~ msgid "Double-sized pixels"
-#~ msgstr "Ikki baravar katta"
-
-#~ msgid "Desktop/File Manager"
-#~ msgstr "Ish stoli/fayl boshqaruvchisi"
+msgstr "Mavzu fayllari (*.tar.gz *.tar.bz2)"

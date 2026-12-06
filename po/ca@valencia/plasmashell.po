@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-17 00:46+0000\n"
-"PO-Revision-Date: 2026-07-02 08:20+0200\n"
+"POT-Creation-Date: 2026-11-20 01:14+0000\n"
+"PO-Revision-Date: 2026-11-24 20:00+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca@valencia\n"
@@ -124,7 +124,7 @@ msgstr "Oculta el bàner de vista prèvia"
 #, kde-format
 msgctxt "@action:button Hide the preview banner until the system is restarted"
 msgid "Hide Until Restart"
-msgstr "Oculta fins el reinici"
+msgstr "Oculta fins al reinici"
 
 #: desktopview.cpp:297
 #, kde-format
@@ -152,54 +152,54 @@ msgctxt "@title:window"
 msgid "Hide Preview Banner?"
 msgstr "Voleu amagar el bàner de vista prèvia?"
 
-#: desktopview.cpp:520 desktopview.cpp:536
+#: desktopview.cpp:522 desktopview.cpp:538
 #, kde-format
 msgid "Enter Edit Mode"
 msgstr "Entra en el mode edició"
 
-#: desktopview.cpp:534
+#: desktopview.cpp:536
 #, kde-format
 msgid "Exit Edit Mode"
 msgstr "Ix del mode edició"
 
-#: main.cpp:108
+#: main.cpp:132
 #, kde-format
 msgid "Plasma Shell"
 msgstr "Intèrpret d'ordres de Plasma"
 
-#: main.cpp:121
+#: main.cpp:145
 #, kde-format
 msgid "Enable QML Javascript debugger"
 msgstr "Habilita el depurador de JavaScript de QML"
 
-#: main.cpp:124
+#: main.cpp:148
 #, kde-format
 msgid "Do not restart plasma-shell automatically after a crash"
 msgstr ""
 "No reiniciar automàticament l'intèrpret d'ordres de Plasma després d'una "
 "fallada"
 
-#: main.cpp:127
+#: main.cpp:151
 #, kde-format
 msgid "Force loading the given shell plugin"
 msgstr "Força la càrrega del connector d'intèrpret d'ordres indicat"
 
-#: main.cpp:131
+#: main.cpp:155
 #, kde-format
 msgid "Replace an existing instance"
 msgstr "Substituïx una instància existent"
 
-#: main.cpp:134
+#: main.cpp:158
 #, kde-format
 msgid "Lists the available options for user feedback"
 msgstr "Llista les opcions disponibles per als comentaris dels usuaris"
 
-#: main.cpp:190
+#: main.cpp:214
 #, kde-format
 msgid "Plasma Failed To Start"
 msgstr "Ha fallat mentre s'iniciava Plasma"
 
-#: main.cpp:191
+#: main.cpp:215
 #, kde-format
 msgid ""
 "Plasma is unable to start as it could not correctly use OpenGL 2 or software "
@@ -328,13 +328,13 @@ msgctxt "Power profile was changed to performance mode, keep short"
 msgid "Performance Mode"
 msgstr "Mode de rendiment"
 
-#: panelview.cpp:1066
+#: panelview.cpp:1075
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Hide Panel Configuration"
 msgstr "Oculta la configuració del quadro"
 
-#: panelview.cpp:1068
+#: panelview.cpp:1077
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Panel Configuration"
@@ -344,7 +344,7 @@ msgstr "Mostra la configuració del quadro"
 #, kde-format
 msgctxt "Percentage value"
 msgid "%1%"
-msgstr "%1%"
+msgstr "%1 %"
 
 #: shellcontainmentconfig.cpp:109
 #, kde-format
@@ -356,53 +356,53 @@ msgstr "Pantalla integrada"
 msgid "Disconnected Screen %1"
 msgstr "Pantalla desconnectada %1"
 
-#: shellcorona.cpp:174 shellcorona.cpp:176
+#: shellcorona.cpp:182 shellcorona.cpp:184
 #, kde-format
 msgid "Show Desktop"
 msgstr "Mostra l'escriptori"
 
-#: shellcorona.cpp:176
+#: shellcorona.cpp:184
 #, kde-format
 msgid "Hide Desktop"
 msgstr "Oculta l'escriptori"
 
-#: shellcorona.cpp:192
+#: shellcorona.cpp:200
 #, kde-format
 msgid "Activate Application Launcher"
 msgstr "Activa l'iniciador d'aplicacions"
 
-#: shellcorona.cpp:200
+#: shellcorona.cpp:208
 #, kde-format
 msgid "Show Activity Switcher"
 msgstr "Mostra el commutador d'activitats"
 
-#: shellcorona.cpp:209
+#: shellcorona.cpp:217
 #, kde-format
 msgid "Switch to Previous Activity"
 msgstr "Canvia a l'activitat anterior"
 
-#: shellcorona.cpp:217
+#: shellcorona.cpp:225
 #, kde-format
 msgid "Switch to Next Activity"
 msgstr "Canvia a l'activitat següent"
 
-#: shellcorona.cpp:248
+#: shellcorona.cpp:261
 #, kde-format
 msgctxt "@action:button"
 msgid "Manage Desktops and Panels…"
 msgstr "Gestiona escriptoris i quadros…"
 
-#: shellcorona.cpp:270
+#: shellcorona.cpp:283
 #, kde-format
 msgid "Move keyboard focus between panels"
 msgstr "Mou el focus del teclat entre els quadros"
 
-#: shellcorona.cpp:2282
+#: shellcorona.cpp:2299
 #, kde-format
 msgid "Add Panel"
 msgstr "Afig un quadro"
 
-#: shellcorona.cpp:2369
+#: shellcorona.cpp:2386
 #, kde-format
 msgctxt "Creates an empty containment (%1 is the containment name)"
 msgid "Empty %1"

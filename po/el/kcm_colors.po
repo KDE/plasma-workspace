@@ -8,7 +8,7 @@
 # Toussis Manolis <koppermind@yahoo.com>, 2005.
 # Spiros Georgaras <sng@hellug.gr>, 2007.
 # Toussis Manolis <manolis@koppermind.homelinux.org>, 2007, 2008, 2009.
-# Petros Vidalis <p_vidalis@hotmail.com>, 2010.
+# SPDX-FileCopyrightText: 2010, 2026 Petros Vidalis <p_vidalis@hotmail.com>
 # Dimitrios Glentadakis <dglent@gmail.com>, 2011, 2012.
 # SPDX-FileCopyrightText: 2012, 2024 Antonis Geralis <capoiosct@gmail.com>
 # Dimitris Kardarakos <dimkard@gmail.com>, 2016.
@@ -17,28 +17,27 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmcolors\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-16 00:46+0000\n"
-"PO-Revision-Date: 2024-09-19 16:48+0300\n"
-"Last-Translator: Antonis Geralis <capoiosct@gmail.com>\n"
+"POT-Creation-Date: 2026-11-10 00:59+0000\n"
+"PO-Revision-Date: 2026-10-11 14:31+0300\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 24.08.1\n"
+"X-Generator: Lokalize 25.12.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Σπύρος Γεωργαράς, Τούσης Μανώλης, Πέτρος Βιδάλης"
 
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr ""
-"sngeorgaras@otenet.gr, manolis@koppermind.homelinux.org, p_vidalis@hotmail."
-"com"
+"sngeorgaras@otenet.gr, manolis@koppermind.homelinux.org, pvidalis@gmail.com"
 
 #: colors.cpp:251
 #, kde-format
@@ -703,6 +702,8 @@ msgstr ""
 msgid ""
 "This scheme is read-only. Please save the modifications with another name."
 msgstr ""
+"Αυτό το θέμα χρωμάτων είναι μόνο για ανάγνωση. Αποθηκεύστε τις αλλαγές με "
+"διαφορετικό όνομα."
 
 #: editor/scmeditordialog.cpp:178
 #, kde-format
@@ -891,13 +892,13 @@ msgstr "Ισχύς απόχρωσης:"
 #: editor/scmeditoroptions.ui:69
 #, kde-format
 msgid "Contrast of the frames, separators and outlines"
-msgstr ""
+msgstr "Αντίθεση των πλαισίων, των διαχωριστικών και των περιγραμμάτων"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_5)
 #: editor/scmeditoroptions.ui:72
 #, kde-format
 msgid "Frames and Outlines"
-msgstr ""
+msgstr "Πλαίσια και περιγράμματα"
 
 #. i18n: ectx: property (text), widget (KMessageWidget, contrastValueWarning)
 #: editor/scmeditoroptions.ui:93
@@ -906,12 +907,15 @@ msgid ""
 "Contrast values below 15% may produce visually awkward effects with some "
 "applications and color schemes. Consider yourself warned!"
 msgstr ""
+"Τιμές αντίθεσης κάτω από 15% ενδέχεται να προκαλέσουν ανεπιθύμητα οπτικά "
+"αποτελέσματα σε ορισμένες εφαρμογές και θέματα χρωμάτων. Έχετε "
+"προειδοποιηθεί!"
 
 #. i18n: ectx: property (suffix), widget (QDoubleSpinBox, contrastPercentageSpinBox)
 #: editor/scmeditoroptions.ui:109
 #, no-c-format, kde-format
 msgid "%"
-msgstr ""
+msgstr "%"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
 #: editor/scmeditoroptions.ui:138
@@ -1282,119 +1286,119 @@ msgctxt "@item:inlistbox User-chosen custom accent color"
 msgid "Custom accent color"
 msgstr "Προσαρμοσμένο χρώμα έμφασης"
 
-#: ui/main.qml:94
+#: ui/main.qml:96
 #, kde-format
 msgid ""
 "The color scheme '%1' is not installed. Selecting the default theme instead."
 msgstr ""
 "Το θέμα χρωμάτων «%1» δεν έχει εγκατασταθεί. Επιλέγετε το προεπιλεγμένο θέμα."
 
-#: ui/main.qml:126
+#: ui/main.qml:128
 #, kde-format
 msgctxt "@item:inlistbox filter displayed schemes"
 msgid "All schemes"
 msgstr "Όλα τα θέματα"
 
-#: ui/main.qml:127
+#: ui/main.qml:129
 #, kde-format
 msgctxt "@item:inlistbox filter displayed schemes"
 msgid "Light schemes"
 msgstr "Φωτεινά θέματα"
 
-#: ui/main.qml:128
+#: ui/main.qml:130
 #, kde-format
 msgctxt "@item:inlistbox filter displayed schemes"
 msgid "Dark schemes"
 msgstr "Σκοτεινά θέματα"
 
-#: ui/main.qml:139
+#: ui/main.qml:141
 #, kde-format
 msgid "Install from File…"
 msgstr "Εγκατάσταση από αρχείο…"
 
-#: ui/main.qml:144
+#: ui/main.qml:146
 #, kde-format
 msgid "Get New…"
 msgstr "Λήψη νέων…"
 
-#: ui/main.qml:191
+#: ui/main.qml:193
 #, kde-format
 msgid "Window Title"
 msgstr "Τίτλος παραθύρου"
 
-#: ui/main.qml:214
+#: ui/main.qml:216
 #, kde-format
 msgid "Window text"
 msgstr "Κείμενο παραθύρου"
 
-#: ui/main.qml:222
+#: ui/main.qml:224
 #, kde-format
 msgid "Button"
 msgstr "Κουμπί"
 
-#: ui/main.qml:262
+#: ui/main.qml:264
 #, kde-format
 msgctxt "Hyperlink"
 msgid "link"
 msgstr "σύνδεσμος"
 
-#: ui/main.qml:264
+#: ui/main.qml:266
 #, kde-format
 msgctxt "Visited hyperlink"
 msgid "visited"
 msgstr "επισκεπτόμενο"
 
-#: ui/main.qml:272
+#: ui/main.qml:274
 #, kde-format
 msgid "Normal text"
 msgstr "Κανονικό κείμενο"
 
-#: ui/main.qml:279
+#: ui/main.qml:288
 #, kde-format
 msgid "Highlighted text"
 msgstr "Επισημασμένο κείμενο"
 
-#: ui/main.qml:286
+#: ui/main.qml:295
 #, kde-format
 msgid "Disabled text"
 msgstr "Ανενεργό κείμενο"
 
-#: ui/main.qml:304
+#: ui/main.qml:313
 #, kde-format
 msgid "Edit Color Scheme…"
 msgstr "Επεξεργασία θέματος χρωμάτων…"
 
-#: ui/main.qml:311
-#, fuzzy, kde-format
-#| msgid "Remove Color Scheme"
+#: ui/main.qml:320
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove color scheme"
 msgstr "Αφαίρεση θέματος χρωμάτων"
 
-#: ui/main.qml:313
-#, fuzzy, kde-format
-#| msgid "Utility to edit and create color schemes"
+#: ui/main.qml:322
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete the active color scheme"
-msgstr "Εργαλείο για επεξεργασία και δημιουργία θεμάτων χρωμάτων"
+msgstr "Δεν είναι δυνατή η διαγραφή του ενεργού θέματος χρωμάτων"
 
-#: ui/main.qml:315
+#: ui/main.qml:324
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete system-installed color schemes"
 msgstr ""
+"Δεν είναι δυνατή η διαγραφή θεμάτων χρωμάτων που έχουν εγκατασταθεί από το "
+"σύστημα"
 
-#: ui/main.qml:323
+#: ui/main.qml:332
 #, kde-format
 msgid "Don’t delete this color scheme"
-msgstr ""
+msgstr "Να μη διαγραφεί αυτό το θέμα χρωμάτων"
 
-#: ui/main.qml:367
+#: ui/main.qml:376
 #, kde-format
 msgid "Open Color Scheme"
 msgstr "Άνοιγμα θέματος χρωμάτων"
 
-#: ui/main.qml:369
+#: ui/main.qml:378
 #, kde-format
 msgid "Color Scheme Files (*.colors)"
 msgstr "Αρχεία θέματος χρωμάτων (*.colors)"

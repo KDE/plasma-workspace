@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-06 00:47+0000\n"
-"PO-Revision-Date: 2026-04-23 06:55+0200\n"
+"POT-Creation-Date: 2026-12-04 13:04+0000\n"
+"PO-Revision-Date: 2026-12-03 09:42+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: actionlist.cpp:93
 #, kde-format
@@ -60,31 +60,31 @@ msgstr "Pozabi nedavne datoteke"
 msgid "Edit Application…"
 msgstr "Uredi program…"
 
-#: actionlist.cpp:425
+#: actionlist.cpp:466
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
 msgstr "Odstrani ali upravljaj dodatke…"
 
-#: appentry.cpp:410
+#: appentry.cpp:420
 #, kde-format
 msgid "Hide Application"
 msgstr "Skrij program"
 
-#: appentry.cpp:472
+#: appentry.cpp:482
 #, kde-format
 msgctxt "App name (Comment or Generic name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appentry.cpp:474
+#: appentry.cpp:484
 #, kde-format
 msgctxt "Generic name (App name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:93 computermodel.cpp:220
-#: recentusagemodel.cpp:158 recentusagemodel.cpp:229
+#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:97 computermodel.cpp:224
+#: recentusagemodel.cpp:145 recentusagemodel.cpp:216
 #, kde-format
 msgid "Applications"
 msgstr "Programi"
@@ -99,83 +99,212 @@ msgstr "Pokaži vse programe v tem podmeniju"
 msgid "Unhide Applications in '%1'"
 msgstr "Pokaži vse programe v '%1'"
 
-#: computermodel.cpp:87
+#: computermodel.cpp:91
 #, kde-format
 msgid "Show KRunner"
 msgstr "Prikaži KRunner"
 
-#: computermodel.cpp:91
+#: computermodel.cpp:95
 #, kde-format
 msgid "Search, calculate, or run a command"
 msgstr "Išči, izračunaj ali zaženi ukaz"
 
-#: computermodel.cpp:142
+#: computermodel.cpp:146
 #, kde-format
 msgid "Computer"
 msgstr "Računalnik"
 
 #. i18n.
-#: kastatsfavoritesmodel.cpp:537 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
+#: kastatsfavoritesmodel.cpp:557 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
 #, kde-format
 msgid "Favorites"
 msgstr "Priljubljene"
 
-#: recentusagemodel.cpp:156
+#: qml/FormEntries/AppNameFormatEntry.qml:20
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Show applications as:"
+msgstr "Pokaži aplikacije kot:"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:25
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Name only"
+msgstr "Samo ime"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:26
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Description only"
+msgstr "Samo opis"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:27
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Name (Description)"
+msgstr "Ime (Opis)"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:28
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Description (Name)"
+msgstr "Opis (Ime)"
+
+#: qml/FormEntries/HighlightNewEntry.qml:22
+#, kde-format
+msgctxt "@option:check"
+msgid "Highlight newly-installed applications"
+msgstr "Označi na novo nameščene aplikacije"
+
+#: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
+#, kde-format
+msgctxt "@label prefix for icon-only button"
+msgid "Icon:"
+msgstr "Ikona:"
+
+#: qml/FormEntries/MenuLabelEntry.qml:24
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Text label:"
+msgstr "Besedilna oznaka:"
+
+#: qml/FormEntries/MenuLabelEntry.qml:29
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Type here to add a text label"
+msgstr "Tukaj vnesite besedilo za oznako"
+
+#: qml/FormEntries/MenuLabelEntry.qml:36
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset menu label"
+msgstr "Ponastavi oznako menija"
+
+#: qml/FormEntries/MenuLabelEntry.qml:43
+#, kde-format
+msgctxt "@info"
+msgid "A text label cannot be set when the Panel is vertical."
+msgstr ""
+"Besedilne oznake ni mogoče nastaviti, ko je plošča postavljena navpično."
+
+#: qml/FormEntries/SortEntry.qml:22
+#, kde-format
+msgctxt "@option:check"
+msgid "Sort applications alphabetically"
+msgstr "Razvrsti aplikacije po abecedi"
+
+#: qml/FormEntries/SortEntry.qml:27
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This doesn't affect how applications are sorted in either search results or "
+"the favorites page."
+msgstr ""
+"To ne vpliva na razvrščanje aplikacij, bodisi v rezultatih iskanja bodisi na "
+"strani s priljubljenimi vsebinami."
+
+#: qml/IconButton.qml:41
+#, kde-format
+msgctxt "@action:button %1 is widget name"
+msgid "Change %1's icon"
+msgstr "Spremeni ikono za %1"
+
+#: qml/IconButton.qml:42
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Current icon is %1. Click to open menu to change the current icon or reset "
+"to the default icon."
+msgstr ""
+"Trenutna ikona je %1. Kliknite za odpiranje menija, v katerem lahko "
+"spremenite trenutno ikono ali jo ponastavite na privzeto ikono."
+
+#: qml/IconButton.qml:46
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Icon name is \"%1\""
+msgstr "Ime ikone je \"%1\""
+
+#: qml/IconButton.qml:113
+#, kde-format
+msgctxt "@item:inmenu Open icon chooser dialog"
+msgid "Choose…"
+msgstr "Izberite…"
+
+#: qml/IconButton.qml:115
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Choose an icon for %1"
+msgstr "Izberi ikono za %1"
+
+#: qml/IconButton.qml:119
+#, kde-format
+msgctxt "@item:inmenu Reset icon to default"
+msgid "Reset to default icon"
+msgstr "Ponastavi na privzeto ikono"
+
+#: qml/IconButton.qml:125
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove icon"
+msgstr "Odstrani ikono"
+
+#: recentusagemodel.cpp:143
 #, kde-format
 msgid "Recently Used"
 msgstr "Nedavno uporabljeno"
 
-#: recentusagemodel.cpp:160
+#: recentusagemodel.cpp:147
 #, kde-format
 msgid "Places"
 msgstr "Mesta"
 
-#: recentusagemodel.cpp:163 recentusagemodel.cpp:330
+#: recentusagemodel.cpp:150 recentusagemodel.cpp:320
 #, kde-format
 msgid "Files"
 msgstr "Datoteke"
 
-#: recentusagemodel.cpp:263
+#: recentusagemodel.cpp:250
 #, kde-format
 msgid "Forget Application"
 msgstr "Pozabi program"
 
-#: recentusagemodel.cpp:328
+#: recentusagemodel.cpp:318
 #, kde-format
 msgid "Folders"
 msgstr "Mape"
 
-#: recentusagemodel.cpp:375
+#: recentusagemodel.cpp:365
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "Odpri vsebovano mapo"
 
-#: recentusagemodel.cpp:380
+#: recentusagemodel.cpp:370
 #, kde-format
 msgid "Forget Folder"
 msgstr "Pozabi mapo"
 
-#: recentusagemodel.cpp:380
+#: recentusagemodel.cpp:370
 #, kde-format
 msgid "Forget File"
 msgstr "Pozabi datoteko"
 
-#: recentusagemodel.cpp:526
+#: recentusagemodel.cpp:516
 #, kde-format
 msgid "Forget All"
 msgstr "Pozabi vse"
 
-#: recentusagemodel.cpp:528
+#: recentusagemodel.cpp:518
 #, kde-format
 msgid "Forget All Applications"
 msgstr "Pozabi vse programe"
 
-#: recentusagemodel.cpp:530
+#: recentusagemodel.cpp:520
 #, kde-format
 msgid "Forget All Folders"
 msgstr "Pozabi vse mape"
 
-#: recentusagemodel.cpp:533
+#: recentusagemodel.cpp:523
 #, kde-format
 msgid "Forget All Files"
 msgstr "Pozabi vse datoteke"
@@ -363,41 +492,14 @@ msgstr "Sistemska dejanja"
 #~ msgid "Show In Favorites"
 #~ msgstr "Pokaži v priljubljenih"
 
-#~ msgid "Icon:"
-#~ msgstr "Ikona:"
-
-#~ msgctxt "@item:inmenu Open icon chooser dialog"
-#~ msgid "Choose..."
-#~ msgstr "Izberi ..."
-
 #~ msgctxt "@item:inmenu Reset icon to default"
 #~ msgid "Clear Icon"
 #~ msgstr "Počisti ikono"
-
-#~ msgid "Show applications as:"
-#~ msgstr "Pokaži programe kot:"
-
-#~ msgid "Name only"
-#~ msgstr "Samo ime"
-
-#~ msgid "Description only"
-#~ msgstr "Samo opis"
-
-#~ msgid "Name (Description)"
-#~ msgstr "Ime (Opis)"
-
-#~ msgid "Description (Name)"
-#~ msgstr "Opis (Ime)"
 
 #, fuzzy
 #~| msgid "Behavior"
 #~ msgid "Behavior:"
 #~ msgstr "Obnašanje"
-
-#, fuzzy
-#~| msgid "Sort alphabetically"
-#~ msgid "Sort applications alphabetically"
-#~ msgstr "Razvrsti po abecedi"
 
 #, fuzzy
 #~| msgid "Flatten menu to a single level"
@@ -413,11 +515,6 @@ msgstr "Sistemska dejanja"
 #~| msgid "Recent Applications"
 #~ msgid "Recent applications"
 #~ msgstr "Nedavni programi"
-
-#, fuzzy
-#~| msgid "Often Used Applications"
-#~ msgid "Often used applications"
-#~ msgstr "Pogosto uporabljeni programi"
 
 #, fuzzy
 #~| msgid "Recent documents:"
@@ -526,9 +623,6 @@ msgstr "Sistemska dejanja"
 
 #~ msgid "Use custom image:"
 #~ msgstr "Uporabi sliko po meri:"
-
-#~ msgid "Choose an image"
-#~ msgstr "Izberi sliko"
 
 #~ msgid "Image Files (*.png *.jpg *.jpeg *.bmp *.svg *.svgz)"
 #~ msgstr "Datoteke s sliko (*.png *.jpg *.jpeg *.bmp *.svg *.svgz)"

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-06 00:45+0000\n"
+"POT-Creation-Date: 2026-11-29 10:57+0000\n"
 "PO-Revision-Date: 2026-01-18 20:24+0100\n"
 "Last-Translator: Martin Hansen <mh306602@gmail.com>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -22,71 +22,113 @@ msgstr ""
 #: kcm.cpp:64
 #, kde-format
 msgid "Toggle do not disturb"
-msgstr "Slå av/på «Ikke forstyrr»"
+msgstr "Slå på/av «Ikke forstyrr»"
 
 #: sourcesmodel.cpp:404
 #, kde-format
 msgid "Other Applications"
 msgstr "Andre programmer"
 
-#: ui/ApplicationConfiguration.qml:105
-#, kde-format
+#: ui/ApplicationConfiguration.qml:106
+#, fuzzy, kde-format
+#| msgid "Show popups"
+msgctxt "@option:check"
 msgid "Show popups"
 msgstr "Vis sprettoppvinduer"
 
-#: ui/ApplicationConfiguration.qml:119
-#, kde-format
+#: ui/ApplicationConfiguration.qml:120
+#, fuzzy, kde-format
+#| msgid "Show in do not disturb mode"
+msgctxt "@option:check"
 msgid "Show in do not disturb mode"
 msgstr "Vis under «Ikke forstyrr»"
 
-#: ui/ApplicationConfiguration.qml:132 ui/main.qml:208
-#, kde-format
+#: ui/ApplicationConfiguration.qml:133
+#, fuzzy, kde-format
+#| msgid "Show in history"
+msgctxt "@option:check"
 msgid "Show in history"
 msgstr "Vis i historikken"
 
-#: ui/ApplicationConfiguration.qml:143
-#, kde-format
+#: ui/ApplicationConfiguration.qml:145
+#, fuzzy, kde-format
+#| msgid "Show notification badges"
+msgctxt "@option:check"
 msgid "Show notification badges"
 msgstr "Vis varslingsikon"
 
-#: ui/ApplicationConfiguration.qml:180
+#: ui/ApplicationConfiguration.qml:184
 #, kde-format
 msgctxt "@title:table Configure individual notification events in an app"
 msgid "Configure Events"
 msgstr "Sett opp hendelser"
 
-#: ui/ApplicationConfiguration.qml:188
-#, kde-format
+#: ui/ApplicationConfiguration.qml:192
+#, fuzzy, kde-format
+#| msgid ""
+#| "This application does not support configuring notifications on a per-"
+#| "event basis"
+msgctxt "@info PlaceholderMessage if no events are registered"
 msgid ""
 "This application does not support configuring notifications on a per-event "
 "basis"
 msgstr "Programmet støtter ikke oppsett av varslinger per hendelse."
 
-#: ui/ApplicationConfiguration.qml:282
+#: ui/ApplicationConfiguration.qml:254
 #, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will be shown as a popup"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:254
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will not be shown as a popup"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will play a sound"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will not play a sound"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:310
+#, fuzzy, kde-format
+#| msgid "Show a message in a pop-up"
+msgctxt "option:check"
 msgid "Show a message in a pop-up"
 msgstr "Vis melding i sprettoppvindu"
 
-#: ui/ApplicationConfiguration.qml:291
-#, kde-format
+#: ui/ApplicationConfiguration.qml:319
+#, fuzzy, kde-format
+#| msgid "Play a sound"
+msgctxt "@option:check"
 msgid "Play a sound"
 msgstr "Spill av en lyd"
 
-#: ui/ApplicationConfiguration.qml:302
+#: ui/ApplicationConfiguration.qml:330
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound"
 msgstr "Forhåndsvis lyd"
 
-#: ui/ApplicationConfiguration.qml:328
+#: ui/ApplicationConfiguration.qml:356
 #, kde-format
 msgctxt "Reset the notification sound to a default one"
 msgid "Reset"
 msgstr "Tilbakestill"
 
-#: ui/ApplicationConfiguration.qml:340
-#, kde-format
-msgid "Choose sound file"
+#: ui/ApplicationConfiguration.qml:368
+#, fuzzy, kde-format
+#| msgid "Choose sound file"
+msgctxt "@action:button opens file dialog"
+msgid "Choose sound file…"
 msgstr "Velg en lydfil"
 
 #: ui/main.qml:47
@@ -102,7 +144,12 @@ msgid "Configure for Applications…"
 msgstr "Sett opp for programmer …"
 
 #: ui/main.qml:96
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Could not find a 'Notifications' widget, which is required for displaying "
+#| "notifications. Make sure that it is enabled either in your System Tray or "
+#| "as a standalone widget."
+msgctxt "@info:usagetip Inline message"
 msgid ""
 "Could not find a 'Notifications' widget, which is required for displaying "
 "notifications. Make sure that it is enabled either in your System Tray or as "
@@ -118,8 +165,12 @@ msgctxt "Vendor and product name"
 msgid "Notifications are currently provided by '%1 %2' instead of Plasma."
 msgstr "Varslinger er håndtert av «%1 %2» og ikke av Plasma."
 
-#: ui/main.qml:111
-#, kde-format
+#: ui/main.qml:112
+#, fuzzy, kde-format
+#| msgid "Notifications are currently not provided by Plasma."
+msgctxt ""
+"@info:status InlineMessage another notification provider is running but we "
+"don't have info which one"
 msgid "Notifications are currently not provided by Plasma."
 msgstr "Varslinger er ikke håndtert av Plasma."
 
@@ -129,19 +180,19 @@ msgctxt "@title:group"
 msgid "Do Not Disturb mode"
 msgstr "«Ikke forstyrr»-modus"
 
-#: ui/main.qml:131
+#: ui/main.qml:128
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
 msgid "Enable automatically:"
 msgstr "Slå på automatisk:"
 
-#: ui/main.qml:132
+#: ui/main.qml:130
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
 msgid "When screens are mirrored"
 msgstr "Ved skjermgjenspeiling"
 
-#: ui/main.qml:144
+#: ui/main.qml:143
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode during screen sharing"
 msgid "During screen sharing"
@@ -159,41 +210,56 @@ msgstr "Mens et fullskjermprogram er i fokus"
 #, kde-format
 msgctxt "Keyboard shortcut to turn Do Not Disturb mode on and off"
 msgid "Manually toggle with shortcut:"
-msgstr "Slå av/på med hurtigtast:"
+msgstr "Slå på/av med hurtigtast:"
 
-#: ui/main.qml:177
+#: ui/main.qml:179
 #, kde-format
 msgctxt "@title:group"
 msgid "Visibility conditions"
 msgstr "Synlighetsforhold"
 
-#: ui/main.qml:182
-#, kde-format
+#: ui/main.qml:181
+#, fuzzy, kde-format
+#| msgid "Critical notifications:"
+msgctxt "@option:check prefix, completes … Show in Do Not Disturb mode"
 msgid "Critical notifications:"
 msgstr "Kritiske varslinger:"
 
 #: ui/main.qml:183
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Show in Do Not Disturb mode"
+msgctxt "@option:check for Critical notifications"
 msgid "Show in Do Not Disturb mode"
 msgstr "Vis under «Ikke forstyrr»"
 
 #: ui/main.qml:195
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Low priority notifications:"
+msgctxt "@title:group"
 msgid "Low priority notifications:"
 msgstr "Lavprioritets-varslinger:"
 
-#: ui/main.qml:196
-#, kde-format
+#: ui/main.qml:197
+#, fuzzy, kde-format
+#| msgid "Show popup"
+msgctxt "option:check for low priority notifications"
 msgid "Show popup"
 msgstr "Vis sprettopp"
 
-#: ui/main.qml:225
+#: ui/main.qml:210
+#, fuzzy, kde-format
+#| msgid "Show in history"
+msgctxt "option:check for low priority notifications"
+msgid "Show in history"
+msgstr "Vis i historikken"
+
+#: ui/main.qml:223
 #, kde-format
 msgctxt "@title:group As in: 'notification popups'"
 msgid "Popups"
 msgstr "Sprettopp-vindu"
 
-#: ui/main.qml:231
+#: ui/main.qml:229
 #, kde-format
 msgctxt "@label"
 msgid "Location:"
@@ -205,62 +271,73 @@ msgctxt "Popup position near notification plasmoid"
 msgid "Near notification icon"
 msgstr "Nært varslingsikonet"
 
-#: ui/main.qml:269
+#: ui/main.qml:270
 #, kde-format
 msgctxt "@action:button choose custom notification position"
 msgid "Choose…"
 msgstr "Velg …"
 
-#: ui/main.qml:278 ui/main.qml:294
+#: ui/main.qml:279 ui/main.qml:295
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"
 msgstr[0] "%1 sekund"
 msgstr[1] "%1 sekunder"
 
-#: ui/main.qml:283
+#: ui/main.qml:282
 #, kde-format
 msgctxt "Part of a sentence like, 'Hide popup after n seconds'"
 msgid "Hide after:"
 msgstr "Skjul etter:"
 
-#: ui/main.qml:306
+#: ui/main.qml:308
 #, kde-format
 msgctxt ""
 "@option:check Show progress bar on notifications indicating when it will hide"
 msgid "Show timeout indicator"
 msgstr "Vis tidsavbruddindikator"
 
-#: ui/main.qml:318
+#: ui/main.qml:321
 #, kde-format
 msgctxt "@title:group"
 msgid "Additional feedback"
 msgstr "Flere tilbakemeldinger"
 
-#: ui/main.qml:324
-#, kde-format
-msgctxt "Show application jobs in notification widget"
-msgid "Show in notifications"
-msgstr "Vis i varslinger"
-
-#: ui/main.qml:325
-#, kde-format
+#: ui/main.qml:323
+#, fuzzy, kde-format
+#| msgid "Application progress:"
+msgctxt "@title:group:"
 msgid "Application progress:"
 msgstr "Programfremdrift:"
 
-#: ui/main.qml:339
-#, kde-format
-msgctxt "Keep application job popup open for entire duration of job"
+#: ui/main.qml:326
+#, fuzzy, kde-format
+#| msgctxt "Show application jobs in notification widget"
+#| msgid "Show in notifications"
+msgctxt "@option:check Show application jobs in notification widget"
+msgid "Show in notifications"
+msgstr "Vis i varslinger"
+
+#: ui/main.qml:340
+#, fuzzy, kde-format
+#| msgctxt "Keep application job popup open for entire duration of job"
+#| msgid "Keep popup open during progress"
+msgctxt ""
+"@option:check Keep application job popup open for entire duration of job"
 msgid "Keep popup open during progress"
 msgstr "Hold sprettoppvinduet oppe ved fremdrift"
 
 #: ui/main.qml:352
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Notification badges:"
+msgctxt "@option:check prefix, completes …Show in task manager"
 msgid "Notification badges:"
 msgstr "Varslingsikon:"
 
-#: ui/main.qml:353
-#, kde-format
+#: ui/main.qml:354
+#, fuzzy, kde-format
+#| msgid "Show in task manager"
+msgctxt "@option:check completes Notification badges: …"
 msgid "Show in task manager"
 msgstr "Vis i oppgavebehandler"
 

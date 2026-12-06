@@ -98,7 +98,7 @@ auto makeScores(const auto &notNormalizedString, const auto &queryList) {
     ScoreCards cards;
     for (const auto &queryItem : queryList) {
         constexpr auto maxDistance = 1;
-        const auto bitap = Bitap::bitap(string, queryItem, maxDistance);
+        const auto bitap = Bitap::bitap(string, QStringView(queryItem).left(Bitap::MaxLength), maxDistance);
         if (!bitap) {
             // One of the query items didn't match. This means the entire query is not a match
             return ScoreCards{};
@@ -398,12 +398,12 @@ private:
                 continue; // Skip services that are not part of the test.
             }
 
-            KRunner::QueryMatch match(m_runner);
             auto score = fuzzyScore(service);
             if (!score || disqualify(service)) {
                 continue;
             }
 
+            KRunner::QueryMatch match(m_runner);
             setupMatch(service, match);
             match.setCategoryRelevance(score->categoryRelevance);
             match.setRelevance(score->value);

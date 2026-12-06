@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-06 00:45+0000\n"
-"PO-Revision-Date: 2026-01-13 11:58+0100\n"
+"POT-Creation-Date: 2026-11-29 10:57+0000\n"
+"PO-Revision-Date: 2026-11-30 09:46+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kcm.cpp:64
 #, kde-format
@@ -28,65 +28,97 @@ msgstr "Preklop ne moti"
 msgid "Other Applications"
 msgstr "Ostale aplikacije"
 
-#: ui/ApplicationConfiguration.qml:105
+#: ui/ApplicationConfiguration.qml:106
 #, kde-format
+msgctxt "@option:check"
 msgid "Show popups"
 msgstr "Kaži pojavna okna"
 
-#: ui/ApplicationConfiguration.qml:119
+#: ui/ApplicationConfiguration.qml:120
 #, kde-format
+msgctxt "@option:check"
 msgid "Show in do not disturb mode"
 msgstr "Kaži v načinu ne moti"
 
-#: ui/ApplicationConfiguration.qml:132 ui/main.qml:208
+#: ui/ApplicationConfiguration.qml:133
 #, kde-format
+msgctxt "@option:check"
 msgid "Show in history"
 msgstr "Kaži v zgodovini"
 
-#: ui/ApplicationConfiguration.qml:143
+#: ui/ApplicationConfiguration.qml:145
 #, kde-format
+msgctxt "@option:check"
 msgid "Show notification badges"
 msgstr "Kaži značke z obvestili"
 
-#: ui/ApplicationConfiguration.qml:180
+#: ui/ApplicationConfiguration.qml:184
 #, kde-format
 msgctxt "@title:table Configure individual notification events in an app"
 msgid "Configure Events"
 msgstr "Nastavi dogodke"
 
-#: ui/ApplicationConfiguration.qml:188
+#: ui/ApplicationConfiguration.qml:192
 #, kde-format
+msgctxt "@info PlaceholderMessage if no events are registered"
 msgid ""
 "This application does not support configuring notifications on a per-event "
 "basis"
-msgstr "Ta aplikacija ne podpira nastavitev obvestila na osnovi dogodka"
+msgstr "Ta aplikacija ne podpira nastavitev obvestil na osnovi dogodka"
 
-#: ui/ApplicationConfiguration.qml:282
+#: ui/ApplicationConfiguration.qml:254
 #, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will be shown as a popup"
+msgstr "To obvestilo bo prikazano kot pojavno okno"
+
+#: ui/ApplicationConfiguration.qml:254
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will not be shown as a popup"
+msgstr "To obvestilo ne bo prikazano kot pojavno okno"
+
+#: ui/ApplicationConfiguration.qml:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will play a sound"
+msgstr "To obvestilo bo predvajalo zvok"
+
+#: ui/ApplicationConfiguration.qml:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will not play a sound"
+msgstr "To obvestilo ne bo predvajalo zvoka"
+
+#: ui/ApplicationConfiguration.qml:310
+#, kde-format
+msgctxt "option:check"
 msgid "Show a message in a pop-up"
 msgstr "Pokaži sporočilo v pojavnem oknu"
 
-#: ui/ApplicationConfiguration.qml:291
+#: ui/ApplicationConfiguration.qml:319
 #, kde-format
+msgctxt "@option:check"
 msgid "Play a sound"
 msgstr "Predvajaj zvok"
 
-#: ui/ApplicationConfiguration.qml:302
+#: ui/ApplicationConfiguration.qml:330
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound"
 msgstr "Predogled zvoka"
 
-#: ui/ApplicationConfiguration.qml:328
+#: ui/ApplicationConfiguration.qml:356
 #, kde-format
 msgctxt "Reset the notification sound to a default one"
 msgid "Reset"
 msgstr "Ponovno nastavi"
 
-#: ui/ApplicationConfiguration.qml:340
+#: ui/ApplicationConfiguration.qml:368
 #, kde-format
-msgid "Choose sound file"
-msgstr "Izberi datoteko zvoka"
+msgctxt "@action:button opens file dialog"
+msgid "Choose sound file…"
+msgstr "Izberi zvočno datoteko…"
 
 #: ui/main.qml:47
 #, kde-format
@@ -102,14 +134,15 @@ msgstr "Konfiguriraj za aplikacije…"
 
 #: ui/main.qml:96
 #, kde-format
+msgctxt "@info:usagetip Inline message"
 msgid ""
 "Could not find a 'Notifications' widget, which is required for displaying "
 "notifications. Make sure that it is enabled either in your System Tray or as "
 "a standalone widget."
 msgstr ""
-"Ni bilo mogoče najti gradnika 'Obvestila', ki je potreben za prikaz "
-"obvestila. Poskrbite, da je omogočen bodisi v sistemskem pladnju ali kot "
-"samostojni gradnik."
+"Ni bilo mogoče najti gradnika 'Obvestila', ki je potreben za prikazovanje "
+"obvestil. Prepričajte se, da je omogočen – bodisi v sistemskem pladnju "
+"bodisi kot samostojen gradnik."
 
 #: ui/main.qml:107
 #, kde-format
@@ -117,8 +150,11 @@ msgctxt "Vendor and product name"
 msgid "Notifications are currently provided by '%1 %2' instead of Plasma."
 msgstr "Trenutno obvestila namesto Plasme nudi '%1 %2'."
 
-#: ui/main.qml:111
+#: ui/main.qml:112
 #, kde-format
+msgctxt ""
+"@info:status InlineMessage another notification provider is running but we "
+"don't have info which one"
 msgid "Notifications are currently not provided by Plasma."
 msgstr "Obvestil trenutno ne zagotavlja Plasma."
 
@@ -128,19 +164,19 @@ msgctxt "@title:group"
 msgid "Do Not Disturb mode"
 msgstr "Način 'Ne moti'"
 
-#: ui/main.qml:131
+#: ui/main.qml:128
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
 msgid "Enable automatically:"
 msgstr "Omogoči samodejno:"
 
-#: ui/main.qml:132
+#: ui/main.qml:130
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
 msgid "When screens are mirrored"
 msgstr "Kadar so zasloni zrcaljeni"
 
-#: ui/main.qml:144
+#: ui/main.qml:143
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode during screen sharing"
 msgid "During screen sharing"
@@ -160,39 +196,49 @@ msgctxt "Keyboard shortcut to turn Do Not Disturb mode on and off"
 msgid "Manually toggle with shortcut:"
 msgstr "Ročno preklopi z bližnjico:"
 
-#: ui/main.qml:177
+#: ui/main.qml:179
 #, kde-format
 msgctxt "@title:group"
 msgid "Visibility conditions"
 msgstr "Pogoji vidnosti"
 
-#: ui/main.qml:182
+#: ui/main.qml:181
 #, kde-format
+msgctxt "@option:check prefix, completes … Show in Do Not Disturb mode"
 msgid "Critical notifications:"
 msgstr "Kritična obvestila:"
 
 #: ui/main.qml:183
 #, kde-format
+msgctxt "@option:check for Critical notifications"
 msgid "Show in Do Not Disturb mode"
-msgstr "Kaži v načinu Ne moti"
+msgstr "Prikazuj v načinu Ne moti"
 
 #: ui/main.qml:195
 #, kde-format
+msgctxt "@title:group"
 msgid "Low priority notifications:"
 msgstr "Obvestila z nizko prioriteto:"
 
-#: ui/main.qml:196
+#: ui/main.qml:197
 #, kde-format
+msgctxt "option:check for low priority notifications"
 msgid "Show popup"
 msgstr "Pokaži pojavno okno"
 
-#: ui/main.qml:225
+#: ui/main.qml:210
+#, kde-format
+msgctxt "option:check for low priority notifications"
+msgid "Show in history"
+msgstr "Prikazuj v zgodovini"
+
+#: ui/main.qml:223
 #, kde-format
 msgctxt "@title:group As in: 'notification popups'"
 msgid "Popups"
 msgstr "Pojavna okna"
 
-#: ui/main.qml:231
+#: ui/main.qml:229
 #, kde-format
 msgctxt "@label"
 msgid "Location:"
@@ -204,13 +250,13 @@ msgctxt "Popup position near notification plasmoid"
 msgid "Near notification icon"
 msgstr "Blizu ikone obvestila"
 
-#: ui/main.qml:269
+#: ui/main.qml:270
 #, kde-format
 msgctxt "@action:button choose custom notification position"
 msgid "Choose…"
 msgstr "Izberite…"
 
-#: ui/main.qml:278 ui/main.qml:294
+#: ui/main.qml:279 ui/main.qml:295
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"
@@ -219,49 +265,53 @@ msgstr[1] "%1 sekundi"
 msgstr[2] "%1 sekunde"
 msgstr[3] "%1 sekund"
 
-#: ui/main.qml:283
+#: ui/main.qml:282
 #, kde-format
 msgctxt "Part of a sentence like, 'Hide popup after n seconds'"
 msgid "Hide after:"
 msgstr "Skrij po:"
 
-#: ui/main.qml:306
+#: ui/main.qml:308
 #, kde-format
 msgctxt ""
 "@option:check Show progress bar on notifications indicating when it will hide"
 msgid "Show timeout indicator"
 msgstr "Prikazuj indikator časovne omejitve"
 
-#: ui/main.qml:318
+#: ui/main.qml:321
 #, kde-format
 msgctxt "@title:group"
 msgid "Additional feedback"
 msgstr "Dodatni povratni vpliv"
 
-#: ui/main.qml:324
+#: ui/main.qml:323
 #, kde-format
-msgctxt "Show application jobs in notification widget"
-msgid "Show in notifications"
-msgstr "Prikazuj med obvestili"
-
-#: ui/main.qml:325
-#, kde-format
+msgctxt "@title:group:"
 msgid "Application progress:"
 msgstr "Napredek aplikacije:"
 
-#: ui/main.qml:339
+#: ui/main.qml:326
 #, kde-format
-msgctxt "Keep application job popup open for entire duration of job"
+msgctxt "@option:check Show application jobs in notification widget"
+msgid "Show in notifications"
+msgstr "Prikazuj med obvestili"
+
+#: ui/main.qml:340
+#, kde-format
+msgctxt ""
+"@option:check Keep application job popup open for entire duration of job"
 msgid "Keep popup open during progress"
 msgstr "Vzdržuj odprto pojavno okno med napredovanjem"
 
 #: ui/main.qml:352
 #, kde-format
+msgctxt "@option:check prefix, completes …Show in task manager"
 msgid "Notification badges:"
 msgstr "Značke z obvestili:"
 
-#: ui/main.qml:353
+#: ui/main.qml:354
 #, kde-format
+msgctxt "@option:check completes Notification badges: …"
 msgid "Show in task manager"
 msgstr "Prikazuj v upravljalniku opravil"
 

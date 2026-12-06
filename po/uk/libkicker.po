@@ -3,13 +3,13 @@
 # This file is distributed under the license LGPL version 2.1 or
 # version 3 or later versions approved by the membership of KDE e.V.
 #
-# Yuri Chornoivan <yurchor@ukr.net>, 2014, 2015, 2016, 2017, 2019, 2020, 2021, 2024, 2025, 2026.
+# SPDX-FileCopyrightText: 2014, 2015, 2016, 2017, 2019, 2020, 2021, 2024, 2025, 2026 Yuri Chornoivan <yurchor@ukr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: libkicker\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-06 00:47+0000\n"
-"PO-Revision-Date: 2026-04-23 14:13+0300\n"
+"POT-Creation-Date: 2026-12-04 13:04+0000\n"
+"PO-Revision-Date: 2026-12-03 09:35+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Lokalize 23.04.3\n"
+"X-Generator: Lokalize 25.12.1\n"
 
 #: actionlist.cpp:93
 #, kde-format
@@ -60,31 +60,31 @@ msgstr "Спорожнити список нещодавніх файлів"
 msgid "Edit Application…"
 msgstr "Змінити запис програми…"
 
-#: actionlist.cpp:425
+#: actionlist.cpp:466
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
 msgstr "Вилучити додатки або керувати ними…"
 
-#: appentry.cpp:410
+#: appentry.cpp:420
 #, kde-format
 msgid "Hide Application"
 msgstr "Приховати програму"
 
-#: appentry.cpp:472
+#: appentry.cpp:482
 #, kde-format
 msgctxt "App name (Comment or Generic name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appentry.cpp:474
+#: appentry.cpp:484
 #, kde-format
 msgctxt "Generic name (App name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:93 computermodel.cpp:220
-#: recentusagemodel.cpp:158 recentusagemodel.cpp:229
+#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:97 computermodel.cpp:224
+#: recentusagemodel.cpp:145 recentusagemodel.cpp:216
 #, kde-format
 msgid "Applications"
 msgstr "Програми"
@@ -99,83 +99,211 @@ msgstr "Скасувати приховування програм у цьому
 msgid "Unhide Applications in '%1'"
 msgstr "Скасувати приховування програм у «%1»"
 
-#: computermodel.cpp:87
+#: computermodel.cpp:91
 #, kde-format
 msgid "Show KRunner"
 msgstr "Показати KRunner"
 
-#: computermodel.cpp:91
+#: computermodel.cpp:95
 #, kde-format
 msgid "Search, calculate, or run a command"
 msgstr "Пошук, обчислення або виконання команди"
 
-#: computermodel.cpp:142
+#: computermodel.cpp:146
 #, kde-format
 msgid "Computer"
 msgstr "Комп’ютер"
 
 #. i18n.
-#: kastatsfavoritesmodel.cpp:537 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
+#: kastatsfavoritesmodel.cpp:557 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
 #, kde-format
 msgid "Favorites"
 msgstr "Улюблене"
 
-#: recentusagemodel.cpp:156
+#: qml/FormEntries/AppNameFormatEntry.qml:20
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Show applications as:"
+msgstr "Показ програм:"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:25
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Name only"
+msgstr "лише назви"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:26
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Description only"
+msgstr "лише описи"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:27
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Name (Description)"
+msgstr "назва (опис)"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:28
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Description (Name)"
+msgstr "опис (назва)"
+
+#: qml/FormEntries/HighlightNewEntry.qml:22
+#, kde-format
+msgctxt "@option:check"
+msgid "Highlight newly-installed applications"
+msgstr "Підсвічувати нововстановлені програми"
+
+#: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
+#, kde-format
+msgctxt "@label prefix for icon-only button"
+msgid "Icon:"
+msgstr "Піктограма:"
+
+#: qml/FormEntries/MenuLabelEntry.qml:24
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Text label:"
+msgstr "Текстова мітка:"
+
+#: qml/FormEntries/MenuLabelEntry.qml:29
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Type here to add a text label"
+msgstr "Тут ви можете додати текстову мітку"
+
+#: qml/FormEntries/MenuLabelEntry.qml:36
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset menu label"
+msgstr "Відновити мітку меню"
+
+#: qml/FormEntries/MenuLabelEntry.qml:43
+#, kde-format
+msgctxt "@info"
+msgid "A text label cannot be set when the Panel is vertical."
+msgstr "Не можна встановлювати текстову мітку, якщо панель є вертикальною."
+
+#: qml/FormEntries/SortEntry.qml:22
+#, kde-format
+msgctxt "@option:check"
+msgid "Sort applications alphabetically"
+msgstr "Впорядкувати програми за абеткою"
+
+#: qml/FormEntries/SortEntry.qml:27
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This doesn't affect how applications are sorted in either search results or "
+"the favorites page."
+msgstr ""
+"Це не стосуватимуться упорядковування програм у результатах пошуку або на "
+"сторінці улюблених програм."
+
+#: qml/IconButton.qml:41
+#, kde-format
+msgctxt "@action:button %1 is widget name"
+msgid "Change %1's icon"
+msgstr "Змінити піктограму %1"
+
+#: qml/IconButton.qml:42
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Current icon is %1. Click to open menu to change the current icon or reset "
+"to the default icon."
+msgstr ""
+"Поточною піктограмою є %1. Натисніть, щоб відкрити меню для зміни поточної "
+"піктограми або відновлення типової піктограми."
+
+#: qml/IconButton.qml:46
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Icon name is \"%1\""
+msgstr "Назвою піктограми є «%1»"
+
+#: qml/IconButton.qml:113
+#, kde-format
+msgctxt "@item:inmenu Open icon chooser dialog"
+msgid "Choose…"
+msgstr "Вибрати…"
+
+#: qml/IconButton.qml:115
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Choose an icon for %1"
+msgstr "Вибрати піктограму для %1"
+
+#: qml/IconButton.qml:119
+#, kde-format
+msgctxt "@item:inmenu Reset icon to default"
+msgid "Reset to default icon"
+msgstr "Відновити типову піктограму"
+
+#: qml/IconButton.qml:125
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove icon"
+msgstr "Вилучити піктограму"
+
+#: recentusagemodel.cpp:143
 #, kde-format
 msgid "Recently Used"
 msgstr "Недавно використані"
 
-#: recentusagemodel.cpp:160
+#: recentusagemodel.cpp:147
 #, kde-format
 msgid "Places"
 msgstr "Місця"
 
-#: recentusagemodel.cpp:163 recentusagemodel.cpp:330
+#: recentusagemodel.cpp:150 recentusagemodel.cpp:320
 #, kde-format
 msgid "Files"
 msgstr "Файли"
 
-#: recentusagemodel.cpp:263
+#: recentusagemodel.cpp:250
 #, kde-format
 msgid "Forget Application"
 msgstr "Забути про програму"
 
-#: recentusagemodel.cpp:328
+#: recentusagemodel.cpp:318
 #, kde-format
 msgid "Folders"
 msgstr "Теки"
 
-#: recentusagemodel.cpp:375
+#: recentusagemodel.cpp:365
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "Відкрити теку, яка містить дані"
 
-#: recentusagemodel.cpp:380
+#: recentusagemodel.cpp:370
 #, kde-format
 msgid "Forget Folder"
 msgstr "Забути про теку"
 
-#: recentusagemodel.cpp:380
+#: recentusagemodel.cpp:370
 #, kde-format
 msgid "Forget File"
 msgstr "Забути про файл"
 
-#: recentusagemodel.cpp:526
+#: recentusagemodel.cpp:516
 #, kde-format
 msgid "Forget All"
 msgstr "Забути всі"
 
-#: recentusagemodel.cpp:528
+#: recentusagemodel.cpp:518
 #, kde-format
 msgid "Forget All Applications"
 msgstr "Забути про усі програми"
 
-#: recentusagemodel.cpp:530
+#: recentusagemodel.cpp:520
 #, kde-format
 msgid "Forget All Folders"
 msgstr "Забути про усі теки"
 
-#: recentusagemodel.cpp:533
+#: recentusagemodel.cpp:523
 #, kde-format
 msgid "Forget All Files"
 msgstr "Забути про усі файли"
@@ -363,37 +491,12 @@ msgstr "Системні дії"
 #~ msgid "Show In Favorites"
 #~ msgstr "Показати в «Улюбленому»"
 
-#~ msgid "Icon:"
-#~ msgstr "Піктограма:"
-
-#~ msgctxt "@item:inmenu Open icon chooser dialog"
-#~ msgid "Choose..."
-#~ msgstr "Вибрати…"
-
 #~ msgctxt "@item:inmenu Reset icon to default"
 #~ msgid "Clear Icon"
 #~ msgstr "Спорожнити піктограму"
 
-#~ msgid "Show applications as:"
-#~ msgstr "Показ програм:"
-
-#~ msgid "Name only"
-#~ msgstr "лише назви"
-
-#~ msgid "Description only"
-#~ msgstr "лише описи"
-
-#~ msgid "Name (Description)"
-#~ msgstr "назва (опис)"
-
-#~ msgid "Description (Name)"
-#~ msgstr "опис (назва)"
-
 #~ msgid "Behavior:"
 #~ msgstr "Поведінка:"
-
-#~ msgid "Sort applications alphabetically"
-#~ msgstr "Впорядкувати програми за абеткою"
 
 #~ msgid "Flatten sub-menus to a single level"
 #~ msgstr "Спрощення підменю до однорівневого"
@@ -403,9 +506,6 @@ msgstr "Системні дії"
 
 #~ msgid "Recent applications"
 #~ msgstr "Недавні програми"
-
-#~ msgid "Often used applications"
-#~ msgstr "Часто використовувані програми"
 
 #~ msgid "Recent documents"
 #~ msgstr "Недавні документи"
@@ -501,9 +601,6 @@ msgstr "Системні дії"
 
 #~ msgid "Use custom image:"
 #~ msgstr "Використовувати нетипове зображення:"
-
-#~ msgid "Choose an image"
-#~ msgstr "Виберіть зображення"
 
 #~ msgid "Image Files (*.png *.jpg *.jpeg *.bmp *.svg *.svgz)"
 #~ msgstr "файли зображень (*.png *.jpg *.jpeg *.bmp *.svg *.svgz)"

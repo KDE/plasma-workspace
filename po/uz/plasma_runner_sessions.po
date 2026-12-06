@@ -1,0 +1,128 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_runner_sessions\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-13 00:48+0000\n"
+"PO-Revision-Date: 2026-11-20 15:25+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: sessionrunner.cpp:22
+#, kde-format
+msgctxt ""
+"KRunner keywords (split by semicolons without whitespace) to log out of the "
+"session"
+msgid "logout;log out"
+msgstr "çiqiş;tizimdan çiqiş"
+
+#: sessionrunner.cpp:25
+#, kde-format
+msgid "Logs out, exiting the current desktop session"
+msgstr "Joriy iş stoli seansidan çiqadi"
+
+#: sessionrunner.cpp:29
+#, kde-format
+msgctxt ""
+"KRunner keywords (split by semicolons without whitespace) to shut down the "
+"computer"
+msgid "shutdown;shut down;power;poweroff;power off"
+msgstr "öçiriş;quvvat;öçir"
+
+#: sessionrunner.cpp:32
+#, kde-format
+msgid "Turns off the computer"
+msgstr "Kompyuterni öçiradi"
+
+#: sessionrunner.cpp:35
+#, kde-format
+msgctxt ""
+"KRunner keywords (split by semicolons without whitespace) to restart the "
+"computer"
+msgid "restart;reboot"
+msgstr "qayta işga tuşiriş;qayta yuklaş"
+
+#: sessionrunner.cpp:38
+#, kde-format
+msgid "Reboots the computer"
+msgstr "Kompyuterni qayta işga tuşiradi"
+
+#: sessionrunner.cpp:42
+#, kde-format
+msgctxt ""
+"KRunner keywords (split by semicolons without whitespace) to lock the screen"
+msgid "lock;lock screen"
+msgstr "qulflaş;ekranni qulflaş"
+
+#: sessionrunner.cpp:44
+#, kde-format
+msgid "Locks the current sessions and starts the screen saver"
+msgstr "Joriy seanslarni qulflaydi va ekran saqlovçini işga tuşiradi"
+
+#: sessionrunner.cpp:47
+#, kde-format
+msgctxt ""
+"KRunner keywords (split by semicolons without whitespace) to save the "
+"desktop session"
+msgid "save;save session"
+msgstr "saqlaş;seansni saqlaş"
+
+#: sessionrunner.cpp:50
+#, kde-format
+msgid "Saves the current session for session restoration"
+msgstr "Seansni qayta tiklaş uçun joriy seansni saqlaydi"
+
+#: sessionrunner.cpp:53
+#, kde-format
+msgctxt ""
+"KRunner keywords (split by semicolons without whitespace) to switch user "
+"sessions"
+msgid "switch user;new session"
+msgstr "foydalanuvçini almaştiriş;yangi seans"
+
+#: sessionrunner.cpp:56
+#, kde-format
+msgid "Switch to a session as a different user"
+msgstr "Boşqa foydalanuvçi sifatida seansga ötiş"
+
+#: sessionrunner.cpp:101
+#, kde-format
+msgctxt "log out command"
+msgid "Log Out"
+msgstr "Tizimdan çiqiş"
+
+#: sessionrunner.cpp:102
+#, kde-format
+msgctxt "turn off computer command"
+msgid "Shut Down"
+msgstr "Öçiriş"
+
+#: sessionrunner.cpp:103
+#, kde-format
+msgctxt "restart computer command"
+msgid "Restart"
+msgstr "Qayta işga tuşiriş"
+
+#: sessionrunner.cpp:104
+#, kde-format
+msgctxt "lock screen command"
+msgid "Lock"
+msgstr "Qulflaş"
+
+#: sessionrunner.cpp:105
+#, kde-format
+msgid "Save Session"
+msgstr "Seansni saqlaş"
+
+#: sessionrunner.cpp:106
+#, kde-format
+msgid "Switch User"
+msgstr "Foydalanuvçini almaştiriş"

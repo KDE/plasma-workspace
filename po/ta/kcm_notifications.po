@@ -1,13 +1,13 @@
 # Copyright (C) 2024 This file is copyright:
 # This file is distributed under the same license as the plasma-workspace package.
 #
-# SPDX-FileCopyrightText: 2021, 2022, 2023, 2024, 2025, 2026 Kishore G <kishore96@gmail.com>
+# SPDX-FileCopyrightText: 2021-2026 Kishore G <kishore96@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-06 00:45+0000\n"
-"PO-Revision-Date: 2026-01-31 18:18+0530\n"
+"POT-Creation-Date: 2026-11-29 10:57+0000\n"
+"PO-Revision-Date: 2026-10-04 11:46+0200\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
 "Language: ta\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.12.1\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #: kcm.cpp:64
 #, kde-format
@@ -27,64 +27,106 @@ msgstr "தொந்தரவு செய்யாமையை நிலைம�
 msgid "Other Applications"
 msgstr "மற்ற செயலிகள்"
 
-#: ui/ApplicationConfiguration.qml:105
-#, kde-format
+#: ui/ApplicationConfiguration.qml:106
+#, fuzzy, kde-format
+#| msgid "Show popups"
+msgctxt "@option:check"
 msgid "Show popups"
 msgstr "தெரித்தெழும் அறிவிப்புகளை காட்டு"
 
-#: ui/ApplicationConfiguration.qml:119
-#, kde-format
+#: ui/ApplicationConfiguration.qml:120
+#, fuzzy, kde-format
+#| msgid "Show in do not disturb mode"
+msgctxt "@option:check"
 msgid "Show in do not disturb mode"
 msgstr "தொந்தரவு செய்யாத பயன்முறையில் காட்டு"
 
-#: ui/ApplicationConfiguration.qml:132 ui/main.qml:208
-#, kde-format
+#: ui/ApplicationConfiguration.qml:133
+#, fuzzy, kde-format
+#| msgid "Show in history"
+msgctxt "@option:check"
 msgid "Show in history"
 msgstr "வரலாற்றில் காட்டு"
 
-#: ui/ApplicationConfiguration.qml:143
-#, kde-format
+#: ui/ApplicationConfiguration.qml:145
+#, fuzzy, kde-format
+#| msgid "Show notification badges"
+msgctxt "@option:check"
 msgid "Show notification badges"
 msgstr "அறிவிப்பு அடையாளக்குறிகளைக் காட்டு"
 
-#: ui/ApplicationConfiguration.qml:180
+#: ui/ApplicationConfiguration.qml:184
 #, kde-format
 msgctxt "@title:table Configure individual notification events in an app"
 msgid "Configure Events"
 msgstr "நிகழ்வுகளை அமைப்பது"
 
-#: ui/ApplicationConfiguration.qml:188
-#, kde-format
+#: ui/ApplicationConfiguration.qml:192
+#, fuzzy, kde-format
+#| msgid ""
+#| "This application does not support configuring notifications on a per-"
+#| "event basis"
+msgctxt "@info PlaceholderMessage if no events are registered"
 msgid ""
 "This application does not support configuring notifications on a per-event "
 "basis"
 msgstr "தனிப்பட்ட நிகழ்வுகளுக்கான அறிவிப்புகளை அமைத்தலை இந்த செயலி ஆதரிக்கவில்லை"
 
-#: ui/ApplicationConfiguration.qml:282
+#: ui/ApplicationConfiguration.qml:254
 #, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will be shown as a popup"
+msgstr "இவ்வறிவிப்பு மேல்தோன்றுவதாக காட்டப்படும்"
+
+#: ui/ApplicationConfiguration.qml:254
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will not be shown as a popup"
+msgstr "இவ்வறிவிப்பு மேல்தோன்றுவதாக காட்டப்படாது"
+
+#: ui/ApplicationConfiguration.qml:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will play a sound"
+msgstr "இவ்வறிவிப்பு ஒலியை இசைக்கும்"
+
+#: ui/ApplicationConfiguration.qml:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will not play a sound"
+msgstr "இவ்வறிவிப்பு ஒலியை இசைக்காது"
+
+#: ui/ApplicationConfiguration.qml:310
+#, fuzzy, kde-format
+#| msgid "Show a message in a pop-up"
+msgctxt "option:check"
 msgid "Show a message in a pop-up"
 msgstr "மேல்தோன்றும் அறிவிப்பை காட்டு"
 
-#: ui/ApplicationConfiguration.qml:291
-#, kde-format
+#: ui/ApplicationConfiguration.qml:319
+#, fuzzy, kde-format
+#| msgid "Play a sound"
+msgctxt "@option:check"
 msgid "Play a sound"
 msgstr "ஒலியெழுப்பு"
 
-#: ui/ApplicationConfiguration.qml:302
+#: ui/ApplicationConfiguration.qml:330
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound"
 msgstr "ஒலியின் முன்னோட்டம்"
 
-#: ui/ApplicationConfiguration.qml:328
+#: ui/ApplicationConfiguration.qml:356
 #, kde-format
 msgctxt "Reset the notification sound to a default one"
 msgid "Reset"
 msgstr "மீட்டமை"
 
-#: ui/ApplicationConfiguration.qml:340
-#, kde-format
-msgid "Choose sound file"
+#: ui/ApplicationConfiguration.qml:368
+#, fuzzy, kde-format
+#| msgid "Choose sound file"
+msgctxt "@action:button opens file dialog"
+msgid "Choose sound file…"
 msgstr "ஒலிக்கோப்பை தேர்ந்தெடு"
 
 #: ui/main.qml:47
@@ -100,7 +142,12 @@ msgid "Configure for Applications…"
 msgstr "செயலிகளுக்கானவற்றை அமை…"
 
 #: ui/main.qml:96
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Could not find a 'Notifications' widget, which is required for displaying "
+#| "notifications. Make sure that it is enabled either in your System Tray or "
+#| "as a standalone widget."
+msgctxt "@info:usagetip Inline message"
 msgid ""
 "Could not find a 'Notifications' widget, which is required for displaying "
 "notifications. Make sure that it is enabled either in your System Tray or as "
@@ -115,8 +162,12 @@ msgctxt "Vendor and product name"
 msgid "Notifications are currently provided by '%1 %2' instead of Plasma."
 msgstr "பிளாஸ்மாவுக்கு பதிலாக தற்போது '%1 %2' அறிவிப்புகளை வழங்குகிறது."
 
-#: ui/main.qml:111
-#, kde-format
+#: ui/main.qml:112
+#, fuzzy, kde-format
+#| msgid "Notifications are currently not provided by Plasma."
+msgctxt ""
+"@info:status InlineMessage another notification provider is running but we "
+"don't have info which one"
 msgid "Notifications are currently not provided by Plasma."
 msgstr "தற்போது அறிவிப்புகளை பிளாஸ்மா வழங்கவில்லை."
 
@@ -126,19 +177,19 @@ msgctxt "@title:group"
 msgid "Do Not Disturb mode"
 msgstr "தொந்தரவு செய்யாத பயன்முறை"
 
-#: ui/main.qml:131
+#: ui/main.qml:128
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
 msgid "Enable automatically:"
 msgstr "தானாக செயல்படுத்துவது:"
 
-#: ui/main.qml:132
+#: ui/main.qml:130
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
 msgid "When screens are mirrored"
 msgstr "திரைகள் பிரதிபலிக்கப்படும்போது"
 
-#: ui/main.qml:144
+#: ui/main.qml:143
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode during screen sharing"
 msgid "During screen sharing"
@@ -158,39 +209,54 @@ msgctxt "Keyboard shortcut to turn Do Not Disturb mode on and off"
 msgid "Manually toggle with shortcut:"
 msgstr "இச்சுருக்குவழியால் கைமுறையாக நிலைமாற்று:"
 
-#: ui/main.qml:177
+#: ui/main.qml:179
 #, kde-format
 msgctxt "@title:group"
 msgid "Visibility conditions"
 msgstr "எப்போது காட்ட வேண்டும்"
 
-#: ui/main.qml:182
-#, kde-format
+#: ui/main.qml:181
+#, fuzzy, kde-format
+#| msgid "Critical notifications:"
+msgctxt "@option:check prefix, completes … Show in Do Not Disturb mode"
 msgid "Critical notifications:"
 msgstr "முக்கியமான அறிவிப்புகள்:"
 
 #: ui/main.qml:183
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Show in Do Not Disturb mode"
+msgctxt "@option:check for Critical notifications"
 msgid "Show in Do Not Disturb mode"
 msgstr "தொந்தரவு செய்யாத பயன்முறையில் காட்டு"
 
 #: ui/main.qml:195
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Low priority notifications:"
+msgctxt "@title:group"
 msgid "Low priority notifications:"
 msgstr "அற்பமான அறிவிப்புகள்:"
 
-#: ui/main.qml:196
-#, kde-format
+#: ui/main.qml:197
+#, fuzzy, kde-format
+#| msgid "Show popup"
+msgctxt "option:check for low priority notifications"
 msgid "Show popup"
 msgstr "தெரித்தெழும் அறிவிப்பை காட்டு"
 
-#: ui/main.qml:225
+#: ui/main.qml:210
+#, fuzzy, kde-format
+#| msgid "Show in history"
+msgctxt "option:check for low priority notifications"
+msgid "Show in history"
+msgstr "வரலாற்றில் காட்டு"
+
+#: ui/main.qml:223
 #, kde-format
 msgctxt "@title:group As in: 'notification popups'"
 msgid "Popups"
 msgstr "தெரித்தெழும் அறிவிப்புகள்"
 
-#: ui/main.qml:231
+#: ui/main.qml:229
 #, kde-format
 msgctxt "@label"
 msgid "Location:"
@@ -202,62 +268,73 @@ msgctxt "Popup position near notification plasmoid"
 msgid "Near notification icon"
 msgstr "அறிவிப்பு சின்னத்திற்கு அருகில்"
 
-#: ui/main.qml:269
+#: ui/main.qml:270
 #, kde-format
 msgctxt "@action:button choose custom notification position"
 msgid "Choose…"
 msgstr "தேர்வு செய்…"
 
-#: ui/main.qml:278 ui/main.qml:294
+#: ui/main.qml:279 ui/main.qml:295
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"
 msgstr[0] "%1 நொடி"
 msgstr[1] "%1 நொடிகள்"
 
-#: ui/main.qml:283
+#: ui/main.qml:282
 #, kde-format
 msgctxt "Part of a sentence like, 'Hide popup after n seconds'"
 msgid "Hide after:"
 msgstr "இதற்கு பிறகு மறை:"
 
-#: ui/main.qml:306
+#: ui/main.qml:308
 #, kde-format
 msgctxt ""
 "@option:check Show progress bar on notifications indicating when it will hide"
 msgid "Show timeout indicator"
 msgstr "காலாவதி ஆகப்போவதைக் குறி"
 
-#: ui/main.qml:318
+#: ui/main.qml:321
 #, kde-format
 msgctxt "@title:group"
 msgid "Additional feedback"
 msgstr "மேம்பட்ட பின்னூட்டம்"
 
-#: ui/main.qml:324
-#, kde-format
-msgctxt "Show application jobs in notification widget"
-msgid "Show in notifications"
-msgstr "அறிவிப்புகளில் காட்டு"
-
-#: ui/main.qml:325
-#, kde-format
+#: ui/main.qml:323
+#, fuzzy, kde-format
+#| msgid "Application progress:"
+msgctxt "@title:group:"
 msgid "Application progress:"
 msgstr "செயலி முன்னேற்றம்"
 
-#: ui/main.qml:339
-#, kde-format
-msgctxt "Keep application job popup open for entire duration of job"
+#: ui/main.qml:326
+#, fuzzy, kde-format
+#| msgctxt "Show application jobs in notification widget"
+#| msgid "Show in notifications"
+msgctxt "@option:check Show application jobs in notification widget"
+msgid "Show in notifications"
+msgstr "அறிவிப்புகளில் காட்டு"
+
+#: ui/main.qml:340
+#, fuzzy, kde-format
+#| msgctxt "Keep application job popup open for entire duration of job"
+#| msgid "Keep popup open during progress"
+msgctxt ""
+"@option:check Keep application job popup open for entire duration of job"
 msgid "Keep popup open during progress"
 msgstr "நடைபெறும்போது திறந்தே வைத்திரு"
 
 #: ui/main.qml:352
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Notification badges:"
+msgctxt "@option:check prefix, completes …Show in task manager"
 msgid "Notification badges:"
 msgstr "அறிவிப்பு அடையாளக்குறிகள்:"
 
-#: ui/main.qml:353
-#, kde-format
+#: ui/main.qml:354
+#, fuzzy, kde-format
+#| msgid "Show in task manager"
+msgctxt "@option:check completes Notification badges: …"
 msgid "Show in task manager"
 msgstr "பணி மேலாளரில் காட்டு"
 

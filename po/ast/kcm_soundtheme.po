@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-07 00:45+0000\n"
+"POT-Creation-Date: 2026-12-02 20:38+0000\n"
 "PO-Revision-Date: 2023-12-15 13:58+0100\n"
 "Last-Translator: Enol P. <enolp@softastur.org>\n"
 "Language-Team: Assamese <alministradores@softastur.org>\n"
@@ -17,36 +17,36 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 23.08.4\n"
 
-#: kcm_soundtheme.cpp:156
+#: kcm_soundtheme.cpp:158
 #, kde-format
 msgctxt "Name of the fallback \"freedesktop\" sound theme"
 msgid "FreeDesktop"
 msgstr "FreeDesktop"
 
-#: kcm_soundtheme.cpp:157
+#: kcm_soundtheme.cpp:159
 #, kde-format
 msgid "Fallback sound theme from freedesktop.org"
-msgstr ""
-
-#: kcm_soundtheme.cpp:250
-#, kde-format
-msgctxt "@info:status"
-msgid "Unable to create a temporary file."
-msgstr ""
-
-#: kcm_soundtheme.cpp:260
-#, kde-format
-msgctxt "@info:status"
-msgid "Unable to download the sound theme archive: %1"
 msgstr ""
 
 #: kcm_soundtheme.cpp:271
 #, kde-format
 msgctxt "@info:status"
+msgid "Unable to create a temporary file."
+msgstr ""
+
+#: kcm_soundtheme.cpp:281
+#, kde-format
+msgctxt "@info:status"
+msgid "Unable to download the sound theme archive: %1"
+msgstr ""
+
+#: kcm_soundtheme.cpp:292
+#, kde-format
+msgctxt "@info:status"
 msgid "The archive could not be opened."
 msgstr ""
 
-#: kcm_soundtheme.cpp:276
+#: kcm_soundtheme.cpp:297
 #, kde-format
 msgctxt "@info:status"
 msgid "Theme installed successfully."
@@ -54,7 +54,7 @@ msgid_plural "Themes installed successfully."
 msgstr[0] ""
 msgstr[1] ""
 
-#: kcm_soundtheme.cpp:279
+#: kcm_soundtheme.cpp:300
 #, kde-format
 msgctxt "@info:status"
 msgid "The archive does not contain a valid sound theme."
@@ -72,7 +72,7 @@ msgctxt "@option:check"
 msgid "Enable notification sounds"
 msgstr "Activar los soníos d'avisu"
 
-#: ui/main.qml:134
+#: ui/main.qml:141
 #, kde-format
 msgctxt ""
 "%2 is a theme name or a list of theme names that the current theme inherits "
@@ -82,7 +82,7 @@ msgid_plural "Based on: %2"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ui/main.qml:147
+#: ui/main.qml:154
 #, kde-format
 msgctxt ""
 "@label Precedes a list of buttons which can be clicked to preview the "
@@ -90,36 +90,60 @@ msgctxt ""
 msgid "Preview:"
 msgstr ""
 
-#: ui/main.qml:166
+#: ui/main.qml:173
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound \"%1\""
 msgstr ""
 
-#: ui/main.qml:188
+#: ui/main.qml:195
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview the demo sound for the theme \"%1\""
 msgstr ""
 
-#: ui/main.qml:225
+#: ui/main.qml:208
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove sound theme"
+msgstr ""
+
+#: ui/main.qml:210
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cannot delete the active sound theme"
+msgstr ""
+
+#: ui/main.qml:212
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cannot delete system-installed sound themes"
+msgstr ""
+
+#: ui/main.qml:220
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Don’t delete this sound theme"
+msgstr ""
+
+#: ui/main.qml:254
 #, kde-format
 msgctxt "%1 is a sound theme name. %2 is a sound name"
 msgid "The %1 theme doesn't include the sound '%2'"
 msgstr ""
 
-#: ui/main.qml:230
+#: ui/main.qml:259
 #, kde-format
 msgid "Failed to preview sound: %1"
 msgstr ""
 
-#: ui/main.qml:246
+#: ui/main.qml:275
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Sound Theme"
 msgstr ""
 
-#: ui/main.qml:248
+#: ui/main.qml:277
 #, kde-format
 msgid "Theme Files (*.tar.gz *.tar.bz2 *.tar.xz *.tar.lz *.zip)"
 msgstr ""

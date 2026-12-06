@@ -10,17 +10,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkworkspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2021-05-27 10:08+0200\n"
+"POT-Creation-Date: 2026-12-02 09:56+0000\n"
+"PO-Revision-Date: 2026-12-03 09:31+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 20.12.2\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kdisplaymanager.cpp:767
 #, kde-format
@@ -56,6 +56,39 @@ msgstr "%1: %2"
 msgctxt "session (location)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
+
+#: sessionmanagement.cpp:156
+#, kde-format
+msgctxt "@info:status %1 is an application name"
+msgid "%1 is currently blocking shutdown."
+msgstr "%1 trenutno preprečuje zaustavitev."
+
+#: sessionmanagement.cpp:159
+#, kde-format
+msgctxt ""
+"@info:status %1 is an application name, %2 is the reason it gives for "
+"blocking shutdown"
+msgid "%1 is currently blocking shutdown: %2"
+msgstr "%1 trenutno preprečuje zaustavitev: %2"
+
+#: sessionmanagement.cpp:170
+#, kde-format
+msgctxt ""
+"@item %1 is an application name, %2 is the reason it gives for blocking "
+"shutdown"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: sessionmanagement.cpp:175
+#, kde-format
+msgctxt ""
+"@info:status %1 is a list of applications and their reasons, one per line"
+msgid ""
+"The following applications are currently blocking shutdown:\n"
+"%1"
+msgstr ""
+"Naslednje aplikacije trenutno blokirajo zaustavitev:\n"
+"%1"
 
 #~ msgctxt ""
 #~ "Action that reorganizes the windows to try to have them less cluttered"

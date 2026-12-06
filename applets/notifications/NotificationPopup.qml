@@ -54,6 +54,16 @@ NotificationsApplet.NotificationWindow {
 
     visible: false
 
+    // Handle window closing event as a notification dismissal
+    onClosing: close => {
+        close.accepted = false;
+        if (modelInterface.closable) {
+            modelInterface.closeClicked();
+        } else {
+            modelInterface.dismissClicked();
+        }
+    }
+
     height: mainItem.implicitHeight + topPadding + bottomPadding
     width: mainItem.implicitWidth + leftPadding + rightPadding
 
@@ -84,7 +94,7 @@ NotificationsApplet.NotificationWindow {
             property bool containsAcceptableDrag: false
             property point lastPosition: Qt.point(-1, -1)
 
-            onEntered: (event) => {
+            onEntered: (drag) => {
                 if (notificationItem.modelInterface.hasDefaultAction && !notificationItem.dragging) {
                     dragActivationTimer.restart();
                     containsAcceptableDrag = true;
@@ -93,7 +103,7 @@ NotificationsApplet.NotificationWindow {
                     drag.accepted = false;
                 }
             }
-            onPositionChanged: {
+            onPositionChanged: (drag) => {
                 if (containsAcceptableDrag) {
                     const manhattanLength = Math.abs((drag.x - lastPosition.x) + (drag.y - lastPosition.y));
                     if (manhattanLength > Application.styleHints.startDragDistance) {

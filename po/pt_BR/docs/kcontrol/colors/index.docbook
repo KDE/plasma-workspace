@@ -30,7 +30,7 @@
 ><affiliation
 ><address
 ><email
->marcus.gama@gmail.com</email
+>marcus.gama@kde.org</email
 > </address
 ></affiliation
 ><contrib
@@ -117,7 +117,7 @@
 ><para
 ><guilabel
 >Do papel de parede atual</guilabel
->: Isso extrairá automaticamente uma cor correspondente da imagem de fundo da sua área de trabalho. </para
+>: Isso extrairá automaticamente uma cor correspondente da imagem de fundo da área de trabalho do seu monitor principal. </para
 ></listitem>
       <listitem
 ><para

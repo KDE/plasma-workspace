@@ -49,14 +49,15 @@ ContainmentItem {
     Connections {
         target: Plasmoid
         function onActivated() {
-            systemTrayState.expanded = !systemTrayState.expanded;
+            Containment.containment.status = PlasmaCore.Types.AcceptingInputStatus
+            tasksGrid.itemAtIndex(0).forceActiveFocus(Qt.ShortcutFocusReason)
         }
     }
 
     KItemModels.KSortFilterProxyModel {
         id: activeModel
         filterRoleName: "effectiveStatus"
-        dynamicSortFilter: !systemTrayState.expanded
+        dynamicSortFilter: !root.filtersFrozen
         filterRowCallback: (sourceRow, sourceParent) => {
             let value = sourceModel.data(sourceModel.index(sourceRow, 0, sourceParent), filterRole);
             return value === PlasmaCore.Types.ActiveStatus;
@@ -67,7 +68,7 @@ ContainmentItem {
     KItemModels.KSortFilterProxyModel {
         id: hiddenModel
         filterRoleName: "effectiveStatus"
-        dynamicSortFilter: !systemTrayState.expanded
+        dynamicSortFilter: !root.filtersFrozen
         filterRowCallback: (sourceRow, sourceParent) => {
             let value = sourceModel.data(sourceModel.index(sourceRow, 0, sourceParent), filterRole);
             return value === PlasmaCore.Types.PassiveStatus
@@ -75,16 +76,23 @@ ContainmentItem {
         Component.onCompleted: sourceModel = Plasmoid.systemTrayModel // avoid unnecessary binding, it causes loops
     }
 
-    // Re-evaluate filters when the popup closes to apply any status changes
-    // that accumulated while the popup was open
-    Connections {
-        target: systemTrayState
-        function onExpandedChanged() {
-            if (!systemTrayState.expanded) {
-                activeModel.invalidateFilter();
-                hiddenModel.invalidateFilter();
-            }
+
+    // Re-evaluate filters to apply any status changes that accumulated
+    // when filters were frozen because the user was likely interacting with the SystemTray.
+    // Freezing tries to prevent content changing under their hands.
+    readonly property bool filtersFrozen: systemTrayState.expanded
+        && (!Plasmoid.configuration.pin || dialog.active
+            || (trayHover.hovered && Qt.application.state !== Qt.ApplicationActive))
+
+    onFiltersFrozenChanged: {
+        if (!filtersFrozen) {
+            activeModel.invalidateFilter();
+            hiddenModel.invalidateFilter();
         }
+    }
+
+    HoverHandler {
+        id: trayHover
     }
 
     Instantiator {
@@ -204,7 +212,7 @@ ContainmentItem {
                 verticalLayoutDirection: (root.vertical && root.reverseLayout) ? GridView.BottomToTop : GridView.TopToBottom
 
                 // The icon size to display when not using the auto-scaling setting
-                readonly property int smallIconSize: Kirigami.Units.iconSizes.smallMedium
+                readonly property int smallIconSize: Plasmoid.configuration.iconSize === 0 ? Kirigami.Units.iconSizes.small : Kirigami.Units.iconSizes.smallMedium
 
                 readonly property bool autoSize: Plasmoid.configuration.scaleIconsToFit
 
@@ -315,7 +323,7 @@ ContainmentItem {
                 }
             }
 
-            floating: Plasmoid.location == PlasmaCore.Desktop
+            floating: Plasmoid.location == PlasmaCore.Types.Floating
 
             removeBorderStrategy: Plasmoid.location === PlasmaCore.Types.Floating
                 ? PlasmaCore.AppletPopup.AtScreenEdges

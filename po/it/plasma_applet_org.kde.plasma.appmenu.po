@@ -1,13 +1,13 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
-# SPDX-FileCopyrightText: 2017, 2021, 2022, 2026 Paolo Zamponi <feus73@gmail.com>
+# SPDX-FileCopyrightText: 2017, 2021-2022, 2026 Paolo Zamponi <feus73@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-03-14 00:46+0000\n"
-"PO-Revision-Date: 2026-03-16 07:47+0100\n"
+"POT-Creation-Date: 2026-11-17 13:09+0000\n"
+"PO-Revision-Date: 2026-11-21 15:43+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -15,14 +15,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 
-#: appmenumodel.cpp:85
+#: appmenumodel.cpp:86
 #, kde-format
 msgid "Search"
 msgstr "Cerca"
 
-#: appmenumodel.cpp:92
+#: appmenumodel.cpp:93
 #, kde-format
 msgid "Search…"
 msgstr "Cerca…"
@@ -32,18 +32,21 @@ msgstr "Cerca…"
 msgid "Appearance"
 msgstr "Aspetto"
 
-#: qml/configGeneral.qml:21
+#: qml/configGeneral.qml:24
 #, kde-format
+msgctxt "@option:radio"
 msgid "Use single button for application menu"
 msgstr "Usa un pulsante singolo per il menu dell'applicazione"
 
-#: qml/configGeneral.qml:27
+#: qml/configGeneral.qml:33
 #, kde-format
+msgctxt "@option:radio"
 msgid "Show full application menu"
 msgstr "Mostra il menu dell'applicazione completo"
 
-#: qml/configGeneral.qml:32
+#: qml/configGeneral.qml:42
 #, kde-format
+msgctxt "@option:check"
 msgid "Show menus for apps on different screens"
 msgstr "Mostra i menu delle applicazioni su schermi diversi"
 

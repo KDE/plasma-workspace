@@ -1,7 +1,7 @@
 # Translation for klipper.po to Euskara/Basque (eu).
 # Copyright (C) 2002-2026 This file is copyright:
 # This file is distributed under the same license as the plasma-workspace package.
-# SPDX-FileCopyrightText: 2024, 2025, 2026 KDE euskaratzeko proiektuaren arduraduna <xalba@ni.eus>
+# SPDX-FileCopyrightText: 2024-2026 KDE euskaratzeko proiektuko arduraduna <xalba@ni.eus>
 #
 # Translators:
 # Koldo Navarro <koldo.np@euskalnet.net>
@@ -13,23 +13,23 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-17 00:46+0000\n"
-"PO-Revision-Date: 2026-01-03 10:34+0100\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"PO-Revision-Date: 2026-10-12 00:04+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
 "Language: eu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.12.0\n"
+"X-Generator: Lokalize 26.08.1\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: configdialog.cpp:83
+#: configdialog.cpp:86
 #, kde-format
 msgid "Clipboard history:"
 msgstr "Arbelaren historia:"
 
-#: configdialog.cpp:89
+#: configdialog.cpp:92
 #, kde-format
 msgctxt "Number of entries"
 msgid "%v entry"
@@ -37,26 +37,13 @@ msgid_plural "%v entries"
 msgstr[0] "sarrera %v"
 msgstr[1] "%v sarrera"
 
-#: configdialog.cpp:98
+#: configdialog.cpp:101
 #, kde-format
 msgid "Selection and Clipboard:"
 msgstr "Hautapena eta arbela:"
 
-#: configdialog.cpp:105
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "When text or an area of the screen is highlighted with the mouse or "
-#| "keyboard, this is the <emphasis>selection</emphasis>. It can be pasted "
-#| "using the middle mouse button.<nl/><nl/>If the selection is explicitly "
-#| "copied using a <interface>Copy</interface> or <interface>Cut</interface> "
-#| "action, it is saved to the <emphasis>clipboard</emphasis>. It can be "
-#| "pasted using a <interface>Paste</interface> action. <nl/><nl/>When turned "
-#| "on this option keeps the selection and the clipboard the same, so that "
-#| "any selection is immediately available to paste by any means. If it is "
-#| "turned off, the selection may still be saved in the clipboard history "
-#| "(subject to the options below), but it can only be pasted using the "
-#| "middle mouse button."
+#: configdialog.cpp:108
+#, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
 "When text or an area of the screen is highlighted with the mouse or "
@@ -81,39 +68,43 @@ msgstr ""
 "hautapena oraindik gorde liteke arbeleko historian (beheko aukeren arabera), "
 "baina saguaren erdiko botoia erabiliz baino ezin daiteke itsatsi."
 
-#: configdialog.cpp:124
+#: configdialog.cpp:127
 #, kde-format
 msgctxt "@option:check Part of the setting 'Include in history:'"
 msgid "Text selected with the pointer or keyboard"
-msgstr ""
+msgstr "Erakuslearekin edo teklatuarekin hautatutako testua"
 
-#: configdialog.cpp:126
-#, fuzzy, kde-format
-#| msgid "Always save in history"
+#: configdialog.cpp:129
+#, kde-format
 msgctxt "Followed e.g. by 'Text selected with the pointer or keyboard'"
 msgid "Include in history:"
-msgstr "Gorde beti historian"
+msgstr "Historian sartu:"
 
-#: configdialog.cpp:128
+#: configdialog.cpp:131
 #, kde-format
 msgid ""
 "Text copied explicitly is always saved unless it is marked as a password."
 msgstr ""
+"Esplizituki kopiatutako testua beti gordetzen da, pasahitz gisa markatuta "
+"egon ezean."
 
-#: configdialog.cpp:133
+#: configdialog.cpp:136
 #, kde-format
 msgctxt "@option:check Part of the setting 'Include in history:'"
 msgid "Image data copied explicitly"
-msgstr ""
+msgstr "Esplizituki kopiatutako irudi-datuak"
 
-#: configdialog.cpp:137
+#: configdialog.cpp:140
 #, kde-format
 msgid ""
 "For example, layers and selections copied in image editors like Krita or "
 "GIMP.<br/><a href=\"1\">More about images in the clipboard.</a>"
 msgstr ""
+"Adibidez, Krita edo GIMP gisako irudi-editoreetan kopiatutako geruzak eta "
+"hautapenak.<br/><a href=\"1\">Arbelean dauden irudiei buruzko informazio "
+"gehiago.</a>"
 
-#: configdialog.cpp:146
+#: configdialog.cpp:149
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -125,21 +116,46 @@ msgid ""
 "clipboard. Any application that sends both text and image will also ignore "
 "it."
 msgstr ""
+"Arbelak beti baimenduko du irudi-fitxategiak fitxategi-izen gisa kopiatzea, "
+"eta haien koadro txikiak erakutsiko ditu. Ezarpen honek irudiak zuzenean "
+"datu gisa gordetzen diren kasuak hartzen ditu. Aplikazio batzuek bi kasuak "
+"onartzen dituzte, baina beste batzuek irudiak datu gisa baino ez dituzte "
+"onartzen.<nl/><nl/>Kontuan izan, halaber, Spectacle pantaila-argazkien "
+"tresnak ezarpen honi ezikusi egingo diola pantaila-argazkiak arbelean "
+"gordetzeko konfiguratuta dagoenean. Testua eta irudia biak bidaltzen dituen "
+"edozein aplikaziok ere ezarpen honi ezikusi egingo dio."
 
-#: configdialog.cpp:171
-#, kde-format
-msgid "Show action popup menu:"
-msgstr "Erakutsi ekintza menu gainerakorra:"
-
-#: configdialog.cpp:181
+#: configdialog.cpp:173
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
-"When text that matches an action pattern is selected or is chosen from the "
-"clipboard history, automatically show the popup menu with applicable "
-"actions. If the automatic menu is turned off here, or it is not shown for an "
-"excluded window, then it can be shown by using the <shortcut>%1</shortcut> "
-"key shortcut."
+"On the <interface>Actions Configuration</interface> page, enable the "
+"<interface>Offer applications for copied links and files</interface> setting "
+"or enable at least one action to make settings on this page have any effect."
+msgstr ""
+
+#: configdialog.cpp:194
+#, kde-format
+msgid "Show action popup menu:"
+msgstr "Ekintza menu gainerakorra erakutsi:"
+
+#: configdialog.cpp:211
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info"
+#| msgid ""
+#| "When text that matches an action pattern is selected or is chosen from "
+#| "the clipboard history, automatically show the popup menu with applicable "
+#| "actions. If the automatic menu is turned off here, or it is not shown for "
+#| "an excluded window, then it can be shown by using the <shortcut>%1</"
+#| "shortcut> key shortcut."
+msgctxt "@info"
+msgid ""
+"When text that matches an action pattern is copied, selected or chosen from "
+"the clipboard history, automatically show the popup menu with applicable "
+"actions. For files, this only applies when they are copied or chosen from "
+"history.<nl/><nl/>The menu can also be reached by using the <shortcut>%1</"
+"shortcut> key shortcut or with a button for each matching entry in the "
+"history."
 msgstr ""
 "Ekintza-eredu batekin bat datorren testua hautatzen denean, edo arbeleko "
 "historiatik hautatzen denean, automatikoki erakutsi dagokion ekintzak dituen "
@@ -147,7 +163,7 @@ msgstr ""
 "erakusten kanpoan utzitako leiho baterako, <shortcut>%1</shortcut> tekla "
 "lasterbidea erabiliz erakuts daiteke."
 
-#: configdialog.cpp:193
+#: configdialog.cpp:228
 #, kde-format
 msgctxt "Unit of time"
 msgid "%v second"
@@ -155,55 +171,47 @@ msgid_plural "%v seconds"
 msgstr[0] "segundo %v"
 msgstr[1] "%v segundo"
 
-#: configdialog.cpp:194
+#: configdialog.cpp:229
 #, kde-format
 msgctxt "No timeout"
 msgid "None"
 msgstr "Bat ere ez"
 
-#: configdialog.cpp:203
+#: configdialog.cpp:238
 #, kde-format
 msgid "Options:"
 msgstr "Aukerak:"
 
-#: configdialog.cpp:228
+#: configdialog.cpp:270
 #, kde-format
 msgctxt "@title:column"
 msgid "Match pattern and commands"
 msgstr "Bat-etortze eredua eta komandoak"
 
-#: configdialog.cpp:228
+#: configdialog.cpp:270
 #, kde-format
 msgctxt "@title:column"
 msgid "Description"
 msgstr "Deskribapena"
 
-#: configdialog.cpp:234
-#, kde-format
-msgid "Add Action..."
+#: configdialog.cpp:276
+#, fuzzy, kde-format
+#| msgid "Add Action..."
+msgid "Add Action…"
 msgstr "Gehitu ekintza..."
 
-#: configdialog.cpp:238
-#, kde-format
-msgid "Edit Action..."
+#: configdialog.cpp:280
+#, fuzzy, kde-format
+#| msgid "Edit Action..."
+msgid "Edit Action…"
 msgstr "Editatu ekintza..."
 
-#: configdialog.cpp:243
+#: configdialog.cpp:285
 #, kde-format
 msgid "Delete Action"
 msgstr "Ezabatu ekintza"
 
-#: configdialog.cpp:250
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"These actions appear in the popup menu which can be configured on the "
-"<interface>Action Menu</interface> page."
-msgstr ""
-"Ekintza hauek menu gainerakorrean agertzen dira, <interface>Ekintza menua</"
-"interface> orritik konfigura daitezkeelarik."
-
-#: configdialog.cpp:445
+#: configdialog.cpp:470
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -213,84 +221,84 @@ msgstr ""
 "Hautatutako <resource>%1</resource> ekintza<nl/>eta bere komando guztiak "
 "ezabatu?"
 
-#: configdialog.cpp:446
+#: configdialog.cpp:471
 #, kde-format
 msgid "Confirm Delete Action"
 msgstr "Berretsi ezabatzeko ekintza"
 
-#: configdialog.cpp:499
+#: configdialog.cpp:529
 #, kde-format
 msgctxt "General Config"
 msgid "General"
 msgstr "Orokorra"
 
-#: configdialog.cpp:499
+#: configdialog.cpp:529
 #, kde-format
 msgid "General Configuration"
 msgstr "Konfigurazio orokorra"
 
-#: configdialog.cpp:500
-#, kde-format
-msgctxt "Popup Menu Config"
-msgid "Action Menu"
-msgstr "Ekintza-menua"
-
-#: configdialog.cpp:500
-#, kde-format
-msgid "Action Menu"
-msgstr "Ekintza-menua"
-
-#: configdialog.cpp:501
+#: configdialog.cpp:530
 #, kde-format
 msgctxt "Actions Config"
 msgid "Actions Configuration"
 msgstr "Ekintzen konfigurazioa"
 
-#: configdialog.cpp:501
+#: configdialog.cpp:530
 #, kde-format
 msgid "Actions Configuration"
 msgstr "Ekintzen konfigurazioa"
 
-#: configdialog.cpp:508
+#: configdialog.cpp:531
+#, kde-format
+msgctxt "Popup Menu Config"
+msgid "Action Menu"
+msgstr "Ekintza-menua"
+
+#: configdialog.cpp:531
+#, kde-format
+msgid "Action Menu"
+msgstr "Ekintza-menua"
+
+#: configdialog.cpp:538
 #, kde-format
 msgctxt "Shortcuts Config"
 msgid "Shortcuts"
 msgstr "Lasterbideak"
 
-#: configdialog.cpp:508
+#: configdialog.cpp:538
 #, kde-format
 msgid "Shortcuts Configuration"
 msgstr "Lasterbideen konfigurazioa"
 
-#: declarative/qml/BarcodePage.qml:48
+#: declarative/qml/BarcodePage.qml:43
 #, kde-format
 msgid "Return to Clipboard"
 msgstr "Itzuli arbelera"
 
-#: declarative/qml/BarcodePage.qml:72
+#: declarative/qml/BarcodePage.qml:67
 #, kde-format
 msgctxt "@action:button Copy to clipboard"
 msgid "Copy"
 msgstr "Kopiatu"
 
-#: declarative/qml/BarcodePage.qml:78
+#: declarative/qml/BarcodePage.qml:73
 #, kde-format
 msgctxt "@info:status"
 msgid "An image of the QR code has been copied to clipboard"
 msgstr "QR-kodearen irudi bat arbelean kopiatu da"
 
-#: declarative/qml/BarcodePage.qml:81
+#: declarative/qml/BarcodePage.qml:76
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy QR code image to clipboard"
 msgstr "Kopiatu QR-kodearen irudia arbelean"
 
-#: declarative/qml/BarcodePage.qml:116
+#: declarative/qml/BarcodePage.qml:111
 #, kde-format
 msgid "QR Code"
 msgstr "QR kodea"
 
-#: declarative/qml/BarcodePage.qml:165
+#: declarative/qml/BarcodePage.qml:161
 #, kde-format
 msgid ""
 "There is not enough space to display the QR code. Try resizing this applet."
@@ -298,58 +306,99 @@ msgstr ""
 "Ez dago QR kodea azaltzeko behar adina leku. Saiatu aplikaziotxo honen "
 "neurria aldatzen."
 
-#: declarative/qml/BarcodePage.qml:165
+#: declarative/qml/BarcodePage.qml:161
 #, kde-format
 msgid "Creating QR code failed"
 msgstr "QR kode sortzea huts egin du"
 
-#: declarative/qml/ClipboardItemDelegate.qml:203
+#: declarative/qml/ClipboardItemDelegate.qml:222
 #, kde-format
 msgctxt "@action:button"
 msgid "Collapse"
 msgstr "Tolestu"
 
-#: declarative/qml/ClipboardItemDelegate.qml:203
+#: declarative/qml/ClipboardItemDelegate.qml:222
 #, kde-format
 msgctxt "@action:button"
 msgid "Expand"
 msgstr "Zabaldu"
 
-#: declarative/qml/ClipboardMenu.qml:288
+#: declarative/qml/ClipboardMenu.qml:297
 #, kde-format
 msgid "Clear History"
 msgstr "Garbitu historia"
 
-#: declarative/qml/ClipboardMenu.qml:343
+#: declarative/qml/ClipboardMenu.qml:316
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "&Configure Klipper…"
+msgid "Configure Clipboard…"
+msgstr "&Konfiguratu Klipper..."
+
+#: declarative/qml/ClipboardMenu.qml:367
 #, kde-format
 msgid "All History"
 msgstr "Historia osoa"
 
-#: declarative/qml/ClipboardMenu.qml:348
+#: declarative/qml/ClipboardMenu.qml:372
 #, kde-format
 msgid "Starred Only"
 msgstr "Izardunak bakarrik"
 
-#: declarative/qml/ClipboardMenu.qml:353
-#, kde-format
+#: declarative/qml/ClipboardMenu.qml:381
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "The clipboard currently holds a sensitive piece of data that will not be "
+#| "stored in the history."
+msgctxt "@info"
+msgid ""
+"The clipboard and the selection currently hold a sensitive piece of data "
+"that will not be stored in history."
+msgstr ""
+"Arbelak une honetan babes berezia behar duten datuak ditu, eta ez dira "
+"historian gordeko."
+
+#: declarative/qml/ClipboardMenu.qml:383
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "The clipboard currently holds a sensitive piece of data that will not be "
+#| "stored in the history."
 msgctxt "@info"
 msgid ""
 "The clipboard currently holds a sensitive piece of data that will not be "
-"stored in the history."
+"stored in history."
 msgstr ""
+"Arbelak une honetan babes berezia behar duten datuak ditu, eta ez dira "
+"historian gordeko."
 
-#: declarative/qml/ClipboardMenu.qml:362
+#: declarative/qml/ClipboardMenu.qml:385
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "The clipboard currently holds a sensitive piece of data that will not be "
+#| "stored in the history."
+msgctxt "@info"
+msgid ""
+"The selection currently holds a sensitive piece of data that will not be "
+"stored in history."
+msgstr ""
+"Arbelak une honetan babes berezia behar duten datuak ditu, eta ez dira "
+"historian gordeko."
+
+#: declarative/qml/ClipboardMenu.qml:397
 #, kde-format
 msgctxt "@action:button"
 msgid "Clear Secret Data"
-msgstr ""
+msgstr "Datu sekretuak garbitu"
 
-#: declarative/qml/ClipboardMenu.qml:478
+#: declarative/qml/ClipboardMenu.qml:532
 #, kde-format
 msgid "No matches"
 msgstr "Ez dago bat datorrenik"
 
-#: declarative/qml/ClipboardMenu.qml:478
+#: declarative/qml/ClipboardMenu.qml:532
 #, kde-format
 msgid "Clipboard is empty"
 msgstr "Arbela hutsik dago"
@@ -384,25 +433,25 @@ msgstr "Kendu izarra"
 msgid "Star"
 msgstr "Izarra"
 
-#: declarative/qml/EditPage.qml:63
+#: declarative/qml/EditPage.qml:61
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Text edit area"
 msgstr "Testua editatzeko azalera"
 
-#: declarative/qml/EditPage.qml:81
+#: declarative/qml/EditPage.qml:77
 #, kde-format
 msgctxt "@action:button"
 msgid "Save"
 msgstr "Gorde"
 
-#: declarative/qml/EditPage.qml:89
+#: declarative/qml/EditPage.qml:85
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "Utzi"
 
-#: declarative/qml/UrlItemDelegate.qml:99
+#: declarative/qml/UrlItemDelegate.qml:100
 #, kde-format
 msgctxt ""
 "Indicator that there are more urls in the clipboard than previews shown"
@@ -512,13 +561,15 @@ msgstr ""
 "shortcut> tekla lasterbidearen bidez eskuz aktibatzen bada."
 
 #: editactiondialog.cpp:269
-#, kde-format
-msgid "Add Command..."
+#, fuzzy, kde-format
+#| msgid "Add Command..."
+msgid "Add Command…"
 msgstr "Gehitu komandoa..."
 
 #: editactiondialog.cpp:274
-#, kde-format
-msgid "Edit Command..."
+#, fuzzy, kde-format
+#| msgid "Edit Command..."
+msgid "Edit Command…"
 msgstr "Editatu komandoa..."
 
 #: editactiondialog.cpp:280
@@ -553,23 +604,16 @@ msgid "Command:"
 msgstr "Komandoa:"
 
 #: editcommanddialog.cpp:73
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "A <placeholder>&#37;s</placeholder> in the command will be replaced by "
-#| "the complete clipboard contents. <placeholder>&#37;0</placeholder> "
-#| "through <placeholder>&#37;9</placeholder> will be replaced by the "
-#| "corresponding captured texts from the match pattern."
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "A <b>&#37;s</b> in the command will be replaced by the complete clipboard "
 "contents. <b>&#37;0</b> through <b>&#37;9</b> will be replaced by the "
 "corresponding captured texts from the match pattern."
 msgstr ""
-"Komando bateko <placeholder>&#37;s</placeholder> arbeleko eduki osoarekin "
-"ordeztuko da. <placeholder>&#37;0</placeholder> eta <placeholder>&#37;9</"
-"placeholder> artekoak bat-etortze ereduan atzemandako dagokion testuekin "
-"ordezkatuko dira."
+"Komandoko <b>&#37;s</b> arbeleko eduki osoarekin ordeztuko da. <b>&#37;0</b> "
+"eta <b>&#37;9</b> artekoak bat-etortze ereduan atzemandako dagozkien "
+"testuekin ordeztuko dira."
 
 #: editcommanddialog.cpp:83
 #, kde-format
@@ -606,101 +650,116 @@ msgstr "Berrezarri komandoaren ikonoa lehenetsitakora"
 msgid "Icon:"
 msgstr "Ikonoa:"
 
-#: historymodel.cpp:282
+#: historymodel.cpp:378
 #, kde-format
 msgid "Do you really want to clear and delete the entire clipboard history?"
 msgstr "Benetan garbitu eta ezabatu nahi duzu arbeleko historia osoa?"
 
-#: historymodel.cpp:283
+#: historymodel.cpp:380
 #, kde-format
 msgid "Clear Clipboard History"
 msgstr "Garbitu arbeleko historia"
 
-#: historymodel.cpp:364
+#: historymodel.cpp:382 historymodel.cpp:705
+#, kde-format
+msgctxt "@option:check"
+msgid "Do not ask again"
+msgstr "Berriz ez galdetu"
+
+#: historymodel.cpp:500
 #, kde-format
 msgctxt "@info:tooltip width x height"
 msgid "%1x%2"
 msgstr "%1x%2"
 
-#: historymodel.cpp:546
+#: historymodel.cpp:701
 #, kde-format
 msgid "This item is starred. Do you really want to remove it from history?"
 msgstr ""
 "Elementu honek izarra du. Ziur zaude hura historiatik benetan kendu nahi "
 "duzula?"
 
-#: historymodel.cpp:547
+#: historymodel.cpp:703
 #, kde-format
 msgid "Remove Starred Item"
 msgstr "Kendu elementu izarduna"
 
+#: klipper.cpp:69
+#, fuzzy, kde-format
+#| msgid "Clipboard Popup"
+msgctxt "@title shortcut group"
+msgid "Clipboard"
+msgstr "Arbelaren leiho gainerakorra"
+
 #: klipper.cpp:73
 #, kde-format
 msgctxt "@action:inmenu Toggle automatic action"
-msgid "Automatic Action Popup Menu"
-msgstr "Ekintza automatikoaren menu gainerakorra"
+msgid "Toggle Automatic Popping Up of Action Menu"
+msgstr "Ekintza-menuaren gaineratze automatikoa txandakatu"
 
-#: klipper.cpp:91
+#: klipper.cpp:96
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "C&lear Clipboard History"
 msgstr "&Garbitu arbeleko historia"
 
-#: klipper.cpp:96
+#: klipper.cpp:101
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manually Invoke Action on Current Clipboard"
 msgstr "Eskuz deitu uneko arbeleko ekintzari"
 
-#: klipper.cpp:104
+#: klipper.cpp:111
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit Contents…"
 msgstr "&Editatu edukia..."
 
-#: klipper.cpp:112
+#: klipper.cpp:119
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show Barcode…"
 msgstr "Erakut&si barra-kodea..."
 
-#: klipper.cpp:121
+#: klipper.cpp:128
 #, kde-format
 msgctxt "@action:inmenu"
-msgid "Next History Item"
-msgstr "Historiako hurrengo elementua"
-
-#: klipper.cpp:126
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Previous History Item"
-msgstr "Historiako aurreko elementua"
+msgid "Rotate History Down"
+msgstr ""
 
 #: klipper.cpp:133
+#, fuzzy, kde-format
+#| msgid "Clear History"
+msgctxt "@action:inmenu"
+msgid "Rotate History Up"
+msgstr "Garbitu historia"
+
+#: klipper.cpp:140
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Clipboard Items at Mouse Position"
 msgstr "Erakutsi arbeleko elementuak saguaren kokalekuan"
 
-#: klipper.cpp:395 klipper.cpp:404
+#: klipper.cpp:402 klipper.cpp:412
 #, kde-format
 msgid "Clipboard history"
 msgstr "Arbeleko historia"
 
-#: klipper.cpp:421
-#, kde-format
-msgid "up"
-msgstr "gora"
-
 #: klipper.cpp:428
 #, kde-format
-msgid "current"
-msgstr "unekoa"
+msgid "Newer: "
+msgstr ""
 
 #: klipper.cpp:435
+#, fuzzy, kde-format
+#| msgid "current"
+msgid "Current: "
+msgstr "unekoa"
+
+#: klipper.cpp:442
 #, kde-format
-msgid "down"
-msgstr "behera"
+msgid "Older: "
+msgstr ""
 
 #. i18n: ectx: label, entry (Version), group (General)
 #: klipper.kcfg:10
@@ -739,138 +798,140 @@ msgstr ""
 "Ez baimendu arbela garbitu dadin, aplikazio bat irteten denean adibidez."
 
 #. i18n: ectx: label, entry (SyncClipboards), group (General)
-#: klipper.kcfg:27
+#: klipper.kcfg:23
 #, kde-format
 msgid "Keep the selection and clipboard the same"
 msgstr "Hautapena eta arbela berdin mantendu"
 
 #. i18n: ectx: whatsthis, entry (SyncClipboards), group (General)
-#: klipper.kcfg:29
-#, fuzzy, kde-format
-#| msgid ""
-#| "Content selected with the cursor is automatically copied to the clipboard "
-#| "so that it can be pasted with either a Paste action or a middle-click.<br/"
-#| "><a href=\"1\">More about the selection and clipboard</a>."
+#: klipper.kcfg:25
+#, kde-format
 msgid ""
 "Content selected with the pointer is automatically copied to the clipboard "
 "so that it can be pasted with either a <i>Paste</i> action or a middle-click."
 "<br/><a href=\"1\">More about the selection and clipboard</a>."
 msgstr ""
-"Kurtsorearekin hautatutako edukia automatikoki kopiatuko da arbelera, "
-"itsasteko ekintzarekin edo erdiko klik eginez itsatsi dadin.<br/><a href="
-"\"1\">Hautapena eta arbelari buruzko gehiago</a>."
+"Erakuslearekin hautatutako edukia automatikoki kopiatuko da arbelera, "
+"<i>Itsatsi</i> ekintzarekin edo erdiko klik eginez itsatsi ahal izateko.<br/"
+"><a href=\"1\">Hautapenari eta arbelari buruzko informazio gehiago</a>."
 
 #. i18n: ectx: label, entry (SaveSelection), group (General)
-#: klipper.kcfg:32
-#, fuzzy, kde-format
-#| msgid "Ignore the selection"
+#: klipper.kcfg:28
+#, kde-format
 msgid "Save the selection"
-msgstr "Ez ikusi egin hautapenari"
+msgstr "Hautapena gorde"
 
 #. i18n: ectx: whatsthis, entry (SaveSelection), group (General)
-#: klipper.kcfg:34
-#, fuzzy, kde-format
-#| msgid ""
-#| "Content selected with the cursor but not explicitly copied to the "
-#| "clipboard is not automatically stored in the clipboard history, and can "
-#| "only be pasted using a middle-click."
+#: klipper.kcfg:30
+#, kde-format
 msgid ""
 "Content selected with the pointer but not explicitly copied to the clipboard "
 "is automatically stored in the clipboard history."
 msgstr ""
-"Kurtsorearekin hautatutako edukia, baina arbelera esplizituki kopiatu ez "
-"dena, ez da arbeleko historian automatikoki gordeko, eta erdiko klik "
-"erabiliz baino ezin da itsatsi."
+"Erakuslearekin hautatutako edukia, arbelera esplizituki kopiatu ez bada ere, "
+"automatikoki gordetzen da arbeleko historian."
 
 #. i18n: ectx: label, entry (SaveImages), group (General)
-#: klipper.kcfg:37
+#: klipper.kcfg:33
 #, kde-format
 msgid "Save images"
-msgstr ""
+msgstr "Irudiak gorde"
 
 #. i18n: ectx: whatsthis, entry (SaveImages), group (General)
-#: klipper.kcfg:39
-#, fuzzy, kde-format
-#| msgid "Whether text selections are saved in the clipboard history."
+#: klipper.kcfg:35
+#, kde-format
 msgid "Store images in the clipboard history."
-msgstr "Testu hautapenak arbelaren historian gordetzen diren edo ez."
+msgstr "Irudiak arbelaren historian gorde."
 
 #. i18n: ectx: label, entry (URLGrabberEnabled), group (General)
-#: klipper.kcfg:42
+#: klipper.kcfg:38
 #, kde-format
-msgid "Immediately on selection"
-msgstr "Hautatzean berehala"
+msgid "When text or a file is copied"
+msgstr ""
 
 #. i18n: ectx: tooltip, entry (URLGrabberEnabled), group (General)
-#: klipper.kcfg:43
-#, kde-format
-msgid ""
-"Show the popup menu of applicable actions as soon as a selection is made."
+#: klipper.kcfg:39
+#, fuzzy, kde-format
+#| msgid ""
+#| "Show the popup menu of applicable actions as soon as a selection is made."
+msgid "Show the popup menu as soon as text or file is copied."
 msgstr ""
 "Erakutsi ekintza aplikagarrien menu gainerakorra hautapen bat egin bezain "
 "pronto."
 
+#. i18n: ectx: label, entry (ActionOnSelection), group (General)
+#: klipper.kcfg:43
+#, fuzzy, kde-format
+#| msgid "Non-text selection:"
+msgid "When text is selected"
+msgstr "Testua ez den hautapena:"
+
+#. i18n: ectx: tooltip, entry (ActionOnSelection), group (General)
+#: klipper.kcfg:44
+#, kde-format
+msgid ""
+"Show the popup menu as soon as text is selected, without waiting for it to "
+"be copied."
+msgstr ""
+
 #. i18n: ectx: label, entry (TimeoutForActionPopups), group (General)
-#: klipper.kcfg:47
+#: klipper.kcfg:48
 #, kde-format
 msgid "Automatic action menu time:"
 msgstr "Ekintza automatikoen menuaren denbora:"
 
 #. i18n: ectx: tooltip, entry (TimeoutForActionPopups), group (General)
-#: klipper.kcfg:51
+#: klipper.kcfg:52
 #, kde-format
 msgid "Display the automatic action popup menu for this time."
 msgstr "Azaldu ekintza automatikoen menu gainerakorra adierazitako denboran."
 
 #. i18n: ectx: label, entry (MaxClipItems), group (General)
-#: klipper.kcfg:54
+#: klipper.kcfg:55
 #, kde-format
 msgid "History size:"
 msgstr "Historiaren neurria:"
 
 #. i18n: ectx: tooltip, entry (MaxClipItems), group (General)
-#: klipper.kcfg:58
+#: klipper.kcfg:59
 #, kde-format
-msgid "The clipboard history will store up to this many items."
-msgstr "Arbeleko historiak gehienez elementu kopuru hau gordeko du."
+msgid ""
+"The clipboard history will store up to this many items. Maximum is 2048."
+msgstr ""
+"Arbeleko historiak gehienez elementu kopuru hau gordeko du. Gehienekoa 2048 "
+"da."
 
 #. i18n: ectx: label, entry (ActionList), group (General)
-#: klipper.kcfg:61
+#: klipper.kcfg:62
 #, kde-format
 msgid "Dummy entry for indicating changes in an action's tree widget"
 msgstr "Ekintza baten zuhaitz-trepetako aldaketak adierazteko adibide-sarrera"
 
 #. i18n: ectx: label, entry (StripWhiteSpace), group (Actions)
-#: klipper.kcfg:71
-#, fuzzy, kde-format
-#| msgid "Trim whitespace from selection"
+#: klipper.kcfg:69
+#, kde-format
 msgid "Trim whitespace"
-msgstr "Moztu hautapeneko zuriuneak"
+msgstr "Zuriuneak kimatu"
 
 #. i18n: ectx: whatsthis, entry (StripWhiteSpace), group (Actions)
-#: klipper.kcfg:73
-#, fuzzy, kde-format
-#| msgid ""
-#| "Remove any whitespace from the start and end of selected text, before "
-#| "performing an action. For example, this ensures that a URL pasted in a "
-#| "browser is interpreted as expected. The text saved on the clipboard is "
-#| "not affected."
+#: klipper.kcfg:71
+#, kde-format
 msgid ""
 "Remove any whitespace from the start and end of the text passed to an "
 "action. The text saved in history is not affected."
 msgstr ""
-"Kendu hautatutako testuaren hasieran eta bukaeran egon litezkeen zuriuneak "
-"ekintza gauzatu baino lehen. Adibidez, horrekin ziurtatzen da arakatzaile "
-"batean itsatsitako URL bat behar bezala interpretatuko dela."
+"Kendu ekintza bati pasatutako testuaren hasierako eta amaierako zuriuneak. "
+"Historian gordetako testuari ez dio eragiten."
 
 #. i18n: ectx: label, entry (ReplayActionInHistory), group (Actions)
-#: klipper.kcfg:76
-#, kde-format
-msgid "For an item chosen from history"
+#: klipper.kcfg:74
+#, fuzzy, kde-format
+#| msgid "For an item chosen from history"
+msgid "When an item is chosen from history"
 msgstr "Historiatik aukeratutako elementu batentzat"
 
 #. i18n: ectx: tooltip, entry (ReplayActionInHistory), group (Actions)
-#: klipper.kcfg:78
+#: klipper.kcfg:76
 #, kde-format
 msgid ""
 "Show the popup menu of applicable actions if an entry is chosen from the "
@@ -880,38 +941,63 @@ msgstr ""
 "sarrera bat aukeratzen bada."
 
 #. i18n: ectx: label, entry (EnableMagicMimeActions), group (Actions)
-#: klipper.kcfg:81
+#: klipper.kcfg:79
 #, kde-format
 msgid "Offer applications for copied links and files"
-msgstr ""
+msgstr "Kopiatutako esteka eta fitxategietarako aplikazioak eskaini"
 
 #. i18n: ectx: whatsthis, entry (EnableMagicMimeActions), group (Actions)
-#: klipper.kcfg:83
+#: klipper.kcfg:81
 #, kde-format
 msgid ""
 "For a link starting with <i>http://</i> or <i>https://</i> or for files, "
 "applications that can open them will be offered alongside your matching "
 "actions, if any."
 msgstr ""
+"<i>http://</i> edo <i>https://</i> bidez hasten den esteka baterako, edo "
+"fitxategietarako, haiek ireki ditzaketen aplikazioak eskainiko dira bat "
+"datozen zure ekintzekin batera, halakorik badago."
 
-#: klipperpopup.cpp:38
+#: klipperpopup.cpp:36
 #, kde-format
 msgid "Clipboard Popup"
 msgstr "Arbelaren leiho gainerakorra"
 
-#: urlgrabber.cpp:221
+#: urlgrabber.cpp:216
 #, kde-format
 msgid "&Cancel"
 msgstr "&Utzi"
+
+#~ msgid "Immediately on selection"
+#~ msgstr "Hautatzean berehala"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Next History Item"
+#~ msgstr "Historiako hurrengo elementua"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Previous History Item"
+#~ msgstr "Historiako aurreko elementua"
+
+#~ msgid "up"
+#~ msgstr "gora"
+
+#~ msgid "down"
+#~ msgstr "behera"
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "These actions appear in the popup menu which can be configured on the "
+#~ "<interface>Action Menu</interface> page."
+#~ msgstr ""
+#~ "Ekintza hauek menu gainerakorrean agertzen dira, <interface>Ekintza "
+#~ "menua</interface> orritik konfigura daitezkeelarik."
 
 #~ msgid "Text selection:"
 #~ msgstr "Testu-hautapena:"
 
 #~ msgid "Only when explicitly copied"
 #~ msgstr "Esplizituki kopiatzen denean bakarrik"
-
-#~ msgid "Non-text selection:"
-#~ msgstr "Testua ez den hautapena:"
 
 #~ msgid "Never save in history"
 #~ msgstr "Ez gorde inoiz historian"
@@ -1046,10 +1132,6 @@ msgstr "&Utzi"
 
 #~ msgid "No actions for WM_CLASS"
 #~ msgstr "Ekintzarik ez WM_CLASSerako"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "&Configure Klipper…"
-#~ msgstr "&Konfiguratu Klipper..."
 
 #~ msgctxt "@info"
 #~ msgid ""

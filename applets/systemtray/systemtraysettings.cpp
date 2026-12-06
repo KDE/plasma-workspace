@@ -16,6 +16,8 @@ static const QString SHOW_ALL_ITEMS_KEY = QStringLiteral("showAllItems");
 static const QString SHOWN_ITEMS_KEY = QStringLiteral("shownItems");
 static const QString HIDDEN_ITEMS_KEY = QStringLiteral("hiddenItems");
 static const QString DISABLED_SNIS_KEY = QStringLiteral("disabledStatusNotifiers");
+static const QString ICON_ORDER_KEY = QStringLiteral("iconOrder");
+static const QString MANUAL_ICON_ORDER_KEY = QStringLiteral("manualIconOrder");
 
 SystemTraySettings::SystemTraySettings(KConfigLoader *config, QObject *parent)
     : QObject(parent)
@@ -96,6 +98,16 @@ const QStringList SystemTraySettings::hiddenItems() const
     return config->property(HIDDEN_ITEMS_KEY).toStringList();
 }
 
+const QStringList SystemTraySettings::itemOrder() const
+{
+    return m_itemOrder;
+}
+
+bool SystemTraySettings::isManualItemOrder() const
+{
+    return m_manualItemOrder;
+}
+
 void SystemTraySettings::cleanupPlugin(const QString &pluginId)
 {
     removeKnownPlugin(pluginId);
@@ -108,6 +120,11 @@ void SystemTraySettings::cleanupPlugin(const QString &pluginId)
     QStringList hidden = hiddenItems();
     hidden.removeAll(pluginId);
     writeConfigValue(HIDDEN_ITEMS_KEY, hidden);
+
+    if (m_itemOrder.removeAll(pluginId) > 0) {
+        writeConfigValue(ICON_ORDER_KEY, m_itemOrder);
+        Q_EMIT itemOrderChanged();
+    }
 }
 
 void SystemTraySettings::loadConfig()
@@ -126,6 +143,14 @@ void SystemTraySettings::loadConfig()
         notifyAboutChangedEnabledPlugins(extraItemsOld, m_extraItems);
     }
     m_disabledStatusNotifiers = config->property(DISABLED_SNIS_KEY).toStringList();
+
+    QStringList itemOrder = config->property(ICON_ORDER_KEY).toStringList();
+    const bool manualItemOrder = config->property(MANUAL_ICON_ORDER_KEY).toBool();
+    if (itemOrder != m_itemOrder || manualItemOrder != m_manualItemOrder) {
+        m_itemOrder = itemOrder;
+        m_manualItemOrder = manualItemOrder;
+        Q_EMIT itemOrderChanged();
+    }
 
     Q_EMIT configurationChanged();
 }

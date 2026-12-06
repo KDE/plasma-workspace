@@ -1,12 +1,13 @@
 # Translation of plasma_applet_org.kde.plasma.private.systemtray.po into Serbian.
 # Chusslove Illich <caslav.ilic@gmx.net>, 2013, 2014, 2015, 2016, 2017.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.private.systemtray\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-28 00:48+0000\n"
-"PO-Revision-Date: 2017-01-14 19:23+0100\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"POT-Creation-Date: 2026-12-03 12:13+0000\n"
+"PO-Revision-Date: 2026-11-19 09:26+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
 "MIME-Version: 1.0\n"
@@ -18,73 +19,77 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 "X-Environment: kde\n"
 
-#: qml/BackgroundAppItem.qml:76
+#: qml/BackgroundAppItem.qml:84
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Quit %1"
-msgstr ""
+msgstr "Напусти %1"
 
 #: qml/config.qml:13
 #, kde-format
 msgid "General"
 msgstr "Опште"
 
-#: qml/ConfigGeneral.qml:45
+#: qml/ConfigGeneral.qml:50
 #, kde-format
 msgctxt "@item:inlistbox Show this System Tray item when relevant"
 msgid "Show when relevant"
-msgstr ""
+msgstr "прикажи по потреби"
 
-#: qml/ConfigGeneral.qml:49
-#, fuzzy, kde-format
-#| msgid "Always show all entries"
+#: qml/ConfigGeneral.qml:54
+#, kde-format
 msgctxt "@item:inlistbox Always show this System Tray item"
 msgid "Always show"
-msgstr "Увек прикажи све ставке"
+msgstr "увек прикажи"
 
-#: qml/ConfigGeneral.qml:53
+#: qml/ConfigGeneral.qml:58
 #, kde-format
 msgctxt "@item:inlistbox Show this System Tray item only in the expanded popup"
 msgid "Show only in popup"
-msgstr ""
+msgstr "прикажи само у искакачу"
 
-#: qml/ConfigGeneral.qml:57
+#: qml/ConfigGeneral.qml:62
 #, kde-format
 msgctxt "@item:inlistbox Never show this System Tray item; disable it"
 msgid "Never show (disabled)"
-msgstr ""
+msgstr "никад не приказуј (искључено)"
 
 # >> @item category
-#: qml/ConfigGeneral.qml:128
+#: qml/ConfigGeneral.qml:139
 #, kde-format
+msgctxt "@title:group section title"
 msgid "Application Status"
-msgstr "стање програма"
+msgstr "Стање програма"
 
 # >> @item category
-#: qml/ConfigGeneral.qml:130
+#: qml/ConfigGeneral.qml:141
 #, kde-format
+msgctxt "@title:group section title"
 msgid "Communications"
-msgstr "комуникација"
+msgstr "Комуникација"
 
 # >> @item category
-#: qml/ConfigGeneral.qml:132
+#: qml/ConfigGeneral.qml:143
 #, kde-format
+msgctxt "@title:group section title"
 msgid "System Services"
-msgstr "системски сервиси"
+msgstr "Системски сервиси"
 
 # >> @item category
-#: qml/ConfigGeneral.qml:134
+#: qml/ConfigGeneral.qml:145
 #, kde-format
+msgctxt "@title:group section title"
 msgid "Hardware Control"
-msgstr "управљање хардвером"
+msgstr "Управљање хардвером"
 
 # >> @item category
-#: qml/ConfigGeneral.qml:137
+#: qml/ConfigGeneral.qml:148
 #, kde-format
+msgctxt "@title:group section title"
 msgid "Miscellaneous"
-msgstr "разно"
+msgstr "Разно"
 
-#: qml/ConfigGeneral.qml:174
+#: qml/ConfigGeneral.qml:185
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -94,14 +99,19 @@ msgid ""
 "><nl/>Use this setting at your own risk, and do not report issues to KDE or "
 "the app’s author."
 msgstr ""
+"Пре него што то урадите овде, потражите у програму <application>%1</"
+"application> поставку за искључивање његове касетне иконице. Касетне иконице "
+"неких програма нису предвиђене за искључивање, па ова поставка може да "
+"изазове њихово неочекивано понашање.<nl/><nl/>Ову поставку користите на "
+"сопствену одговорност и не пријављујте проблеме ни КДЕ‑у ни аутору програма."
 
-#: qml/ConfigGeneral.qml:177
+#: qml/ConfigGeneral.qml:188
 #, kde-format
 msgctxt "@action:button"
 msgid "I understand the risks"
-msgstr ""
+msgstr "Разумем ризике"
 
-#: qml/ConfigGeneral.qml:189
+#: qml/ConfigGeneral.qml:200
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -112,8 +122,13 @@ msgid ""
 "configuring the clipboard to not save history, or to only remember one item "
 "at a time."
 msgstr ""
+"Не препоручује се искључивање клипборда, јер ће се копирани подаци изгубити "
+"када се затвори програм из кога су копирани.<nl/><nl/>Урадите ово само ако "
+"сте ручно додали самосталан виџет клипборда негде другде или ако користите "
+"менаџер клипборда треће стране. Размислите и да уместо тога подесите "
+"клипборд да не чува историјат или да памти само једну ставку."
 
-#: qml/ConfigGeneral.qml:198
+#: qml/ConfigGeneral.qml:209
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -122,131 +137,182 @@ msgid ""
 "added a standalone Notifications widget somewhere else, or are intentionally "
 "using a 3rd-party notification manager to handle notifications."
 msgstr ""
+"Не препоручује се искључивање виџета обавештења, јер се обавештења која шаљу "
+"програми више неће приказивати.<nl/><nl/>Урадите ово само ако сте ручно "
+"додали самосталан виџет обавештења негде другде или ако намерно користите "
+"менаџер обавештења треће стране."
 
-#: qml/ConfigGeneral.qml:210
+#: qml/ConfigGeneral.qml:224
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Scale with Panel height"
-msgstr ""
+msgstr "према висини панела"
 
-#: qml/ConfigGeneral.qml:211
+#: qml/ConfigGeneral.qml:225
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Scale with Panel width"
-msgstr ""
+msgstr "према ширини панела"
 
-#: qml/ConfigGeneral.qml:213
+#: qml/ConfigGeneral.qml:227
 #, kde-format
 msgctxt ""
 "@label:listbox Whether the system tray icons in the Panel always stay small "
 "or scale with the Panel's size"
 msgid "Panel icon size:"
-msgstr ""
+msgstr "Величина иконица на панелу:"
 
-#: qml/ConfigGeneral.qml:217
+#: qml/ConfigGeneral.qml:235
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Small"
-msgstr ""
+msgstr "мала"
 
-#: qml/ConfigGeneral.qml:237
+#: qml/ConfigGeneral.qml:239
+#, kde-format
+msgctxt "@item:inlistbox Icon size"
+msgid "Tiny"
+msgstr "сићушна"
+
+#: qml/ConfigGeneral.qml:278
 #, kde-format
 msgctxt "@label:listbox The spacing between system tray icons in the Panel"
 msgid "Spacing:"
-msgstr ""
+msgstr "Размак:"
 
-#: qml/ConfigGeneral.qml:241
+#: qml/ConfigGeneral.qml:282
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Small"
-msgstr ""
+msgstr "мали"
 
-#: qml/ConfigGeneral.qml:245
+#: qml/ConfigGeneral.qml:286
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Normal"
-msgstr ""
+msgstr "нормалан"
 
-#: qml/ConfigGeneral.qml:249
+#: qml/ConfigGeneral.qml:290
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Large"
-msgstr ""
+msgstr "велики"
 
-#: qml/ConfigGeneral.qml:269
+#: qml/ConfigGeneral.qml:311
 #, kde-format
 msgctxt ""
 "@label:listbox Which direction system tray icons in the Panel emerge from "
 "the expander arrow"
 msgid "Direction:"
-msgstr ""
+msgstr "Смер:"
 
-#: qml/ConfigGeneral.qml:283
+#: qml/ConfigGeneral.qml:325
 #, kde-format
+msgctxt "@option:inlistbox tray orientation"
 msgid "Bottom-to-top"
-msgstr ""
+msgstr "одоздо нагоре"
 
-#: qml/ConfigGeneral.qml:284
+#: qml/ConfigGeneral.qml:326
 #, kde-format
+msgctxt "@option:inlistbox tray orientation"
 msgid "Top-to-bottom"
-msgstr ""
+msgstr "одозго надоле"
 
-#: qml/ConfigGeneral.qml:289 qml/ConfigGeneral.qml:296
+#: qml/ConfigGeneral.qml:331 qml/ConfigGeneral.qml:338
 #, kde-format
+msgctxt "@option:inlistbox tray orientation"
 msgid "Left-to-right"
-msgstr ""
+msgstr "слева удесно"
 
-#: qml/ConfigGeneral.qml:290 qml/ConfigGeneral.qml:295
+#: qml/ConfigGeneral.qml:332 qml/ConfigGeneral.qml:337
 #, kde-format
+msgctxt "@option:inlistbox tray orientation"
 msgid "Right-to-left"
-msgstr ""
+msgstr "здесна улево"
 
-#: qml/ConfigGeneral.qml:307
+#: qml/ConfigGeneral.qml:346
 #, kde-format
 msgctxt "@info:usagetip under a combobox when Touch Mode is on"
 msgid "Automatically set to Large when in Touch Mode"
-msgstr ""
+msgstr "Аутоматски се поставља на „велики“ у режиму на додир"
 
-#: qml/ConfigGeneral.qml:332
-#, fuzzy, kde-format
-#| msgid "Entries"
+#: qml/ConfigGeneral.qml:373
+#, kde-format
 msgctxt "@title:column"
 msgid "Entries"
-msgstr "Ставке"
+msgstr "ставке"
 
-#: qml/ConfigGeneral.qml:336
+#: qml/ConfigGeneral.qml:378
 #, fuzzy, kde-format
-#| msgid "Always show all entries"
+#| msgctxt "@option:check, This is referring to system tray entries"
+#| msgid "Always show all"
 msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
-msgstr "Увек прикажи све ставке"
+msgstr "Увек прикажи све"
+
+#: qml/ConfigGeneral.qml:390
+#, kde-format
+msgctxt "@action:button"
+msgid "Search"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:397
+#, kde-format
+msgctxt "@title:menu Submenu for choosing how System Tray icons are ordered"
+msgid "Icon order"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:413
+#, kde-format
+msgctxt ""
+"@item:inlistbox Icons are grouped by category and sorted alphabetically "
+"within each category"
+msgid "Alphabetical by category"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:421
+#, kde-format
+msgctxt "@item:inlistbox Icons are freely reordered by the user"
+msgid "Custom order"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:428
+#, kde-format
+msgctxt "@action:button Clear the user-defined order of System Tray icons"
+msgid "Clear custom order"
+msgstr ""
+
+#: qml/ConfigGeneral.qml:552
+#, kde-format
+msgctxt "@info:whatsthis %1 is the name of the system tray entry"
+msgid "Reorder %1"
+msgstr ""
 
 #: qml/ExpandedRepresentation.qml:60
 #, kde-format
 msgctxt "@action:button"
 msgid "Go Back"
-msgstr ""
+msgstr "Иди назад"
 
 #: qml/ExpandedRepresentation.qml:76
-#, fuzzy, kde-format
-#| msgid "Status & Notifications"
+#, kde-format
 msgid "Status and Notifications"
 msgstr "Стање и обавештења"
 
 #: qml/ExpandedRepresentation.qml:175
 #, kde-format
 msgid "More actions"
-msgstr ""
+msgstr "Више радњи"
 
 #: qml/ExpandedRepresentation.qml:260
 #, kde-format
 msgid "Keep Open"
-msgstr ""
+msgstr "Држи отворено"
 
 #: qml/ExpanderArrow.qml:25
 #, kde-format
 msgid "Show all the items in the system tray in a popup"
-msgstr ""
+msgstr "Прикажи све ставке системске касете у искакачу"
 
 #: qml/ExpanderArrow.qml:39
 #, kde-format
@@ -262,26 +328,10 @@ msgstr "Прикажи скривене иконице"
 #, kde-format
 msgctxt "@info:whatsthis accessible description for popup grid"
 msgid "Grid with %1 items in %2 columns"
-msgstr ""
+msgstr "Мрежа, ставки: %1, колона: %2"
 
 #: qml/HiddenItemsView.qml:41
 #, kde-format
 msgctxt "Some letters with tall characters, ascenders, descenders, etc"
 msgid "AILlmyjgGJP"
-msgstr ""
-
-#~ msgctxt "Name of the system tray entry"
-#~ msgid "Entry"
-#~ msgstr "Ставка"
-
-#~ msgid "Visibility"
-#~ msgstr "Видљивост"
-
-#~ msgid "Keyboard Shortcut"
-#~ msgstr "Пречица са тастатуре"
-
-#~ msgid "Always show all entries"
-#~ msgstr "Увек прикажи све ставке"
-
-#~ msgid " (Automatic load)"
-#~ msgstr " (аутоматско учитавање)"
+msgstr "ЂЋШбђфујрДЦЏ"

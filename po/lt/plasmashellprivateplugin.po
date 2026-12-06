@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: trunk-kf 5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-12 00:47+0000\n"
-"PO-Revision-Date: 2026-09-14 15:09+0300\n"
+"POT-Creation-Date: 2026-12-06 01:10+0000\n"
+"PO-Revision-Date: 2026-11-12 15:25+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -31,16 +31,58 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "<>"
 
-#: batterycontrol/batteriesnamesmonitor_p.cpp:45
+#: batterycontrol/batteriesnamesmonitor_p.cpp:49
 #, kde-format
 msgctxt "Placeholder is the battery number"
 msgid "Battery %1"
 msgstr "Akumuliatorius %1"
 
-#: batterycontrol/batteriesnamesmonitor_p.cpp:47
+#: batterycontrol/batteriesnamesmonitor_p.cpp:51
 #, kde-format
 msgid "Battery"
 msgstr "Akumuliatorius"
+
+#: batterycontrol/upowerbattery_p.cpp:59
+#, kde-format
+msgctxt "battery technology"
+msgid "Lithium Ion"
+msgstr "Ličio jonų"
+
+#: batterycontrol/upowerbattery_p.cpp:61
+#, kde-format
+msgctxt "battery technology"
+msgid "Lithium Polymer"
+msgstr "Ličio polimerų"
+
+#: batterycontrol/upowerbattery_p.cpp:63
+#, kde-format
+msgctxt "battery technology"
+msgid "Lithium Iron Phosphate"
+msgstr "Ličio geležies fosfatų"
+
+#: batterycontrol/upowerbattery_p.cpp:65
+#, kde-format
+msgctxt "battery technology"
+msgid "Lead Acid"
+msgstr "Švino rūgšties"
+
+#: batterycontrol/upowerbattery_p.cpp:67
+#, kde-format
+msgctxt "battery technology"
+msgid "Nickel Cadmium"
+msgstr "Nikelio kadmio"
+
+#: batterycontrol/upowerbattery_p.cpp:69
+#, kde-format
+msgctxt "battery technology"
+msgid "Nickel Metal Hydride"
+msgstr "Nikelio metalo hidrido"
+
+#: batterycontrol/upowerbattery_p.cpp:163
+#, kde-format
+msgctxt "%1 is battery technology"
+msgid "%1 Battery"
+msgstr "%1 akumuliatorius"
 
 #: calendar/eventdatadecorator.cpp:50
 #, kde-format
@@ -66,7 +108,7 @@ msgctxt "Means 'Other calendar items'"
 msgid "Other"
 msgstr "Kita"
 
-#: calendar/qml/DayDelegate.qml:97
+#: calendar/qml/DayDelegate.qml:100
 #, kde-format
 msgid "%1 event"
 msgid_plural "%1 events"
@@ -75,74 +117,74 @@ msgstr[1] "%1 įvykiai"
 msgstr[2] "%1 įvykių"
 msgstr[3] "%1 įvykis"
 
-#: calendar/qml/DayDelegate.qml:98
+#: calendar/qml/DayDelegate.qml:101
 #, kde-format
 msgid "No events"
 msgstr "Nėra įvykių"
 
-#: calendar/qml/MonthViewHeader.qml:74
+#: calendar/qml/MonthViewHeader.qml:76
 #, kde-format
 msgctxt "Format: month year"
 msgid "%1 %2"
 msgstr "%2 %1"
 
-#: calendar/qml/MonthViewHeader.qml:145
+#: calendar/qml/MonthViewHeader.qml:160
 #, kde-format
 msgid "Days"
 msgstr "Dienos"
 
-#: calendar/qml/MonthViewHeader.qml:153
+#: calendar/qml/MonthViewHeader.qml:168
 #, kde-format
 msgid "Months"
 msgstr "Mėnesiai"
 
-#: calendar/qml/MonthViewHeader.qml:162
+#: calendar/qml/MonthViewHeader.qml:177
 #, kde-format
 msgid "Years"
 msgstr "Metai"
 
-#: calendar/qml/MonthViewHeader.qml:206
+#: calendar/qml/MonthViewHeader.qml:221
 #, kde-format
 msgid "Previous Month"
 msgstr "Ankstesnis mėnuo"
 
-#: calendar/qml/MonthViewHeader.qml:208
+#: calendar/qml/MonthViewHeader.qml:223
 #, kde-format
 msgid "Previous Year"
 msgstr "Ankstesni metai"
 
-#: calendar/qml/MonthViewHeader.qml:210
+#: calendar/qml/MonthViewHeader.qml:225
 #, kde-format
 msgid "Previous Decade"
 msgstr "Ankstesnis dešimtmetis"
 
-#: calendar/qml/MonthViewHeader.qml:229
+#: calendar/qml/MonthViewHeader.qml:244
 #, kde-format
 msgctxt "Reset calendar to today"
 msgid "Today"
 msgstr "Šiandien"
 
-#: calendar/qml/MonthViewHeader.qml:230
+#: calendar/qml/MonthViewHeader.qml:245
 #, kde-format
 msgid "Reset calendar to today"
 msgstr "Atstatyti kalendorių į šiandieną"
 
-#: calendar/qml/MonthViewHeader.qml:243
+#: calendar/qml/MonthViewHeader.qml:258
 #, kde-format
 msgid "Next Month"
 msgstr "Kitas mėnuo"
 
-#: calendar/qml/MonthViewHeader.qml:245
+#: calendar/qml/MonthViewHeader.qml:260
 #, kde-format
 msgid "Next Year"
 msgstr "Kiti metai"
 
-#: calendar/qml/MonthViewHeader.qml:247
+#: calendar/qml/MonthViewHeader.qml:262
 #, kde-format
 msgid "Next Decade"
 msgstr "Kitas dešimtmetis"
 
-#: calendar/qml/MonthViewHeader.qml:306
+#: calendar/qml/MonthViewHeader.qml:321
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Keep Open"
@@ -193,7 +235,7 @@ msgstr "Naujas seansas"
 msgid "Filters"
 msgstr "Filtrai"
 
-#: shellprivate/plasmaappletitemmodel.cpp:199
+#: shellprivate/plasmaappletitemmodel.cpp:177
 #, kde-format
 msgid ""
 "This widget was written for an unknown older version of Plasma and is not "
@@ -204,7 +246,7 @@ msgstr ""
 "suderinamas su Plasma %1. Norėdami gauti atnaujintą valdiklio versiją, "
 "susisiekite su valdiklio kūrėju."
 
-#: shellprivate/plasmaappletitemmodel.cpp:203
+#: shellprivate/plasmaappletitemmodel.cpp:181
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with Plasma %2. "
@@ -214,7 +256,7 @@ msgstr ""
 "%2. Norėdami gauti atnaujintą valdiklio versiją, susisiekite su valdiklio "
 "kūrėju."
 
-#: shellprivate/plasmaappletitemmodel.cpp:207
+#: shellprivate/plasmaappletitemmodel.cpp:185
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with Plasma %2. "
@@ -223,7 +265,7 @@ msgstr ""
 "Šis valdiklis buvo sukurtas Plasma %1 versijai ir nėra suderinamas su Plasma "
 "%2. Norėdami naudoti valdiklį, atnaujinkite Plasma versiją."
 
-#: shellprivate/plasmaappletitemmodel.cpp:212
+#: shellprivate/plasmaappletitemmodel.cpp:190
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with the older "
@@ -391,29 +433,68 @@ msgstr "Atsisiųsti naujus Plasma valdiklius"
 msgid "Install Widget From Local File…"
 msgstr "Įdiegti valdiklį iš vietinio failo…"
 
-#: shellprivate/widgetexplorer.cpp:484
+#: shellprivate/widgetexplorer.cpp:500
 #, kde-format
 msgctxt "@title:window"
 msgid "Get New Widgets"
 msgstr "Gauti naujų valdiklių"
 
-#: shellprivate/widgetexplorer.cpp:503
+#: shellprivate/widgetexplorer.cpp:519
 #, kde-format
 msgid "Select Plasmoid File"
 msgstr "Pasirinkti Plasma įskiepio failą"
 
-#: shellprivate/widgetexplorer.cpp:519
+#: shellprivate/widgetexplorer.cpp:535
 #, kde-format
 msgctxt "%1 is the name of an applet, %2 is an error message"
 msgid "Installing the package %1 failed: %2."
 msgstr "Nepavyko įdiegti paketo %1: %2."
 
-#: shellprivate/widgetexplorer.cpp:520
+#: shellprivate/widgetexplorer.cpp:536
 #, kde-format
 msgid "Installation Failure"
 msgstr "Įdiegimo nesėkmė"
 
-#: timezoneselector/TimezoneSelector.qml:107
+#: timezoneselector/TimeZoneMapView.qml:211
+#, kde-format
+msgctxt "@info:credit"
+msgid "© OpenStreetMap contributors"
+msgstr ""
+
+#: timezoneselector/TimeZoneMapView.qml:230
+#, kde-format
+msgctxt "@action:button"
+msgid "Zoom in"
+msgstr "Didinti"
+
+#: timezoneselector/TimeZoneMapView.qml:249
+#, kde-format
+msgctxt "@action:button"
+msgid "Zoom out"
+msgstr "Mažinti"
+
+#: timezoneselector/TimezoneSelector.qml:117
+#: timezoneselector/TimezoneSelector.qml:258
+#, kde-format
+msgctxt "Placeholder for empty time zone combobox selector"
+msgid "Choose…"
+msgstr "Pasirinkti…"
+
+#: timezoneselector/TimezoneSelector.qml:119
+#: timezoneselector/TimezoneSelector.qml:249
+#, kde-format
+msgctxt "@label:listbox In the context of time zone selection"
+msgid "Region:"
+msgstr "Regionas:"
+
+#: timezoneselector/TimezoneSelector.qml:141
+#: timezoneselector/TimezoneSelector.qml:282
+#, kde-format
+msgctxt "@label:listbox In the context of time zone selection"
+msgid "Time zone:"
+msgstr "Laiko juosta:"
+
+#: timezoneselector/TimezoneSelector.qml:193
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -423,45 +504,12 @@ msgstr ""
 "Šiuo metu pasirinkta laiko juosta yra neprieinama atvaizdavimui šiame "
 "žemėlapyje"
 
-#: timezoneselector/TimezoneSelector.qml:122
-#: timezoneselector/TimezoneSelector.qml:340
-#, kde-format
-msgctxt "Placeholder for empty time zone combobox selector"
-msgid "Choose…"
-msgstr "Pasirinkti…"
-
-#: timezoneselector/TimezoneSelector.qml:124
-#: timezoneselector/TimezoneSelector.qml:332
-#, kde-format
-msgctxt "@label:listbox In the context of time zone selection"
-msgid "Region:"
-msgstr "Regionas:"
-
-#: timezoneselector/TimezoneSelector.qml:151
-#: timezoneselector/TimezoneSelector.qml:369
-#, kde-format
-msgctxt "@label:listbox In the context of time zone selection"
-msgid "Time zone:"
-msgstr "Laiko juosta:"
-
-#: timezoneselector/TimezoneSelector.qml:287
-#, kde-format
-msgctxt "@action:button"
-msgid "Zoom in"
-msgstr "Didinti"
-
-#: timezoneselector/TimezoneSelector.qml:303
-#, kde-format
-msgctxt "@action:button"
-msgid "Zoom out"
-msgstr "Mažinti"
-
-#: timezoneselector/TimezoneSelector.qml:344
+#: timezoneselector/TimezoneSelector.qml:262
 #, kde-format
 msgid "Timezone region selector"
 msgstr "Laiko juostos regiono parinkiklis"
 
-#: timezoneselector/TimezoneSelector.qml:380
+#: timezoneselector/TimezoneSelector.qml:294
 #, kde-format
 msgid "Timezone location selector"
 msgstr "Laiko juostos vietovės parinkiklis"

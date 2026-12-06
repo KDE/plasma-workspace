@@ -84,7 +84,7 @@ QtObject {
     signal actionInvoked(string actionName)
     signal defaultActionInvoked
     signal replied(string text)
-    signal openUrl(string url)
+    signal openUrl(string url, string mimeType)
     signal fileActionInvoked(QtObject action)
     signal forceActiveFocusRequested
 

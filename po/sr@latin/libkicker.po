@@ -1,12 +1,13 @@
-# Translation of plasma_applet_org.kde.plasma.kicker.po into Serbian.
-# Chusslove Illich <caslav.ilic@gmx.net>, 2014, 2015, 2016, 2017.
+# Translation of libkicker.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2014, 2015, 2016, 2017, 2020.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: plasma_applet_org.kde.plasma.kicker\n"
+"Project-Id-Version: libkicker\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-06 00:47+0000\n"
-"PO-Revision-Date: 2017-09-25 19:53+0200\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"POT-Creation-Date: 2026-12-04 13:04+0000\n"
+"PO-Revision-Date: 2026-10-02 15:10+0200\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
 "MIME-Version: 1.0\n"
@@ -44,52 +45,46 @@ msgid "Add to Panel (Widget)"
 msgstr "Dodaj na panel (vidžet)"
 
 #: actionlist.cpp:316 rootmodel.cpp:590
-#, fuzzy, kde-format
-#| msgid "Recent Documents"
+#, kde-format
 msgid "Recent Files"
 msgstr ""
-"Nedavni dokumenti|/|$[svojstva gen 'nedavnih dokumenata' aku 'nedavne "
-"dokumente']"
+"Nedavni fajlovi|/|$[svojstva gen 'nedavnih fajlova' aku 'nedavne fajlove']"
 
 #: actionlist.cpp:326
-#, fuzzy, kde-format
-#| msgid "Forget Recent Documents"
+#, kde-format
 msgid "Forget Recent Files"
-msgstr "Zaboravi nedavne dokumente"
+msgstr "Zaboravi nedavne fajlove"
 
 #: actionlist.cpp:393
-#, fuzzy, kde-format
-#| msgid "Edit Application..."
+#, kde-format
 msgid "Edit Application…"
-msgstr "Uredi program..."
+msgstr "Uredi program…"
 
-#: actionlist.cpp:425
+#: actionlist.cpp:466
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
-msgstr ""
+msgstr "Deinstaliraj ili upravljaj dodacima…"
 
-#: appentry.cpp:410
+#: appentry.cpp:420
 #, kde-format
 msgid "Hide Application"
 msgstr "Sakrij program"
 
-#: appentry.cpp:472
-#, fuzzy, kde-format
-#| msgctxt "App name (Generic name)"
-#| msgid "%1 (%2)"
+#: appentry.cpp:482
+#, kde-format
 msgctxt "App name (Comment or Generic name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appentry.cpp:474
+#: appentry.cpp:484
 #, kde-format
 msgctxt "Generic name (App name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:93 computermodel.cpp:220
-#: recentusagemodel.cpp:158 recentusagemodel.cpp:229
+#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:97 computermodel.cpp:224
+#: recentusagemodel.cpp:145 recentusagemodel.cpp:216
 #, kde-format
 msgid "Applications"
 msgstr "Programi"
@@ -104,91 +99,212 @@ msgstr "Otkrij skrivene programe u ovom podmeniju"
 msgid "Unhide Applications in '%1'"
 msgstr "Otkrij programe u „%1“|/|Otkrij programe u „$[lok %1]“"
 
-#: computermodel.cpp:87
-#, kde-format
-msgid "Show KRunner"
-msgstr ""
-
 #: computermodel.cpp:91
 #, kde-format
-msgid "Search, calculate, or run a command"
-msgstr ""
+msgid "Show KRunner"
+msgstr "Prikaži K‑izvođač"
 
-#: computermodel.cpp:142
+#: computermodel.cpp:95
+#, kde-format
+msgid "Search, calculate, or run a command"
+msgstr "Traži, računaj ili izvrši naredbu"
+
+#: computermodel.cpp:146
 #, kde-format
 msgid "Computer"
 msgstr "Računar"
 
 #. i18n.
-#: kastatsfavoritesmodel.cpp:537 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
+#: kastatsfavoritesmodel.cpp:557 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
 #, kde-format
 msgid "Favorites"
 msgstr "Omiljeno"
 
+#: qml/FormEntries/AppNameFormatEntry.qml:20
+#, fuzzy, kde-format
+#| msgid "Applications"
+msgctxt "@label:listbox"
+msgid "Show applications as:"
+msgstr "Programi"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:25
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Name only"
+msgstr ""
+
+#: qml/FormEntries/AppNameFormatEntry.qml:26
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Description only"
+msgstr ""
+
+#: qml/FormEntries/AppNameFormatEntry.qml:27
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Name (Description)"
+msgstr ""
+
+#: qml/FormEntries/AppNameFormatEntry.qml:28
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Description (Name)"
+msgstr ""
+
+#: qml/FormEntries/HighlightNewEntry.qml:22
+#, kde-format
+msgctxt "@option:check"
+msgid "Highlight newly-installed applications"
+msgstr ""
+
+#: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
+#, kde-format
+msgctxt "@label prefix for icon-only button"
+msgid "Icon:"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:24
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Text label:"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:29
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Type here to add a text label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:36
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset menu label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:43
+#, kde-format
+msgctxt "@info"
+msgid "A text label cannot be set when the Panel is vertical."
+msgstr ""
+
+#: qml/FormEntries/SortEntry.qml:22
+#, kde-format
+msgctxt "@option:check"
+msgid "Sort applications alphabetically"
+msgstr ""
+
+#: qml/FormEntries/SortEntry.qml:27
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This doesn't affect how applications are sorted in either search results or "
+"the favorites page."
+msgstr ""
+
+#: qml/IconButton.qml:41
+#, kde-format
+msgctxt "@action:button %1 is widget name"
+msgid "Change %1's icon"
+msgstr ""
+
+#: qml/IconButton.qml:42
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Current icon is %1. Click to open menu to change the current icon or reset "
+"to the default icon."
+msgstr ""
+
+#: qml/IconButton.qml:46
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Icon name is \"%1\""
+msgstr ""
+
+#: qml/IconButton.qml:113
+#, kde-format
+msgctxt "@item:inmenu Open icon chooser dialog"
+msgid "Choose…"
+msgstr ""
+
+#: qml/IconButton.qml:115
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Choose an icon for %1"
+msgstr ""
+
+#: qml/IconButton.qml:119
+#, kde-format
+msgctxt "@item:inmenu Reset icon to default"
+msgid "Reset to default icon"
+msgstr ""
+
+#: qml/IconButton.qml:125
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove icon"
+msgstr ""
+
 # Није неоходно „... коришћено“.
-#: recentusagemodel.cpp:156
+#: recentusagemodel.cpp:143
 #, kde-format
 msgid "Recently Used"
 msgstr "Nedavno"
 
-#: recentusagemodel.cpp:160
+#: recentusagemodel.cpp:147
 #, kde-format
 msgid "Places"
-msgstr ""
+msgstr "Mesta"
 
-#: recentusagemodel.cpp:163 recentusagemodel.cpp:330
+#: recentusagemodel.cpp:150 recentusagemodel.cpp:320
 #, kde-format
 msgid "Files"
-msgstr ""
+msgstr "Fajlovi"
 
-#: recentusagemodel.cpp:263
+#: recentusagemodel.cpp:250
 #, kde-format
 msgid "Forget Application"
 msgstr "Zaboravi program"
 
-#: recentusagemodel.cpp:328
+#: recentusagemodel.cpp:318
 #, kde-format
 msgid "Folders"
-msgstr ""
+msgstr "Fascikle"
 
-#: recentusagemodel.cpp:375
+#: recentusagemodel.cpp:365
 #, kde-format
 msgid "Open Containing Folder"
-msgstr ""
+msgstr "Otvori obuhvatajuću fasciklu"
 
-#: recentusagemodel.cpp:380
-#, fuzzy, kde-format
-#| msgid "Forget All"
+#: recentusagemodel.cpp:370
+#, kde-format
 msgid "Forget Folder"
-msgstr "Zaboravi sve"
+msgstr "Zaboravi fasciklu"
 
-#: recentusagemodel.cpp:380
-#, fuzzy, kde-format
-#| msgid "Forget All"
+#: recentusagemodel.cpp:370
+#, kde-format
 msgid "Forget File"
-msgstr "Zaboravi sve"
+msgstr "Zaboravi fajl"
 
-#: recentusagemodel.cpp:526
+#: recentusagemodel.cpp:516
 #, kde-format
 msgid "Forget All"
 msgstr "Zaboravi sve"
 
-#: recentusagemodel.cpp:528
+#: recentusagemodel.cpp:518
 #, kde-format
 msgid "Forget All Applications"
 msgstr "Zaboravi sve programe"
 
-#: recentusagemodel.cpp:530
-#, fuzzy, kde-format
-#| msgid "Forget All"
+#: recentusagemodel.cpp:520
+#, kde-format
 msgid "Forget All Folders"
-msgstr "Zaboravi sve"
+msgstr "Zaboravi sve fascikle"
 
-#: recentusagemodel.cpp:533
-#, fuzzy, kde-format
-#| msgid "Forget All"
+#: recentusagemodel.cpp:523
+#, kde-format
 msgid "Forget All Files"
-msgstr "Zaboravi sve"
+msgstr "Zaboravi sve fajlove"
 
 #: rootmodel.cpp:80
 #, kde-format
@@ -203,31 +319,26 @@ msgstr "Sakrij %1|/|Sakrij $[aku %1]"
 #: rootmodel.cpp:568
 #, kde-format
 msgid "This shouldn't be visible! Use KICKER_FAVORITES_MODEL"
-msgstr ""
+msgstr "Ovo ne bi trebalo da se vidi! Koristite KICKER_FAVORITES_MODEL"
 
 #: rootmodel.cpp:581
-#, fuzzy, kde-format
-#| msgid "Recent Documents"
+#, kde-format
 msgid "Recent Places"
-msgstr ""
-"Nedavni dokumenti|/|$[svojstva gen 'nedavnih dokumenata' aku 'nedavne "
-"dokumente']"
+msgstr "Nedavna mesta|/|$[svojstva gen 'nedavnih mesta' aku 'nedavna mesta']"
 
 #: rootmodel.cpp:581
-#, fuzzy, kde-format
-#| msgid "Often Used Documents"
+#, kde-format
 msgid "Often Used Places"
 msgstr ""
-"Često korišćeni dokumenti|/|$[svojstva gen 'često korišćenih dokumenata' aku "
-"'često korišćene dokumente']"
+"Često korišćena mesta|/|$[svojstva gen 'često korišćenih mesta' aku 'često "
+"korišćena mesta']"
 
 #: rootmodel.cpp:590
-#, fuzzy, kde-format
-#| msgid "Often Used Documents"
+#, kde-format
 msgid "Often Used Files"
 msgstr ""
-"Često korišćeni dokumenti|/|$[svojstva gen 'često korišćenih dokumenata' aku "
-"'često korišćene dokumente']"
+"Često korišćeni fajlovi|/|$[svojstva gen 'često korišćenih fajlova' aku "
+"'često korišćene fajlove']"
 
 #: rootmodel.cpp:599
 #, kde-format
@@ -260,7 +371,7 @@ msgstr "Zaključaj"
 #: systementry.cpp:196
 #, kde-format
 msgid "Log Out"
-msgstr ""
+msgstr "Odjavi me"
 
 #: systementry.cpp:199 systementry.cpp:253
 #, kde-format
@@ -276,7 +387,7 @@ msgstr "Prebaci korisnika"
 #, kde-format
 msgctxt "Suspend to RAM"
 msgid "Sleep"
-msgstr ""
+msgstr "Na spavanje"
 
 #: systementry.cpp:208
 #, kde-format
@@ -284,9 +395,9 @@ msgid "Hibernate"
 msgstr "U hibernaciju"
 
 #: systementry.cpp:211
-#, fuzzy, kde-format
+#, kde-format
 msgid "Restart"
-msgstr "Ponovo pokreni računar"
+msgstr "Ponovo pokreni"
 
 #: systementry.cpp:214
 #, kde-format
@@ -342,31 +453,3 @@ msgstr "Ugasi računar"
 #, kde-format
 msgid "System actions"
 msgstr "Sistemske radnje"
-
-#, fuzzy
-#~| msgid "Show Contact Information..."
-#~ msgid "Show Contact Information…"
-#~ msgstr "Prikaži podatke kontakta..."
-
-#~ msgid "Contacts"
-#~ msgstr "Kontakti"
-
-#~ msgid "Forget Contact"
-#~ msgstr "Zaboravi kontakt"
-
-#~ msgid "Forget All Contacts"
-#~ msgstr "Zaboravi sve kontakte"
-
-#~ msgid "Recent Contacts"
-#~ msgstr ""
-#~ "Nedavni kontakti|/|$[svojstva gen 'nedavnih kontakata' aku 'nedavne "
-#~ "kontakte']"
-
-#~ msgid "Documents"
-#~ msgstr "Dokumenti"
-
-#~ msgid "Forget Document"
-#~ msgstr "Zaboravi dokument"
-
-#~ msgid "Forget All Documents"
-#~ msgstr "Zaboravi sve dokumente"

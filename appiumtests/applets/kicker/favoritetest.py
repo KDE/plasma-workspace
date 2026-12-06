@@ -45,7 +45,13 @@ def start_kactivitymanagerd() -> subprocess.Popen:
     os.makedirs(os.path.join(GLib.get_user_config_dir(), "menus"))
     shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)), "applications.menu"), os.path.join(GLib.get_user_config_dir(), "menus"))
 
-    kactivitymanagerd = subprocess.Popen([KACTIVITYMANAGERD_PATH], stdout=sys.stderr, stderr=sys.stderr, env=os.environ)
+    env = os.environ.copy()
+    # kactivitymanagerd is a daemon that doesn't need a display, but it is a Qt
+    # application and will try to initialize a platform plugin. Inside the test's
+    # dbus-run-session there may be no Wayland compositor available yet, so force
+    # the offscreen platform to avoid a crash.
+    env['QT_QPA_PLATFORM'] = 'offscreen'
+    kactivitymanagerd = subprocess.Popen([KACTIVITYMANAGERD_PATH], stdout=sys.stderr, stderr=sys.stderr, env=env)
     kactivitymanagerd_started: bool = False
     for _ in range(10):
         if name_has_owner(session_bus, KACTIVITYMANAGERD_SERVICE_NAME):
@@ -152,8 +158,22 @@ class KickerTest(unittest.TestCase):
         2. Remove the entry from Favorites
         3. Hide invalid entries automatically and don't crash when there are multiple entries with the same desktop name
         """
-        with subprocess.Popen([QMLTEST_EXEC, "-input", os.path.join(os.path.dirname(os.path.abspath(__file__)), 'favoritetest.qml')], stdout=sys.stderr, stderr=sys.stderr) as process:
-            self.assertEqual(process.wait(60), 0)
+        try:
+            result = subprocess.run(
+                [QMLTEST_EXEC, "-input", os.path.join(os.path.dirname(os.path.abspath(__file__)), "favoritetest.qml")],
+                stdout=sys.stderr,
+                stderr=sys.stderr,
+                timeout=60,
+            )
+        except subprocess.TimeoutExpired:
+            # subprocess.run() already killed qmltestrunner, so we don't hang here and only
+            # fail the test instead of eating up the whole ctest timeout.
+            self.fail(
+                f"{QMLTEST_EXEC} timed out after 60s, see its output above. QtQuickTest waits "
+                f"forever if a TestCase expects windowShown but the window is never exposed, so "
+                f"this is either a hung test case or an overloaded runner."
+            )
+        self.assertEqual(result.returncode, 0)
 
 
 if __name__ == '__main__':

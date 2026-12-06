@@ -528,6 +528,9 @@ void AppsModel::refreshInternal()
             return;
         }
 
+        // This refresh already reads the current application database.
+        m_changeTimer->stop();
+
         bool sortByGenericName = (appNameFormat() == AppEntry::GenericNameOnly || appNameFormat() == AppEntry::GenericNameAndName);
 
         KServiceGroup::List list =
@@ -748,6 +751,7 @@ void AppsModel::processServiceGroup(KServiceGroup::Ptr group)
 void AppsModel::sortEntries(QList<AbstractEntry *> &entryList)
 {
     QCollator c;
+    c.setNumericMode(true);
 
     std::ranges::sort(entryList, [&c](AbstractEntry *a, AbstractEntry *b) {
         if (a->type() != b->type()) {

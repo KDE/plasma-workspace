@@ -33,9 +33,13 @@ class ThemeInfo : public QObject
     Q_PROPERTY(QStringList directories MEMBER directories CONSTANT)
     Q_PROPERTY(bool hidden MEMBER isHidden CONSTANT)
     Q_PROPERTY(QString example MEMBER example CONSTANT)
+    Q_PROPERTY(bool isWritable MEMBER isWritable CONSTANT)
+    Q_PROPERTY(bool pendingDeletion MEMBER pendingDeletion NOTIFY pendingDeletionChanged)
 
 public:
     explicit ThemeInfo(const QString &themeId, QObject *parent = nullptr);
+
+    Q_SIGNAL void pendingDeletionChanged();
 
 public:
     // Properties provided by index.theme
@@ -48,6 +52,8 @@ public:
     QString example;
     // Validation
     bool isValid = false;
+    bool isWritable;
+    bool pendingDeletion;
 };
 
 class KCMSoundTheme : public KQuickManagedConfigModule
@@ -59,6 +65,7 @@ class KCMSoundTheme : public KQuickManagedConfigModule
     Q_PROPERTY(int currentIndex READ currentIndex NOTIFY themeChanged)
     Q_PROPERTY(QString playingTheme MEMBER m_playingTheme NOTIFY playingChanged)
     Q_PROPERTY(QString playingSound MEMBER m_playingSound NOTIFY playingChanged)
+    Q_PROPERTY(QSet<QString> pendingDeletions MEMBER m_pendingDeletions NOTIFY pendingDeletionsChanged)
 
 public:
     KCMSoundTheme(QObject *parent, const KPluginMetaData &data);
@@ -79,6 +86,8 @@ public:
 
     virtual void load() override;
 
+    void save() override;
+
 Q_SIGNALS:
     void themesLoaded();
     void themeChanged();
@@ -86,6 +95,8 @@ Q_SIGNALS:
 
     void showSuccessMessage(const QString &message);
     void showErrorMessage(const QString &message);
+
+    void pendingDeletionsChanged();
 
 private:
     ca_context *canberraContext();
@@ -96,6 +107,9 @@ private:
 
     void installThemeFile(const QString &path);
 
+    bool isSaveNeeded() const override;
+    void processPendingDeletions();
+
 private:
     ca_context *m_canberraContext = nullptr;
     SoundThemeData *const m_data;
@@ -103,6 +117,8 @@ private:
     QList<ThemeInfo *> m_themes;
     QString m_playingTheme;
     QString m_playingSound;
+
+    QSet<QString> m_pendingDeletions;
 
     QPointer<KIO::FileCopyJob> m_tempCopyJob;
 };

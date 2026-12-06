@@ -1,13 +1,13 @@
-# Copyright (C) YEAR This file is copyright:
+# Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the plasma-workspace package.
 #
-# Yuri Chornoivan <yurchor@ukr.net>, 2023, 2024, 2026.
+# SPDX-FileCopyrightText: 2023, 2024, 2026 Yuri Chornoivan <yurchor@ukr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-07 00:45+0000\n"
-"PO-Revision-Date: 2026-03-11 14:00+0200\n"
+"POT-Creation-Date: 2026-12-02 20:38+0000\n"
+"PO-Revision-Date: 2026-12-03 09:11+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -16,38 +16,38 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Lokalize 23.04.3\n"
+"X-Generator: Lokalize 25.12.1\n"
 
-#: kcm_soundtheme.cpp:156
+#: kcm_soundtheme.cpp:158
 #, kde-format
 msgctxt "Name of the fallback \"freedesktop\" sound theme"
 msgid "FreeDesktop"
 msgstr "FreeDesktop"
 
-#: kcm_soundtheme.cpp:157
+#: kcm_soundtheme.cpp:159
 #, kde-format
 msgid "Fallback sound theme from freedesktop.org"
 msgstr "Резервна звукова тема від freedesktop.org"
 
-#: kcm_soundtheme.cpp:250
+#: kcm_soundtheme.cpp:271
 #, kde-format
 msgctxt "@info:status"
 msgid "Unable to create a temporary file."
 msgstr "Не вдалося створити тимчасовий файл."
 
-#: kcm_soundtheme.cpp:260
+#: kcm_soundtheme.cpp:281
 #, kde-format
 msgctxt "@info:status"
 msgid "Unable to download the sound theme archive: %1"
 msgstr "Не вдалося отримати архів зі звуковою темою: %1"
 
-#: kcm_soundtheme.cpp:271
+#: kcm_soundtheme.cpp:292
 #, kde-format
 msgctxt "@info:status"
 msgid "The archive could not be opened."
 msgstr "Не вдалося відкрити архів."
 
-#: kcm_soundtheme.cpp:276
+#: kcm_soundtheme.cpp:297
 #, kde-format
 msgctxt "@info:status"
 msgid "Theme installed successfully."
@@ -57,7 +57,7 @@ msgstr[1] "Теми успішно встановлено."
 msgstr[2] "Теми успішно встановлено."
 msgstr[3] "Тему успішно встановлено."
 
-#: kcm_soundtheme.cpp:279
+#: kcm_soundtheme.cpp:300
 #, kde-format
 msgctxt "@info:status"
 msgid "The archive does not contain a valid sound theme."
@@ -75,7 +75,7 @@ msgctxt "@option:check"
 msgid "Enable notification sounds"
 msgstr "Увімкнути звуки сповіщення"
 
-#: ui/main.qml:134
+#: ui/main.qml:141
 #, kde-format
 msgctxt ""
 "%2 is a theme name or a list of theme names that the current theme inherits "
@@ -87,7 +87,7 @@ msgstr[1] "Засновано на: %2"
 msgstr[2] "Засновано на: %2"
 msgstr[3] "Засновано на: %2"
 
-#: ui/main.qml:147
+#: ui/main.qml:154
 #, kde-format
 msgctxt ""
 "@label Precedes a list of buttons which can be clicked to preview the "
@@ -95,36 +95,60 @@ msgctxt ""
 msgid "Preview:"
 msgstr "Прослухати:"
 
-#: ui/main.qml:166
+#: ui/main.qml:173
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound \"%1\""
 msgstr "Прослухати звук «%1»"
 
-#: ui/main.qml:188
+#: ui/main.qml:195
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview the demo sound for the theme \"%1\""
 msgstr "Прослухати демонстраційний звук для теми «%1»"
 
-#: ui/main.qml:225
+#: ui/main.qml:208
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove sound theme"
+msgstr "Вилучити звукову тему"
+
+#: ui/main.qml:210
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cannot delete the active sound theme"
+msgstr "Не можна вилучати активну звукову тему"
+
+#: ui/main.qml:212
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cannot delete system-installed sound themes"
+msgstr "Не можна вилучати встановлені на рівні системи звукові теми"
+
+#: ui/main.qml:220
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Don’t delete this sound theme"
+msgstr "Не вилучайте цю звукову тему"
+
+#: ui/main.qml:254
 #, kde-format
 msgctxt "%1 is a sound theme name. %2 is a sound name"
 msgid "The %1 theme doesn't include the sound '%2'"
 msgstr "У темі %1 немає звуку «%2»"
 
-#: ui/main.qml:230
+#: ui/main.qml:259
 #, kde-format
 msgid "Failed to preview sound: %1"
 msgstr "Не вдалося прослухати звук: %1"
 
-#: ui/main.qml:246
+#: ui/main.qml:275
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Sound Theme"
 msgstr "Вибір звукової теми"
 
-#: ui/main.qml:248
+#: ui/main.qml:277
 #, kde-format
 msgid "Theme Files (*.tar.gz *.tar.bz2 *.tar.xz *.tar.lz *.zip)"
 msgstr "файли тем (*.tar.gz *.tar.bz2 *.tar.xz *.tar.lz *.zip)"

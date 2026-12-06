@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-17 00:46+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -23,12 +23,12 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Lokalize 23.04.3\n"
 
-#: configdialog.cpp:83
+#: configdialog.cpp:86
 #, kde-format
 msgid "Clipboard history:"
 msgstr "História schránky:"
 
-#: configdialog.cpp:89
+#: configdialog.cpp:92
 #, kde-format
 msgctxt "Number of entries"
 msgid "%v entry"
@@ -37,12 +37,12 @@ msgstr[0] "%v položka"
 msgstr[1] "%v položky"
 msgstr[2] "%v položiek"
 
-#: configdialog.cpp:98
+#: configdialog.cpp:101
 #, kde-format
 msgid "Selection and Clipboard:"
 msgstr "Výber a schránka:"
 
-#: configdialog.cpp:105
+#: configdialog.cpp:108
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -68,35 +68,32 @@ msgstr ""
 "histórii schránky (podľa možnosti nižšie), ale vložiť sa dá len pomocou "
 "stredného tlačidla myši."
 
-#: configdialog.cpp:124
-#, fuzzy, kde-format
-#| msgid "Text selected with the pointer or keyboard"
+#: configdialog.cpp:127
+#, kde-format
 msgctxt "@option:check Part of the setting 'Include in history:'"
 msgid "Text selected with the pointer or keyboard"
 msgstr "Text vybraný ukazovateľom alebo klávesnicou"
 
-#: configdialog.cpp:126
-#, fuzzy, kde-format
-#| msgid "Include in history:"
+#: configdialog.cpp:129
+#, kde-format
 msgctxt "Followed e.g. by 'Text selected with the pointer or keyboard'"
 msgid "Include in history:"
 msgstr "Zahrnúť do histórie:"
 
-#: configdialog.cpp:128
+#: configdialog.cpp:131
 #, kde-format
 msgid ""
 "Text copied explicitly is always saved unless it is marked as a password."
 msgstr ""
 "Explicitne skopírovaný text sa vždy uloží, pokiaľ nie je označený ako heslo."
 
-#: configdialog.cpp:133
-#, fuzzy, kde-format
-#| msgid "Image data copied explicitly"
+#: configdialog.cpp:136
+#, kde-format
 msgctxt "@option:check Part of the setting 'Include in history:'"
 msgid "Image data copied explicitly"
 msgstr "Explicitne skopírované obrazové dáta"
 
-#: configdialog.cpp:137
+#: configdialog.cpp:140
 #, kde-format
 msgid ""
 "For example, layers and selections copied in image editors like Krita or "
@@ -105,7 +102,7 @@ msgstr ""
 "Napríklad vrstvy a výbery skopírované v editoroch obrázkov ako Krita alebo "
 "GIMP.<br/><a href=\"1\">Viac o obrázkoch v schránke.</a>"
 
-#: configdialog.cpp:146
+#: configdialog.cpp:149
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -125,27 +122,42 @@ msgstr ""
 "snímok do schránky. Ignoruje ho aj každá aplikácia, ktorá posiela text aj "
 "obrázok."
 
-#: configdialog.cpp:171
+#: configdialog.cpp:173
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"On the <interface>Actions Configuration</interface> page, enable the "
+"<interface>Offer applications for copied links and files</interface> setting "
+"or enable at least one action to make settings on this page have any effect."
+msgstr ""
+"Aby nastavenia na tejto stránke mali nejaký účinok, na stránke "
+"<interface>Nastavenie akcií</interface> zapnite nastavenie "
+"<interface>Ponúkať aplikácie pre kopírované odkazy a súbory</interface> "
+"alebo zapnite aspoň jednu akciu."
+
+#: configdialog.cpp:194
 #, kde-format
 msgid "Show action popup menu:"
 msgstr "Zobrazenie kontextovej ponuky akcie:"
 
-#: configdialog.cpp:181
+#: configdialog.cpp:211
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
-"When text that matches an action pattern is selected or is chosen from the "
-"clipboard history, automatically show the popup menu with applicable "
-"actions. If the automatic menu is turned off here, or it is not shown for an "
-"excluded window, then it can be shown by using the <shortcut>%1</shortcut> "
-"key shortcut."
+"When text that matches an action pattern is copied, selected or chosen from "
+"the clipboard history, automatically show the popup menu with applicable "
+"actions. For files, this only applies when they are copied or chosen from "
+"history.<nl/><nl/>The menu can also be reached by using the <shortcut>%1</"
+"shortcut> key shortcut or with a button for each matching entry in the "
+"history."
 msgstr ""
-"Keď je vybraný text, ktorý zodpovedá vzoru akcie alebo je vybraný zo "
-"schránky, automaticky sa zobrazí kontextová ponuka s príslušnými akciami. Ak "
-"je tu automatická ponuka vypnutá alebo sa nezobrazuje pre vylúčené okno, "
-"potom ju možno zobraziť pomocou <shortcut>%1</shortcut> klávesovej skratky."
+"Keď sa skopíruje, vyberie alebo zo schránky zvolí text, ktorý zodpovedá "
+"vzoru akcie, automaticky sa zobrazí kontextová ponuka s príslušnými akciami. "
+"Pri súboroch to platí iba vtedy, keď sa skopírujú alebo zvolia z histórie."
+"<nl/><nl/>Ponuku možno vyvolať aj klávesovou skratkou <shortcut>%1</"
+"shortcut> alebo tlačidlom pri každej zodpovedajúcej položke v histórii."
 
-#: configdialog.cpp:193
+#: configdialog.cpp:228
 #, kde-format
 msgctxt "Unit of time"
 msgid "%v second"
@@ -154,55 +166,45 @@ msgstr[0] "v% sekunda"
 msgstr[1] "%v sekundy"
 msgstr[2] "%v sekúnd"
 
-#: configdialog.cpp:194
+#: configdialog.cpp:229
 #, kde-format
 msgctxt "No timeout"
 msgid "None"
 msgstr "Žiadne"
 
-#: configdialog.cpp:203
+#: configdialog.cpp:238
 #, kde-format
 msgid "Options:"
 msgstr "Voľby:"
 
-#: configdialog.cpp:228
+#: configdialog.cpp:270
 #, kde-format
 msgctxt "@title:column"
 msgid "Match pattern and commands"
 msgstr "Zhoda vzorov a príkazov"
 
-#: configdialog.cpp:228
+#: configdialog.cpp:270
 #, kde-format
 msgctxt "@title:column"
 msgid "Description"
 msgstr "Popis"
 
-#: configdialog.cpp:234
+#: configdialog.cpp:276
 #, kde-format
-msgid "Add Action..."
-msgstr "Pridať akciu..."
+msgid "Add Action…"
+msgstr "Pridať akciu…"
 
-#: configdialog.cpp:238
+#: configdialog.cpp:280
 #, kde-format
-msgid "Edit Action..."
-msgstr "Upraviť akciu..."
+msgid "Edit Action…"
+msgstr "Upraviť akciu…"
 
-#: configdialog.cpp:243
+#: configdialog.cpp:285
 #, kde-format
 msgid "Delete Action"
 msgstr "Odstrániť akciu"
 
-#: configdialog.cpp:250
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"These actions appear in the popup menu which can be configured on the "
-"<interface>Action Menu</interface> page."
-msgstr ""
-"Tieto akcie sa zobrazujú vo vyskakovacej ponuke, ktorú možno nakonfigurovať "
-"na stránke <interface>Ponuka akcií</interface>."
-
-#: configdialog.cpp:445
+#: configdialog.cpp:470
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -211,84 +213,84 @@ msgid ""
 msgstr ""
 "Odstrániť vybranú akciu <resource>%1</resource><nl/>a všetky jej príkazy?"
 
-#: configdialog.cpp:446
+#: configdialog.cpp:471
 #, kde-format
 msgid "Confirm Delete Action"
 msgstr "Potvrdenie akcie vymazania"
 
-#: configdialog.cpp:499
+#: configdialog.cpp:529
 #, kde-format
 msgctxt "General Config"
 msgid "General"
 msgstr "Všeobecné"
 
-#: configdialog.cpp:499
+#: configdialog.cpp:529
 #, kde-format
 msgid "General Configuration"
 msgstr "Všeobecné nastavenie"
 
-#: configdialog.cpp:500
-#, kde-format
-msgctxt "Popup Menu Config"
-msgid "Action Menu"
-msgstr "Ponuka akcií"
-
-#: configdialog.cpp:500
-#, kde-format
-msgid "Action Menu"
-msgstr "Ponuka akcií"
-
-#: configdialog.cpp:501
+#: configdialog.cpp:530
 #, kde-format
 msgctxt "Actions Config"
 msgid "Actions Configuration"
 msgstr "Nastavenie akcií"
 
-#: configdialog.cpp:501
+#: configdialog.cpp:530
 #, kde-format
 msgid "Actions Configuration"
 msgstr "Nastavenie akcií"
 
-#: configdialog.cpp:508
+#: configdialog.cpp:531
+#, kde-format
+msgctxt "Popup Menu Config"
+msgid "Action Menu"
+msgstr "Ponuka akcií"
+
+#: configdialog.cpp:531
+#, kde-format
+msgid "Action Menu"
+msgstr "Ponuka akcií"
+
+#: configdialog.cpp:538
 #, kde-format
 msgctxt "Shortcuts Config"
 msgid "Shortcuts"
 msgstr "Skratky"
 
-#: configdialog.cpp:508
+#: configdialog.cpp:538
 #, kde-format
 msgid "Shortcuts Configuration"
 msgstr "Nastavenie skratiek"
 
-#: declarative/qml/BarcodePage.qml:48
+#: declarative/qml/BarcodePage.qml:43
 #, kde-format
 msgid "Return to Clipboard"
 msgstr "Návrat do schránky"
 
-#: declarative/qml/BarcodePage.qml:72
+#: declarative/qml/BarcodePage.qml:67
 #, kde-format
 msgctxt "@action:button Copy to clipboard"
 msgid "Copy"
 msgstr "Kopírovať"
 
-#: declarative/qml/BarcodePage.qml:78
+#: declarative/qml/BarcodePage.qml:73
 #, kde-format
 msgctxt "@info:status"
 msgid "An image of the QR code has been copied to clipboard"
 msgstr "Obrázok QR kódu bol skopírovaný do schránky."
 
-#: declarative/qml/BarcodePage.qml:81
+#: declarative/qml/BarcodePage.qml:76
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy QR code image to clipboard"
 msgstr "Kopírovať obrázok QR kódu do schránky"
 
-#: declarative/qml/BarcodePage.qml:116
+#: declarative/qml/BarcodePage.qml:111
 #, kde-format
 msgid "QR Code"
 msgstr "QR kód"
 
-#: declarative/qml/BarcodePage.qml:165
+#: declarative/qml/BarcodePage.qml:161
 #, kde-format
 msgid ""
 "There is not enough space to display the QR code. Try resizing this applet."
@@ -296,59 +298,82 @@ msgstr ""
 "Na zobrazenie kódu QR nie je dostatok miesta. Skúste zmeniť veľkosť tohto "
 "appletu."
 
-#: declarative/qml/BarcodePage.qml:165
+#: declarative/qml/BarcodePage.qml:161
 #, kde-format
 msgid "Creating QR code failed"
 msgstr "Vytvorenie QR kódu zlyhalo"
 
-#: declarative/qml/ClipboardItemDelegate.qml:203
+#: declarative/qml/ClipboardItemDelegate.qml:222
 #, kde-format
 msgctxt "@action:button"
 msgid "Collapse"
 msgstr "Zbaliť"
 
-#: declarative/qml/ClipboardItemDelegate.qml:203
+#: declarative/qml/ClipboardItemDelegate.qml:222
 #, kde-format
 msgctxt "@action:button"
 msgid "Expand"
 msgstr "Rozbaliť"
 
-#: declarative/qml/ClipboardMenu.qml:288
+#: declarative/qml/ClipboardMenu.qml:297
 #, kde-format
 msgid "Clear History"
 msgstr "História farieb"
 
-#: declarative/qml/ClipboardMenu.qml:343
+#: declarative/qml/ClipboardMenu.qml:316
+#, kde-format
+msgid "Configure Clipboard…"
+msgstr "Nastaviť schránku…"
+
+#: declarative/qml/ClipboardMenu.qml:367
 #, kde-format
 msgid "All History"
 msgstr "Všetka história"
 
-#: declarative/qml/ClipboardMenu.qml:348
+#: declarative/qml/ClipboardMenu.qml:372
 #, kde-format
 msgid "Starred Only"
 msgstr "Iba s hviezdičkou"
 
-#: declarative/qml/ClipboardMenu.qml:353
+#: declarative/qml/ClipboardMenu.qml:381
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The clipboard and the selection currently hold a sensitive piece of data "
+"that will not be stored in history."
+msgstr ""
+"Schránka a výber momentálne obsahujú citlivý údaj, ktorý sa neuloží do "
+"histórie."
+
+#: declarative/qml/ClipboardMenu.qml:383
 #, kde-format
 msgctxt "@info"
 msgid ""
 "The clipboard currently holds a sensitive piece of data that will not be "
-"stored in the history."
+"stored in history."
 msgstr ""
 "Schránka momentálne obsahuje citlivý údaj, ktorý sa neuloží do histórie."
 
-#: declarative/qml/ClipboardMenu.qml:362
+#: declarative/qml/ClipboardMenu.qml:385
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The selection currently holds a sensitive piece of data that will not be "
+"stored in history."
+msgstr "Výber momentálne obsahuje citlivý údaj, ktorý sa neuloží do histórie."
+
+#: declarative/qml/ClipboardMenu.qml:397
 #, kde-format
 msgctxt "@action:button"
 msgid "Clear Secret Data"
 msgstr "Vymazať tajné dáta"
 
-#: declarative/qml/ClipboardMenu.qml:478
+#: declarative/qml/ClipboardMenu.qml:532
 #, kde-format
 msgid "No matches"
 msgstr "Žiadne zhody"
 
-#: declarative/qml/ClipboardMenu.qml:478
+#: declarative/qml/ClipboardMenu.qml:532
 #, kde-format
 msgid "Clipboard is empty"
 msgstr "Schránka je prázdna"
@@ -383,25 +408,25 @@ msgstr "Odstrániť hviezdu"
 msgid "Star"
 msgstr "Hviezda"
 
-#: declarative/qml/EditPage.qml:63
+#: declarative/qml/EditPage.qml:61
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Text edit area"
 msgstr "Textové pole"
 
-#: declarative/qml/EditPage.qml:81
+#: declarative/qml/EditPage.qml:77
 #, kde-format
 msgctxt "@action:button"
 msgid "Save"
 msgstr "Uložiť"
 
-#: declarative/qml/EditPage.qml:89
+#: declarative/qml/EditPage.qml:85
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "Zrušiť"
 
-#: declarative/qml/UrlItemDelegate.qml:99
+#: declarative/qml/UrlItemDelegate.qml:100
 #, kde-format
 msgctxt ""
 "Indicator that there are more urls in the clipboard than previews shown"
@@ -512,13 +537,13 @@ msgstr ""
 
 #: editactiondialog.cpp:269
 #, kde-format
-msgid "Add Command..."
-msgstr "Pridať príkaz..."
+msgid "Add Command…"
+msgstr "Pridať príkaz…"
 
 #: editactiondialog.cpp:274
 #, kde-format
-msgid "Edit Command..."
-msgstr "Upraviť príkaz..."
+msgid "Edit Command…"
+msgstr "Upraviť príkaz…"
 
 #: editactiondialog.cpp:280
 #, kde-format
@@ -598,100 +623,112 @@ msgstr "Obnovenie predvolenej ikony pre príkaz"
 msgid "Icon:"
 msgstr "Ikona:"
 
-#: historymodel.cpp:282
+#: historymodel.cpp:378
 #, kde-format
 msgid "Do you really want to clear and delete the entire clipboard history?"
 msgstr "Naozaj chcete vyčistiť a odstrániť celú históriu schránky?"
 
-#: historymodel.cpp:283
+#: historymodel.cpp:380
 #, kde-format
 msgid "Clear Clipboard History"
 msgstr "Vyčistiť históriu schránky"
 
-#: historymodel.cpp:364
+#: historymodel.cpp:382 historymodel.cpp:705
+#, kde-format
+msgctxt "@option:check"
+msgid "Do not ask again"
+msgstr "Viac sa nepýtať"
+
+#: historymodel.cpp:500
 #, kde-format
 msgctxt "@info:tooltip width x height"
 msgid "%1x%2"
 msgstr "%1x%2"
 
-#: historymodel.cpp:546
+#: historymodel.cpp:701
 #, kde-format
 msgid "This item is starred. Do you really want to remove it from history?"
 msgstr ""
 "Táto položka je označená hviezdičkou. Naozaj ju chcete odstrániť z histórie?"
 
-#: historymodel.cpp:547
+#: historymodel.cpp:703
 #, kde-format
 msgid "Remove Starred Item"
 msgstr "Odstrániť označený prvok"
 
+#: klipper.cpp:69
+#, kde-format
+msgctxt "@title shortcut group"
+msgid "Clipboard"
+msgstr "Schránka"
+
 #: klipper.cpp:73
 #, kde-format
 msgctxt "@action:inmenu Toggle automatic action"
-msgid "Automatic Action Popup Menu"
-msgstr "Automatická akcia vyskakovacej ponuky"
+msgid "Toggle Automatic Popping Up of Action Menu"
+msgstr "Prepnúť automatické zobrazovanie ponuky akcií"
 
-#: klipper.cpp:91
+#: klipper.cpp:96
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "C&lear Clipboard History"
 msgstr "&Vyčistiť históriu schránky"
 
-#: klipper.cpp:96
+#: klipper.cpp:101
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manually Invoke Action on Current Clipboard"
 msgstr "Ručne spustiť akciu na aktuálnej schránke"
 
-#: klipper.cpp:104
+#: klipper.cpp:111
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit Contents…"
 msgstr "Upraviť obsah..."
 
-#: klipper.cpp:112
+#: klipper.cpp:119
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show Barcode…"
 msgstr "&Zobraziť čiarový kód..."
 
-#: klipper.cpp:121
+#: klipper.cpp:128
 #, kde-format
 msgctxt "@action:inmenu"
-msgid "Next History Item"
-msgstr "Nasledujúca položka histórie"
-
-#: klipper.cpp:126
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Previous History Item"
-msgstr "Predchádzajúca položka histórie"
+msgid "Rotate History Down"
+msgstr "Posunúť históriu nadol"
 
 #: klipper.cpp:133
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Rotate History Up"
+msgstr "Posunúť históriu nahor"
+
+#: klipper.cpp:140
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Clipboard Items at Mouse Position"
 msgstr "Zobraziť položky schránky na pozícii myši"
 
-#: klipper.cpp:395 klipper.cpp:404
+#: klipper.cpp:402 klipper.cpp:412
 #, kde-format
 msgid "Clipboard history"
 msgstr "História schránky"
 
-#: klipper.cpp:421
-#, kde-format
-msgid "up"
-msgstr "hore"
-
 #: klipper.cpp:428
 #, kde-format
-msgid "current"
-msgstr "aktuálne"
+msgid "Newer: "
+msgstr "Novšie: "
 
 #: klipper.cpp:435
 #, kde-format
-msgid "down"
-msgstr "dole"
+msgid "Current: "
+msgstr "Aktuálne: "
+
+#: klipper.cpp:442
+#, kde-format
+msgid "Older: "
+msgstr "Staršie: "
 
 #. i18n: ectx: label, entry (Version), group (General)
 #: klipper.kcfg:10
@@ -729,13 +766,13 @@ msgid ""
 msgstr "Nepovoliť vymazanie schránky, napríklad keď aplikácia skončí."
 
 #. i18n: ectx: label, entry (SyncClipboards), group (General)
-#: klipper.kcfg:27
+#: klipper.kcfg:23
 #, kde-format
 msgid "Keep the selection and clipboard the same"
 msgstr "Výber a schránka zostávajú rovnaké"
 
 #. i18n: ectx: whatsthis, entry (SyncClipboards), group (General)
-#: klipper.kcfg:29
+#: klipper.kcfg:25
 #, kde-format
 msgid ""
 "Content selected with the pointer is automatically copied to the clipboard "
@@ -747,13 +784,13 @@ msgstr ""
 "<br/><a href=\"1\">Viac o výbere a schránke</a>."
 
 #. i18n: ectx: label, entry (SaveSelection), group (General)
-#: klipper.kcfg:32
+#: klipper.kcfg:28
 #, kde-format
 msgid "Save the selection"
 msgstr "Uložiť výber"
 
 #. i18n: ectx: whatsthis, entry (SaveSelection), group (General)
-#: klipper.kcfg:34
+#: klipper.kcfg:30
 #, kde-format
 msgid ""
 "Content selected with the pointer but not explicitly copied to the clipboard "
@@ -763,69 +800,84 @@ msgstr ""
 "automaticky ukladá do histórie schránky."
 
 #. i18n: ectx: label, entry (SaveImages), group (General)
-#: klipper.kcfg:37
+#: klipper.kcfg:33
 #, kde-format
 msgid "Save images"
 msgstr "Ukladať obrázky"
 
 #. i18n: ectx: whatsthis, entry (SaveImages), group (General)
-#: klipper.kcfg:39
+#: klipper.kcfg:35
 #, kde-format
 msgid "Store images in the clipboard history."
 msgstr "Ukladať obrázky do histórie schránky."
 
 #. i18n: ectx: label, entry (URLGrabberEnabled), group (General)
-#: klipper.kcfg:42
+#: klipper.kcfg:38
 #, kde-format
-msgid "Immediately on selection"
-msgstr "Okamžite po výbere"
+msgid "When text or a file is copied"
+msgstr "Keď sa skopíruje text alebo súbor"
 
 #. i18n: ectx: tooltip, entry (URLGrabberEnabled), group (General)
+#: klipper.kcfg:39
+#, kde-format
+msgid "Show the popup menu as soon as text or file is copied."
+msgstr "Zobraziť kontextovú ponuku hneď po skopírovaní textu alebo súboru."
+
+#. i18n: ectx: label, entry (ActionOnSelection), group (General)
 #: klipper.kcfg:43
 #, kde-format
+msgid "When text is selected"
+msgstr "Keď sa vyberie text"
+
+#. i18n: ectx: tooltip, entry (ActionOnSelection), group (General)
+#: klipper.kcfg:44
+#, kde-format
 msgid ""
-"Show the popup menu of applicable actions as soon as a selection is made."
+"Show the popup menu as soon as text is selected, without waiting for it to "
+"be copied."
 msgstr ""
-"Zobrazenie kontextovej ponuky príslušných akcií hneď po vykonaní výberu."
+"Zobraziť kontextovú ponuku hneď po výbere textu, bez čakania na jeho "
+"skopírovanie."
 
 #. i18n: ectx: label, entry (TimeoutForActionPopups), group (General)
-#: klipper.kcfg:47
+#: klipper.kcfg:48
 #, kde-format
 msgid "Automatic action menu time:"
 msgstr "Čas automatickej akcie ponuky:"
 
 #. i18n: ectx: tooltip, entry (TimeoutForActionPopups), group (General)
-#: klipper.kcfg:51
+#: klipper.kcfg:52
 #, kde-format
 msgid "Display the automatic action popup menu for this time."
 msgstr "Zobrazenie kontextovej ponuky automatickej akcie na takýto čas."
 
 #. i18n: ectx: label, entry (MaxClipItems), group (General)
-#: klipper.kcfg:54
+#: klipper.kcfg:55
 #, kde-format
 msgid "History size:"
 msgstr "Veľkosť histórie:"
 
 #. i18n: ectx: tooltip, entry (MaxClipItems), group (General)
-#: klipper.kcfg:58
+#: klipper.kcfg:59
 #, kde-format
-msgid "The clipboard history will store up to this many items."
-msgstr "Do histórie schránky sa uloží až toľkoto položiek."
+msgid ""
+"The clipboard history will store up to this many items. Maximum is 2048."
+msgstr "Do histórie schránky sa uloží až toľkoto položiek. Maximum je 2048."
 
 #. i18n: ectx: label, entry (ActionList), group (General)
-#: klipper.kcfg:61
+#: klipper.kcfg:62
 #, kde-format
 msgid "Dummy entry for indicating changes in an action's tree widget"
 msgstr "Fiktívna položka pre označenie zmien v prvku strome akcií"
 
 #. i18n: ectx: label, entry (StripWhiteSpace), group (Actions)
-#: klipper.kcfg:71
+#: klipper.kcfg:69
 #, kde-format
 msgid "Trim whitespace"
 msgstr "Orezať biele znaky"
 
 #. i18n: ectx: whatsthis, entry (StripWhiteSpace), group (Actions)
-#: klipper.kcfg:73
+#: klipper.kcfg:71
 #, kde-format
 msgid ""
 "Remove any whitespace from the start and end of the text passed to an "
@@ -835,13 +887,13 @@ msgstr ""
 "Text uložený v histórii to neovplyvní."
 
 #. i18n: ectx: label, entry (ReplayActionInHistory), group (Actions)
-#: klipper.kcfg:76
+#: klipper.kcfg:74
 #, kde-format
-msgid "For an item chosen from history"
-msgstr "Pre položku vybranú z histórie"
+msgid "When an item is chosen from history"
+msgstr "Keď sa zvolí položka z histórie"
 
 #. i18n: ectx: tooltip, entry (ReplayActionInHistory), group (Actions)
-#: klipper.kcfg:78
+#: klipper.kcfg:76
 #, kde-format
 msgid ""
 "Show the popup menu of applicable actions if an entry is chosen from the "
@@ -851,13 +903,13 @@ msgstr ""
 "histórie schránky."
 
 #. i18n: ectx: label, entry (EnableMagicMimeActions), group (Actions)
-#: klipper.kcfg:81
+#: klipper.kcfg:79
 #, kde-format
 msgid "Offer applications for copied links and files"
 msgstr "Ponúkať aplikácie pre skopírované odkazy a súbory"
 
 #. i18n: ectx: whatsthis, entry (EnableMagicMimeActions), group (Actions)
-#: klipper.kcfg:83
+#: klipper.kcfg:81
 #, kde-format
 msgid ""
 "For a link starting with <i>http://</i> or <i>https://</i> or for files, "
@@ -868,24 +920,46 @@ msgstr ""
 "súboroch sa popri vašich zodpovedajúcich akciách ponúknu aj aplikácie, ktoré "
 "ich vedia otvoriť."
 
-#: klipperpopup.cpp:38
+#: klipperpopup.cpp:36
 #, kde-format
 msgid "Clipboard Popup"
 msgstr "História schránky"
 
-#: urlgrabber.cpp:221
+#: urlgrabber.cpp:216
 #, kde-format
 msgid "&Cancel"
 msgstr "&Zrušiť"
+
+#~ msgid "Immediately on selection"
+#~ msgstr "Okamžite po výbere"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Next History Item"
+#~ msgstr "Nasledujúca položka histórie"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Previous History Item"
+#~ msgstr "Predchádzajúca položka histórie"
+
+#~ msgid "up"
+#~ msgstr "hore"
+
+#~ msgid "down"
+#~ msgstr "dole"
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "These actions appear in the popup menu which can be configured on the "
+#~ "<interface>Action Menu</interface> page."
+#~ msgstr ""
+#~ "Tieto akcie sa zobrazujú vo vyskakovacej ponuke, ktorú možno "
+#~ "nakonfigurovať na stránke <interface>Ponuka akcií</interface>."
 
 #~ msgid "Text selection:"
 #~ msgstr "Výber textu:"
 
 #~ msgid "Only when explicitly copied"
 #~ msgstr "Len pri výslovnom kopírovaní"
-
-#~ msgid "Non-text selection:"
-#~ msgstr "Netextový výber:"
 
 #~ msgid "Never save in history"
 #~ msgstr "Nikdy neukladať v histórií"
@@ -998,10 +1072,6 @@ msgstr "&Zrušiť"
 
 #~ msgid "No actions for WM_CLASS"
 #~ msgstr "Žiadne akcie pre WM_CLASS"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "&Configure Klipper…"
-#~ msgstr "&Nastaviť Klipper..."
 
 #~ msgctxt "@info"
 #~ msgid ""

@@ -2,13 +2,13 @@
 # This file is distributed under the same license as the PACKAGE package.
 #
 # Volkan Gezer <volkangezer@gmail.com>, 2015, 2017, 2021.
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025, 2026 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-06-10 00:48+0000\n"
-"PO-Revision-Date: 2026-05-02 19:50+0300\n"
+"PO-Revision-Date: 2026-11-16 19:25+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -217,7 +217,7 @@ msgstr "Koyu Global Tema Seç"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview Theme"
-msgstr "Temayı önizle"
+msgstr "Temayı ön izle"
 
 #: ui/LookAndFeelSelector.qml:57 ui/StaticLookAndFeel.qml:75
 #, kde-format
@@ -257,7 +257,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Add a preview image…"
-msgstr "Önizleme görseli ekle…"
+msgstr "Ön izleme görseli ekle…"
 
 #: ui/LookAndFeelSnapshot.qml:79
 #, kde-format
@@ -295,7 +295,7 @@ msgstr "Bu adda veya aynı kimliğe sahip bir global tema hâlihazırda var."
 #, kde-format
 msgctxt "@title:title"
 msgid "Choose a Preview Image"
-msgstr "Önizleme Görseli Seç"
+msgstr "Ön İzleme Görseli Seç"
 
 #: ui/main.qml:22
 #, kde-format
@@ -352,12 +352,12 @@ msgstr "Renkler"
 #: ui/MoreOptions.qml:70
 #, kde-format
 msgid "Application Style"
-msgstr "Uygulama biçemi"
+msgstr "Uygulama stili"
 
 #: ui/MoreOptions.qml:71
 #, kde-format
 msgid "Window Decoration Style"
-msgstr "Pencere dekorasyonu biçemi"
+msgstr "Pencere dekorasyonu stili"
 
 #: ui/MoreOptions.qml:72
 #, kde-format
@@ -372,7 +372,7 @@ msgstr "Simgeler"
 #: ui/MoreOptions.qml:74
 #, kde-format
 msgid "Plasma Style"
-msgstr "Plasma biçemi"
+msgstr "Plasma stili"
 
 #: ui/MoreOptions.qml:75
 #, kde-format
@@ -382,7 +382,7 @@ msgstr "İşaretçiler"
 #: ui/MoreOptions.qml:76
 #, kde-format
 msgid "Fonts"
-msgstr "Yazıtipleri"
+msgstr "Yazı Tipleri"
 
 #: ui/MoreOptions.qml:77
 #, kde-format

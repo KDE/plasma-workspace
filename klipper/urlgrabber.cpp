@@ -5,6 +5,8 @@
 */
 #include "urlgrabber.h"
 
+#include <algorithm>
+
 #include <netwm.h>
 
 #include "klipper_debug.h"
@@ -22,7 +24,6 @@
 #include <KNotificationJobUiDelegate>
 #include <KService>
 #include <KStringHandler>
-#include <KWindowSystem>
 
 #include "clipcommandprocess.h"
 #include "klippersettings.h"
@@ -47,10 +48,6 @@ URLGrabber::~URLGrabber()
     m_myActions.clear();
 }
 
-//
-// Called from Klipper::slotRepeatAction, i.e. by pressing Ctrl-Alt-R
-// shortcut. I.e. never from clipboard monitoring
-//
 void URLGrabber::invokeAction(HistoryItemConstPtr item)
 {
     actionMenu(item, false);
@@ -66,7 +63,7 @@ bool URLGrabber::hasMatchingActions(HistoryItemConstPtr item) const
     }
 
     for (const ClipAction *action : m_myActions) {
-        if (action->match(text).hasMatch()) {
+        if (action->hasEnabledCommand() && action->match(text).hasMatch()) {
             return true;
         }
     }
@@ -147,23 +144,23 @@ const ActionList &URLGrabber::matchingActions(const QString &clipData, bool auto
 {
     m_myMatches.clear();
 
-    matchingMimeActions(clipData);
-
     // now look for matches in custom user actions
     for (ClipAction *action : std::as_const(m_myActions)) {
         const QRegularExpressionMatch match = action->match(clipData);
-        if (match.hasMatch() && (action->automatic() || !automatically_invoked)) {
+        if (match.hasMatch() && action->hasEnabledCommand() && (action->automatic() || !automatically_invoked)) {
             action->setActionCapturedTexts(match.capturedTexts());
             m_myMatches.append(action);
         }
     }
+
+    matchingMimeActions(clipData);
 
     return m_myMatches;
 }
 
 void URLGrabber::checkNewData(HistoryItemConstPtr item)
 {
-    actionMenu(item, true); // also creates m_myMatches
+    actionMenu(item, true);
 }
 
 void URLGrabber::actionMenu(HistoryItemConstPtr item, bool automatically_invoked)
@@ -182,9 +179,7 @@ void URLGrabber::actionMenu(HistoryItemConstPtr item, bool automatically_invoked
 
         m_myMenu.reset(new QMenu);
         m_myMenu->setWindowFlag(Qt::FramelessWindowHint, true);
-        if (KWindowSystem::isPlatformWayland()) {
-            m_myMenu->setWindowFlag(Qt::Popup, false);
-        }
+        m_myMenu->setWindowFlag(Qt::Popup, false);
         m_myMenu->setObjectName(QStringLiteral("klipperActionPopup"));
 
         connect(m_myMenu.get(), &QMenu::triggered, this, &URLGrabber::slotItemSelected);
@@ -391,6 +386,11 @@ ClipAction::~ClipAction()
 QRegularExpressionMatch ClipAction::match(const QString &text) const
 {
     return QRegularExpression(m_regexPattern).match(text);
+}
+
+bool ClipAction::hasEnabledCommand() const
+{
+    return std::ranges::any_of(m_myCommands, &ClipCommand::isEnabled);
 }
 
 void ClipAction::addCommand(const ClipCommand &cmd)

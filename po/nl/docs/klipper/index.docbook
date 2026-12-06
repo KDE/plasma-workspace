@@ -135,8 +135,8 @@
 > (in te stellen op de pagina <guilabel
 >Sneltoetsen</guilabel
 >) of door de optie <guilabel
->Direct bij selectie</guilabel
-> aan te vinken onder <guilabel
+>Wanner tekst of een bestand wordt gekopieerd</guilabel
+> te activeren onder <guilabel
 >Pop-upactiemenu tonen</guilabel
 > op de pagina <guilabel
 >Actiemenu</guilabel
@@ -149,7 +149,9 @@
 >Inhoud bewerken...</guimenuitem
 > rechts van het klembord-item u kunt de inhoud van het klembord-item aanpassen in de dialoog die verschijnt voordat u op de knop <guibutton
 >OK</guibutton
-> heeft geklikt om de gewenste actie uit te voeren.</para>
+> heeft geklikt om de gewenste actie uit te voeren. De pop-up met acties wordt vervolgens automatisch getoond voor de bewerkte inhoud, mits <guilabel
+>Wanneer een item uit de geschiedenis wordt gekozen</guilabel
+> is geactiveerd.</para>
 
 <para
 >Als u een sneltoets instelt voor <guilabel
@@ -166,7 +168,7 @@
 <title
 >Algemeen</title>
 <para
->&klipper; can be used to set the behavior of the clipboard and selection in &plasma;. To adjust their behavior, see <xref linkend="general-page"/>. </para>
+>&klipper; kan gebruikt worden om het gedrag van het klembord in combinatie met selecties binnen &plasma; in te stellen. Raadpleeg <xref linkend="general-page"/> om hun gedrag aan te passen. </para>
 
 <note
 ><para
@@ -203,11 +205,11 @@
 >Algemene opties</title>
 <note
 ><para
->Options below distinguish between <emphasis
->selection</emphasis
-> and <emphasis
->clipboard</emphasis
->. To understand the difference, see <xref linkend="clipboard-modes"/>. </para
+>De onderstaande opties maken onderscheid tussen <emphasis
+>selectie</emphasis
+> en <emphasis
+>klembord</emphasis
+>. Zie <xref linkend="clipboard-modes"/> om het verschil te begrijpen. </para
 ></note>
 
 
@@ -281,11 +283,33 @@
 <varlistentry>
 <term
 ><guilabel
->Voor een item gekozen uit de geschiedenis</guilabel
+>Actie-pop-up-menu tonen: wanneer tekst of bestand is gekopieerd</guilabel
 ></term>
 <listitem
 ><para
->Indien geselecteerd zal wanner er een ingang uit de geschiedenis van &klipper; geselecteerd wordt, nogmaals het actie-venster getoond worden, indien van toepassing.</para>
+>Indien geactiveerd, verschijnt het pop-up-menu zodra overeenkomende tekst of een overeenkomend bestand wordt gekopieerd. Als de onderstaande optie is geactiveerd, is het enige effect van deze optie dat het menu verschijnt wanneer bestanden worden gekopieerd.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Actie-pop-up-menu tonen: wanneer tekst is geselecteerd</guilabel
+></term>
+<listitem
+><para
+>Indien geactiveerd, verschijnt het pop-up-menu zodra overeenkomende tekst wordt geselecteerd, zonder te wachten tot deze naar het klembord is gekopieerd. Dit werkt zelfs wanneer selecties niet in de klembordgeschiedenis worden opgeslagen.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Actie-pop-up-menu tonen: wanneer een item uit de geschiedenis is gekozen</guilabel
+></term>
+<listitem
+><para
+>Indien geactiveerd zal, wanneer er een item uit de geschiedenis, of een item in de geschiedenis wordt bewerkt of deze omwisselt met een sneltoets, zorgt &klipper; dat de actie-pop-up op dat item getoond worden, indien van toepassing.</para>
 </listitem>
 </varlistentry>
 

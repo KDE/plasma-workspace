@@ -1,0 +1,41 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_wallpaper\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-13 00:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:25+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ui/main.qml:27
+#, kde-format
+msgctxt "@title:window"
+msgid "Wallpaper"
+msgstr "Fon rasmi"
+
+#: ui/main.qml:43
+#, kde-format
+msgctxt "@option:check Set the wallpaper for all screens"
+msgid "Set for all screens"
+msgstr "Barça ekranlar uçun örnatiş"
+
+#: ui/main.qml:95
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Wallpaper type:"
+msgstr "Fon rasmi turi:"
+
+#: ui/main.qml:113
+#, kde-format
+msgctxt "@action:button"
+msgid "Get New Plugins…"
+msgstr "Yangi plaginlarni oliş…"

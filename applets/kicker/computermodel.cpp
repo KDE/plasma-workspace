@@ -7,9 +7,11 @@
 
 #include "computermodel.h"
 #include "actionlist.h"
+#include "debug.h"
 #include "simplefavoritesmodel.h"
 
 #include <QConcatenateTablesProxyModel>
+#include <QDBusMessage>
 
 #include <KAuthorized>
 #include <KFilePlacesModel>
@@ -18,6 +20,8 @@
 #include <Solid/Device>
 
 #include "krunner_interface.h"
+
+using namespace Qt::Literals;
 
 FilteredPlacesModel::FilteredPlacesModel(QObject *parent)
     : QSortFilterProxyModel(parent)
@@ -278,6 +282,22 @@ void ComputerModel::onSetupDone(Solid::ErrorType error, QVariant errorData, cons
 
     auto job = new KIO::OpenUrlJob(QUrl::fromLocalFile(access->filePath()), QStringLiteral("inode/directory"));
     job->start();
+}
+
+bool ComputerModel::isLaptop() const
+{
+    QDBusMessage msg =
+        QDBusMessage::createMethodCall(u"org.freedesktop.UPower"_s, u"/org/freedesktop/UPower"_s, u"org.freedesktop.DBus.Properties"_s, u"Get"_s);
+    msg.setArguments({u"org.freedesktop.UPower"_s, u"LidIsPresent"_s});
+
+    QDBusReply<QDBusVariant> reply = QDBusConnection::systemBus().call(msg);
+
+    if (!reply.isValid()) {
+        qCWarning(KICKER_DEBUG) << "Failed to query LidIsPresent:" << reply.error().message();
+        return false;
+    }
+
+    return reply.value().variant().toBool();
 }
 
 #include "moc_computermodel.cpp"

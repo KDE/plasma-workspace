@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-04 00:47+0000\n"
-"PO-Revision-Date: 2026-01-10 20:56+0200\n"
+"POT-Creation-Date: 2026-12-01 11:44+0000\n"
+"PO-Revision-Date: 2026-08-24 19:30+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -65,7 +65,7 @@ msgstr "Laite irrotettiin."
 msgid "An unknown error has occurred."
 msgstr "Sattui tuntematon virhe."
 
-#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:228
+#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:249
 #, kde-format
 msgid "Change Password"
 msgstr "Vaihda salasana"
@@ -85,7 +85,7 @@ msgstr "Salasana"
 msgid "Confirm password"
 msgstr "Vahvista salasana"
 
-#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:114
+#: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:102
 #, kde-format
 msgid "Passwords must match"
 msgstr "Salasanat eivät täsmää"
@@ -140,65 +140,69 @@ msgstr "Älä vaihda"
 msgid "Create User"
 msgstr "Luo käyttäjä"
 
-#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:165
+#: src/ui/CreateUser.qml:38 src/ui/UserDetailsPage.qml:200
 #, kde-format
 msgid "Name:"
 msgstr "Nimi:"
 
-#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:171
+#: src/ui/CreateUser.qml:43 src/ui/UserDetailsPage.qml:182
 #, kde-format
 msgid "Username:"
 msgstr "Käyttäjätunnus:"
 
-#: src/ui/CreateUser.qml:82
+#: src/ui/CreateUser.qml:80
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
 "Only lowercase letters, digits, dashes, and underscores are allowed. Invalid "
 "characters were removed."
 msgstr ""
+"Vain pienaakkoset, numerot, yhdysmerkit ja alaviivat sallitaan. Virheelliset "
+"merkit poistettiin."
 
-#: src/ui/CreateUser.qml:84
+#: src/ui/CreateUser.qml:82
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
 "Usernames must be lowercase. Uppercase characters were converted to "
 "lowercase."
 msgstr ""
+"Käyttäjätunnusten on oltava pienaakkosissa. Suuraakkoset muutetaan "
+"pienaakkosiksi."
 
-# Tämä on käyttäjätilin tyyppi: standard vs. administrator
-#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:203
-#, kde-format
-msgid "Standard"
-msgstr "Tavallinen"
-
-#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:204
-#, kde-format
-msgid "Administrator"
-msgstr "Ylläpitäjä"
-
-#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:193
-#, kde-format
-msgid "Account type:"
-msgstr "Tilin tyyppi:"
-
-#: src/ui/CreateUser.qml:102
+#: src/ui/CreateUser.qml:88
 #, kde-format
 msgid "Password:"
 msgstr "Salasana:"
 
-#: src/ui/CreateUser.qml:107
+#: src/ui/CreateUser.qml:94
 #, kde-format
 msgid "Confirm password:"
 msgstr "Vahvista salasana:"
 
-#: src/ui/CreateUser.qml:129
+#: src/ui/CreateUser.qml:112 src/ui/UserDetailsPage.qml:220
+#, kde-format
+msgid "Account type:"
+msgstr "Tilin tyyppi:"
+
+# Tämä on käyttäjätilin tyyppi: standard vs. administrator
+#: src/ui/CreateUser.qml:119 src/ui/UserDetailsPage.qml:228
+#, kde-format
+msgid "Standard"
+msgstr "Tavallinen"
+
+#: src/ui/CreateUser.qml:123 src/ui/UserDetailsPage.qml:229
+#, kde-format
+msgid "Administrator"
+msgstr "Ylläpitäjä"
+
+#: src/ui/CreateUser.qml:132
 #, kde-format
 msgctxt "@action:button Create a new user"
 msgid "Create"
 msgstr "Luo"
 
-#: src/ui/CreateUser.qml:152
+#: src/ui/CreateUser.qml:148
 #, kde-format
 msgctxt "@action:button Cancel creating new user"
 msgid "Cancel"
@@ -357,15 +361,29 @@ msgstr "Pyyhkäise toistuvasti vasenta peukaloa sormenjälkitunnistimella."
 msgid "Configure Fingerprints"
 msgstr "Sormenjälkiasetukset"
 
-#: src/ui/FingerprintDialog.qml:39
+#: src/ui/FingerprintDialog.qml:37
 #, kde-format
 msgid "Add"
 msgstr "Lisää"
 
-#: src/ui/FingerprintDialog.qml:52
+#: src/ui/FingerprintDialog.qml:50
 #, kde-format
 msgid "Done"
 msgstr "Valmis"
+
+#: src/ui/FingerprintDialog.qml:104
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Fingerprints can be used in place of a password when unlocking the screen "
+"and providing administrator permissions to applications and command-line "
+"programs that request them.<nl/><nl/>Logging into the system with your "
+"fingerprint is not yet supported."
+msgstr ""
+"Sormenjälkiä voi käyttää salasanan sijasta näytön lukituksen avaamiseksi "
+"sekä pääkäyttäjäoikeuksien myöntämiseksi niitä vaativille sovelluksille ja "
+"komentoriviohjelmille.<nl/><nl/>Järjestelmään kirjautumista sormenjäljellä "
+"ei toistaiseksi tueta."
 
 #: src/ui/FingerprintList.qml:47
 #, kde-format
@@ -382,24 +400,24 @@ msgstr "Poista sormenjälki"
 msgid "No fingerprints added"
 msgstr "Sormenjälkiä ei ole lisätty"
 
-#: src/ui/main.qml:20
+#: src/ui/main.qml:19
 #, kde-format
 msgid "Users"
 msgstr "Käyttäjät"
 
-#: src/ui/main.qml:31
+#: src/ui/main.qml:34
 #, kde-format
 msgctxt "@action:button As in, 'add new user'"
 msgid "Add New…"
 msgstr "Lisää uusi…"
 
-#: src/ui/main.qml:32
+#: src/ui/main.qml:35
 #, kde-format
 msgctxt "@action:button"
 msgid "Add New User…"
 msgstr "Lisää uusi käyttäjä…"
 
-#: src/ui/main.qml:137
+#: src/ui/main.qml:135
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Press Space to edit the user profile"
@@ -536,13 +554,13 @@ msgctxt "@action:button"
 msgid "Choose File…"
 msgstr "Valitse tiedosto…"
 
-#: src/ui/PicturesSheet.qml:140
+#: src/ui/PicturesSheet.qml:149
 #, kde-format
 msgctxt "@title"
 msgid "Choose a picture"
 msgstr "Valitse kuva"
 
-#: src/ui/PicturesSheet.qml:144
+#: src/ui/PicturesSheet.qml:153
 #, kde-format
 msgctxt ""
 "@option file type (mime type) for avif, bmp, gif, jp2, jpeg, jpg, pbm, pgm, "
@@ -556,31 +574,31 @@ msgstr ""
 "Kuvatiedostot (kaikki päätyypit) (*.avif *.bmp *.gif *.jp2 *.jpeg *.jpg *."
 "pbm *.pgm *.png *.ppm *.tiff *.wbmp *.webp *.xbm *.xpm)"
 
-#: src/ui/PicturesSheet.qml:201
+#: src/ui/PicturesSheet.qml:202
 #, kde-format
 msgctxt "@action:button"
 msgid "Placeholder Icon"
 msgstr "Paikkavarauskuvake"
 
-#: src/ui/PicturesSheet.qml:290
+#: src/ui/PicturesSheet.qml:291
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "User avatar placeholder icon"
 msgstr "Käyttäjän avatarin paikkavarauskuvake"
 
-#: src/ui/UserDetailsPage.qml:114
+#: src/ui/UserDetailsPage.qml:113
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User Without Deleting Files?"
 msgstr "Poistetaanko kirjautunut käyttäjä poistamatta tiedostoja?"
 
-#: src/ui/UserDetailsPage.qml:115
+#: src/ui/UserDetailsPage.qml:114
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User?"
 msgstr "Poistetaanko kirjautunut käyttäjä?"
 
-#: src/ui/UserDetailsPage.qml:117
+#: src/ui/UserDetailsPage.qml:116
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -592,7 +610,7 @@ msgstr ""
 "Poistetaanko vain tili?<nl/><nl/>Tämän seurauksena %1 ei voi kirjautua enää "
 "takaisin, ja jo ennen sitä saattaa järjestelmän toiminta olla outoa."
 
-#: src/ui/UserDetailsPage.qml:118
+#: src/ui/UserDetailsPage.qml:117
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -603,18 +621,18 @@ msgstr ""
 "kirjautua uudelleen, ja jo ennen sitä saattaa järjestelmän toiminta olla "
 "outoa."
 
-#: src/ui/UserDetailsPage.qml:125
+#: src/ui/UserDetailsPage.qml:124
 #, kde-format
 msgctxt "@action: button"
 msgid "Delete %1"
 msgstr "Poista %1"
 
-#: src/ui/UserDetailsPage.qml:144
+#: src/ui/UserDetailsPage.qml:160
 #, kde-format
 msgid "Change avatar"
 msgstr "Vaihda tunnuskuva"
 
-#: src/ui/UserDetailsPage.qml:185
+#: src/ui/UserDetailsPage.qml:193
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -624,7 +642,7 @@ msgstr ""
 "Kirjautuneena ei voi muuttaa omaa käyttäjätunnusta: kirjaudu ulos ja toisena "
 "käyttäjänä takaisin  muuttaaksesi tämän käyttäjätunnuksen."
 
-#: src/ui/UserDetailsPage.qml:186
+#: src/ui/UserDetailsPage.qml:194
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -634,7 +652,12 @@ msgstr ""
 "Kirjautuneen käyttäjän käyttäjätunnusta ei voi muuttaa: odota, että käyttäjä "
 "kirjautuu ensin ulos."
 
-#: src/ui/UserDetailsPage.qml:214
+#: src/ui/UserDetailsPage.qml:209
+#, kde-format
+msgid "Email address:"
+msgstr "Sähköpostiosoite:"
+
+#: src/ui/UserDetailsPage.qml:236
 #, kde-format
 msgid ""
 "Cannot change the account type to Standard unless there is at least one "
@@ -645,27 +668,27 @@ msgstr ""
 "toista pääkäyttäjätiliä. Ilman sellaista todennuksesta tulee mahdotonta tai "
 "se vaatii root-salasanan tietoturvatonta käyttöä."
 
-#: src/ui/UserDetailsPage.qml:222
-#, kde-format
-msgid "Email address:"
-msgstr "Sähköpostiosoite:"
-
-#: src/ui/UserDetailsPage.qml:254
-#, kde-format
-msgid "Delete files"
-msgstr "Poista tiedostot"
-
-#: src/ui/UserDetailsPage.qml:261
-#, kde-format
-msgid "Keep files"
-msgstr "Säilytä tiedostot"
-
 #: src/ui/UserDetailsPage.qml:268
+#, kde-format
+msgid "Configure Fingerprint Authentication…"
+msgstr "Sormenjälkitodennuksen asetukset…"
+
+#: src/ui/UserDetailsPage.qml:290
 #, kde-format
 msgid "Delete User…"
 msgstr "Poista käyttäjä…"
 
-#: src/ui/UserDetailsPage.qml:274
+#: src/ui/UserDetailsPage.qml:300
+#, kde-format
+msgid "Keep files"
+msgstr "Säilytä tiedostot"
+
+#: src/ui/UserDetailsPage.qml:307
+#, kde-format
+msgid "Delete files"
+msgstr "Poista tiedostot"
+
+#: src/ui/UserDetailsPage.qml:315
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -674,25 +697,6 @@ msgid ""
 msgstr ""
 "Itseä ei voi poistaa! Kirjaudu ulos ja toisena käyttäjänä takaisin "
 "poistaaksesi tämän käyttäjätunnuksen."
-
-#: src/ui/UserDetailsPage.qml:286
-#, kde-format
-msgid "Configure Fingerprint Authentication…"
-msgstr "Sormenjälkitodennuksen asetukset…"
-
-#: src/ui/UserDetailsPage.qml:318
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"Fingerprints can be used in place of a password when unlocking the screen "
-"and providing administrator permissions to applications and command-line "
-"programs that request them.<nl/><nl/>Logging into the system with your "
-"fingerprint is not yet supported."
-msgstr ""
-"Sormenjälkiä voi käyttää salasanan sijasta näytön lukituksen avaamiseksi "
-"sekä pääkäyttäjäoikeuksien myöntämiseksi niitä vaativille sovelluksille ja "
-"komentoriviohjelmille.<nl/><nl/>Järjestelmään kirjautumista sormenjäljellä "
-"ei toistaiseksi tueta."
 
 #: src/user.cpp:141
 #, kde-format

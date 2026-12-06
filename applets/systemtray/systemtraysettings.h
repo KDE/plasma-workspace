@@ -7,7 +7,6 @@
 #pragma once
 
 #include <QObject>
-#include <QPointer>
 #include <QStringList>
 
 class KConfigLoader;
@@ -37,21 +36,27 @@ public:
     const QStringList shownItems() const;
     const QStringList hiddenItems() const;
 
+    const QStringList itemOrder() const;
+    bool isManualItemOrder() const;
+
     void cleanupPlugin(const QString &pluginId);
 
 Q_SIGNALS:
     void configurationChanged();
     void enabledPluginsChanged(const QStringList &enabledPlugins, const QStringList &disabledPlugins);
+    void itemOrderChanged();
 
 private:
     void loadConfig();
     void writeConfigValue(const QString &key, const QVariant &value);
     void notifyAboutChangedEnabledPlugins(const QStringList &enabledPluginsOld, const QStringList &enabledPluginsNew);
 
-    QPointer<KConfigLoader> config;
+    KConfigLoader *config = nullptr;
 
     bool updatingConfigValue = false;
     QStringList m_extraItems;
     QStringList m_knownItems;
     QStringList m_disabledStatusNotifiers;
+    QStringList m_itemOrder;
+    bool m_manualItemOrder = false;
 };

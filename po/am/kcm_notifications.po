@@ -1,0 +1,374 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the plasma-workspace package.
+#
+# SPDX-FileCopyrightText: 2026 Abenezer Wesenseged <wseged@proton.me>
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-workspace\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-29 10:57+0000\n"
+"PO-Revision-Date: 2026-11-04 07:56+0300\n"
+"Last-Translator: Abenezer Wesenseged <wseged@proton.me>\n"
+"Language-Team: Amharic <kde-l10n-am@kde.org>\n"
+"Language: am\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 26.08.2\n"
+
+#: kcm.cpp:64
+#, kde-format
+msgid "Toggle do not disturb"
+msgstr "አትረብሽ የሚለውን አማራጭ ይቀያይሩ"
+
+#: sourcesmodel.cpp:404
+#, kde-format
+msgid "Other Applications"
+msgstr "ሌሎች መተግበሪያዎች"
+
+#: ui/ApplicationConfiguration.qml:106
+#, fuzzy, kde-format
+#| msgid "Show popups"
+msgctxt "@option:check"
+msgid "Show popups"
+msgstr "ብቅ-ባዮችን(popups) አሳይ"
+
+#: ui/ApplicationConfiguration.qml:120
+#, fuzzy, kde-format
+#| msgid "Show in do not disturb mode"
+msgctxt "@option:check"
+msgid "Show in do not disturb mode"
+msgstr "አትረብሽ ሁነታ ላይ አሳይ"
+
+#: ui/ApplicationConfiguration.qml:133
+#, fuzzy, kde-format
+#| msgid "Show in history"
+msgctxt "@option:check"
+msgid "Show in history"
+msgstr "በታሪክ ውስጥ አሳይ"
+
+#: ui/ApplicationConfiguration.qml:145
+#, fuzzy, kde-format
+#| msgid "Show notification badges"
+msgctxt "@option:check"
+msgid "Show notification badges"
+msgstr "የማሳወቂያ ምልክቶችን አሳይ"
+
+#: ui/ApplicationConfiguration.qml:184
+#, kde-format
+msgctxt "@title:table Configure individual notification events in an app"
+msgid "Configure Events"
+msgstr "ክስተቶችን ያዋቅሩ"
+
+#: ui/ApplicationConfiguration.qml:192
+#, fuzzy, kde-format
+#| msgid ""
+#| "This application does not support configuring notifications on a per-"
+#| "event basis"
+msgctxt "@info PlaceholderMessage if no events are registered"
+msgid ""
+"This application does not support configuring notifications on a per-event "
+"basis"
+msgstr "ይህ መተግበሪያ ማሳወቂያዎችን በእያንዳንዱ ክስተት መሰረት ማዋቀርን አይደግፍም።"
+
+#: ui/ApplicationConfiguration.qml:254
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will be shown as a popup"
+msgstr "ይህ ማሳወቂያ እንደ ብቅ-ባይ (popup) ይታያል።"
+
+#: ui/ApplicationConfiguration.qml:254
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will not be shown as a popup"
+msgstr "ይህ ማሳወቂያ እንደ ብቅ-ባይ (popup) አይታይም።"
+
+#: ui/ApplicationConfiguration.qml:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will play a sound"
+msgstr "ይህ ማሳወቂያ ድምፅ ያሰማል"
+
+#: ui/ApplicationConfiguration.qml:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will not play a sound"
+msgstr "ይህ ማሳወቂያ ድምፅ አያሰማም"
+
+#: ui/ApplicationConfiguration.qml:310
+#, fuzzy, kde-format
+#| msgid "Show a message in a pop-up"
+msgctxt "option:check"
+msgid "Show a message in a pop-up"
+msgstr "በብቅ-ባይ መስኮት መልእክት አሳይ"
+
+#: ui/ApplicationConfiguration.qml:319
+#, fuzzy, kde-format
+#| msgid "Play a sound"
+msgctxt "@option:check"
+msgid "Play a sound"
+msgstr "ድምፅ አጫውት"
+
+#: ui/ApplicationConfiguration.qml:330
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Preview sound"
+msgstr "ድምፅ ቅድመ እይታ"
+
+#: ui/ApplicationConfiguration.qml:356
+#, kde-format
+msgctxt "Reset the notification sound to a default one"
+msgid "Reset"
+msgstr "ዳግም አስጀምር"
+
+#: ui/ApplicationConfiguration.qml:368
+#, fuzzy, kde-format
+#| msgid "Choose sound file"
+msgctxt "@action:button opens file dialog"
+msgid "Choose sound file…"
+msgstr "የድምፅ ፋይል ይምረጡ"
+
+#: ui/main.qml:47
+#, kde-format
+msgctxt "@action:button Plasma-specific notifications"
+msgid "Configure for System…"
+msgstr "ለስርዓት ያዋቅሩ…"
+
+#: ui/main.qml:53
+#, kde-format
+msgctxt "@action:button Application-specific notifications"
+msgid "Configure for Applications…"
+msgstr "ለመተግበሪያዎች ያዋቅሩ…"
+
+#: ui/main.qml:96
+#, fuzzy, kde-format
+#| msgid ""
+#| "Could not find a 'Notifications' widget, which is required for displaying "
+#| "notifications. Make sure that it is enabled either in your System Tray or "
+#| "as a standalone widget."
+msgctxt "@info:usagetip Inline message"
+msgid ""
+"Could not find a 'Notifications' widget, which is required for displaying "
+"notifications. Make sure that it is enabled either in your System Tray or as "
+"a standalone widget."
+msgstr ""
+"ማሳወቂያዎችን ለማሳየት የሚያስፈልገው 'Notifications' (ማሳወቂያዎች) ዊጅት (widget) አልተገኘም። ይህ "
+"ዊጅት በSystem Tray (የስርዓት መሣሪያዎች አሞሌ) ውስጥ ወይም እንደ ገለልተኛ ዊጅት መብራቱን (enabled "
+"መሆኑን) ያረጋግጡ።"
+
+#: ui/main.qml:107
+#, kde-format
+msgctxt "Vendor and product name"
+msgid "Notifications are currently provided by '%1 %2' instead of Plasma."
+msgstr "በአሁኑ ወቅት ማሳወቂያዎች የሚቀርቡት ከPlasma ይልቅ በ'%1 %2' አማካኝነት ነው።"
+
+#: ui/main.qml:112
+#, fuzzy, kde-format
+#| msgid "Notifications are currently not provided by Plasma."
+msgctxt ""
+"@info:status InlineMessage another notification provider is running but we "
+"don't have info which one"
+msgid "Notifications are currently not provided by Plasma."
+msgstr "በአሁኑ ወቅት በPlasma በኩል ማሳወቂያዎች አይሰጡም።"
+
+#: ui/main.qml:126
+#, kde-format
+msgctxt "@title:group"
+msgid "Do Not Disturb mode"
+msgstr "አትረብሽ ሁነታ"
+
+#: ui/main.qml:128
+#, kde-format
+msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
+msgid "Enable automatically:"
+msgstr "በራስ-ሰር አንቃ፦"
+
+#: ui/main.qml:130
+#, kde-format
+msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
+msgid "When screens are mirrored"
+msgstr "ስክሪኖች በሚያንጸባርቁበት ጊዜ (mirrored)"
+
+#: ui/main.qml:143
+#, kde-format
+msgctxt "Automatically enable Do Not Disturb mode during screen sharing"
+msgid "During screen sharing"
+msgstr "ስክሪን በሚጋራበት ጊዜ"
+
+#: ui/main.qml:158
+#, kde-format
+msgctxt ""
+"Automatically enable Do Not Disturb mode while a fullscreen application is "
+"focused"
+msgid "While a fullscreen application is focused"
+msgstr "ሙሉ ስክሪን መተግበሪያ ትኩረት ላይ ባለበት ወቅት"
+
+#: ui/main.qml:170
+#, kde-format
+msgctxt "Keyboard shortcut to turn Do Not Disturb mode on and off"
+msgid "Manually toggle with shortcut:"
+msgstr "በአቋራጭ ቁልፍ በመጠቀም ማንዋሊ ቀያይር፦"
+
+#: ui/main.qml:179
+#, kde-format
+msgctxt "@title:group"
+msgid "Visibility conditions"
+msgstr "የእይታ ሁኔታዎች"
+
+#: ui/main.qml:181
+#, fuzzy, kde-format
+#| msgid "Critical notifications:"
+msgctxt "@option:check prefix, completes … Show in Do Not Disturb mode"
+msgid "Critical notifications:"
+msgstr "ወሳኝ ማሳወቂያዎች፦"
+
+#: ui/main.qml:183
+#, fuzzy, kde-format
+#| msgid "Show in Do Not Disturb mode"
+msgctxt "@option:check for Critical notifications"
+msgid "Show in Do Not Disturb mode"
+msgstr "አትረብሽ ሁነታ ላይ አሳይ"
+
+#: ui/main.qml:195
+#, fuzzy, kde-format
+#| msgid "Low priority notifications:"
+msgctxt "@title:group"
+msgid "Low priority notifications:"
+msgstr "ዝቅተኛ ቅድሚያ የሚሰጣቸው ማሳወቂያዎች፦"
+
+#: ui/main.qml:197
+#, fuzzy, kde-format
+#| msgid "Show popup"
+msgctxt "option:check for low priority notifications"
+msgid "Show popup"
+msgstr "ብቅ-ባይ(popup) አሳይ"
+
+#: ui/main.qml:210
+#, fuzzy, kde-format
+#| msgid "Show in history"
+msgctxt "option:check for low priority notifications"
+msgid "Show in history"
+msgstr "በታሪክ ውስጥ አሳይ"
+
+#: ui/main.qml:223
+#, kde-format
+msgctxt "@title:group As in: 'notification popups'"
+msgid "Popups"
+msgstr "ብቅ-ባዮችን"
+
+#: ui/main.qml:229
+#, kde-format
+msgctxt "@label"
+msgid "Location:"
+msgstr "መገኛ፦"
+
+#: ui/main.qml:232
+#, kde-format
+msgctxt "Popup position near notification plasmoid"
+msgid "Near notification icon"
+msgstr "ከማሳወቂያ ምልክቱ አጠገብ"
+
+#: ui/main.qml:270
+#, kde-format
+msgctxt "@action:button choose custom notification position"
+msgid "Choose…"
+msgstr "ይምረጡ…"
+
+#: ui/main.qml:279 ui/main.qml:295
+#, kde-format
+msgid "%1 second"
+msgid_plural "%1 seconds"
+msgstr[0] "%1 ሰከንድ"
+msgstr[1] "%1 ሰከንዶች"
+
+#: ui/main.qml:282
+#, kde-format
+msgctxt "Part of a sentence like, 'Hide popup after n seconds'"
+msgid "Hide after:"
+msgstr "ከዚህ በኋላ ደብቅ፦"
+
+#: ui/main.qml:308
+#, kde-format
+msgctxt ""
+"@option:check Show progress bar on notifications indicating when it will hide"
+msgid "Show timeout indicator"
+msgstr "የጊዜ ማብቂያ አመልካች አሳይ"
+
+#: ui/main.qml:321
+#, kde-format
+msgctxt "@title:group"
+msgid "Additional feedback"
+msgstr "ተጨማሪ አስተያየት"
+
+#: ui/main.qml:323
+#, fuzzy, kde-format
+#| msgid "Application progress:"
+msgctxt "@title:group:"
+msgid "Application progress:"
+msgstr "የመተግበሪያ ሂደት፦"
+
+#: ui/main.qml:326
+#, fuzzy, kde-format
+#| msgctxt "Show application jobs in notification widget"
+#| msgid "Show in notifications"
+msgctxt "@option:check Show application jobs in notification widget"
+msgid "Show in notifications"
+msgstr "በማሳወቂያዎች ውስጥ አሳይ"
+
+#: ui/main.qml:340
+#, fuzzy, kde-format
+#| msgctxt "Keep application job popup open for entire duration of job"
+#| msgid "Keep popup open during progress"
+msgctxt ""
+"@option:check Keep application job popup open for entire duration of job"
+msgid "Keep popup open during progress"
+msgstr "ሂደቱ በሚካሄድበት ወቅት ብቅ-ባይ መስኮቱን ክፍት አድርገው ይቆዩ"
+
+#: ui/main.qml:352
+#, fuzzy, kde-format
+#| msgid "Notification badges:"
+msgctxt "@option:check prefix, completes …Show in task manager"
+msgid "Notification badges:"
+msgstr "የማሳወቂያ ምልክቶች፦"
+
+#: ui/main.qml:354
+#, fuzzy, kde-format
+#| msgid "Show in task manager"
+msgctxt "@option:check completes Notification badges: …"
+msgid "Show in task manager"
+msgstr "በTask Manager ውስጥ አሳይ"
+
+#: ui/PopupPositionDialog.qml:15
+#, kde-format
+msgid "Popup Position"
+msgstr "የብቅ-ባይ ቦታ"
+
+#: ui/SourcesPage.qml:20
+#, kde-format
+msgctxt ""
+"@title:window kcm page title, configure app-specific notification settings"
+msgid "Application Notifications"
+msgstr "የመተግበሪያ ማሳወቂያዎች"
+
+#: ui/SourcesPage.qml:108
+#, kde-format
+msgid "Applications"
+msgstr "መተግበሪያዎች"
+
+#: ui/SourcesPage.qml:109
+#, kde-format
+msgid "System Services"
+msgstr "የስርዓት አገልግሎቶች"
+
+#: ui/SourcesPage.qml:157
+#, kde-format
+msgid "No application or event matches your search term"
+msgstr "ከፍለጋ ቃልዎ ጋር የሚዛመድ መተግበሪያ ወይም ክስተት የለም"
+
+#: ui/SourcesPage.qml:181
+#, kde-format
+msgid ""
+"Select an application from the list to configure its notification settings "
+"and behavior"
+msgstr "የማሳወቂያ ቅንብሮቹን እና አሠራሩን ለማስተካከል ከዝርዝሩ ውስጥ አንድ መተግበሪያ ይምረጡ።"

@@ -6,11 +6,6 @@ if (SYSTEMD_FOUND)
     add_subdirectory(systemd)
 endif()
 
-qt_add_dbus_interface(
-    startplasma_SRCS
-    ${CMAKE_SOURCE_DIR}/ksplash/ksplashqml/org.kde.KSplash.xml
-    ksplashinterface
-)
 ecm_qt_declare_logging_category(startplasma_SRCS HEADER debug.h IDENTIFIER PLASMA_STARTUP CATEGORY_NAME org.kde.startup)
 
 add_executable(startplasma-wayland startplasma.cpp ${startplasma_SRCS})
@@ -34,7 +29,9 @@ kconfig_target_kcfg_file(startplasma-wayland
 
 add_subdirectory(plasma-session)
 add_subdirectory(plasma-shutdown)
-add_subdirectory(plasma-setup-xwayland)
+if(WITH_X11)
+    add_subdirectory(kded-x11)
+endif()
 add_subdirectory(session-shortcuts)
 add_subdirectory(session-restore)
 

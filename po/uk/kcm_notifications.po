@@ -3,13 +3,13 @@
 # This file is distributed under the license LGPL version 2.1 or
 # version 3 or later versions approved by the membership of KDE e.V.
 #
-# Yuri Chornoivan <yurchor@ukr.net>, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026.
+# SPDX-FileCopyrightText: 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 Yuri Chornoivan <yurchor@ukr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcm_notifications\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-06 00:45+0000\n"
-"PO-Revision-Date: 2026-01-14 02:46+0200\n"
+"POT-Creation-Date: 2026-11-29 10:57+0000\n"
+"PO-Revision-Date: 2026-11-30 09:09+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Lokalize 23.04.3\n"
+"X-Generator: Lokalize 25.12.1\n"
 
 #: kcm.cpp:64
 #, kde-format
@@ -30,34 +30,39 @@ msgstr "Перемкнути стан «Не турбувати»"
 msgid "Other Applications"
 msgstr "Інші програми"
 
-#: ui/ApplicationConfiguration.qml:105
+#: ui/ApplicationConfiguration.qml:106
 #, kde-format
+msgctxt "@option:check"
 msgid "Show popups"
 msgstr "Показувати контекстні вікна"
 
-#: ui/ApplicationConfiguration.qml:119
+#: ui/ApplicationConfiguration.qml:120
 #, kde-format
+msgctxt "@option:check"
 msgid "Show in do not disturb mode"
 msgstr "Показувати у режимі «Не турбувати»"
 
-#: ui/ApplicationConfiguration.qml:132 ui/main.qml:208
+#: ui/ApplicationConfiguration.qml:133
 #, kde-format
+msgctxt "@option:check"
 msgid "Show in history"
 msgstr "Показувати у журналі"
 
-#: ui/ApplicationConfiguration.qml:143
+#: ui/ApplicationConfiguration.qml:145
 #, kde-format
+msgctxt "@option:check"
 msgid "Show notification badges"
 msgstr "Показувати пункти сповіщень"
 
-#: ui/ApplicationConfiguration.qml:180
+#: ui/ApplicationConfiguration.qml:184
 #, kde-format
 msgctxt "@title:table Configure individual notification events in an app"
 msgid "Configure Events"
 msgstr "Налаштовування подій"
 
-#: ui/ApplicationConfiguration.qml:188
+#: ui/ApplicationConfiguration.qml:192
 #, kde-format
+msgctxt "@info PlaceholderMessage if no events are registered"
 msgid ""
 "This application does not support configuring notifications on a per-event "
 "basis"
@@ -65,32 +70,59 @@ msgstr ""
 "Для цієї програми не передбачено підтримки налаштовування сповіщень на "
 "основі даних щодо подій"
 
-#: ui/ApplicationConfiguration.qml:282
+#: ui/ApplicationConfiguration.qml:254
 #, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will be shown as a popup"
+msgstr "Це сповіщення буде показано на контекстній панелі"
+
+#: ui/ApplicationConfiguration.qml:254
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will not be shown as a popup"
+msgstr "Це сповіщення не буде показано на контекстній панелі"
+
+#: ui/ApplicationConfiguration.qml:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will play a sound"
+msgstr "Це сповіщення відтворюватиме звук"
+
+#: ui/ApplicationConfiguration.qml:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will not play a sound"
+msgstr "Це сповіщення не відтворюватиме звук"
+
+#: ui/ApplicationConfiguration.qml:310
+#, kde-format
+msgctxt "option:check"
 msgid "Show a message in a pop-up"
 msgstr "Показати повідомлення у вигульку"
 
-#: ui/ApplicationConfiguration.qml:291
+#: ui/ApplicationConfiguration.qml:319
 #, kde-format
+msgctxt "@option:check"
 msgid "Play a sound"
 msgstr "Відтворити звук"
 
-#: ui/ApplicationConfiguration.qml:302
+#: ui/ApplicationConfiguration.qml:330
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound"
 msgstr "Прослухати звук"
 
-#: ui/ApplicationConfiguration.qml:328
+#: ui/ApplicationConfiguration.qml:356
 #, kde-format
 msgctxt "Reset the notification sound to a default one"
 msgid "Reset"
 msgstr "Скинути"
 
-#: ui/ApplicationConfiguration.qml:340
+#: ui/ApplicationConfiguration.qml:368
 #, kde-format
-msgid "Choose sound file"
-msgstr "Виберіть звуковий файл"
+msgctxt "@action:button opens file dialog"
+msgid "Choose sound file…"
+msgstr "Вибрати файл звукових даних…"
 
 #: ui/main.qml:47
 #, kde-format
@@ -106,6 +138,7 @@ msgstr "Налаштувати для програм…"
 
 #: ui/main.qml:96
 #, kde-format
+msgctxt "@info:usagetip Inline message"
 msgid ""
 "Could not find a 'Notifications' widget, which is required for displaying "
 "notifications. Make sure that it is enabled either in your System Tray or as "
@@ -121,8 +154,11 @@ msgctxt "Vendor and product name"
 msgid "Notifications are currently provided by '%1 %2' instead of Plasma."
 msgstr "Зараз за показ сповіщень відповідає «%1 %2», а не Плазма."
 
-#: ui/main.qml:111
+#: ui/main.qml:112
 #, kde-format
+msgctxt ""
+"@info:status InlineMessage another notification provider is running but we "
+"don't have info which one"
 msgid "Notifications are currently not provided by Plasma."
 msgstr "Зараз Плазма не відповідає за показ сповіщень."
 
@@ -132,19 +168,19 @@ msgctxt "@title:group"
 msgid "Do Not Disturb mode"
 msgstr "Режим «Не турбувати»"
 
-#: ui/main.qml:131
+#: ui/main.qml:128
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
 msgid "Enable automatically:"
 msgstr "Автоматично увімкнути:"
 
-#: ui/main.qml:132
+#: ui/main.qml:130
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
 msgid "When screens are mirrored"
 msgstr "Коли екрани віддзеркалюються"
 
-#: ui/main.qml:144
+#: ui/main.qml:143
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode during screen sharing"
 msgid "During screen sharing"
@@ -164,39 +200,49 @@ msgctxt "Keyboard shortcut to turn Do Not Disturb mode on and off"
 msgid "Manually toggle with shortcut:"
 msgstr "Перемкнути вручну за допомогою скорочення:"
 
-#: ui/main.qml:177
+#: ui/main.qml:179
 #, kde-format
 msgctxt "@title:group"
 msgid "Visibility conditions"
 msgstr "Умови видимості"
 
-#: ui/main.qml:182
+#: ui/main.qml:181
 #, kde-format
+msgctxt "@option:check prefix, completes … Show in Do Not Disturb mode"
 msgid "Critical notifications:"
 msgstr "Критичні сповіщення:"
 
 #: ui/main.qml:183
 #, kde-format
+msgctxt "@option:check for Critical notifications"
 msgid "Show in Do Not Disturb mode"
 msgstr "Показувати у режимі «Не турбувати»"
 
 #: ui/main.qml:195
 #, kde-format
+msgctxt "@title:group"
 msgid "Low priority notifications:"
 msgstr "Сповіщення із низькою пріоритетністю:"
 
-#: ui/main.qml:196
+#: ui/main.qml:197
 #, kde-format
+msgctxt "option:check for low priority notifications"
 msgid "Show popup"
 msgstr "Показати контекстне вікно"
 
-#: ui/main.qml:225
+#: ui/main.qml:210
+#, kde-format
+msgctxt "option:check for low priority notifications"
+msgid "Show in history"
+msgstr "Показувати у журналі"
+
+#: ui/main.qml:223
 #, kde-format
 msgctxt "@title:group As in: 'notification popups'"
 msgid "Popups"
 msgstr "Контекстні панелі"
 
-#: ui/main.qml:231
+#: ui/main.qml:229
 #, kde-format
 msgctxt "@label"
 msgid "Location:"
@@ -208,13 +254,13 @@ msgctxt "Popup position near notification plasmoid"
 msgid "Near notification icon"
 msgstr "Поруч із піктограмою сповіщень"
 
-#: ui/main.qml:269
+#: ui/main.qml:270
 #, kde-format
 msgctxt "@action:button choose custom notification position"
 msgid "Choose…"
 msgstr "Вибрати…"
 
-#: ui/main.qml:278 ui/main.qml:294
+#: ui/main.qml:279 ui/main.qml:295
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"
@@ -223,49 +269,53 @@ msgstr[1] "%1 секунди"
 msgstr[2] "%1 секунд"
 msgstr[3] "%1 секунда"
 
-#: ui/main.qml:283
+#: ui/main.qml:282
 #, kde-format
 msgctxt "Part of a sentence like, 'Hide popup after n seconds'"
 msgid "Hide after:"
 msgstr "Приховати за:"
 
-#: ui/main.qml:306
+#: ui/main.qml:308
 #, kde-format
 msgctxt ""
 "@option:check Show progress bar on notifications indicating when it will hide"
 msgid "Show timeout indicator"
 msgstr "Показувати індикатор часу очікування"
 
-#: ui/main.qml:318
+#: ui/main.qml:321
 #, kde-format
 msgctxt "@title:group"
 msgid "Additional feedback"
 msgstr "Додатковий відгук"
 
-#: ui/main.qml:324
+#: ui/main.qml:323
 #, kde-format
-msgctxt "Show application jobs in notification widget"
-msgid "Show in notifications"
-msgstr "Показувати у сповіщеннях"
-
-#: ui/main.qml:325
-#, kde-format
+msgctxt "@title:group:"
 msgid "Application progress:"
 msgstr "Поступ програми:"
 
-#: ui/main.qml:339
+#: ui/main.qml:326
 #, kde-format
-msgctxt "Keep application job popup open for entire duration of job"
+msgctxt "@option:check Show application jobs in notification widget"
+msgid "Show in notifications"
+msgstr "Показувати у сповіщеннях"
+
+#: ui/main.qml:340
+#, kde-format
+msgctxt ""
+"@option:check Keep application job popup open for entire duration of job"
 msgid "Keep popup open during progress"
 msgstr "Не закривати контекстну панель протягом поступу"
 
 #: ui/main.qml:352
 #, kde-format
+msgctxt "@option:check prefix, completes …Show in task manager"
 msgid "Notification badges:"
 msgstr "Пункти сповіщень:"
 
-#: ui/main.qml:353
+#: ui/main.qml:354
 #, kde-format
+msgctxt "@option:check completes Notification badges: …"
 msgid "Show in task manager"
 msgstr "Показувати у вікні задач"
 

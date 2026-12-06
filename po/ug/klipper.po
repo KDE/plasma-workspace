@@ -7,10 +7,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-17 00:46+0000\n"
-"PO-Revision-Date: 2026-06-01 18:22-0400\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"PO-Revision-Date: 2026-10-03 19:56-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
-"Language-Team: Uyghur Computer Science Association <UKIJ@yahoogroups.com>\n"
+"Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
 "Language: ug\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -18,38 +18,25 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.9\n"
 
-#: configdialog.cpp:83
+#: configdialog.cpp:86
 #, kde-format
 msgid "Clipboard history:"
 msgstr "چاپلاش تاختىسى تارىخى:"
 
-#: configdialog.cpp:89
+#: configdialog.cpp:92
 #, kde-format
 msgctxt "Number of entries"
 msgid "%v entry"
 msgid_plural "%v entries"
 msgstr[0] "%v تۈر"
 
-#: configdialog.cpp:98
+#: configdialog.cpp:101
 #, kde-format
 msgid "Selection and Clipboard:"
 msgstr "تاللاش ۋە چاپلاش تاختىسى:"
 
-#: configdialog.cpp:105
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "When text or an area of the screen is highlighted with the mouse or "
-#| "keyboard, this is the <emphasis>selection</emphasis>. It can be pasted "
-#| "using the middle mouse button.<nl/><nl/>If the selection is explicitly "
-#| "copied using a <interface>Copy</interface> or <interface>Cut</interface> "
-#| "action, it is saved to the <emphasis>clipboard</emphasis>. It can be "
-#| "pasted using a <interface>Paste</interface> action. <nl/><nl/>When turned "
-#| "on this option keeps the selection and the clipboard the same, so that "
-#| "any selection is immediately available to paste by any means. If it is "
-#| "turned off, the selection may still be saved in the clipboard history "
-#| "(subject to the options below), but it can only be pasted using the "
-#| "middle mouse button."
+#: configdialog.cpp:108
+#, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
 "When text or an area of the screen is highlighted with the mouse or "
@@ -75,39 +62,41 @@ msgstr ""
 "تاختىسىنىڭ تارىخى (تۆۋەندىكى تاللانمىغا ئاساسەن) دا ساقلىنىشى مۇمكىن ئەمما "
 "پەقەت چاشقىنەك ئوتتۇرا كۇنۇپكىسى ئارقىلىقلا چاپلىغىلى بولىدۇ."
 
-#: configdialog.cpp:124
+#: configdialog.cpp:127
 #, kde-format
 msgctxt "@option:check Part of the setting 'Include in history:'"
 msgid "Text selected with the pointer or keyboard"
-msgstr ""
+msgstr "تېكىست نىشانلىغۇچ ياكى ھەرپتاختىدا تاللانغان"
 
-#: configdialog.cpp:126
-#, fuzzy, kde-format
-#| msgid "Always save in history"
+#: configdialog.cpp:129
+#, kde-format
 msgctxt "Followed e.g. by 'Text selected with the pointer or keyboard'"
 msgid "Include in history:"
-msgstr "ھەمىشە تارىخ خاتىرىسىگە ساقلايدۇ"
+msgstr "تارىختىكىنى ئۆز ئىچىگە ئالىدۇ:"
 
-#: configdialog.cpp:128
+#: configdialog.cpp:131
 #, kde-format
 msgid ""
 "Text copied explicitly is always saved unless it is marked as a password."
-msgstr ""
+msgstr "ئوچۇق كۆچۈرۈلگەن تېكىست ئىم دەپ بەلگە قويۇلمىسىلا ھەمىشە ساقلىنىدۇ."
 
-#: configdialog.cpp:133
+#: configdialog.cpp:136
 #, kde-format
 msgctxt "@option:check Part of the setting 'Include in history:'"
 msgid "Image data copied explicitly"
-msgstr ""
+msgstr "سۈرەت سانلىق مەلۇماتى ئوچۇق كۆچۈرۈلدى"
 
-#: configdialog.cpp:137
+#: configdialog.cpp:140
 #, kde-format
 msgid ""
 "For example, layers and selections copied in image editors like Krita or "
 "GIMP.<br/><a href=\"1\">More about images in the clipboard.</a>"
 msgstr ""
+"مەسىلەن، قەۋەت ۋە تاللاش Krita ياكى GIMP كە ئوخشاش سۈرەت تەھرىرلىگۈچتە "
+"كۆچۈرۈلگەن.<br/><a href=\"1\">چاپلاش تاختىسىدىكى سۈرەت ھەققىدىكى تەپسىلات.</"
+"a>"
 
-#: configdialog.cpp:146
+#: configdialog.cpp:149
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -119,21 +108,46 @@ msgid ""
 "clipboard. Any application that sends both text and image will also ignore "
 "it."
 msgstr ""
+"چاپلاش تاختىسى ھەمىشە سۈرەت ھۆججەتنى ھۆججەت ئاتى سۈپىتىدە كۆچۈرۈشكە يول "
+"قويىدۇ ۋە ئۇلارنىڭ كىچىك سۈرىتىنى كۆرسىتىدۇ.بۇ تەڭشەك سۈرەت بىۋاسىتە سانلىق "
+"مەلۇمات سۈپىتىدە ساقلانغان ئەھۋالنى ئۆز ئىچىگە ئالىدۇ. بەزى پىروگرامما ھەر "
+"ئىككى ئەھۋالنى قوللايدۇ، ئەمما يەنە بەزىسى سۈرەتنى سانلىق مەلۇمات سۈپىتىدە "
+"قوبۇل قىلىدۇ.<nl/><nl/>يەنە Spectacle ئېكران كەسمىسى قورالى ئېكران كەسمىسىنى "
+"چاپلاش تاختىسىغا ساقلاشقا سەپلەنگەندە بۇ تەڭشەككە پەرۋا قىلمايدۇ. بىرلا "
+"ۋاقىتتا تېكىست ۋە سۈرەت يوللايدىغان ھەر قانداق پىروگرامما بۇ تەڭشەككە پەرۋا "
+"قىلمايدۇ."
 
-#: configdialog.cpp:171
+#: configdialog.cpp:173
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"On the <interface>Actions Configuration</interface> page, enable the "
+"<interface>Offer applications for copied links and files</interface> setting "
+"or enable at least one action to make settings on this page have any effect."
+msgstr ""
+
+#: configdialog.cpp:194
 #, kde-format
 msgid "Show action popup menu:"
 msgstr "قاڭقىش مەشغۇلات تىزىملىكىنى كۆرسىتىدۇ:"
 
-#: configdialog.cpp:181
-#, kde-kuit-format
+#: configdialog.cpp:211
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info"
+#| msgid ""
+#| "When text that matches an action pattern is selected or is chosen from "
+#| "the clipboard history, automatically show the popup menu with applicable "
+#| "actions. If the automatic menu is turned off here, or it is not shown for "
+#| "an excluded window, then it can be shown by using the <shortcut>%1</"
+#| "shortcut> key shortcut."
 msgctxt "@info"
 msgid ""
-"When text that matches an action pattern is selected or is chosen from the "
-"clipboard history, automatically show the popup menu with applicable "
-"actions. If the automatic menu is turned off here, or it is not shown for an "
-"excluded window, then it can be shown by using the <shortcut>%1</shortcut> "
-"key shortcut."
+"When text that matches an action pattern is copied, selected or chosen from "
+"the clipboard history, automatically show the popup menu with applicable "
+"actions. For files, this only applies when they are copied or chosen from "
+"history.<nl/><nl/>The menu can also be reached by using the <shortcut>%1</"
+"shortcut> key shortcut or with a button for each matching entry in the "
+"history."
 msgstr ""
 "تاللانغان تېكىست ياكى چاپلاش تاختىسىدىكى تارىخ خاتىرىسى تېكىستى بىر مەشغۇلات "
 "ھالىتىگە ماس كەلگەندە، قاڭقىش تىزىملىكىدە قوللىنىدىغان مەشغۇلات ئۆزلۈكىدىن "
@@ -141,62 +155,54 @@ msgstr ""
 "تۈپەيلىدىن كۆرۈنمىسە، بۇ مەشغۇلاتنى <shortcut>%1</shortcut> تېزلەتمە "
 "ئارقىلىق كۆرسەتكىلى بولىدۇ."
 
-#: configdialog.cpp:193
+#: configdialog.cpp:228
 #, kde-format
 msgctxt "Unit of time"
 msgid "%v second"
 msgid_plural "%v seconds"
 msgstr[0] "%v سېكۇنت"
 
-#: configdialog.cpp:194
+#: configdialog.cpp:229
 #, kde-format
 msgctxt "No timeout"
 msgid "None"
 msgstr "يوق"
 
-#: configdialog.cpp:203
+#: configdialog.cpp:238
 #, kde-format
 msgid "Options:"
 msgstr "تاللانما:"
 
-#: configdialog.cpp:228
+#: configdialog.cpp:270
 #, kde-format
 msgctxt "@title:column"
 msgid "Match pattern and commands"
 msgstr "مەس كەلگەن ئەندىزە ۋە بۇيرۇق"
 
-#: configdialog.cpp:228
+#: configdialog.cpp:270
 #, kde-format
 msgctxt "@title:column"
 msgid "Description"
 msgstr "چۈشەندۈرۈش"
 
-#: configdialog.cpp:234
-#, kde-format
-msgid "Add Action..."
+#: configdialog.cpp:276
+#, fuzzy, kde-format
+#| msgid "Add Action..."
+msgid "Add Action…"
 msgstr "مەشغۇلات قوش…"
 
-#: configdialog.cpp:238
-#, kde-format
-msgid "Edit Action..."
+#: configdialog.cpp:280
+#, fuzzy, kde-format
+#| msgid "Edit Action..."
+msgid "Edit Action…"
 msgstr "تەھرىرلەش مەشغۇلاتى…"
 
-#: configdialog.cpp:243
+#: configdialog.cpp:285
 #, kde-format
 msgid "Delete Action"
 msgstr "ئۆچۈرۈش مەشغۇلاتى"
 
-#: configdialog.cpp:250
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"These actions appear in the popup menu which can be configured on the "
-"<interface>Action Menu</interface> page."
-msgstr ""
-"قاڭقىش تىزىملىكىدە كۆرۈنگەن مەشغۇلات <interface>مەشغۇلات تىزىملىك</"
-"interface> بېتىدە سەپلىنىدۇ."
-
-#: configdialog.cpp:445
+#: configdialog.cpp:470
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -206,142 +212,183 @@ msgstr ""
 "تاللانغان مەشغۇلات <resource>%1</resource><nl/> ۋە ئۇنىڭ ھەممە بۇيرۇقىنى "
 "ئۆچۈرەمدۇ؟"
 
-#: configdialog.cpp:446
+#: configdialog.cpp:471
 #, kde-format
 msgid "Confirm Delete Action"
 msgstr "ئۆچۈرۈش مەشغۇلاتىنى جەزملە"
 
-#: configdialog.cpp:499
+#: configdialog.cpp:529
 #, kde-format
 msgctxt "General Config"
 msgid "General"
 msgstr "ئادەتتىكى"
 
-#: configdialog.cpp:499
+#: configdialog.cpp:529
 #, kde-format
 msgid "General Configuration"
 msgstr "ئادەتتىكى سەپلىمە"
 
-#: configdialog.cpp:500
-#, kde-format
-msgctxt "Popup Menu Config"
-msgid "Action Menu"
-msgstr "مەشغۇلات تىزىملىكى"
-
-#: configdialog.cpp:500
-#, kde-format
-msgid "Action Menu"
-msgstr "مەشغۇلات تىزىملىكى"
-
-#: configdialog.cpp:501
+#: configdialog.cpp:530
 #, kde-format
 msgctxt "Actions Config"
 msgid "Actions Configuration"
 msgstr "مەشغۇلات سەپلىمىسى"
 
-#: configdialog.cpp:501
+#: configdialog.cpp:530
 #, kde-format
 msgid "Actions Configuration"
 msgstr "مەشغۇلات سەپلىمىسى"
 
-#: configdialog.cpp:508
+#: configdialog.cpp:531
+#, kde-format
+msgctxt "Popup Menu Config"
+msgid "Action Menu"
+msgstr "مەشغۇلات تىزىملىكى"
+
+#: configdialog.cpp:531
+#, kde-format
+msgid "Action Menu"
+msgstr "مەشغۇلات تىزىملىكى"
+
+#: configdialog.cpp:538
 #, kde-format
 msgctxt "Shortcuts Config"
 msgid "Shortcuts"
 msgstr "تېزلەتمە"
 
-#: configdialog.cpp:508
+#: configdialog.cpp:538
 #, kde-format
 msgid "Shortcuts Configuration"
 msgstr "تېزلەتمە سەپلىمىسى"
 
-#: declarative/qml/BarcodePage.qml:48
+#: declarative/qml/BarcodePage.qml:43
 #, kde-format
 msgid "Return to Clipboard"
 msgstr "چاپلاش تاختىسىغا قايت"
 
-#: declarative/qml/BarcodePage.qml:72
+#: declarative/qml/BarcodePage.qml:67
 #, kde-format
 msgctxt "@action:button Copy to clipboard"
 msgid "Copy"
 msgstr "كۆچۈر"
 
-#: declarative/qml/BarcodePage.qml:78
+#: declarative/qml/BarcodePage.qml:73
 #, kde-format
 msgctxt "@info:status"
 msgid "An image of the QR code has been copied to clipboard"
 msgstr "QR كودىنىڭ سۈرىتى چاپلاش تاختىسىغا كۆچۈرۈلدى"
 
-#: declarative/qml/BarcodePage.qml:81
+#: declarative/qml/BarcodePage.qml:76
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy QR code image to clipboard"
 msgstr "QR كودىنىڭ سۈرىتىنى چاپلاش تاختىسىغا كۆچۈرىدۇ"
 
-#: declarative/qml/BarcodePage.qml:116
+#: declarative/qml/BarcodePage.qml:111
 #, kde-format
 msgid "QR Code"
 msgstr "QR كودى"
 
-#: declarative/qml/BarcodePage.qml:165
+#: declarative/qml/BarcodePage.qml:161
 #, kde-format
 msgid ""
 "There is not enough space to display the QR code. Try resizing this applet."
 msgstr ""
 "QR كودنى كۆرسىتىدىغان يېتەرلىك بوشلۇق يوق. بۇ ئەپچىنىڭ چوڭلۇقىنى ئۆزگەرتىڭ."
 
-#: declarative/qml/BarcodePage.qml:165
+#: declarative/qml/BarcodePage.qml:161
 #, kde-format
 msgid "Creating QR code failed"
 msgstr "QR كودىنى قۇرالمىدى"
 
-#: declarative/qml/ClipboardItemDelegate.qml:203
+#: declarative/qml/ClipboardItemDelegate.qml:222
 #, kde-format
 msgctxt "@action:button"
 msgid "Collapse"
 msgstr "يىغ"
 
-#: declarative/qml/ClipboardItemDelegate.qml:203
+#: declarative/qml/ClipboardItemDelegate.qml:222
 #, kde-format
 msgctxt "@action:button"
 msgid "Expand"
 msgstr "ياي"
 
-#: declarative/qml/ClipboardMenu.qml:288
+#: declarative/qml/ClipboardMenu.qml:297
 #, kde-format
 msgid "Clear History"
 msgstr "تارىخنى تازىلا"
 
-#: declarative/qml/ClipboardMenu.qml:343
+#: declarative/qml/ClipboardMenu.qml:316
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "&Configure Klipper…"
+msgid "Configure Clipboard…"
+msgstr "Klipper نى سەپلە(&C)"
+
+#: declarative/qml/ClipboardMenu.qml:367
 #, kde-format
 msgid "All History"
 msgstr "بارلىق تارىخ خاتىرىسى"
 
-#: declarative/qml/ClipboardMenu.qml:348
+#: declarative/qml/ClipboardMenu.qml:372
 #, kde-format
 msgid "Starred Only"
 msgstr "يۇلتۇزلانغانلا"
 
-#: declarative/qml/ClipboardMenu.qml:353
-#, kde-format
+#: declarative/qml/ClipboardMenu.qml:381
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "The clipboard currently holds a sensitive piece of data that will not be "
+#| "stored in the history."
+msgctxt "@info"
+msgid ""
+"The clipboard and the selection currently hold a sensitive piece of data "
+"that will not be stored in history."
+msgstr ""
+"نۆۋەتتىكى چاپلاش تاختىسىدا تارىخ خاتىرىسىگە ساقلانمايدىغان سەزگۈر ئۇچۇر "
+"پارچىسى مەۋجۇت."
+
+#: declarative/qml/ClipboardMenu.qml:383
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "The clipboard currently holds a sensitive piece of data that will not be "
+#| "stored in the history."
 msgctxt "@info"
 msgid ""
 "The clipboard currently holds a sensitive piece of data that will not be "
-"stored in the history."
+"stored in history."
 msgstr ""
+"نۆۋەتتىكى چاپلاش تاختىسىدا تارىخ خاتىرىسىگە ساقلانمايدىغان سەزگۈر ئۇچۇر "
+"پارچىسى مەۋجۇت."
 
-#: declarative/qml/ClipboardMenu.qml:362
+#: declarative/qml/ClipboardMenu.qml:385
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "The clipboard currently holds a sensitive piece of data that will not be "
+#| "stored in the history."
+msgctxt "@info"
+msgid ""
+"The selection currently holds a sensitive piece of data that will not be "
+"stored in history."
+msgstr ""
+"نۆۋەتتىكى چاپلاش تاختىسىدا تارىخ خاتىرىسىگە ساقلانمايدىغان سەزگۈر ئۇچۇر "
+"پارچىسى مەۋجۇت."
+
+#: declarative/qml/ClipboardMenu.qml:397
 #, kde-format
 msgctxt "@action:button"
 msgid "Clear Secret Data"
-msgstr ""
+msgstr "مەخپىي ئۇچۇرنى تازىلا"
 
-#: declarative/qml/ClipboardMenu.qml:478
+#: declarative/qml/ClipboardMenu.qml:532
 #, kde-format
 msgid "No matches"
 msgstr "ماس كەلگىنى يوق"
 
-#: declarative/qml/ClipboardMenu.qml:478
+#: declarative/qml/ClipboardMenu.qml:532
 #, kde-format
 msgid "Clipboard is empty"
 msgstr "چاپلاش تاختىسى بوش"
@@ -376,25 +423,25 @@ msgstr "يۇلتۇزنى چىقىرىۋەت"
 msgid "Star"
 msgstr "يۇلتۇز"
 
-#: declarative/qml/EditPage.qml:63
+#: declarative/qml/EditPage.qml:61
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Text edit area"
 msgstr "تېكىست تەھرىرلەش رايونى"
 
-#: declarative/qml/EditPage.qml:81
+#: declarative/qml/EditPage.qml:77
 #, kde-format
 msgctxt "@action:button"
 msgid "Save"
 msgstr "ساقلا"
 
-#: declarative/qml/EditPage.qml:89
+#: declarative/qml/EditPage.qml:85
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "ۋاز كەچ"
 
-#: declarative/qml/UrlItemDelegate.qml:99
+#: declarative/qml/UrlItemDelegate.qml:100
 #, kde-format
 msgctxt ""
 "Indicator that there are more urls in the clipboard than previews shown"
@@ -505,13 +552,15 @@ msgstr ""
 "تىزىملىكىگە كىرىدۇ."
 
 #: editactiondialog.cpp:269
-#, kde-format
-msgid "Add Command..."
+#, fuzzy, kde-format
+#| msgid "Add Command..."
+msgid "Add Command…"
 msgstr "بۇيرۇق قوش…"
 
 #: editactiondialog.cpp:274
-#, kde-format
-msgid "Edit Command..."
+#, fuzzy, kde-format
+#| msgid "Edit Command..."
+msgid "Edit Command…"
 msgstr "بۇيرۇق تەھرىر…"
 
 #: editactiondialog.cpp:280
@@ -546,22 +595,15 @@ msgid "Command:"
 msgstr "بۇيرۇق:"
 
 #: editcommanddialog.cpp:73
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "A <placeholder>&#37;s</placeholder> in the command will be replaced by "
-#| "the complete clipboard contents. <placeholder>&#37;0</placeholder> "
-#| "through <placeholder>&#37;9</placeholder> will be replaced by the "
-#| "corresponding captured texts from the match pattern."
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "A <b>&#37;s</b> in the command will be replaced by the complete clipboard "
 "contents. <b>&#37;0</b> through <b>&#37;9</b> will be replaced by the "
 "corresponding captured texts from the match pattern."
 msgstr ""
-"بۇيرۇقتىكى <placeholder>&#37;s</placeholder> مۇناسىپ چاپلاش تاختىسى تولۇق "
-"مەزمۇن بىلەن ئالماشتۇرۇلىدۇ. <placeholder>&#37;0</placeholder> دىن "
-"<placeholder>&#37;9</placeholder> غا ماسلاشقان ئەندىزە ھالىتىگە ئاساسەن "
+"بۇيرۇق قۇرى <b>&#37;s</b> دىكى تولۇق چاپلاش تاختىسى مەزمۇنى بىلەن قاپلىنىدۇ. "
+"<b>&#37;0</b> دىن <b>&#37;9</b> غا ماسلاشقان ئەندىزە ھالىتىگە ئاساسەن "
 "ئېرىشكەن تېكىست بىلەن ئالماشتۇرۇلىدۇ."
 
 #: editcommanddialog.cpp:83
@@ -599,100 +641,117 @@ msgstr "سىنبەلگە بۇيرۇقنىڭ كۆڭۈلدىكى قىممىتىگ�
 msgid "Icon:"
 msgstr "سىنبەلگە:"
 
-#: historymodel.cpp:282
+#: historymodel.cpp:378
 #, kde-format
 msgid "Do you really want to clear and delete the entire clipboard history?"
 msgstr ""
 "پۈتكۈل چاپلاش تاختىسىنىڭ تارىخى خاتىرىسىنى راستتىنلا تازىلاپ ۋە ئۆچۈرەمسىز؟"
 
-#: historymodel.cpp:283
+#: historymodel.cpp:380
 #, kde-format
 msgid "Clear Clipboard History"
 msgstr "چاپلاش تاختىسى تارىخىنى تازىلا"
 
-#: historymodel.cpp:364
+#: historymodel.cpp:382 historymodel.cpp:705
+#, kde-format
+msgctxt "@option:check"
+msgid "Do not ask again"
+msgstr "قايتا سورىما"
+
+#: historymodel.cpp:500
 #, kde-format
 msgctxt "@info:tooltip width x height"
 msgid "%1x%2"
 msgstr "%1x%2"
 
-#: historymodel.cpp:546
+#: historymodel.cpp:701
 #, kde-format
 msgid "This item is starred. Do you really want to remove it from history?"
 msgstr "بۇ تۈر يۇلتۇزلانغان. ئۇنى راستتىنلا تارىخ خاتىرىسىدىن چىقىرىۋېتەمسىز؟"
 
-#: historymodel.cpp:547
+#: historymodel.cpp:703
 #, kde-format
 msgid "Remove Starred Item"
 msgstr "يۇلتۇزلانغان تۈرنى چىقىرىۋەت"
 
+#: klipper.cpp:69
+#, fuzzy, kde-format
+#| msgid "Clipboard Popup"
+msgctxt "@title shortcut group"
+msgid "Clipboard"
+msgstr "چاپلاش تاختىسى قاڭقىش كۆزنىكى"
+
 #: klipper.cpp:73
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu Toggle automatic action"
+#| msgid "Automatic Action Popup Menu"
 msgctxt "@action:inmenu Toggle automatic action"
-msgid "Automatic Action Popup Menu"
+msgid "Toggle Automatic Popping Up of Action Menu"
 msgstr "ئۆزلۈكىدىن قاڭقىش مەشغۇلات تىزىملىكى"
 
-#: klipper.cpp:91
+#: klipper.cpp:96
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "C&lear Clipboard History"
 msgstr "چاپلاش تاختىسى تارىخىنى تازىلا(&L)"
 
-#: klipper.cpp:96
+#: klipper.cpp:101
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manually Invoke Action on Current Clipboard"
 msgstr "نۆۋەتتىكى چاپلاش تاختىسىدا مەشغۇلاتنى قولدا ئىجرا قىلىدۇ"
 
-#: klipper.cpp:104
+#: klipper.cpp:111
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit Contents…"
 msgstr "مەزمۇن تەھرىر(&E)…"
 
-#: klipper.cpp:112
+#: klipper.cpp:119
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show Barcode…"
 msgstr "سىزىقلىق كودىنى كۆرسەت(&S)"
 
-#: klipper.cpp:121
+#: klipper.cpp:128
 #, kde-format
 msgctxt "@action:inmenu"
-msgid "Next History Item"
-msgstr "كېيىنكى تارىخ خاتىرىسى"
-
-#: klipper.cpp:126
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Previous History Item"
-msgstr "ئالدىنقى تارىخ خاتىرىسى"
+msgid "Rotate History Down"
+msgstr ""
 
 #: klipper.cpp:133
+#, fuzzy, kde-format
+#| msgid "Clear History"
+msgctxt "@action:inmenu"
+msgid "Rotate History Up"
+msgstr "تارىخنى تازىلا"
+
+#: klipper.cpp:140
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Clipboard Items at Mouse Position"
 msgstr "چاشقىنەك ئورنىدا چاپلاش تاختىسى تۈرىنى كۆرسىتىدۇ"
 
-#: klipper.cpp:395 klipper.cpp:404
+#: klipper.cpp:402 klipper.cpp:412
 #, kde-format
 msgid "Clipboard history"
 msgstr "چاپلاش تاختىسى تارىخى"
 
-#: klipper.cpp:421
-#, kde-format
-msgid "up"
-msgstr "ئۈستىگە"
-
 #: klipper.cpp:428
 #, kde-format
-msgid "current"
-msgstr "نۆۋەتتىكى"
+msgid "Newer: "
+msgstr ""
 
 #: klipper.cpp:435
+#, fuzzy, kde-format
+#| msgid "current"
+msgid "Current: "
+msgstr "نۆۋەتتىكى"
+
+#: klipper.cpp:442
 #, kde-format
-msgid "down"
-msgstr "ئاستى"
+msgid "Older: "
+msgstr ""
 
 #. i18n: ectx: label, entry (Version), group (General)
 #: klipper.kcfg:10
@@ -732,140 +791,140 @@ msgstr ""
 "چاپلاش تاختىسىنىڭ تازىلىنىشىغا يول قويمايدۇ، مەسىلەن پىروگرامما چېكىنگەندە."
 
 #. i18n: ectx: label, entry (SyncClipboards), group (General)
-#: klipper.kcfg:27
+#: klipper.kcfg:23
 #, kde-format
 msgid "Keep the selection and clipboard the same"
 msgstr "تاللاش بىلەن چاپلاش تاختىسىنىڭ بىردەكلىكىنى ساقلايدۇ"
 
 #. i18n: ectx: whatsthis, entry (SyncClipboards), group (General)
-#: klipper.kcfg:29
-#, fuzzy, kde-format
-#| msgid ""
-#| "Content selected with the cursor is automatically copied to the clipboard "
-#| "so that it can be pasted with either a Paste action or a middle-click.<br/"
-#| "><a href=\"1\">More about the selection and clipboard</a>."
+#: klipper.kcfg:25
+#, kde-format
 msgid ""
 "Content selected with the pointer is automatically copied to the clipboard "
 "so that it can be pasted with either a <i>Paste</i> action or a middle-click."
 "<br/><a href=\"1\">More about the selection and clipboard</a>."
 msgstr ""
-"نۇر بەلگە بىلەن تاللانغان مەزمۇن ئۆزلۈكىدىن چاپلاش تاختىسىغا كۆچۈرۈلۈپ، "
+"نىشانلىغۇچ بىلەن تاللانغان مەزمۇن ئۆزلۈكىدىن چاپلاش تاختىسىغا كۆچۈرۈلۈپ، "
 "كېيىن چاپلاش مەشغۇلاتى ياكى چاشقىنەك ئوتتۇرا كۇنۇپكىسىدا چېكىش ئارقىلىق "
 "چاپلىغىلى بولىدۇ. <br/><a href=\"1\">تاللاش ۋە چاپلاش تاختىسى ھەققىدىكى "
 "تەپسىلات</a>."
 
 #. i18n: ectx: label, entry (SaveSelection), group (General)
-#: klipper.kcfg:32
-#, fuzzy, kde-format
-#| msgid "Ignore the selection"
+#: klipper.kcfg:28
+#, kde-format
 msgid "Save the selection"
-msgstr "تاللىغانغا پەرۋا قىلما"
+msgstr "تاللانمىنى ساقلا"
 
 #. i18n: ectx: whatsthis, entry (SaveSelection), group (General)
-#: klipper.kcfg:34
-#, fuzzy, kde-format
-#| msgid ""
-#| "Content selected with the cursor but not explicitly copied to the "
-#| "clipboard is not automatically stored in the clipboard history, and can "
-#| "only be pasted using a middle-click."
+#: klipper.kcfg:30
+#, kde-format
 msgid ""
 "Content selected with the pointer but not explicitly copied to the clipboard "
 "is automatically stored in the clipboard history."
 msgstr ""
-"مەزمۇن سىنبەلگىدە تاللىنىپ ئەمما چاپلاش تاختىسىغا ئېنىق كۆچۈرۈلمىگەن مەزمۇن "
-"چاپلاش تاختىسى تارىخ خاتىرىسىگە ئۆزلۈكىدىن ساقلانمايدۇ، پەقەت چاشقىنەك "
-"ئوتتۇرا كۇنۇپكىسىنى بېسىپ چاپلىغىلى بولىدۇ."
+"مەزمۇن نىشانلىغۇچتا تاللىنىپ ئەمما چاپلاش تاختىسىغا ئېنىق كۆچۈرۈلمىگەن "
+"مەزمۇن چاپلاش تاختىسى تارىخ خاتىرىسىگە ئۆزلۈكىدىن ساقلانمايدۇ."
 
 #. i18n: ectx: label, entry (SaveImages), group (General)
-#: klipper.kcfg:37
+#: klipper.kcfg:33
 #, kde-format
 msgid "Save images"
-msgstr ""
+msgstr "سۈرەت ساقلا"
 
 #. i18n: ectx: whatsthis, entry (SaveImages), group (General)
-#: klipper.kcfg:39
-#, fuzzy, kde-format
-#| msgid "Whether text selections are saved in the clipboard history."
+#: klipper.kcfg:35
+#, kde-format
 msgid "Store images in the clipboard history."
-msgstr "تېكىست تاللانمىسى چاپلاش تاختىسىنىڭ تارىخ خاتىرىسىگە ساقلاندىمۇ يوق."
+msgstr "سۈرەتنى چاپلاش تاختىسىنىڭ تارىخ خاتىرىسىگە ساقلايدۇ."
 
 #. i18n: ectx: label, entry (URLGrabberEnabled), group (General)
-#: klipper.kcfg:42
+#: klipper.kcfg:38
 #, kde-format
-msgid "Immediately on selection"
-msgstr "تاللىغاندا دەرھال"
+msgid "When text or a file is copied"
+msgstr ""
 
 #. i18n: ectx: tooltip, entry (URLGrabberEnabled), group (General)
-#: klipper.kcfg:43
-#, kde-format
-msgid ""
-"Show the popup menu of applicable actions as soon as a selection is made."
+#: klipper.kcfg:39
+#, fuzzy, kde-format
+#| msgid ""
+#| "Show the popup menu of applicable actions as soon as a selection is made."
+msgid "Show the popup menu as soon as text or file is copied."
 msgstr ""
 "تاللاش مەشغۇلاتى ئىجرا قىلىنغان ھامان پىروگراممىنىڭ قاڭقىش تىزىملىكىدە "
 "كۆرسىتىدۇ."
 
+#. i18n: ectx: label, entry (ActionOnSelection), group (General)
+#: klipper.kcfg:43
+#, fuzzy, kde-format
+#| msgid "Non-text selection:"
+msgid "When text is selected"
+msgstr "غەيرى تېكىست تاللاش:"
+
+#. i18n: ectx: tooltip, entry (ActionOnSelection), group (General)
+#: klipper.kcfg:44
+#, kde-format
+msgid ""
+"Show the popup menu as soon as text is selected, without waiting for it to "
+"be copied."
+msgstr ""
+
 #. i18n: ectx: label, entry (TimeoutForActionPopups), group (General)
-#: klipper.kcfg:47
+#: klipper.kcfg:48
 #, kde-format
 msgid "Automatic action menu time:"
 msgstr "ئۆزلۈكىدىن مەشغۇلات تىزىملىكى ۋاقتى:"
 
 #. i18n: ectx: tooltip, entry (TimeoutForActionPopups), group (General)
-#: klipper.kcfg:51
+#: klipper.kcfg:52
 #, kde-format
 msgid "Display the automatic action popup menu for this time."
 msgstr "ئۆزلۈكىدىن قاڭقىش مەشغۇلات تىزىملىكىنىڭ كۆرسىتىش ۋاقتى."
 
 #. i18n: ectx: label, entry (MaxClipItems), group (General)
-#: klipper.kcfg:54
+#: klipper.kcfg:55
 #, kde-format
 msgid "History size:"
 msgstr "تارىخ خاتىرە چوڭلۇقى:"
 
 #. i18n: ectx: tooltip, entry (MaxClipItems), group (General)
-#: klipper.kcfg:58
+#: klipper.kcfg:59
 #, kde-format
-msgid "The clipboard history will store up to this many items."
-msgstr "چاپلاش تاختىسى تارىخ خاتىرىسى ساقلايدىغان ئۇچۇر سانى."
+msgid ""
+"The clipboard history will store up to this many items. Maximum is 2048."
+msgstr ""
+"چاپلاش تاختىسى تارىخ خاتىرىسى ساقلايدىغان ئۇچۇر سانى. ئەڭ كۆپ سانى 2048."
 
 #. i18n: ectx: label, entry (ActionList), group (General)
-#: klipper.kcfg:61
+#: klipper.kcfg:62
 #, kde-format
 msgid "Dummy entry for indicating changes in an action's tree widget"
 msgstr "مەشغۇلاتنىڭ شاخسىمان ئەپچىدە ئىپادىلەيدىغان ئۆزگىرىشنىڭ بوش ئۇچۇر تۈرى"
 
 #. i18n: ectx: label, entry (StripWhiteSpace), group (Actions)
-#: klipper.kcfg:71
-#, fuzzy, kde-format
-#| msgid "Trim whitespace from selection"
+#: klipper.kcfg:69
+#, kde-format
 msgid "Trim whitespace"
-msgstr "تاللاشتىن ئالدى كەينى بوشلۇقنى چىقىرىۋېتىدۇ"
+msgstr "بوشلۇقنى تۈزەت"
 
 #. i18n: ectx: whatsthis, entry (StripWhiteSpace), group (Actions)
-#: klipper.kcfg:73
-#, fuzzy, kde-format
-#| msgid ""
-#| "Remove any whitespace from the start and end of selected text, before "
-#| "performing an action. For example, this ensures that a URL pasted in a "
-#| "browser is interpreted as expected. The text saved on the clipboard is "
-#| "not affected."
+#: klipper.kcfg:71
+#, kde-format
 msgid ""
 "Remove any whitespace from the start and end of the text passed to an "
 "action. The text saved in history is not affected."
 msgstr ""
 "مەشغۇلات قىلىشتىن ئىلگىرى تاللىغان تېكىستنىڭ باش ۋە ئاخىرىدىكى بوشلۇقنى "
-"چىقىرىۋېتىدۇ. مەسىلەن، بۇنداق قىلغاندا چاپلانغان تور ئادرېسىنى توركۆرگۈنىڭ "
-"توغرا يېشىشىگە كاپالەتلىك قىلغىلى بولىدۇ. چاپلاش تاختىسىدىكى تېكىست تەسىرگە "
-"ئۇچرىمايدۇ."
+"چىقىرىۋېتىدۇ. تارىخ خاتىرىسىگە ساقلانغان تېكىست تەسىرگە ئۇچرىمايدۇ."
 
 #. i18n: ectx: label, entry (ReplayActionInHistory), group (Actions)
-#: klipper.kcfg:76
-#, kde-format
-msgid "For an item chosen from history"
+#: klipper.kcfg:74
+#, fuzzy, kde-format
+#| msgid "For an item chosen from history"
+msgid "When an item is chosen from history"
 msgstr "تارىخ خاتىرىسىدىن ئۇچۇر تاللانغاندا قاڭقىت"
 
 #. i18n: ectx: tooltip, entry (ReplayActionInHistory), group (Actions)
-#: klipper.kcfg:78
+#: klipper.kcfg:76
 #, kde-format
 msgid ""
 "Show the popup menu of applicable actions if an entry is chosen from the "
@@ -875,38 +934,63 @@ msgstr ""
 "مەشغۇلاتىنىڭ قاڭقىش تىزىملىكىنى كۆرسىتىدۇ."
 
 #. i18n: ectx: label, entry (EnableMagicMimeActions), group (Actions)
-#: klipper.kcfg:81
+#: klipper.kcfg:79
 #, kde-format
 msgid "Offer applications for copied links and files"
-msgstr ""
+msgstr "كۆچۈرۈلگەن ئۇلانما ۋە ھۆججەتنى پىروگراممىغا تەمىنلەيدۇ"
 
 #. i18n: ectx: whatsthis, entry (EnableMagicMimeActions), group (Actions)
-#: klipper.kcfg:83
+#: klipper.kcfg:81
 #, kde-format
 msgid ""
 "For a link starting with <i>http://</i> or <i>https://</i> or for files, "
 "applications that can open them will be offered alongside your matching "
 "actions, if any."
 msgstr ""
+"<i>http://</i> ياكى <i>https://</i> بىلەن باشلانغان ئۇلانما ياكى ھۆججەت، "
+"پىروگرامما ئۈچۈن،  ئەگەر مۇمكىن بولسا ئۇلارنى ئېچىشقا ماس كېلىدىغان مەشغۇلات "
+"بىلەن تەمىنلەيدۇ."
 
-#: klipperpopup.cpp:38
+#: klipperpopup.cpp:36
 #, kde-format
 msgid "Clipboard Popup"
 msgstr "چاپلاش تاختىسى قاڭقىش كۆزنىكى"
 
-#: urlgrabber.cpp:221
+#: urlgrabber.cpp:216
 #, kde-format
 msgid "&Cancel"
 msgstr "ۋاز كەچ(&C)"
+
+#~ msgid "Immediately on selection"
+#~ msgstr "تاللىغاندا دەرھال"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Next History Item"
+#~ msgstr "كېيىنكى تارىخ خاتىرىسى"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Previous History Item"
+#~ msgstr "ئالدىنقى تارىخ خاتىرىسى"
+
+#~ msgid "up"
+#~ msgstr "ئۈستىگە"
+
+#~ msgid "down"
+#~ msgstr "ئاستى"
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "These actions appear in the popup menu which can be configured on the "
+#~ "<interface>Action Menu</interface> page."
+#~ msgstr ""
+#~ "قاڭقىش تىزىملىكىدە كۆرۈنگەن مەشغۇلات <interface>مەشغۇلات تىزىملىك</"
+#~ "interface> بېتىدە سەپلىنىدۇ."
 
 #~ msgid "Text selection:"
 #~ msgstr "تېكىست تاللاش:"
 
 #~ msgid "Only when explicitly copied"
 #~ msgstr "پەقەت ئېنىق كۆچۈرۈلگەندىلا"
-
-#~ msgid "Non-text selection:"
-#~ msgstr "غەيرى تېكىست تاللاش:"
 
 #~ msgid "Never save in history"
 #~ msgstr "ھەرگىز تارىخى خاتىرىسىدە ساقلىمايدۇ"
@@ -997,11 +1081,6 @@ msgstr "ۋاز كەچ(&C)"
 #~ msgctxt "EMAIL OF TRANSLATORS"
 #~ msgid "Your emails"
 #~ msgstr "sahran.ug@gmail.com,  gheyret@gmail.com"
-
-#~| msgid "&Configure Klipper..."
-#~ msgctxt "@action:inmenu"
-#~ msgid "&Configure Klipper…"
-#~ msgstr "Klipper نى سەپلە(&C)"
 
 #~| msgid "Regular expression:"
 #~ msgid "Invalid regular expression, %1"

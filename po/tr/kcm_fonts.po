@@ -11,13 +11,13 @@
 # Serdar Soytetir <tulliana@gmail.com>, 2008, 2012.
 # H. İbrahim Güngör <ibrahim@pardus.org.tr>, 2010.
 # Volkan Gezer <volkangezer@gmail.com>, 2014, 2015, 2017, 2021, 2022.
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025, 2026 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmfonts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-14 00:46+0000\n"
-"PO-Revision-Date: 2026-04-24 16:21+0300\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"PO-Revision-Date: 2026-12-03 19:47+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -25,107 +25,107 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #. i18n: ectx: label, entry (font), group (General)
 #: fontssettings.kcfg:9
 #, kde-format
 msgid "General font"
-msgstr "Genel yazıtipi"
+msgstr "Genel yazı tipi"
 
 #. i18n: ectx: label, entry (fixed), group (General)
 #: fontssettings.kcfg:17
 #, kde-format
 msgid "Fixed width font"
-msgstr "Eş aralıklı yazıtipi"
+msgstr "Eş aralıklı yazı tipi"
 
 #. i18n: ectx: label, entry (smallestReadableFont), group (General)
 #: fontssettings.kcfg:25
 #, kde-format
 msgid "Small font"
-msgstr "Küçük yazıtipi"
+msgstr "Küçük yazı tipi"
 
 #. i18n: ectx: label, entry (toolBarFont), group (General)
 #: fontssettings.kcfg:33
 #, kde-format
 msgid "Tool bar font"
-msgstr "Araç çubuğu yazıtipi"
+msgstr "Araç çubuğu yazı tipi"
 
 #. i18n: ectx: label, entry (menuFont), group (General)
 #: fontssettings.kcfg:41
 #, kde-format
 msgid "Menu font"
-msgstr "Menü yazıtipi"
+msgstr "Menü yazı tipi"
 
 #. i18n: ectx: label, entry (activeFont), group (WM)
 #: fontssettings.kcfg:51
 #, kde-format
 msgid "Window title font"
-msgstr "Pencere başlığı yazıtipi"
+msgstr "Pencere başlığı yazı tipi"
 
-#: kxftconfig.cpp:454
+#: kxftconfig.cpp:453
 #, kde-format
 msgctxt "use system subpixel setting"
 msgid "Vendor default"
-msgstr "Satıcı öntanımlısı"
+msgstr "Satıcı varsayılanı"
 
-#: kxftconfig.cpp:456
+#: kxftconfig.cpp:455
 #, kde-format
 msgctxt "no subpixel rendering"
 msgid "None"
 msgstr "Yok"
 
-#: kxftconfig.cpp:458
+#: kxftconfig.cpp:457
 #, kde-format
 msgid "RGB"
 msgstr "RGB"
 
-#: kxftconfig.cpp:460
+#: kxftconfig.cpp:459
 #, kde-format
 msgid "BGR"
 msgstr "BGR"
 
-#: kxftconfig.cpp:462
+#: kxftconfig.cpp:461
 #, kde-format
 msgid "Vertical RGB"
 msgstr "Dikey RGB"
 
-#: kxftconfig.cpp:464
+#: kxftconfig.cpp:463
 #, kde-format
 msgid "Vertical BGR"
 msgstr "Dikey BGR"
 
-#: kxftconfig.cpp:492
+#: kxftconfig.cpp:491
 #, kde-format
 msgctxt "use system hinting settings"
 msgid "Vendor default"
-msgstr "Sağlayıcı öntanımlısı"
+msgstr "Sağlayıcı varsayılanı"
 
-#: kxftconfig.cpp:494
+#: kxftconfig.cpp:493
 #, kde-format
 msgctxt "medium hinting"
 msgid "Medium"
 msgstr "Orta"
 
-#: kxftconfig.cpp:496
+#: kxftconfig.cpp:495
 #, kde-format
 msgctxt "no hinting"
 msgid "None"
 msgstr "Yok"
 
-#: kxftconfig.cpp:498
+#: kxftconfig.cpp:497
 #, kde-format
 msgctxt "slight hinting"
 msgid "Slight"
 msgstr "Zayıf"
 
-#: kxftconfig.cpp:500
+#: kxftconfig.cpp:499
 #, kde-format
 msgctxt "full hinting"
 msgid "Full"
 msgstr "Tam"
 
-#: ui/FontWidget.qml:32
+#: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
 "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
@@ -143,17 +143,19 @@ msgstr "Görüntü"
 
 #: ui/main.qml:44
 #, kde-format
+msgctxt "@action:button"
 msgid "Adjust Global Scale…"
 msgstr "Global Ölçeği Ayarla…"
 
 #: ui/main.qml:59
 #, kde-format
+msgctxt "@info:usagetip InlineMessage"
 msgid ""
 "Very large fonts may produce odd-looking results. Instead of using a very "
 "large font size, consider adjusting the global screen scale."
 msgstr ""
-"Çok büyük yazıtipleri tuhaf görünen sonuçlar üretebilir. Çok büyük bir "
-"yazıtipi puntosu kullanmak yerine global ekran ölçeğini ayarlamayı düşünün."
+"Çok büyük yazı tipleri tuhaf görünen sonuçlar üretebilir. Çok büyük bir yazı "
+"tipi puntosu kullanmak yerine global ekran ölçeğini ayarlamayı düşünün."
 
 #: ui/main.qml:77
 #, kde-kuit-format
@@ -163,9 +165,9 @@ msgid ""
 "Display_typeface'>not intended for use on computer displays</link>, and may "
 "produce odd results. Consider using a different font."
 msgstr ""
-"“Tabela” yazıtipleri <link url='https://wikipedia.org/wiki/"
+"“Tabela” (Display) yazı tipleri <link url='https://wikipedia.org/wiki/"
 "Display_typeface'>bilgisayar ekranlarında kullanım için değildir</link> ve "
-"garip sonuçlar verebilirler. Başka bir yazıtipi kullanmayı düşünün."
+"garip sonuçlar verebilirler. Başka bir yazı tipi kullanmayı düşünün."
 
 #: ui/main.qml:95
 #, kde-format
@@ -174,7 +176,7 @@ msgid ""
 "Plasma is not designed to be usable with fonts smaller than 4pt. Size has "
 "been reset to 4pt."
 msgstr ""
-"Plasma, 4 puntodan daha küçük yazıtipleriyle çalışmak üzere "
+"Plasma, 4 puntodan daha küçük yazı tipleriyle çalışmak üzere "
 "tasarlanmamıştır. Boyut, 4 punto olarak geri değiştirildi."
 
 #: ui/main.qml:111
@@ -184,85 +186,100 @@ msgid ""
 "Very small fonts may produce odd-looking results. Instead of using a very "
 "small font size, consider adjusting the global screen scale."
 msgstr ""
-"Çok küçük yazıtipleri tuhaf görünen sonuçlar üretebilir. Çok küçük bir punto "
-"kullanmak yerine global ekran ölçeğini ayarlamayı düşünün."
+"Çok küçük yazı tipleri tuhaf görünen sonuçlar üretebilir. Çok küçük bir "
+"punto kullanmak yerine global ekran ölçeğini ayarlamayı düşünün."
 
-#: ui/main.qml:137
+#: ui/main.qml:134
 #, kde-format
-msgid "&Adjust All Fonts…"
-msgstr "&Tüm Yazıtiplerini Ayarla…"
-
-#: ui/main.qml:150
-#, kde-format
+msgctxt "@title:group General system font"
 msgid "General:"
 msgstr "Genel:"
 
-#: ui/main.qml:151
+#: ui/main.qml:135
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select general font"
-msgstr "Genel yazıtipini seç"
+msgstr "Genel yazı tipini seçin"
 
-#: ui/main.qml:162
+#: ui/main.qml:147
 #, kde-format
+msgctxt "@title:group Fixed width font"
 msgid "Fixed width:"
 msgstr "Eş aralıklı:"
 
-#: ui/main.qml:163
+#: ui/main.qml:148
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select fixed width font"
-msgstr "Eş aralıklı yazıtipi seç"
+msgstr "Eş aralıklı yazı tipi seçin"
 
-#: ui/main.qml:174
+#: ui/main.qml:160
 #, kde-format
+msgctxt "@title:group Small font"
 msgid "Small:"
 msgstr "Küçük:"
 
-#: ui/main.qml:175
+#: ui/main.qml:161
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select small font"
-msgstr "Küçük yazıtipi seç"
+msgstr "Küçük yazı tipi seçin"
 
-#: ui/main.qml:186
+#: ui/main.qml:173
 #, kde-format
+msgctxt "@title:group Toolbar font"
 msgid "Toolbar:"
 msgstr "Araç çubuğu:"
 
-#: ui/main.qml:187
+#: ui/main.qml:174
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select toolbar font"
-msgstr "Araç çubuğu yazıtipini seç"
+msgstr "Araç çubuğu yazı tipini seçin"
 
-#: ui/main.qml:198
+#: ui/main.qml:186
 #, kde-format
+msgctxt "@title:group Menu font"
 msgid "Menu:"
 msgstr "Menü:"
 
-#: ui/main.qml:199
+#: ui/main.qml:187
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select menu font"
-msgstr "Menü yazıtipini seçin"
+msgstr "Menü yazı tipini seçin"
 
-#: ui/main.qml:209
+#: ui/main.qml:198
 #, kde-format
+msgctxt "@title:group Window title font"
 msgid "Window title:"
 msgstr "Pencere başlığı:"
 
-#: ui/main.qml:210
+#: ui/main.qml:199
 #, kde-format
+msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select window title font"
-msgstr "Pencere başlığı yazıtipini seç"
+msgstr "Pencere başlığı yazı tipini seçin"
 
-#: ui/main.qml:225
+#: ui/main.qml:215
 #, kde-format
+msgctxt "@action:button opens dialog"
+msgid "&Adjust All Fonts…"
+msgstr "&Tüm Yazı Tiplerini Ayarla…"
+
+#: ui/main.qml:231
+#, kde-format
+msgctxt "@title:group"
 msgid "Anti-Aliasing:"
 msgstr "Kenar yumuşatma:"
 
-#: ui/main.qml:230
+#: ui/main.qml:236
 #, kde-format
+msgctxt "@option:check completes Anti-Aliasing: …"
 msgid "Enable"
 msgstr "Etkin"
 
-#: ui/main.qml:234
+#: ui/main.qml:246
 #, kde-kuit-format
 msgctxt "@info:tooltip Anti-Aliasing"
 msgid ""
@@ -274,22 +291,27 @@ msgid ""
 msgstr ""
 "Görüntülerdeki pikseller genellikle bir ızgarada hizalanır. Bu nedenle, bu "
 "etkiyi azaltmak için <emphasis>kenar yumuşatma (anti-aliasing)</emphasis> "
-"teknikleri kullanılmadığı sürece, bu ızgarayla hizalanmayan yazıtiplerinin "
+"teknikleri kullanılmadığı sürece, bu ızgarayla hizalanmayan yazı tiplerinin "
 "şekilleri bloklu ve yanlış görünecektir. Sorunlara neden olmadıkça "
 "genellikle bu seçeneği etkin tutmak istersiniz."
 
-#: ui/main.qml:248
+#: ui/main.qml:258
 #, kde-format
-msgid "Exclude range from anti-aliasing"
+msgctxt ""
+"@option:check followed by spinboxes; Exclude from x pt to y pt (from anti-"
+"aliasing)"
+msgid "Exclude range from"
 msgstr "Erimi kenar yumuşatmadan dışla"
 
-#: ui/main.qml:267 ui/main.qml:291
+#: ui/main.qml:272 ui/main.qml:297
 #, kde-format
+msgctxt "@label:valuesuffix, font point size"
 msgid "%1 pt"
 msgstr "%1 pnt"
 
-#: ui/main.qml:282
+#: ui/main.qml:287
 #, kde-format
+msgctxt "@label:spinbox, part of Exclude from … to …"
 msgid "to"
 msgstr "şuna:"
 
@@ -297,9 +319,9 @@ msgstr "şuna:"
 #, kde-format
 msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Sub-pixel rendering:"
-msgstr "Alt piksel sunma:"
+msgstr "Alt piksel çizimi:"
 
-#: ui/main.qml:352
+#: ui/main.qml:353
 #, kde-kuit-format
 msgctxt "@info:tooltip Sub-pixel rendering"
 msgid ""
@@ -314,7 +336,7 @@ msgid ""
 msgstr ""
 "<para>TFT veya LCD ekranlarda her bir piksel aslında üç veya dört küçük "
 "monokrom ışıktan oluşur. Bu <emphasis>alt pikseller</emphasis>, görüntülenen "
-"yazıtiplerinin kalitesini daha da iyileştirmek için bağımsız olarak "
+"yazı tiplerinin kalitesini daha da iyileştirmek için bağımsız olarak "
 "değiştirilebilir.</para><para>Sunum kalitesi, yalnızca seçim, alt "
 "piksellerin biçimiyle eşleşirse iyileştirilir, ekranınız hizalanır. Çoğu "
 "ekranın <emphasis>RGB</emphasis> alt piksellerinin doğrusal sıralaması "
@@ -322,13 +344,13 @@ msgstr ""
 "sıralamalar bu özellik tarafından desteklenmez.</para>Bu, CRT monitörler ile "
 "çalışmaz."
 
-#: ui/main.qml:357
+#: ui/main.qml:358
 #, kde-format
 msgctxt "Used as a noun, and precedes a combobox full of options"
 msgid "Hinting:"
 msgstr "Piksel hizalaması:"
 
-#: ui/main.qml:394
+#: ui/main.qml:396
 #, kde-kuit-format
 msgctxt "@info:tooltip Hinting"
 msgid ""
@@ -337,7 +359,7 @@ msgid ""
 "leads to sharper edges but the small letters will less closely resemble "
 "their shape at big sizes."
 msgstr ""
-"Piksel hizalaması; bir yazıtipine gömülü gölgelerin, özellikle küçük "
+"Piksel hizalaması; bir yazı tipine gömülü gölgelerin, özellikle küçük "
 "boyutlarda sunum kalitesini artırmak için kullanıldığı bir tekniktir. Daha "
 "güçlü gölgeler genellikle daha keskin kenarlara yol açar, ancak küçük "
 "harfler büyük boyutlarda şekillerine daha az benzeyecektir."

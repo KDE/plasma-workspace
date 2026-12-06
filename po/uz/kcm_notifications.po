@@ -1,0 +1,351 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_notifications\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-29 10:57+0000\n"
+"PO-Revision-Date: 2026-11-20 15:25+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: kcm.cpp:64
+#, kde-format
+msgid "Toggle do not disturb"
+msgstr "Bezovta qilinmasin rejimini yoqiş/öçiriş"
+
+#: sourcesmodel.cpp:404
+#, kde-format
+msgid "Other Applications"
+msgstr "Boşqa ilovalar"
+
+#: ui/ApplicationConfiguration.qml:106
+#, kde-format
+msgctxt "@option:check"
+msgid "Show popups"
+msgstr "Qalqib çiquvçi bildirişnomalarni körsatiş"
+
+#: ui/ApplicationConfiguration.qml:120
+#, kde-format
+msgctxt "@option:check"
+msgid "Show in do not disturb mode"
+msgstr "Bezovta qilinmasin rejimida körsatiş"
+
+#: ui/ApplicationConfiguration.qml:133
+#, kde-format
+msgctxt "@option:check"
+msgid "Show in history"
+msgstr "Tarixda körsatiş"
+
+#: ui/ApplicationConfiguration.qml:145
+#, kde-format
+msgctxt "@option:check"
+msgid "Show notification badges"
+msgstr "Bildirişnoma nişonlarini körsatiş"
+
+#: ui/ApplicationConfiguration.qml:184
+#, kde-format
+msgctxt "@title:table Configure individual notification events in an app"
+msgid "Configure Events"
+msgstr "Hodisalarni sozlaş"
+
+#: ui/ApplicationConfiguration.qml:192
+#, kde-format
+msgctxt "@info PlaceholderMessage if no events are registered"
+msgid ""
+"This application does not support configuring notifications on a per-event "
+"basis"
+msgstr ""
+"Uşbu ilova bildirişnomalarni har bir hodisa böyiça alohida sozlaşni qöllab-"
+"quvvatlamaydi"
+
+#: ui/ApplicationConfiguration.qml:254
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will be shown as a popup"
+msgstr "Bu bildirişnoma qalqib çiquvçi oyna sifatida körsatiladi"
+
+#: ui/ApplicationConfiguration.qml:254
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will not be shown as a popup"
+msgstr "Bu bildirişnoma qalqib çiquvçi oyna sifatida körsatilmaydi"
+
+#: ui/ApplicationConfiguration.qml:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will play a sound"
+msgstr "Bu bildirişnoma ovoz çiqaradi"
+
+#: ui/ApplicationConfiguration.qml:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will not play a sound"
+msgstr "Bu bildirişnoma ovoz çiqarmaydi"
+
+#: ui/ApplicationConfiguration.qml:310
+#, kde-format
+msgctxt "option:check"
+msgid "Show a message in a pop-up"
+msgstr "Xabarni qalqib çiquvçi oynada körsatiş"
+
+#: ui/ApplicationConfiguration.qml:319
+#, kde-format
+msgctxt "@option:check"
+msgid "Play a sound"
+msgstr "Tovuş çaliş"
+
+#: ui/ApplicationConfiguration.qml:330
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Preview sound"
+msgstr "Tovuşni eşitib köriş"
+
+#: ui/ApplicationConfiguration.qml:356
+#, kde-format
+msgctxt "Reset the notification sound to a default one"
+msgid "Reset"
+msgstr "Qayta tiklaş"
+
+#: ui/ApplicationConfiguration.qml:368
+#, kde-format
+msgctxt "@action:button opens file dialog"
+msgid "Choose sound file…"
+msgstr "Tovuş faylini tanlaş…"
+
+#: ui/main.qml:47
+#, kde-format
+msgctxt "@action:button Plasma-specific notifications"
+msgid "Configure for System…"
+msgstr "Tizim uçun sozlaş…"
+
+#: ui/main.qml:53
+#, kde-format
+msgctxt "@action:button Application-specific notifications"
+msgid "Configure for Applications…"
+msgstr "Ilovalar uçun sozlaş…"
+
+#: ui/main.qml:96
+#, kde-format
+msgctxt "@info:usagetip Inline message"
+msgid ""
+"Could not find a 'Notifications' widget, which is required for displaying "
+"notifications. Make sure that it is enabled either in your System Tray or as "
+"a standalone widget."
+msgstr ""
+"Bildirişnomalarni körsatiş uçun zarur bölgan 'Bildirişnomalar' vidjeti "
+"topilmadi. U Tizim patnisida yoki alohida vidjet sifatida yoqilganligiga "
+"işonç hosil qiling."
+
+#: ui/main.qml:107
+#, kde-format
+msgctxt "Vendor and product name"
+msgid "Notifications are currently provided by '%1 %2' instead of Plasma."
+msgstr ""
+"Bildirişnomalar hozirda Plasma örniga '%1 %2' tomonidan taqdim etilmoqda."
+
+#: ui/main.qml:112
+#, kde-format
+msgctxt ""
+"@info:status InlineMessage another notification provider is running but we "
+"don't have info which one"
+msgid "Notifications are currently not provided by Plasma."
+msgstr "Bildirişnomalar hozirda Plasma tomonidan taqdim etilmayapti."
+
+#: ui/main.qml:126
+#, kde-format
+msgctxt "@title:group"
+msgid "Do Not Disturb mode"
+msgstr "Bezovta qilinmasin rejimi"
+
+#: ui/main.qml:128
+#, kde-format
+msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
+msgid "Enable automatically:"
+msgstr "Avtomatik yoqiş:"
+
+#: ui/main.qml:130
+#, kde-format
+msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
+msgid "When screens are mirrored"
+msgstr "Ekranlarda bir xil tasvir körsatilganda"
+
+#: ui/main.qml:143
+#, kde-format
+msgctxt "Automatically enable Do Not Disturb mode during screen sharing"
+msgid "During screen sharing"
+msgstr "Ekranni boşqalar bilan ulaşiş paytida"
+
+#: ui/main.qml:158
+#, kde-format
+msgctxt ""
+"Automatically enable Do Not Disturb mode while a fullscreen application is "
+"focused"
+msgid "While a fullscreen application is focused"
+msgstr "Butun ekrandagi ilova faol bölganda"
+
+#: ui/main.qml:170
+#, kde-format
+msgctxt "Keyboard shortcut to turn Do Not Disturb mode on and off"
+msgid "Manually toggle with shortcut:"
+msgstr "Tugmalar birikmasi bilan qölda yoqiş yoki öçiriş:"
+
+#: ui/main.qml:179
+#, kde-format
+msgctxt "@title:group"
+msgid "Visibility conditions"
+msgstr "Köriniş şartlari"
+
+#: ui/main.qml:181
+#, kde-format
+msgctxt "@option:check prefix, completes … Show in Do Not Disturb mode"
+msgid "Critical notifications:"
+msgstr "Muhim bildirişnomalar:"
+
+#: ui/main.qml:183
+#, kde-format
+msgctxt "@option:check for Critical notifications"
+msgid "Show in Do Not Disturb mode"
+msgstr "Bezovta qilinmasin rejimida körsatiş"
+
+#: ui/main.qml:195
+#, kde-format
+msgctxt "@title:group"
+msgid "Low priority notifications:"
+msgstr "Past ustuvorlikdagi bildirişnomalar:"
+
+#: ui/main.qml:197
+#, kde-format
+msgctxt "option:check for low priority notifications"
+msgid "Show popup"
+msgstr "Qalqib çiquvçi oynani körsatiş"
+
+#: ui/main.qml:210
+#, kde-format
+msgctxt "option:check for low priority notifications"
+msgid "Show in history"
+msgstr "Tarixda körsatiş"
+
+#: ui/main.qml:223
+#, kde-format
+msgctxt "@title:group As in: 'notification popups'"
+msgid "Popups"
+msgstr "Qalqib çiquvçi oynalar"
+
+#: ui/main.qml:229
+#, kde-format
+msgctxt "@label"
+msgid "Location:"
+msgstr "Joylaşuvi:"
+
+#: ui/main.qml:232
+#, kde-format
+msgctxt "Popup position near notification plasmoid"
+msgid "Near notification icon"
+msgstr "Bildirişnoma belgisi yaqinida"
+
+#: ui/main.qml:270
+#, kde-format
+msgctxt "@action:button choose custom notification position"
+msgid "Choose…"
+msgstr "Tanlaş…"
+
+#: ui/main.qml:279 ui/main.qml:295
+#, kde-format
+msgid "%1 second"
+msgid_plural "%1 seconds"
+msgstr[0] "%1 soniya"
+msgstr[1] "%1 soniya"
+
+#: ui/main.qml:282
+#, kde-format
+msgctxt "Part of a sentence like, 'Hide popup after n seconds'"
+msgid "Hide after:"
+msgstr "Belgilangan vaqtdan keyin yaşiriş:"
+
+#: ui/main.qml:308
+#, kde-format
+msgctxt ""
+"@option:check Show progress bar on notifications indicating when it will hide"
+msgid "Show timeout indicator"
+msgstr "Yaşirilgunça qolgan vaqtni körsatiş"
+
+#: ui/main.qml:321
+#, kde-format
+msgctxt "@title:group"
+msgid "Additional feedback"
+msgstr "Qöşimça bildirişlar"
+
+#: ui/main.qml:323
+#, kde-format
+msgctxt "@title:group:"
+msgid "Application progress:"
+msgstr "Ilova jarayoni:"
+
+#: ui/main.qml:326
+#, kde-format
+msgctxt "@option:check Show application jobs in notification widget"
+msgid "Show in notifications"
+msgstr "Bildirişnomalarda körsatiş"
+
+#: ui/main.qml:340
+#, kde-format
+msgctxt ""
+"@option:check Keep application job popup open for entire duration of job"
+msgid "Keep popup open during progress"
+msgstr "Jarayon davomida qalqib çiquvçi oynani oçiq qoldiriş"
+
+#: ui/main.qml:352
+#, kde-format
+msgctxt "@option:check prefix, completes …Show in task manager"
+msgid "Notification badges:"
+msgstr "Bildirişnoma nişonlari:"
+
+#: ui/main.qml:354
+#, kde-format
+msgctxt "@option:check completes Notification badges: …"
+msgid "Show in task manager"
+msgstr "Vazifalar boşqaruvçisida körsatiş"
+
+#: ui/PopupPositionDialog.qml:15
+#, kde-format
+msgid "Popup Position"
+msgstr "Qalqib çiquvçi oyna joylaşuvi"
+
+#: ui/SourcesPage.qml:20
+#, kde-format
+msgctxt ""
+"@title:window kcm page title, configure app-specific notification settings"
+msgid "Application Notifications"
+msgstr "Ilova bildirişnomalari"
+
+#: ui/SourcesPage.qml:108
+#, kde-format
+msgid "Applications"
+msgstr "Ilovalar"
+
+#: ui/SourcesPage.qml:109
+#, kde-format
+msgid "System Services"
+msgstr "Tizim xizmatlari"
+
+#: ui/SourcesPage.qml:157
+#, kde-format
+msgid "No application or event matches your search term"
+msgstr "Qidiruv sözingizga mos keladigan ilova yoki hodisa topilmadi"
+
+#: ui/SourcesPage.qml:181
+#, kde-format
+msgid ""
+"Select an application from the list to configure its notification settings "
+"and behavior"
+msgstr ""
+"Bildirişnoma sozlamalari va xatti-harakatlarini sozlaş uçun röyxatdan "
+"ilovani tanlang"

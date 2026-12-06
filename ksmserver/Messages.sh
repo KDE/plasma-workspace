@@ -1,2 +1,2 @@
 #! /usr/bin/env bash
-$XGETTEXT *.cpp -o $podir/ksmserver.pot
+$XGETTEXT *.cpp ../startkde/plasma-shutdown/*.cpp -o $podir/ksmserver.pot

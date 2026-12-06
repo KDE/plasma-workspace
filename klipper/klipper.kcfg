@@ -19,10 +19,6 @@
       <default>true</default>
       <whatsthis>Do not allow the clipboard to be cleared, for example when an application exits.</whatsthis>
     </entry>
-    <entry name="Synchronize" type="Int">
-      <label comment="KDE::DoNotExtract">Backwards compatibility, don't touch.</label>
-      <default>3</default>
-    </entry>
     <entry name="SyncClipboards" type="Bool">
       <label>Keep the selection and clipboard the same</label>
       <default>false</default>
@@ -39,8 +35,13 @@
       <whatsthis>Store images in the clipboard history.</whatsthis>
     </entry>
     <entry name="URLGrabberEnabled" type="Bool">
-        <label>Immediately on selection</label>
-	<tooltip>Show the popup menu of applicable actions as soon as a selection is made.</tooltip>
+        <label>When text or a file is copied</label>
+	<tooltip>Show the popup menu as soon as text or file is copied.</tooltip>
+        <default>false</default>
+    </entry>
+    <entry name="ActionOnSelection" type="Bool">
+        <label>When text is selected</label>
+	<tooltip>Show the popup menu as soon as text is selected, without waiting for it to be copied.</tooltip>
         <default>false</default>
     </entry>
     <entry name="TimeoutForActionPopups" type="Int">
@@ -55,14 +56,11 @@
         <default>20</default>
         <min>1</min>
         <max>2048</max>
-	<tooltip>The clipboard history will store up to this many items.</tooltip>
+	<tooltip>The clipboard history will store up to this many items. Maximum is 2048.</tooltip>
     </entry>
     <entry key="ActionListChanged" name="ActionList" type="Int">
         <label>Dummy entry for indicating changes in an action's tree widget</label>
         <default>-1</default>
-    </entry>
-    <entry name="ActionsInfoMessageShown" type="Bool">
-        <default>true</default>
     </entry>
   </group>
 
@@ -73,7 +71,7 @@
       <whatsthis>Remove any whitespace from the start and end of the text passed to an action. The text saved in history is not affected.</whatsthis>
     </entry>
     <entry name="ReplayActionInHistory" type="Bool">
-      <label>For an item chosen from history</label>
+      <label>When an item is chosen from history</label>
       <default>false</default>
       <tooltip>Show the popup menu of applicable actions if an entry is chosen from the clipboard history.</tooltip>
     </entry>

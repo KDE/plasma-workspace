@@ -11,7 +11,6 @@ import QtQuick.Controls as QQC2
 
 import org.kde.kcmutils as KCM
 import org.kde.kirigami as Kirigami
-import org.kde.kirigamiaddons.components as KirigamiComponents
 import org.kde.plasma.kcm.users as UsersKCM
 
 KCM.ScrollViewKCM {
@@ -22,8 +21,12 @@ KCM.ScrollViewKCM {
     sidebarMode: !Kirigami.Settings.isMobile
     LayoutMirroring.enabled: Application.layoutDirection === Qt.RightToLeft
     LayoutMirroring.childrenInherit: true
-    // Is create user button enabled
-    property alias createUserEnabled: createUserButton.enabled
+
+    CreateUser {
+        parent: root.parent
+        id: createUser
+        visible: false
+    }
 
     actions: Kirigami.Action {
             id: createUserButton
@@ -31,12 +34,9 @@ KCM.ScrollViewKCM {
             text: i18nc("@action:button As in, 'add new user'", "Add New…")
             Accessible.name: i18nc("@action:button", "Add New User…")
             displayHint: Kirigami.DisplayHint.KeepVisible
-            enabled: root.createUserEnabled
 
             onTriggered: {
-                root.prepareChangePage();
-                kcm.push("CreateUser.qml");
-                userList.currentIndex = -1;
+                createUser.open();
             }
         }
 
@@ -45,8 +45,6 @@ KCM.ScrollViewKCM {
     property int avatarVersion: 0
 
     function prepareChangePage() {
-        // When changing page we may be leaving CreateUser as such ALWAYS enable button
-        root.createUserEnabled = true;
         // Only pop page in sidebar mode
         if (root.sidebarMode) {
             kcm.pop();
@@ -147,7 +145,7 @@ KCM.ScrollViewKCM {
             contentItem: RowLayout {
                 spacing: Kirigami.Units.smallSpacing
 
-                KirigamiComponents.Avatar {
+                Kirigami.Avatar {
                     source: model.faceValid ? model.decoration + '?' + avatarVersion : ""// force reload after saving
                     cache: false // avoid caching
                     name: model.displayPrimaryName

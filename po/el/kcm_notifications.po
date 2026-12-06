@@ -2,20 +2,21 @@
 # This file is distributed under the same license as the plasma-workspace package.
 #
 # SPDX-FileCopyrightText: 2024 Dimitrys Meliates <demetresmeliates+i18n@gmail.com>
+# SPDX-FileCopyrightText: 2026 Petros Vidalis <pvidalis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-06 00:45+0000\n"
-"PO-Revision-Date: 2024-08-14 11:36+0300\n"
-"Last-Translator: Dimitrys Meliates <demetresmeliates+i18n@gmail.com>\n"
-"Language-Team: Greek <kde-i18n-doc@kde.org>\n"
+"POT-Creation-Date: 2026-11-29 10:57+0000\n"
+"PO-Revision-Date: 2026-10-12 17:48+0300\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
+"Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 24.05.2\n"
+"X-Generator: Lokalize 25.12.3\n"
 
 #: kcm.cpp:64
 #, kde-format
@@ -27,81 +28,127 @@ msgstr "Εναλλαγή λειτουργίας προσήλωσης"
 msgid "Other Applications"
 msgstr "Άλλες εφαρμογές"
 
-#: ui/ApplicationConfiguration.qml:105
-#, kde-format
+#: ui/ApplicationConfiguration.qml:106
+#, fuzzy, kde-format
+#| msgid "Show popups"
+msgctxt "@option:check"
 msgid "Show popups"
 msgstr "Εμφάνιση αναδυόμενων παραθύρων"
 
-#: ui/ApplicationConfiguration.qml:119
-#, kde-format
+#: ui/ApplicationConfiguration.qml:120
+#, fuzzy, kde-format
+#| msgid "Show in do not disturb mode"
+msgctxt "@option:check"
 msgid "Show in do not disturb mode"
 msgstr "Εμφάνιση σε λειτουργία προσήλωσης"
 
-#: ui/ApplicationConfiguration.qml:132 ui/main.qml:208
-#, kde-format
+#: ui/ApplicationConfiguration.qml:133
+#, fuzzy, kde-format
+#| msgid "Show in history"
+msgctxt "@option:check"
 msgid "Show in history"
 msgstr "Εμφάνιση στο ιστορικό"
 
-#: ui/ApplicationConfiguration.qml:143
-#, kde-format
+#: ui/ApplicationConfiguration.qml:145
+#, fuzzy, kde-format
+#| msgid "Show notification badges"
+msgctxt "@option:check"
 msgid "Show notification badges"
 msgstr "Εμφάνιση σημάτων ειδοποίησης"
 
-#: ui/ApplicationConfiguration.qml:180
+#: ui/ApplicationConfiguration.qml:184
 #, kde-format
 msgctxt "@title:table Configure individual notification events in an app"
 msgid "Configure Events"
 msgstr "Ρύθμιση συμβάντων"
 
-#: ui/ApplicationConfiguration.qml:188
-#, kde-format
+#: ui/ApplicationConfiguration.qml:192
+#, fuzzy, kde-format
+#| msgid ""
+#| "This application does not support configuring notifications on a per-"
+#| "event basis"
+msgctxt "@info PlaceholderMessage if no events are registered"
 msgid ""
 "This application does not support configuring notifications on a per-event "
 "basis"
 msgstr "Αυτή η εφαρμογή δεν υποστηρίζει τη διαμόρφωση ειδοποιήσεων ανά συμβάν."
 
-#: ui/ApplicationConfiguration.qml:282
+#: ui/ApplicationConfiguration.qml:254
 #, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will be shown as a popup"
+msgstr "Αυτή η ειδοποίηση θα εμφανίζεται ως αναδυόμενο παράθυρο"
+
+#: ui/ApplicationConfiguration.qml:254
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will not be shown as a popup"
+msgstr "Αυτή η ειδοποίηση δεν θα εμφανίζεται ως αναδυόμενο παράθυρο"
+
+#: ui/ApplicationConfiguration.qml:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will play a sound"
+msgstr "Αυτή η ειδοποίηση θα συνοδεύεται από ήχο"
+
+#: ui/ApplicationConfiguration.qml:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This notification will not play a sound"
+msgstr "Αυτή η ειδοποίηση δεν θα συνοδεύεται από ήχο"
+
+#: ui/ApplicationConfiguration.qml:310
+#, fuzzy, kde-format
+#| msgid "Show a message in a pop-up"
+msgctxt "option:check"
 msgid "Show a message in a pop-up"
 msgstr "Εμφάνιση ενός μηνύματος σε αναδυόμενο παράθυρο"
 
-#: ui/ApplicationConfiguration.qml:291
-#, kde-format
+#: ui/ApplicationConfiguration.qml:319
+#, fuzzy, kde-format
+#| msgid "Play a sound"
+msgctxt "@option:check"
 msgid "Play a sound"
 msgstr "Αναπαραγωγή ήχου"
 
-#: ui/ApplicationConfiguration.qml:302
+#: ui/ApplicationConfiguration.qml:330
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound"
 msgstr "Προεπισκόπηση ήχου"
 
-#: ui/ApplicationConfiguration.qml:328
+#: ui/ApplicationConfiguration.qml:356
 #, kde-format
 msgctxt "Reset the notification sound to a default one"
 msgid "Reset"
 msgstr "Επαναφορά"
 
-#: ui/ApplicationConfiguration.qml:340
-#, kde-format
-msgid "Choose sound file"
+#: ui/ApplicationConfiguration.qml:368
+#, fuzzy, kde-format
+#| msgid "Choose sound file"
+msgctxt "@action:button opens file dialog"
+msgid "Choose sound file…"
 msgstr "Επιλογή αρχείου ήχου"
 
 #: ui/main.qml:47
 #, kde-format
 msgctxt "@action:button Plasma-specific notifications"
 msgid "Configure for System…"
-msgstr ""
+msgstr "Διαμόρφωση για το σύστημα…"
 
 #: ui/main.qml:53
-#, fuzzy, kde-format
-#| msgid "Other Applications"
+#, kde-format
 msgctxt "@action:button Application-specific notifications"
 msgid "Configure for Applications…"
-msgstr "Άλλες εφαρμογές"
+msgstr "Διαμόρφωση για τις εφαρμογές…"
 
 #: ui/main.qml:96
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Could not find a 'Notifications' widget, which is required for displaying "
+#| "notifications. Make sure that it is enabled either in your System Tray or "
+#| "as a standalone widget."
+msgctxt "@info:usagetip Inline message"
 msgid ""
 "Could not find a 'Notifications' widget, which is required for displaying "
 "notifications. Make sure that it is enabled either in your System Tray or as "
@@ -118,8 +165,12 @@ msgid "Notifications are currently provided by '%1 %2' instead of Plasma."
 msgstr ""
 "Οι ειδοποιήσεις παρέχονται επί του παρόντος από το '%1 %2' αντί του Plasma."
 
-#: ui/main.qml:111
-#, kde-format
+#: ui/main.qml:112
+#, fuzzy, kde-format
+#| msgid "Notifications are currently not provided by Plasma."
+msgctxt ""
+"@info:status InlineMessage another notification provider is running but we "
+"don't have info which one"
 msgid "Notifications are currently not provided by Plasma."
 msgstr "Οι ειδοποιήσεις δεν παρέχονται επί του παρόντος από το Plasma."
 
@@ -129,19 +180,19 @@ msgctxt "@title:group"
 msgid "Do Not Disturb mode"
 msgstr "Λειτουργία προσήλωσης"
 
-#: ui/main.qml:131
+#: ui/main.qml:128
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
 msgid "Enable automatically:"
 msgstr "Ενεργοποίηση αυτόματα:"
 
-#: ui/main.qml:132
+#: ui/main.qml:130
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
 msgid "When screens are mirrored"
 msgstr "Όταν οι οθόνες καθρεφτίζονται"
 
-#: ui/main.qml:144
+#: ui/main.qml:143
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode during screen sharing"
 msgid "During screen sharing"
@@ -153,7 +204,7 @@ msgctxt ""
 "Automatically enable Do Not Disturb mode while a fullscreen application is "
 "focused"
 msgid "While a fullscreen application is focused"
-msgstr ""
+msgstr "Όταν μια εφαρμογή πλήρους οθόνης έχει την εστίαση"
 
 #: ui/main.qml:170
 #, kde-format
@@ -161,39 +212,54 @@ msgctxt "Keyboard shortcut to turn Do Not Disturb mode on and off"
 msgid "Manually toggle with shortcut:"
 msgstr "Χειροκίνητη εναλλαγή με συντόμευση:"
 
-#: ui/main.qml:177
+#: ui/main.qml:179
 #, kde-format
 msgctxt "@title:group"
 msgid "Visibility conditions"
 msgstr "Συνθήκες ορατότητας"
 
-#: ui/main.qml:182
-#, kde-format
+#: ui/main.qml:181
+#, fuzzy, kde-format
+#| msgid "Critical notifications:"
+msgctxt "@option:check prefix, completes … Show in Do Not Disturb mode"
 msgid "Critical notifications:"
 msgstr "Κρίσιμες ειδοποιήσεις:"
 
 #: ui/main.qml:183
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Show in Do Not Disturb mode"
+msgctxt "@option:check for Critical notifications"
 msgid "Show in Do Not Disturb mode"
 msgstr "Εμφάνιση στη λειτουργία προσήλωσης"
 
 #: ui/main.qml:195
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Low priority notifications:"
+msgctxt "@title:group"
 msgid "Low priority notifications:"
 msgstr "Ειδοποιήσεις χαμηλής προτεραιότητας:"
 
-#: ui/main.qml:196
-#, kde-format
+#: ui/main.qml:197
+#, fuzzy, kde-format
+#| msgid "Show popup"
+msgctxt "option:check for low priority notifications"
 msgid "Show popup"
 msgstr "Εμφάνιση αναδυόμενου παραθύρου"
 
-#: ui/main.qml:225
+#: ui/main.qml:210
+#, fuzzy, kde-format
+#| msgid "Show in history"
+msgctxt "option:check for low priority notifications"
+msgid "Show in history"
+msgstr "Εμφάνιση στο ιστορικό"
+
+#: ui/main.qml:223
 #, kde-format
 msgctxt "@title:group As in: 'notification popups'"
 msgid "Popups"
 msgstr "Αναδυόμενα παράθυρα"
 
-#: ui/main.qml:231
+#: ui/main.qml:229
 #, kde-format
 msgctxt "@label"
 msgid "Location:"
@@ -205,65 +271,74 @@ msgctxt "Popup position near notification plasmoid"
 msgid "Near notification icon"
 msgstr "Κοντά στο εικονίδιο ειδοποίησης"
 
-#: ui/main.qml:269
+#: ui/main.qml:270
 #, kde-format
 msgctxt "@action:button choose custom notification position"
 msgid "Choose…"
-msgstr ""
+msgstr "Επιλογή…"
 
-#: ui/main.qml:278 ui/main.qml:294
+#: ui/main.qml:279 ui/main.qml:295
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"
 msgstr[0] "%1 δεύτερο"
 msgstr[1] "%1 δεύτερα"
 
-#: ui/main.qml:283
+#: ui/main.qml:282
 #, kde-format
 msgctxt "Part of a sentence like, 'Hide popup after n seconds'"
 msgid "Hide after:"
 msgstr "Απόκρυψη μετά από:"
 
-#: ui/main.qml:306
-#, fuzzy, kde-format
-#| msgctxt "Show application jobs in notification widget"
-#| msgid "Show in notifications"
+#: ui/main.qml:308
+#, kde-format
 msgctxt ""
 "@option:check Show progress bar on notifications indicating when it will hide"
 msgid "Show timeout indicator"
-msgstr "Εμφάνιση στις ειδοποιήσεις"
+msgstr "Εμφάνιση ένδειξης χρόνου έως την απόκρυψη"
 
-#: ui/main.qml:318
+#: ui/main.qml:321
 #, kde-format
 msgctxt "@title:group"
 msgid "Additional feedback"
 msgstr "Πρόσθετη ανάδραση"
 
-#: ui/main.qml:324
-#, kde-format
-msgctxt "Show application jobs in notification widget"
-msgid "Show in notifications"
-msgstr "Εμφάνιση στις ειδοποιήσεις"
-
-#: ui/main.qml:325
-#, kde-format
+#: ui/main.qml:323
+#, fuzzy, kde-format
+#| msgid "Application progress:"
+msgctxt "@title:group:"
 msgid "Application progress:"
 msgstr "Πρόοδος εφαρμογής:"
 
-#: ui/main.qml:339
-#, kde-format
-msgctxt "Keep application job popup open for entire duration of job"
+#: ui/main.qml:326
+#, fuzzy, kde-format
+#| msgctxt "Show application jobs in notification widget"
+#| msgid "Show in notifications"
+msgctxt "@option:check Show application jobs in notification widget"
+msgid "Show in notifications"
+msgstr "Εμφάνιση στις ειδοποιήσεις"
+
+#: ui/main.qml:340
+#, fuzzy, kde-format
+#| msgctxt "Keep application job popup open for entire duration of job"
+#| msgid "Keep popup open during progress"
+msgctxt ""
+"@option:check Keep application job popup open for entire duration of job"
 msgid "Keep popup open during progress"
 msgstr ""
 "Διατήρηση του αναδυόμενου παραθύρου ανοιχτού κατά τη διάρκεια της προόδου"
 
 #: ui/main.qml:352
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Notification badges:"
+msgctxt "@option:check prefix, completes …Show in task manager"
 msgid "Notification badges:"
 msgstr "Σήματα ειδοποίησης:"
 
-#: ui/main.qml:353
-#, kde-format
+#: ui/main.qml:354
+#, fuzzy, kde-format
+#| msgid "Show in task manager"
+msgctxt "@option:check completes Notification badges: …"
 msgid "Show in task manager"
 msgstr "Εμφάνιση στον διαχειριστή εργασιών"
 
@@ -273,12 +348,11 @@ msgid "Popup Position"
 msgstr "Θέση αναδυόμενου παραθύρου"
 
 #: ui/SourcesPage.qml:20
-#, fuzzy, kde-format
-#| msgid "Application Settings"
+#, kde-format
 msgctxt ""
 "@title:window kcm page title, configure app-specific notification settings"
 msgid "Application Notifications"
-msgstr "Ρυθμίσεις εφαρμογών"
+msgstr "Ειδοποιήσεις εφαρμογών"
 
 #: ui/SourcesPage.qml:108
 #, kde-format

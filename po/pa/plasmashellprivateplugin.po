@@ -1,13 +1,13 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 #
-# SPDX-FileCopyrightText: 2014, 2020, 2023, 2024 A S Alam <aalam@users.sf.net>
+# SPDX-FileCopyrightText: 2014, 2020, 2023-2024, 2026 A S Alam <aalam@users.sf.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-12 00:47+0000\n"
-"PO-Revision-Date: 2024-10-01 21:17-0500\n"
+"POT-Creation-Date: 2026-12-06 01:10+0000\n"
+"PO-Revision-Date: 2026-10-12 20:07-0500\n"
 "Last-Translator: A S Alam <aman@punlinux.org>\n"
 "Language-Team: pa\n"
 "Language: pa\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 24.08.0\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -25,17 +25,60 @@ msgstr "ਅਮਨਪਰੀਤ ਸਿੰਘ ਆਲਮ ੨੦੨੦-੨੦੨੩"
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "alam.yellow@gmail.com"
+msgstr "aalam@punlinux.org"
 
-#: batterycontrol/batteriesnamesmonitor_p.cpp:45
+#: batterycontrol/batteriesnamesmonitor_p.cpp:49
 #, kde-format
 msgctxt "Placeholder is the battery number"
 msgid "Battery %1"
 msgstr "ਬੈਟਰੀ %1"
 
-#: batterycontrol/batteriesnamesmonitor_p.cpp:47
+#: batterycontrol/batteriesnamesmonitor_p.cpp:51
 #, kde-format
 msgid "Battery"
+msgstr "ਬੈਟਰੀ"
+
+#: batterycontrol/upowerbattery_p.cpp:59
+#, kde-format
+msgctxt "battery technology"
+msgid "Lithium Ion"
+msgstr ""
+
+#: batterycontrol/upowerbattery_p.cpp:61
+#, kde-format
+msgctxt "battery technology"
+msgid "Lithium Polymer"
+msgstr ""
+
+#: batterycontrol/upowerbattery_p.cpp:63
+#, kde-format
+msgctxt "battery technology"
+msgid "Lithium Iron Phosphate"
+msgstr ""
+
+#: batterycontrol/upowerbattery_p.cpp:65
+#, kde-format
+msgctxt "battery technology"
+msgid "Lead Acid"
+msgstr ""
+
+#: batterycontrol/upowerbattery_p.cpp:67
+#, kde-format
+msgctxt "battery technology"
+msgid "Nickel Cadmium"
+msgstr ""
+
+#: batterycontrol/upowerbattery_p.cpp:69
+#, kde-format
+msgctxt "battery technology"
+msgid "Nickel Metal Hydride"
+msgstr ""
+
+#: batterycontrol/upowerbattery_p.cpp:163
+#, fuzzy, kde-format
+#| msgid "Battery"
+msgctxt "%1 is battery technology"
+msgid "%1 Battery"
 msgstr "ਬੈਟਰੀ"
 
 #: calendar/eventdatadecorator.cpp:50
@@ -62,83 +105,82 @@ msgctxt "Means 'Other calendar items'"
 msgid "Other"
 msgstr "ਹੋਰ"
 
-#: calendar/qml/DayDelegate.qml:97
+#: calendar/qml/DayDelegate.qml:100
 #, kde-format
 msgid "%1 event"
 msgid_plural "%1 events"
 msgstr[0] "%1 ਘਟਨਾ"
 msgstr[1] "%1 ਘਟਨਾਵਾਂ"
 
-#: calendar/qml/DayDelegate.qml:98
+#: calendar/qml/DayDelegate.qml:101
 #, kde-format
 msgid "No events"
 msgstr "ਕੋਈ ਘਟਨਾ ਨਹੀਂ"
 
-#: calendar/qml/MonthViewHeader.qml:74
+#: calendar/qml/MonthViewHeader.qml:76
 #, kde-format
 msgctxt "Format: month year"
 msgid "%1 %2"
 msgstr "%1 %2"
 
-#: calendar/qml/MonthViewHeader.qml:145
+#: calendar/qml/MonthViewHeader.qml:160
 #, kde-format
 msgid "Days"
 msgstr "ਦਿਨ"
 
-#: calendar/qml/MonthViewHeader.qml:153
+#: calendar/qml/MonthViewHeader.qml:168
 #, kde-format
 msgid "Months"
 msgstr "ਮਹੀਨੇ"
 
-#: calendar/qml/MonthViewHeader.qml:162
+#: calendar/qml/MonthViewHeader.qml:177
 #, kde-format
 msgid "Years"
 msgstr "ਸਾਲ"
 
-#: calendar/qml/MonthViewHeader.qml:206
+#: calendar/qml/MonthViewHeader.qml:221
 #, kde-format
 msgid "Previous Month"
 msgstr "ਪਿਛਲਾ ਮਹੀਨਾ"
 
-#: calendar/qml/MonthViewHeader.qml:208
+#: calendar/qml/MonthViewHeader.qml:223
 #, kde-format
 msgid "Previous Year"
 msgstr "ਪਿਛਲਾ ਸਾਲ"
 
-#: calendar/qml/MonthViewHeader.qml:210
+#: calendar/qml/MonthViewHeader.qml:225
 #, kde-format
 msgid "Previous Decade"
 msgstr "ਪਿਛਲਾ ਦਹਾਕਾ"
 
-#: calendar/qml/MonthViewHeader.qml:229
+#: calendar/qml/MonthViewHeader.qml:244
 #, kde-format
 msgctxt "Reset calendar to today"
 msgid "Today"
 msgstr "ਅੱਜ"
 
-#: calendar/qml/MonthViewHeader.qml:230
+#: calendar/qml/MonthViewHeader.qml:245
 #, kde-format
 msgid "Reset calendar to today"
 msgstr "ਕੈਲੰਡਰ ਨੂੰ ਅੱਜ ਲਈ ਮੁੜ-ਸੈੱਟ ਕਰੋ"
 
-#: calendar/qml/MonthViewHeader.qml:243
+#: calendar/qml/MonthViewHeader.qml:258
 #, kde-format
 msgid "Next Month"
 msgstr "ਅਗਲੇ ਮਹੀਨੇ"
 
-#: calendar/qml/MonthViewHeader.qml:245
+#: calendar/qml/MonthViewHeader.qml:260
 #, kde-format
 msgid "Next Year"
 msgstr "ਅਗਲਾ ਸਾਲ"
 
-#: calendar/qml/MonthViewHeader.qml:247
+#: calendar/qml/MonthViewHeader.qml:262
 #, kde-format
 msgid "Next Decade"
 msgstr "ਅਗਲਾ ਦਹਾਕਾ"
 
-#: calendar/qml/MonthViewHeader.qml:306
-#, fuzzy, kde-format
-#| msgid "Keep Open"
+#: calendar/qml/MonthViewHeader.qml:321
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Keep Open"
 msgstr "ਖੁੱਲਾ ਰੱਖੋ"
@@ -152,19 +194,19 @@ msgstr "…ਸੰਰਚਨਾ"
 #, kde-format
 msgctxt "@action:button"
 msgid "Hide On-Screen Keyboard"
-msgstr ""
+msgstr "ਆਨ-ਸਕਰੀਨ ਕੀਬੋਰਡ ਨੂੰ ਲੁਕਾਓ"
 
 #: loginlockscreen/Footer.qml:51
 #, kde-format
 msgctxt "@action:button"
 msgid "Show On-Screen Keyboard"
-msgstr ""
+msgstr "ਆਨ-ਸਕਰੀਨ ਕੀਬੋਰਡ ਨੂੰ ਵੇਖਾਓ"
 
 #: loginlockscreen/Footer.qml:76
 #, kde-format
 msgctxt "Button to change keyboard layout"
 msgid "Switch layout"
-msgstr ""
+msgstr "ਲੇਆਉਟ ਨੂੰ ਬਦਲੋ"
 
 #. i18n: ectx: label, entry, group (Daemon)
 #: sessionsprivate/kscreenlockersettings.kcfg:10
@@ -188,7 +230,7 @@ msgstr "ਨਵਾਂ ਸ਼ੈਸ਼ਨ"
 msgid "Filters"
 msgstr "ਫਿਲਟਰ"
 
-#: shellprivate/plasmaappletitemmodel.cpp:199
+#: shellprivate/plasmaappletitemmodel.cpp:177
 #, kde-format
 msgid ""
 "This widget was written for an unknown older version of Plasma and is not "
@@ -196,21 +238,21 @@ msgid ""
 "version."
 msgstr ""
 
-#: shellprivate/plasmaappletitemmodel.cpp:203
+#: shellprivate/plasmaappletitemmodel.cpp:181
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with Plasma %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
 
-#: shellprivate/plasmaappletitemmodel.cpp:207
+#: shellprivate/plasmaappletitemmodel.cpp:185
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with Plasma %2. "
 "Please update Plasma in order to use the widget."
 msgstr ""
 
-#: shellprivate/plasmaappletitemmodel.cpp:212
+#: shellprivate/plasmaappletitemmodel.cpp:190
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with the older "
@@ -299,12 +341,9 @@ msgid "Online Services"
 msgstr "ਆਨਲਾਈਨ ਸਰਵਿਸਾਂ"
 
 #: shellprivate/widgetexplorer.cpp:126
-#, fuzzy
-#| msgctxt "applet category"
-#| msgid "System Information"
 msgctxt "applet category"
 msgid "Personal Information"
-msgstr "ਸਿਸਟਮ ਜਾਣਕਾਰੀ"
+msgstr "ਨਿੱਜੀ ਜਾਣਕਾਰੀ"
 
 #: shellprivate/widgetexplorer.cpp:127
 msgctxt "applet category"
@@ -347,18 +386,13 @@ msgid "Running"
 msgstr "ਚੱਲ ਰਹੇ"
 
 #: shellprivate/widgetexplorer.cpp:158
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inmenu used in the widget filter. Filter widgets that can be un-"
-#| "installed from the system, which are usually installed by the user to a "
-#| "local place."
-#| msgid "Uninstallable"
+#, kde-format
 msgctxt ""
 "@item:inmenu used in the widget filter. Filter widgets that can be un-"
 "installed from the system, which are usually installed by the user to a "
 "local place."
 msgid "User-installed"
-msgstr "ਹਟਾਉਣਯੋਗ"
+msgstr "ਵਰਤੋਂਕਾਰ ਵਲੋਂ ਇੰਸਟਾਲ"
 
 #: shellprivate/widgetexplorer.cpp:162
 #, kde-format
@@ -383,29 +417,68 @@ msgstr "ਨਵੇਂ ਪਲਾਜ਼ਮਾ ਵਿਦਜੈਟ ਡਾਊਨਲੋਡ
 msgid "Install Widget From Local File…"
 msgstr "…ਲੋਕਲ ਫਾਇਲ ਤੋਂ ਵਿਜੈਟ ਇੰਸਟਾਲ ਕਰੋ"
 
-#: shellprivate/widgetexplorer.cpp:484
+#: shellprivate/widgetexplorer.cpp:500
 #, kde-format
 msgctxt "@title:window"
 msgid "Get New Widgets"
 msgstr "ਨਵੇਂ ਵਿਜੈਟ ਲਵੋ"
 
-#: shellprivate/widgetexplorer.cpp:503
+#: shellprivate/widgetexplorer.cpp:519
 #, kde-format
 msgid "Select Plasmoid File"
 msgstr "ਪਲਾਜ਼ਮੋਡ ਫ਼ਾਇਲ ਚੁਣੋ"
 
-#: shellprivate/widgetexplorer.cpp:519
+#: shellprivate/widgetexplorer.cpp:535
 #, kde-format
 msgctxt "%1 is the name of an applet, %2 is an error message"
 msgid "Installing the package %1 failed: %2."
 msgstr "ਪੈਕੇਜ %1 ਨੂੰ ਇੰਸਟਾਲ ਕਰਨਾ ਫ਼ੇਲ੍ਹ ਹੈ: %2।"
 
-#: shellprivate/widgetexplorer.cpp:520
+#: shellprivate/widgetexplorer.cpp:536
 #, kde-format
 msgid "Installation Failure"
 msgstr "ਇੰਸਟਾਲੇਸ਼ਨ ਅਸਫ਼ਲ"
 
-#: timezoneselector/TimezoneSelector.qml:107
+#: timezoneselector/TimeZoneMapView.qml:211
+#, kde-format
+msgctxt "@info:credit"
+msgid "© OpenStreetMap contributors"
+msgstr ""
+
+#: timezoneselector/TimeZoneMapView.qml:230
+#, kde-format
+msgctxt "@action:button"
+msgid "Zoom in"
+msgstr "ਜ਼ੂਮ ਇਨ"
+
+#: timezoneselector/TimeZoneMapView.qml:249
+#, kde-format
+msgctxt "@action:button"
+msgid "Zoom out"
+msgstr "ਜ਼ੂਮ ਆਉਟ"
+
+#: timezoneselector/TimezoneSelector.qml:117
+#: timezoneselector/TimezoneSelector.qml:258
+#, kde-format
+msgctxt "Placeholder for empty time zone combobox selector"
+msgid "Choose…"
+msgstr "…ਚੁਣੋ"
+
+#: timezoneselector/TimezoneSelector.qml:119
+#: timezoneselector/TimezoneSelector.qml:249
+#, kde-format
+msgctxt "@label:listbox In the context of time zone selection"
+msgid "Region:"
+msgstr "ਖੇਤਰ:"
+
+#: timezoneselector/TimezoneSelector.qml:141
+#: timezoneselector/TimezoneSelector.qml:282
+#, kde-format
+msgctxt "@label:listbox In the context of time zone selection"
+msgid "Time zone:"
+msgstr "ਸਮਾਂ ਖੇਤਰ:"
+
+#: timezoneselector/TimezoneSelector.qml:193
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -413,48 +486,15 @@ msgid ""
 "map"
 msgstr ""
 
-#: timezoneselector/TimezoneSelector.qml:122
-#: timezoneselector/TimezoneSelector.qml:340
-#, kde-format
-msgctxt "Placeholder for empty time zone combobox selector"
-msgid "Choose…"
-msgstr ""
-
-#: timezoneselector/TimezoneSelector.qml:124
-#: timezoneselector/TimezoneSelector.qml:332
-#, kde-format
-msgctxt "@label:listbox In the context of time zone selection"
-msgid "Region:"
-msgstr ""
-
-#: timezoneselector/TimezoneSelector.qml:151
-#: timezoneselector/TimezoneSelector.qml:369
-#, kde-format
-msgctxt "@label:listbox In the context of time zone selection"
-msgid "Time zone:"
-msgstr ""
-
-#: timezoneselector/TimezoneSelector.qml:287
-#, kde-format
-msgctxt "@action:button"
-msgid "Zoom in"
-msgstr ""
-
-#: timezoneselector/TimezoneSelector.qml:303
-#, kde-format
-msgctxt "@action:button"
-msgid "Zoom out"
-msgstr ""
-
-#: timezoneselector/TimezoneSelector.qml:344
+#: timezoneselector/TimezoneSelector.qml:262
 #, kde-format
 msgid "Timezone region selector"
-msgstr ""
+msgstr "ਸਮਾਂ ਖੇਤਰ ਚੋਣਕਾਰ"
 
-#: timezoneselector/TimezoneSelector.qml:380
+#: timezoneselector/TimezoneSelector.qml:294
 #, kde-format
 msgid "Timezone location selector"
-msgstr ""
+msgstr "ਸਮਾਂ ਖੇਤਰ ਟਿਕਾਣਾ ਚੋਣਕਾਰ"
 
 #~ msgid "Screen saver timeout"
 #~ msgstr "ਸਕਰੀਨ ਸੇਵਰ ਟਾਈਮ-ਆਉਟ"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-06 00:47+0000\n"
+"POT-Creation-Date: 2026-12-04 13:04+0000\n"
 "PO-Revision-Date: 2014-08-21 16:22+0200\n"
 "Last-Translator: Sönke Dibbern <s_dibbern@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -58,18 +58,18 @@ msgstr "Tolest bruukt Dokmenten"
 msgid "Edit Application…"
 msgstr "Programmen bewerken..."
 
-#: actionlist.cpp:425
+#: actionlist.cpp:466
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
 msgstr ""
 
-#: appentry.cpp:410
+#: appentry.cpp:420
 #, fuzzy, kde-format
 msgid "Hide Application"
 msgstr "Programm vergeten"
 
-#: appentry.cpp:472
+#: appentry.cpp:482
 #, fuzzy, kde-format
 #| msgctxt "App name (Generic name)"
 #| msgid "%1 (%2)"
@@ -77,14 +77,14 @@ msgctxt "App name (Comment or Generic name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appentry.cpp:474
+#: appentry.cpp:484
 #, kde-format
 msgctxt "Generic name (App name)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:93 computermodel.cpp:220
-#: recentusagemodel.cpp:158 recentusagemodel.cpp:229
+#: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:97 computermodel.cpp:224
+#: recentusagemodel.cpp:145 recentusagemodel.cpp:216
 #, fuzzy, kde-format
 msgid "Applications"
 msgstr "Programm vergeten"
@@ -99,83 +99,216 @@ msgstr ""
 msgid "Unhide Applications in '%1'"
 msgstr "Tolest bruukt Programmen"
 
-#: computermodel.cpp:87
+#: computermodel.cpp:91
 #, kde-format
 msgid "Show KRunner"
 msgstr ""
 
-#: computermodel.cpp:91
+#: computermodel.cpp:95
 #, kde-format
 msgid "Search, calculate, or run a command"
 msgstr ""
 
-#: computermodel.cpp:142
+#: computermodel.cpp:146
 #, kde-format
 msgid "Computer"
 msgstr ""
 
 #. i18n.
-#: kastatsfavoritesmodel.cpp:537 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
+#: kastatsfavoritesmodel.cpp:557 rootmodel.cpp:574 simplefavoritesmodel.cpp:33
 #, fuzzy, kde-format
 msgid "Favorites"
 msgstr "Na de Leestekens tofögen"
 
-#: recentusagemodel.cpp:156
+#: qml/FormEntries/AppNameFormatEntry.qml:20
+#, fuzzy, kde-format
+#| msgid "Show applications as:"
+msgctxt "@label:listbox"
+msgid "Show applications as:"
+msgstr "Programmen so wiesen:"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:25
+#, fuzzy, kde-format
+#| msgid "Name only"
+msgctxt "@item:inlistbox"
+msgid "Name only"
+msgstr "Bloots Naam"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:26
+#, fuzzy, kde-format
+#| msgid "Description only"
+msgctxt "@item:inlistbox"
+msgid "Description only"
+msgstr "Bloots Beschrieven"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:27
+#, fuzzy, kde-format
+#| msgid "Name (Description)"
+msgctxt "@item:inlistbox"
+msgid "Name (Description)"
+msgstr "Naam (Beschrieven)"
+
+#: qml/FormEntries/AppNameFormatEntry.qml:28
+#, fuzzy, kde-format
+#| msgid "Description (Name)"
+msgctxt "@item:inlistbox"
+msgid "Description (Name)"
+msgstr "Beschrieven (Naam)"
+
+#: qml/FormEntries/HighlightNewEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "Recent Applications"
+msgctxt "@option:check"
+msgid "Highlight newly-installed applications"
+msgstr "Tolest bruukt Programmen"
+
+#: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
+#, fuzzy, kde-format
+#| msgid "Icon"
+msgctxt "@label prefix for icon-only button"
+msgid "Icon:"
+msgstr "Lüttbild"
+
+#: qml/FormEntries/MenuLabelEntry.qml:24
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Text label:"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:29
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Type here to add a text label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:36
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset menu label"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:43
+#, kde-format
+msgctxt "@info"
+msgid "A text label cannot be set when the Panel is vertical."
+msgstr ""
+
+#: qml/FormEntries/SortEntry.qml:22
+#, fuzzy, kde-format
+#| msgid "Show applications as:"
+msgctxt "@option:check"
+msgid "Sort applications alphabetically"
+msgstr "Programmen so wiesen:"
+
+#: qml/FormEntries/SortEntry.qml:27
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This doesn't affect how applications are sorted in either search results or "
+"the favorites page."
+msgstr ""
+
+#: qml/IconButton.qml:41
+#, kde-format
+msgctxt "@action:button %1 is widget name"
+msgid "Change %1's icon"
+msgstr ""
+
+#: qml/IconButton.qml:42
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Current icon is %1. Click to open menu to change the current icon or reset "
+"to the default icon."
+msgstr ""
+
+#: qml/IconButton.qml:46
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Icon name is \"%1\""
+msgstr ""
+
+#: qml/IconButton.qml:113
+#, kde-format
+msgctxt "@item:inmenu Open icon chooser dialog"
+msgid "Choose…"
+msgstr ""
+
+#: qml/IconButton.qml:115
+#, fuzzy, kde-format
+#| msgid "Choose an image"
+msgctxt "@info:whatsthis"
+msgid "Choose an icon for %1"
+msgstr "Bitte en Bild utsöken"
+
+#: qml/IconButton.qml:119
+#, kde-format
+msgctxt "@item:inmenu Reset icon to default"
+msgid "Reset to default icon"
+msgstr ""
+
+#: qml/IconButton.qml:125
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove icon"
+msgstr ""
+
+#: recentusagemodel.cpp:143
 #, kde-format
 msgid "Recently Used"
 msgstr ""
 
-#: recentusagemodel.cpp:160
+#: recentusagemodel.cpp:147
 #, kde-format
 msgid "Places"
 msgstr ""
 
-#: recentusagemodel.cpp:163 recentusagemodel.cpp:330
+#: recentusagemodel.cpp:150 recentusagemodel.cpp:320
 #, kde-format
 msgid "Files"
 msgstr ""
 
-#: recentusagemodel.cpp:263
+#: recentusagemodel.cpp:250
 #, kde-format
 msgid "Forget Application"
 msgstr "Programm vergeten"
 
-#: recentusagemodel.cpp:328
+#: recentusagemodel.cpp:318
 #, kde-format
 msgid "Folders"
 msgstr ""
 
-#: recentusagemodel.cpp:375
+#: recentusagemodel.cpp:365
 #, kde-format
 msgid "Open Containing Folder"
 msgstr ""
 
-#: recentusagemodel.cpp:380
+#: recentusagemodel.cpp:370
 #, fuzzy, kde-format
 msgid "Forget Folder"
 msgstr "All Dokmenten vergeten"
 
-#: recentusagemodel.cpp:380
+#: recentusagemodel.cpp:370
 #, fuzzy, kde-format
 msgid "Forget File"
 msgstr "All Dokmenten vergeten"
 
-#: recentusagemodel.cpp:526
+#: recentusagemodel.cpp:516
 #, fuzzy, kde-format
 msgid "Forget All"
 msgstr "All Dokmenten vergeten"
 
-#: recentusagemodel.cpp:528
+#: recentusagemodel.cpp:518
 #, kde-format
 msgid "Forget All Applications"
 msgstr "All Programm vergeten"
 
-#: recentusagemodel.cpp:530
+#: recentusagemodel.cpp:520
 #, fuzzy, kde-format
 msgid "Forget All Folders"
 msgstr "All Dokmenten vergeten"
 
-#: recentusagemodel.cpp:533
+#: recentusagemodel.cpp:523
 #, fuzzy, kde-format
 msgid "Forget All Files"
 msgstr "All Dokmenten vergeten"
@@ -363,34 +496,9 @@ msgstr ""
 #~ msgstr "Na de Leestekens tofögen"
 
 #, fuzzy
-#~| msgid "Icon"
-#~ msgid "Icon:"
-#~ msgstr "Lüttbild"
-
-#~ msgid "Show applications as:"
-#~ msgstr "Programmen so wiesen:"
-
-#~ msgid "Name only"
-#~ msgstr "Bloots Naam"
-
-#~ msgid "Description only"
-#~ msgstr "Bloots Beschrieven"
-
-#~ msgid "Name (Description)"
-#~ msgstr "Naam (Beschrieven)"
-
-#~ msgid "Description (Name)"
-#~ msgstr "Beschrieven (Naam)"
-
-#, fuzzy
 #~| msgid "Behavior"
 #~ msgid "Behavior:"
 #~ msgstr "Bedregen"
-
-#, fuzzy
-#~| msgid "Show applications as:"
-#~ msgid "Sort applications alphabetically"
-#~ msgstr "Programmen so wiesen:"
 
 #, fuzzy
 #~| msgid "Flatten menu to a single level"
@@ -405,11 +513,6 @@ msgstr ""
 #, fuzzy
 #~| msgid "Recent Applications"
 #~ msgid "Recent applications"
-#~ msgstr "Tolest bruukt Programmen"
-
-#, fuzzy
-#~| msgid "Recent Applications"
-#~ msgid "Often used applications"
 #~ msgstr "Tolest bruukt Programmen"
 
 #, fuzzy
@@ -501,9 +604,6 @@ msgstr ""
 
 #~ msgid "Use custom image:"
 #~ msgstr "Egen Lüttbild bruken:"
-
-#~ msgid "Choose an image"
-#~ msgstr "Bitte en Bild utsöken"
 
 #~ msgid "Image Files (*.png *.jpg *.jpeg *.bmp *.svg *.svgz)"
 #~ msgstr "Bilddateien (*.png *.jpg *.jpeg *.bmp *.svg *.svgz)"

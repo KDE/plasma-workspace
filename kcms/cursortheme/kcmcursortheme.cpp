@@ -28,7 +28,6 @@
 #include <KUrlRequesterDialog>
 
 #include <QDir>
-#include <QProcess>
 #include <QStandardItemModel>
 #include <QTemporaryFile>
 
@@ -297,8 +296,6 @@ void CursorThemeConfig::save()
 {
     KQuickManagedConfigModule::save();
     setPreferredSize(cursorThemeSettings()->cursorSize());
-
-    QProcess::startDetached(QStringLiteral(CMAKE_INSTALL_FULL_LIBEXECDIR "/plasma-setup-xwayland"));
 
     removeThemes();
 

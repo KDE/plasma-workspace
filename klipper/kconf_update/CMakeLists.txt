@@ -8,9 +8,9 @@ target_link_libraries(plasma6.3-update-clipboard-database-2-to-3 PRIVATE Qt::Gui
 install(FILES plasma6.3-update-clipboard-database-2-to-3.upd DESTINATION ${KDE_INSTALL_KCONFUPDATEDIR})
 install(TARGETS plasma6.3-update-clipboard-database-2-to-3 DESTINATION ${KDE_INSTALL_LIBDIR}/kconf_update_bin/)
 
-# IgnoreSelection/IgnoreImages -> SaveSelection/SaveImages
-add_executable(plasma6.8-replace-ignore-settings)
-target_sources(plasma6.8-replace-ignore-settings PRIVATE plasma6.8-replace-ignore-settings.cpp)
-target_link_libraries(plasma6.8-replace-ignore-settings PRIVATE KF6::ConfigCore)
-install(FILES plasma6.8-replace-ignore-settings.upd DESTINATION ${KDE_INSTALL_KCONFUPDATEDIR})
-install(TARGETS plasma6.8-replace-ignore-settings DESTINATION ${KDE_INSTALL_LIBDIR}/kconf_update_bin/)
+# Meta+Ctrl+X stopped being the default shortcut for the automatic action menu
+add_executable(plasma6.8-remove-action-menu-shortcut)
+target_sources(plasma6.8-remove-action-menu-shortcut PRIVATE plasma6.8-remove-action-menu-shortcut.cpp)
+target_link_libraries(plasma6.8-remove-action-menu-shortcut PRIVATE Qt::Gui KF6::GlobalAccel)
+install(FILES plasma6.8-remove-action-menu-shortcut.upd DESTINATION ${KDE_INSTALL_KCONFUPDATEDIR})
+install(TARGETS plasma6.8-remove-action-menu-shortcut DESTINATION ${KDE_INSTALL_LIBDIR}/kconf_update_bin/)

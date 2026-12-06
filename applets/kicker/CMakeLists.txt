@@ -13,6 +13,7 @@ set(kickerplugin_SRCS
     draghelper.cpp
     simplefavoritesmodel.cpp
     kastatsfavoritesmodel.cpp
+    launchertheme.h
     fileentry.cpp
     forwardingmodel.cpp
     placeholdermodel.cpp
@@ -47,8 +48,20 @@ ecm_add_qml_module(kickerplugin
     URI "org.kde.plasma.private.kicker"
     VERSION 0.1
     SOURCES ${kickerplugin_SRCS}
+    QML_FILES
+        qml/IconButton.qml
+        qml/code/Tools.js
+        qml/FormEntries/AppNameFormatEntry.qml
+        qml/FormEntries/HighlightNewEntry.qml
+        qml/FormEntries/IconEntry.qml
+        qml/FormEntries/MenuLabelEntry.qml
+        qml/FormEntries/SortEntry.qml
     DEPENDENCIES QtCore QtQuick org.kde.plasma.core
     GENERATE_PLUGIN_SOURCE
+)
+
+ecm_target_qml_sources(kickerplugin SOURCES
+    qml/code/Tools.js PATH code
 )
 
 if (BUILD_TESTING)
@@ -71,6 +84,7 @@ target_link_libraries(kickerplugin PRIVATE
                       KF6::KIOFileWidgets
                       KF6::Notifications
                       Plasma::PlasmaQuick
+                      Plasma::Plasma
                       KF6::Runner
                       KF6::Service
                       KF6::WindowSystem

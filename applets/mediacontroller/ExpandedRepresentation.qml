@@ -259,7 +259,7 @@ PlasmaExtras.Representation {
                 name: "albumArtReady"
                 when: root.expanded && backgroundImage.visible && (albumArt.albumArt.currentItem as Image)?.paintedWidth > 0
                 PropertyChanges {
-                    backgroundImage.scaleFactor: Math.max(parent.width / (albumArt.albumArt.currentItem as Image).paintedWidth, parent.height / (albumArt.albumArt.currentItem as Image).paintedHeight)
+                    backgroundImage.scaleFactor: Math.max(backgroundImage.parent.width / (albumArt.albumArt.currentItem as Image).paintedWidth, backgroundImage.parent.height / (albumArt.albumArt.currentItem as Image).paintedHeight)
                     backgroundImage.width: Math.round((albumArt.albumArt.currentItem as Image).paintedWidth * backgroundImage.scaleFactor)
                     backgroundImage.height: Math.round((albumArt.albumArt.currentItem as Image).paintedHeight * backgroundImage.scaleFactor)
                     // HACK: Fix background ratio when DPI > 1
@@ -445,6 +445,7 @@ PlasmaExtras.Representation {
                     value: 0
                     visible: expandedRepresentation.canSeek
                     stepSize: 5000000 // 5s in microseconds.
+                    Kirigami.StyleHints.tickMarkStepSize: 0 // no tickmarks
 
                     KeyNavigation.backtab: playerSelector.currentItem
                     KeyNavigation.up: KeyNavigation.backtab
@@ -856,7 +857,7 @@ PlasmaExtras.Representation {
 
                     PlasmaComponents3.ToolTip.text: text
                     PlasmaComponents3.ToolTip.delay: Kirigami.Units.toolTipDelay
-                    PlasmaComponents3.ToolTip.visible: hovered || (activeFocus && (focusReason === Qt.TabFocusReason || focusReason === Qt.BacktabFocusReason))
+                    PlasmaComponents3.ToolTip.visible: hovered || (visualFocus && (focusReason === Qt.TabFocusReason || focusReason === Qt.BacktabFocusReason))
                 }
             }
         }

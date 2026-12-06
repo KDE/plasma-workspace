@@ -26,11 +26,9 @@ QQC2.Dialog {
     }
 
     title: i18n("Configure Fingerprints")
-
+    padding: Kirigami.Units.largeSpacing
     visible: true
-
     onRejected: root.fingerprintModel.stopEnrolling()
-
     standardButtons: doneAction.visible ? QQC2.Dialog.NoButton : QQC2.Dialog.Cancel
 
     property list<Kirigami.Action> customFooterActions: [
@@ -75,8 +73,7 @@ QQC2.Dialog {
         }
     }
 
-    ColumnLayout {
-
+    contentItem: ColumnLayout {
         Kirigami.InlineMessage {
             type: Kirigami.MessageType.Error
             visible: root.fingerprintModel.currentError !== ""
@@ -100,6 +97,12 @@ QQC2.Dialog {
             clip: true
 
             initialItem: fingerPrints
+        }
+
+        QQC2.Label {
+            Layout.maximumWidth: parent.implicitWidth
+            text: xi18nc("@info", "Fingerprints can be used in place of a password when unlocking the screen and providing administrator permissions to applications and command-line programs that request them.<nl/><nl/>Logging into the system with your fingerprint is not yet supported.")
+            wrapMode: Text.WordWrap
         }
     }
 

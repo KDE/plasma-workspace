@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-07 00:45+0000\n"
-"PO-Revision-Date: 2026-03-11 11:50+0100\n"
+"POT-Creation-Date: 2026-12-02 20:38+0000\n"
+"PO-Revision-Date: 2026-12-03 13:00+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -17,38 +17,38 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 25.04.0\n"
 
-#: kcm_soundtheme.cpp:156
+#: kcm_soundtheme.cpp:158
 #, kde-format
 msgctxt "Name of the fallback \"freedesktop\" sound theme"
 msgid "FreeDesktop"
 msgstr "FreeDesktop"
 
-#: kcm_soundtheme.cpp:157
+#: kcm_soundtheme.cpp:159
 #, kde-format
 msgid "Fallback sound theme from freedesktop.org"
 msgstr "Tema de so alternatiu de reserva de «freedesktop.org»"
 
-#: kcm_soundtheme.cpp:250
+#: kcm_soundtheme.cpp:271
 #, kde-format
 msgctxt "@info:status"
 msgid "Unable to create a temporary file."
 msgstr "No s'ha pogut crear el fitxer temporal."
 
-#: kcm_soundtheme.cpp:260
+#: kcm_soundtheme.cpp:281
 #, kde-format
 msgctxt "@info:status"
 msgid "Unable to download the sound theme archive: %1"
 msgstr "No s'ha pogut baixar l'arxiu de tema de so: %1"
 
-#: kcm_soundtheme.cpp:271
+#: kcm_soundtheme.cpp:292
 #, kde-format
 msgctxt "@info:status"
 msgid "The archive could not be opened."
 msgstr "No s'ha pogut obrir l'arxiu."
 
-#: kcm_soundtheme.cpp:276
+#: kcm_soundtheme.cpp:297
 #, kde-format
 msgctxt "@info:status"
 msgid "Theme installed successfully."
@@ -56,7 +56,7 @@ msgid_plural "Themes installed successfully."
 msgstr[0] "El tema s'ha instal·lat correctament."
 msgstr[1] "Els temes s'han instal·lat correctament."
 
-#: kcm_soundtheme.cpp:279
+#: kcm_soundtheme.cpp:300
 #, kde-format
 msgctxt "@info:status"
 msgid "The archive does not contain a valid sound theme."
@@ -74,7 +74,7 @@ msgctxt "@option:check"
 msgid "Enable notification sounds"
 msgstr "Activa els sons de notificació"
 
-#: ui/main.qml:134
+#: ui/main.qml:141
 #, kde-format
 msgctxt ""
 "%2 is a theme name or a list of theme names that the current theme inherits "
@@ -84,7 +84,7 @@ msgid_plural "Based on: %2"
 msgstr[0] "Basat en: %2"
 msgstr[1] "Basats en: %2"
 
-#: ui/main.qml:147
+#: ui/main.qml:154
 #, kde-format
 msgctxt ""
 "@label Precedes a list of buttons which can be clicked to preview the "
@@ -92,36 +92,60 @@ msgctxt ""
 msgid "Preview:"
 msgstr "Prova:"
 
-#: ui/main.qml:166
+#: ui/main.qml:173
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound \"%1\""
 msgstr "Presentació preliminar del so «%1»"
 
-#: ui/main.qml:188
+#: ui/main.qml:195
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview the demo sound for the theme \"%1\""
 msgstr "Presentació preliminar del so de mostra per al tema «%1»"
 
-#: ui/main.qml:225
+#: ui/main.qml:208
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove sound theme"
+msgstr "Elimina un tema de so"
+
+#: ui/main.qml:210
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cannot delete the active sound theme"
+msgstr "No s'ha pogut suprimir el tema de so actiu"
+
+#: ui/main.qml:212
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cannot delete system-installed sound themes"
+msgstr "No es poden suprimir els temes de so instal·lats al sistema"
+
+#: ui/main.qml:220
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Don’t delete this sound theme"
+msgstr "No suprimiu aquest tema de so"
+
+#: ui/main.qml:254
 #, kde-format
 msgctxt "%1 is a sound theme name. %2 is a sound name"
 msgid "The %1 theme doesn't include the sound '%2'"
 msgstr "El tema %1 no inclou el so «%2»"
 
-#: ui/main.qml:230
+#: ui/main.qml:259
 #, kde-format
 msgid "Failed to preview sound: %1"
 msgstr "La presentació preliminar del so ha fallat: %1"
 
-#: ui/main.qml:246
+#: ui/main.qml:275
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Sound Theme"
 msgstr "Escolliu un tema de so"
 
-#: ui/main.qml:248
+#: ui/main.qml:277
 #, kde-format
 msgid "Theme Files (*.tar.gz *.tar.bz2 *.tar.xz *.tar.lz *.zip)"
 msgstr "Fitxers de temes (*.tar.gz *.tar.bz2 *.tar.xz *.tar.lz *.zip)"

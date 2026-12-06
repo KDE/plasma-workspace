@@ -104,6 +104,7 @@ ColumnLayout {
         visible: active
         sourceComponent: JobDetails {
             modelInterface: jobItem.modelInterface
+            chartVisible: speedChart.chartVisible
         }
     }
 
@@ -114,7 +115,7 @@ ColumnLayout {
         // We want the actions to be right-aligned but Row also reverses
         // the order of items, so we put them in reverse order
         layoutDirection: Qt.RightToLeft
-        visible: jobItem.modelInterface.jobDetails.effectiveDestUrl.toString() !== "" && !fileInfo.error
+        visible: (jobItem.modelInterface.jobDetails?.effectiveDestUrl.toString() ?? "") !== "" && !fileInfo.error
 
         PlasmaComponents3.Button {
             id: otherFileActionsButton
@@ -141,17 +142,18 @@ ColumnLayout {
 
             Notifications.FileMenu {
                 id: otherFileActionsMenu
-                url: jobItem.modelInterface.jobDetails.effectiveDestUrl
+                url: jobItem.modelInterface.jobDetails?.effectiveDestUrl ?? ""
                 onActionTriggered: action => jobItem.modelInterface.fileActionInvoked(action)
             }
         }
 
         PlasmaComponents3.Button {
             id: openButton
+            property string mimeType: fileInfo.mimeType
             width: Math.min(implicitWidth, jobItem.width - otherFileActionsButton.width - fileActionsRow.spacing)
             height: Math.max(implicitHeight, otherFileActionsButton.implicitHeight)
             text: i18nd("plasma_applet_org.kde.plasma.notifications", "Open")
-            onClicked: jobItem.modelInterface.openUrl(jobItem.modelInterface.jobDetails.effectiveDestUrl)
+            onClicked: jobItem.modelInterface.openUrl(jobItem.modelInterface.jobDetails.effectiveDestUrl, mimeType)
 
             states: [
                 State {
@@ -159,6 +161,7 @@ ColumnLayout {
                     PropertyChanges {
                         openButton.text: i18nd("plasma_applet_org.kde.plasma.notifications", "Open Containing Folder")
                         openButton.icon.name: "folder-open-symbolic"
+                        openButton.mimeType: "inode/directory"
                     }
                 },
                 State {
