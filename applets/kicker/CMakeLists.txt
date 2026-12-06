@@ -49,6 +49,7 @@ ecm_add_qml_module(kickerplugin
     VERSION 0.1
     SOURCES ${kickerplugin_SRCS}
     QML_FILES
+        qml/CompactRepresentation.qml
         qml/IconButton.qml
         qml/code/Tools.js
         qml/FormEntries/AppNameFormatEntry.qml
