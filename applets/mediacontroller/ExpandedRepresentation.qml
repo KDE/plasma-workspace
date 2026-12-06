@@ -304,9 +304,10 @@ PlasmaExtras.Representation {
                     target: root
 
                     function onExpandedChanged() {
+                        const currentlyLoadedImage = albumArt.albumArt.currentItem as Image;
                         if (!root.expanded) {
                             return;
-                        } else if (albumArt.albumArt.currentItem instanceof Image && albumArt.albumArt.currentItem.source.toString() === Qt.resolvedUrl(root.albumArt).toString()) {
+                        } else if (albumArt.albumArt.currentItem instanceof Image && currentlyLoadedImage.source.toString() === Qt.resolvedUrl(root.albumArt).toString()) {
                             // QTBUG-119904 StackView ignores transitions when it's invisible
                             albumArt.albumArt.currentItem.opacity = 1;
                         } else {
@@ -594,9 +595,9 @@ PlasmaExtras.Representation {
                         return i18nc("Playback rate", "%1x", Math.round(rate * 100) / 100)
                     }
 
-                    PlasmaComponents3.ToolTip {
-                        text: i18nc("@info:tooltip", "Playback rate")
-                    }
+                    PlasmaComponents3.ToolTip.visible: hovered || visualFocus
+                    PlasmaComponents3.ToolTip.text: i18nc("@info:tooltip", "Playback rate")
+                    PlasmaComponents3.ToolTip.delay: Kirigami.Units.toolTipDelay
 
                     Component {
                         id: playbackRateMenuComponent
@@ -647,7 +648,7 @@ PlasmaExtras.Representation {
                             const menuItem = playbackSpeedMenuItemComponent.createObject(menu, {
                                 "action.text": text,
                                 "action.checked": root.playbackRate === speed
-                            });
+                            }) as PlasmaExtras.MenuItem;
                             menuItem.action.triggered.connect(() => {
                                 mpris2Model.currentPlayer.rate = speed;
                             });
@@ -690,9 +691,9 @@ PlasmaExtras.Representation {
                             root.shuffle === Mpris.ShuffleStatus.On ? Mpris.ShuffleStatus.Off : Mpris.ShuffleStatus.On;
                     }
 
-                    PlasmaComponents3.ToolTip {
-                        text: parent.text
-                    }
+                    PlasmaComponents3.ToolTip.visible: hovered || visualFocus
+                    PlasmaComponents3.ToolTip.text: text
+                    PlasmaComponents3.ToolTip.delay: Kirigami.Units.toolTipDelay
                 }
 
                 PlasmaComponents3.ToolButton { // Previous
@@ -787,9 +788,9 @@ PlasmaExtras.Representation {
                         mpris2Model.currentPlayer.loopStatus = status;
                     }
 
-                    PlasmaComponents3.ToolTip {
-                        text: parent.text
-                    }
+                    PlasmaComponents3.ToolTip.visible: hovered || visualFocus
+                    PlasmaComponents3.ToolTip.text: text
+                    PlasmaComponents3.ToolTip.delay: Kirigami.Units.toolTipDelay
                 }
             }
         }
@@ -856,7 +857,7 @@ PlasmaExtras.Representation {
 
                     PlasmaComponents3.ToolTip.text: text
                     PlasmaComponents3.ToolTip.delay: Kirigami.Units.toolTipDelay
-                    PlasmaComponents3.ToolTip.visible: hovered || (visualFocus && (focusReason === Qt.TabFocusReason || focusReason === Qt.BacktabFocusReason))
+                    PlasmaComponents3.ToolTip.visible: hovered || visualFocus
                 }
             }
         }

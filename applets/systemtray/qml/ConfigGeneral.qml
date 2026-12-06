@@ -315,7 +315,7 @@ KCMUtils.ScrollViewKCM {
                         valueRole: "value"
 
                         // Evaluate current system state for dynamic labels
-                        readonly property bool isRtl: Qt.application.layoutDirection === Qt.RightToLeft
+                        readonly property bool isRtl: Application.layoutDirection === Qt.RightToLeft
                         readonly property bool isVertical: Plasmoid.formFactor === PlasmaCore.Types.Vertical
 
                         model: {
@@ -676,11 +676,11 @@ KCMUtils.ScrollViewKCM {
                 }
 
                 QQC2.Button {
-                    readonly property QtObject configureAction: (listDelegate.applet && listDelegate.applet.plasmoid.internalAction("configure")) || null
+                    readonly property PlasmaCore.Action configureAction: (listDelegate.applet && listDelegate.applet.plasmoid.internalAction("configure")) || null
 
-                    Accessible.name: configureAction ? configureAction.text : ""
+                    Accessible.name: configureAction?.text ?? ""
                     icon.name: "configure"
-                    enabled: configureAction && configureAction.visible && configureAction.enabled
+                    enabled: !!configureAction?.visible && !!configureAction?.enabled
                     // Still reserve layout space, so not setting visible to false
                     opacity: enabled ? 1 : 0
                     onClicked: configureAction.trigger()

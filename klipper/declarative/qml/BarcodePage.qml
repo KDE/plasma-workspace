@@ -61,6 +61,7 @@ Item {
 
                 visible: barcodeView.showHeader
                 action: Kirigami.Action {
+                    id: copyAction
                     enabled: barcodeView.valid && barcodeView.fit
                     icon.name: "edit-copy"
                     shortcut: StandardKey.Copy
@@ -76,9 +77,10 @@ Item {
                     tooltip: i18ndc("klipper", "@info:tooltip", "Copy QR code image to clipboard")
                 }
 
-                PlasmaComponents3.ToolTip {
-                    text: copyQRButton.action.tooltip
-                }
+                PlasmaComponents3.ToolTip.visible: hovered || visualFocus
+                PlasmaComponents3.ToolTip.text: copyAction.tooltip
+                PlasmaComponents3.ToolTip.delay: Kirigami.Units.toolTipDelay
+
             }
         }
     }

@@ -26,7 +26,7 @@ PlasmaComponents3.StackView {
         if (currentItem === actionRow) {
             push(replyFieldComponent);
         }
-        currentItem.activate()
+        (currentItem as NotificationReplyField).activate()
     }
 
     pushEnter: Transition {

@@ -55,7 +55,7 @@ AbstractItem {
         // Only Plasmoids can show context menu on the mouse pressed event.
         // SNI has few problems, for example legacy applications that still use XEmbed require mouse to be released.
         if (mouse.button === Qt.RightButton) {
-            contextMenu(mouse);
+            contextMenuRequested(mouse);
         } else {
             const appletItem = applet.compactRepresentationItem ?? applet.fullRepresentationItem
             const mouseArea = findMouseArea(appletItem)
@@ -68,7 +68,7 @@ AbstractItem {
             }
         }
     }
-    onContextMenu: mouse => {
+    onContextMenuRequested: mouse => {
         if (applet) {
             effectivePressed = false;
             Plasmoid.showPlasmoidMenu(applet, 0, inHiddenLayout ? applet.height : 0);
@@ -145,7 +145,7 @@ AbstractItem {
         // TODO For touch/stylus only, since the feature is not desired for mouse users
         function onPressAndHold(mouse) {
             if (mouse.button === Qt.LeftButton) {
-                plasmoidContainer.contextMenu(mouse)
+                plasmoidContainer.contextMenuRequested(mouse)
             }
         }
     }

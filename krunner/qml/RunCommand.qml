@@ -472,8 +472,9 @@ ColumnLayout {
                 const entry = root.runnerManager.history[currentIndex]
                 if (entry) {
                     // If user presses Shift+Return to invoke an action, invoke the first runner action
+                    const currentDelegate = currentItem as Milou.ResultDelegate
                     if (event && event.modifiers === Qt.ShiftModifier
-                            && currentItem.actions && currentItem.actions.length > 0) {
+                            && currentDelegate?.actions && currentDelegate.actions.length > 0) {
                         runAction(0);
                         return
                     }

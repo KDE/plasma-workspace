@@ -54,7 +54,7 @@ PlasmoidItem {
         }
 
         let formattedTime;
-        let compactRep = compactRepresentationItem.item as DigitalClock;
+        let compactRep = (compactRepresentationItem as Loader).item as DigitalClock;
         if (showSeconds) {
             formattedTime = Qt.locale().toString(dateTime,compactRep?.timeFormatWithSeconds);
         } else {

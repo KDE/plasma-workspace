@@ -92,7 +92,8 @@ PlasmaComponents.ItemDelegate {
         }
     }
     ListView.onPooled: if (expandButtonLoader.active) {
-        expandButtonLoader.item.checked = false;
+        const button = (expandButtonLoader.item as PlasmaComponents.ToolButton)
+        button.checked = false;
     }
 
     onHoveredChanged: if (hovered) ListView.view.currentIndex = index
