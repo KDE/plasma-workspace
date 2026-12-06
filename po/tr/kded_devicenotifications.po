@@ -71,6 +71,22 @@ msgctxt "@title:notifications"
 msgid "USB Device Removed"
 msgstr "USB Aygıtı Çıkarıldı"
 
+#~ msgctxt "Display connector (e.g. HDMI-1)"
+#~ msgid "%1 has been connected."
+#~ msgstr "%1 bağlandı."
+
+#~ msgctxt "Display manufacturer, model (connector name)"
+#~ msgid "%1 %2 (%3) has been connected."
+#~ msgstr "%1 %2 (%3) bağlandı."
+
+#~ msgctxt "Display connector (e.g. HDMI-1)"
+#~ msgid "%1 has been disconnected."
+#~ msgstr "%1 bağlantısı kesildi."
+
+#~ msgctxt "Display manufacturer, model (connector name)"
+#~ msgid "%1 %2 (%3) has been disconnected."
+#~ msgstr "%1 %2 (%3) bağlantısı kesildi."
+
 #~ msgctxt "@title:notifications"
 #~ msgid "USB Device Went Away"
 #~ msgstr "USB Aygıtı Bağlantısı Koptu"

@@ -2,20 +2,21 @@
 # This file is distributed under the same license as the PACKAGE package.
 #
 # Volkan Gezer <volkangezer@gmail.com>, 2017, 2021.
+# SPDX-FileCopyrightText: 2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-01-05 00:44+0000\n"
-"PO-Revision-Date: 2021-01-16 14:09+0100\n"
-"Last-Translator: Volkan Gezer <volkangezer@gmail.com>\n"
+"PO-Revision-Date: 2026-11-18 18:51+0300\n"
+"Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 20.08.2\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #: qml/config.qml:13
 #, kde-format
@@ -28,7 +29,9 @@ msgid "Calendar version:"
 msgstr "Takvim sürümü:"
 
 #: qml/configGeneral.qml:23
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Show week numbers"
 msgid "Show week numbers"
 msgstr "Hafta numaralarını göster"
 
@@ -39,13 +42,27 @@ msgid "Compact version:"
 msgstr "Sıkışık sürüm:"
 
 #: qml/configGeneral.qml:34
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@option: radio Show the number of the day (eg. 31) in the icon"
+#| msgid "Show day of the month"
 msgctxt "Show the number of the day (eg. 31) in the icon"
 msgid "Show day of the month"
 msgstr "Ayın gününü göster"
 
 #: qml/configGeneral.qml:40
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "option:radio Show the week number (eg. 50) in the icon"
+#| msgid "Show week number"
 msgctxt "Show the week number (eg. 50) in the icon"
 msgid "Show week number"
 msgstr "Hafta numarasını göster"
+
+#~ msgctxt "@option:check prefix"
+#~ msgid "Full calendar:"
+#~ msgstr "Tam takvim:"
+
+#~ msgctxt ""
+#~ "@title group radio button prefix What information is shown in the "
+#~ "calendar icon"
+#~ msgid "Icon:"
+#~ msgstr "Simge:"

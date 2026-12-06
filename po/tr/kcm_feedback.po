@@ -27,7 +27,12 @@ msgstr ""
 "geçin."
 
 #: ui/main.qml:44
-#, kde-kuit-format
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info"
+#| msgid ""
+#| "Help KDE improve Plasma by sending system and usage information. This is "
+#| "optional and entirely anonymous—we never collect your personal data, "
+#| "files you use, websites you visit, or information that could identify you."
 msgctxt "@info"
 msgid ""
 "You can help KDE improve Plasma by contributing information on how you use "
@@ -36,12 +41,10 @@ msgid ""
 "personal data, files you use, websites you visit, or information that could "
 "identify you.<nl/>"
 msgstr ""
-"KDE Plasma’yı nasıl kullandığınıza dair bilgileri paylaşarak Plasma’nın "
-"geliştirmesine yardımcı olabilirsiniz, böylece sizin için önemli olan "
-"şeylere odaklanabiliriz. <nl/><nl/>Bu bilgilere katkıda bulunmak isteğe "
-"bağlıdır ve tamamen anonimdir. Kişisel verilerinizi, kullandığınız "
-"dosyaları, ziyaret ettiğiniz web sitelerini veya sizi tanımlayabilecek "
-"bilgileri asla toplamayız.<nl/>"
+"Sistem ve kullanım bilgilerini göndererek KDE’nin Plasma’yı geliştirmesine "
+"yardımcı olun. Bu isteğe bağlıdır ve tamamen anonimdir; kişisel "
+"verilerinizi, kullandığınız dosyaları, ziyaret ettiğiniz web sitelerini veya "
+"sizi tanımlayabilecek bilgileri asla toplamayız."
 
 #: ui/main.qml:51
 #, kde-format

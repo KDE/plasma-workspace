@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-24 17:10+0000\n"
-"PO-Revision-Date: 2026-06-11 20:43+0300\n"
+"PO-Revision-Date: 2026-12-03 19:52+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.08.2\n"
 "X-POOTLE-MTIME: 1413102230.000000\n"
 
 #: actionlist.cpp:93
@@ -319,3 +319,91 @@ msgstr "Bilgisayarı kapat"
 #, kde-format
 msgid "System actions"
 msgstr "Sistem eylemleri"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Show applications as:"
+#~ msgstr "Uygulamaları şöyle göster:"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name only"
+#~ msgstr "Yalnızca ad"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description only"
+#~ msgstr "Yalnızca açıklama"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name (Description)"
+#~ msgstr "Ad (Açıklama)"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description (Name)"
+#~ msgstr "Açıklama (Ad)"
+
+#~ msgctxt "@option:check"
+#~ msgid "Highlight newly-installed applications"
+#~ msgstr "Yeni kurulmuş uygulamaları vurgula"
+
+#~ msgctxt "@label prefix for icon-only button"
+#~ msgid "Icon:"
+#~ msgstr "Simge:"
+
+#~ msgctxt "@label:textbox"
+#~ msgid "Text label:"
+#~ msgstr "Metin etiketi:"
+
+#~ msgctxt "@info:placeholder"
+#~ msgid "Type here to add a text label"
+#~ msgstr "Bir metin etiketi eklemek için buraya yazın"
+
+#~ msgctxt "@action:button"
+#~ msgid "Reset menu label"
+#~ msgstr "Menü Etiketini Sıfırla"
+
+#~ msgctxt "@info"
+#~ msgid "A text label cannot be set when the Panel is vertical."
+#~ msgstr "Panel dikey iken bir metin etiketi ayarlanamaz."
+
+#~ msgctxt "@option:check"
+#~ msgid "Sort applications alphabetically"
+#~ msgstr "Uygulamaları abecesel olarak sırala"
+
+#~ msgctxt "@info:whatsthis"
+#~ msgid ""
+#~ "This doesn't affect how applications are sorted in either search results "
+#~ "or the favorites page."
+#~ msgstr ""
+#~ "Bu, uygulamaların arama sonuçlarında veya sık kullanılanlar sayfasında "
+#~ "nasıl sıralandıklarını etkilemez."
+
+#~ msgctxt "@action:button %1 is widget name"
+#~ msgid "Change %1's icon"
+#~ msgstr "%1 Simgesini Değiştir"
+
+#~ msgctxt "@info:whatsthis"
+#~ msgid ""
+#~ "Current icon is %1. Click to open menu to change the current icon or "
+#~ "reset to the default icon."
+#~ msgstr ""
+#~ "Geçerli simge %1. Geçerli simgeyi değiştirmek veya varsayılan simgeye "
+#~ "sıfırlamak amacıyla menüyü açmak için tıklayın."
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Icon name is \"%1\""
+#~ msgstr "Simge adı “%1”"
+
+#~ msgctxt "@item:inmenu Open icon chooser dialog"
+#~ msgid "Choose…"
+#~ msgstr "Seç…"
+
+#~ msgctxt "@info:whatsthis"
+#~ msgid "Choose an icon for %1"
+#~ msgstr "%1 için bir simge seçin."
+
+#~ msgctxt "@item:inmenu Reset icon to default"
+#~ msgid "Reset to default icon"
+#~ msgstr "Varsayılan Simgeye Sıfırla"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Remove icon"
+#~ msgstr "Simgeyi Kaldır"

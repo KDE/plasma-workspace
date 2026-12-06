@@ -217,7 +217,7 @@ msgstr "Koyu Global Tema Seç"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview Theme"
-msgstr "Temayı önizle"
+msgstr "Temayı ön izle"
 
 #: ui/LookAndFeelSelector.qml:57 ui/StaticLookAndFeel.qml:75
 #, kde-format
@@ -352,12 +352,12 @@ msgstr "Renkler"
 #: ui/MoreOptions.qml:70
 #, kde-format
 msgid "Application Style"
-msgstr "Uygulama biçemi"
+msgstr "Uygulama stili"
 
 #: ui/MoreOptions.qml:71
 #, kde-format
 msgid "Window Decoration Style"
-msgstr "Pencere dekorasyonu biçemi"
+msgstr "Pencere dekorasyonu stili"
 
 #: ui/MoreOptions.qml:72
 #, kde-format
@@ -372,7 +372,7 @@ msgstr "Simgeler"
 #: ui/MoreOptions.qml:74
 #, kde-format
 msgid "Plasma Style"
-msgstr "Plasma biçemi"
+msgstr "Plasma stili"
 
 #: ui/MoreOptions.qml:75
 #, kde-format

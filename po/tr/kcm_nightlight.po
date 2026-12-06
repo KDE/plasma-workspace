@@ -102,6 +102,33 @@ msgctxt "@label:slider"
 msgid "Night light temperature:"
 msgstr "Gece ışığı sıcaklığı:"
 
+#~ msgctxt "@info Placeholder is for time"
+#~ msgid "Night Light is temporarily activated until %1."
+#~ msgstr "Gece Işığı, %1 saatine değin geçici olarak etkinleştirildi."
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "Night Light is temporarily activated until it is manually turned off."
+#~ msgstr "Gece Işığı, elle kapatılana değin geçici olarak etkinleştirildi."
+
+#~ msgctxt "@info Placeholder is for time"
+#~ msgid "Night Light is temporarily suspended until %1."
+#~ msgstr "Gece Işığı, %1 saatine değin geçici olarak askıya alındı."
+
+#~ msgctxt "@info"
+#~ msgid "Night Light is temporarily suspended until it is manually resumed."
+#~ msgstr "Gece Işığı, elle sürdürülene değin geçici olarak askıya alındı."
+
+#~ msgctxt "@action:button turn off Night Light feature"
+#~ msgid "Turn Off"
+#~ msgstr "Kapat"
+
+#~ msgctxt ""
+#~ "@action:button resume Light Light feature, which had been temporarily "
+#~ "disabled"
+#~ msgid "Resume"
+#~ msgstr "Sürdür"
+
 #~ msgctxt "@item:inlistbox switching times"
 #~ msgid "Always on night light"
 #~ msgstr "Her zaman açık"

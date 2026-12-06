@@ -53,14 +53,16 @@ msgid "Where to Install"
 msgstr "Kurulacak Yer"
 
 #: apps/Installer.cpp:113
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Font Printer"
 msgid "Font Installer"
-msgstr "Yazıtipi Kurucu"
+msgstr "Yazı Tipi Yazıcısı"
 
 #: apps/Installer.cpp:115
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Simple font printer"
 msgid "Simple font installer"
-msgstr "Basit yazıtipi kurucu"
+msgstr "Basit yazı tipi yazıcısı"
 
 #: apps/Installer.cpp:117 apps/Printer.cpp:327
 #, kde-format
@@ -175,19 +177,19 @@ msgstr "Aynısı olan yazı tipleri aranıyor. Lütfen bekleyin…"
 #: kcmfontinst/DuplicatesDialog.cpp:98
 #, kde-format
 msgid "No duplicate fonts found."
-msgstr "Aynısı olan yazıtipi bulunamadı."
+msgstr "Aynısı olan yazı tipi bulunamadı."
 
 #: kcmfontinst/DuplicatesDialog.cpp:106
 #, kde-format
 msgid "Delete Marked Files"
-msgstr "İmlenmiş Dosyaları Sil"
+msgstr "İmlenen Dosyaları Sil"
 
 #: kcmfontinst/DuplicatesDialog.cpp:108
 #, kde-format
 msgid "%1 duplicate font found."
 msgid_plural "%1 duplicate fonts found."
-msgstr[0] "%1 tane aynısı olan yazıtipi bulundu."
-msgstr[1] "%1 tane aynısı olan yazıtipi bulundu."
+msgstr[0] "%1 tane aynısı olan yazı tipi bulundu."
+msgstr[1] "%1 tane aynısı olan yazı tipi bulundu."
 
 #: kcmfontinst/DuplicatesDialog.cpp:189
 #, kde-format
@@ -252,8 +254,8 @@ msgstr "Silmek için İmle"
 #, kde-format
 msgid "Open font in font viewer?"
 msgid_plural "Open all %1 fonts in font viewer?"
-msgstr[0] "Yazıtipi, görüntüleyicide açılsın mı?"
-msgstr[1] "%1 yazıtipi, görüntüleyicide açılsın mı?"
+msgstr[0] "Yazı tipi, görüntüleyicide açılsın mı?"
+msgstr[1] "%1 yazı tipi, görüntüleyicide açılsın mı?"
 
 #: kcmfontinst/FontFilter.cpp:106
 #, kde-format
@@ -263,7 +265,7 @@ msgstr "Aile"
 #: kcmfontinst/FontFilter.cpp:108
 #, kde-format
 msgid "Style"
-msgstr "Biçem"
+msgstr "Stil"
 
 #: kcmfontinst/FontFilter.cpp:110
 #, kde-format
@@ -278,7 +280,7 @@ msgstr "FontConfig Eşleşmesi"
 #: kcmfontinst/FontFilter.cpp:114
 #, kde-format
 msgid "File Type"
-msgstr "Dosya Tipi"
+msgstr "Dosya Türü"
 
 #: kcmfontinst/FontFilter.cpp:116
 #, kde-format
@@ -308,7 +310,7 @@ msgstr "Sembol/Diğer"
 #: kcmfontinst/FontFilter.cpp:268 kcmfontinst/FontFilter.cpp:336
 #, kde-format
 msgid "Filter by %1…"
-msgstr "Şuna göre süz: %1…"
+msgstr "%1 ile süz…"
 
 #: kcmfontinst/FontList.cpp:548
 #, kde-format
@@ -326,7 +328,8 @@ msgid ""
 "This column shows the status of the font family, and of the individual font "
 "styles."
 msgstr ""
-"Bu sütun yazıtipi ailesinin durumunu ve yazıtiplerinin biçimlerini gösterir."
+"Bu sütun yazı tipi ailesinin durumunu ve yazı tiplerinin biçimlerini "
+"gösterir."
 
 #: kcmfontinst/FontList.cpp:671
 #, kde-format
@@ -344,7 +347,7 @@ msgstr ""
 #: kcmfontinst/FontList.cpp:950 kcmfontinst/FontList.cpp:974
 #, kde-format
 msgid "…plus %1 more"
-msgstr "…%1 daha fazla"
+msgstr "… %1 daha fazla"
 
 #: kcmfontinst/FontList.cpp:1001
 #, kde-format
@@ -381,7 +384,7 @@ msgstr "Yeniden Yükle"
 #: kcmfontinst/FontList.cpp:1690
 #, kde-format
 msgid "Open all %1 fonts in font viewer?"
-msgstr "%1 yazıtipi, görüntüleyicide açılsın mı?"
+msgstr "Tüm %1 yazı tipi, görüntüleyicide açılsın mı?"
 
 #: kcmfontinst/GroupList.cpp:62
 #, kde-format
@@ -443,13 +446,13 @@ msgid ""
 "remove a family from the group, drag the font onto the \"All Fonts\" group.</"
 "li></ul></p>"
 msgstr ""
-"<h3>Yazıtipi Grupları</h3><p>Bu liste sisteminizdeki yazıtipi gruplarını "
-"gösterir. 2 tür yazıtipi grubu vardır:<ul><li><b>Standard</b> yazıtipi "
+"<h3>Yazı Tipi Grupları</h3><p>Bu liste sisteminizdeki yazı tipi gruplarını "
+"gösterir. 2 tür yazı tipi grubu vardır:<ul><li><b>Standard</b> yazı tipi "
 "yöneticisi tarafından kullanılan özel gruplardır.<ul>%1</ul></"
 "li><li><b>Özel</b> sizin tarafınızdan oluşturulmuş gruplardır. Bu gruplardan "
-"bir tanesine bir yazıtipi ailesi eklemek için yazıtipleri listesinden "
-"sürükleyin ve istenilen gruba bırakın. Gruptan çıkarmak için yazıtipini “Tüm "
-"Yazıtipleri” grubuna sürükleyin.</li></ul></p>"
+"bir tanesine bir yazı tipi ailesi eklemek için yazı tipleri listesinden "
+"sürükleyin ve istenilen gruba bırakın. Gruptan çıkarmak için yazı tipini "
+"“Tüm Yazı Tipleri” grubuna sürükleyin.</li></ul></p>"
 
 #: kcmfontinst/GroupList.cpp:597
 #, kde-format
@@ -614,7 +617,7 @@ msgstr "Arka uç öldü. Lütfen yeniden deneyin.<br><i>%1</i>"
 msgid ""
 "<i>%1</i> is a bitmap font, and these have been disabled on your system."
 msgstr ""
-"<i>%1</i> bir bitmap yazıtipi ve bu yazıtipleri sisteminizde devre dışı."
+"<i>%1</i> bir bitmap yazı tipi ve bu yazı tipleri sisteminizde devre dışı."
 
 #: kcmfontinst/JobRunner.cpp:699
 #, kde-format
@@ -622,13 +625,13 @@ msgid ""
 "<i>%1</i> contains the font <b>%2</b>, which is already installed on your "
 "system."
 msgstr ""
-"<i>%1</i>, sisteminizde hâlihazırda kurulu olan <b>%2</b> yazıtipini "
+"<i>%1</i>, sisteminizde hâlihazırda kurulu olan <b>%2</b> yazı tipini "
 "içeriyor."
 
 #: kcmfontinst/JobRunner.cpp:701
 #, kde-format
 msgid "<i>%1</i> is not a font."
-msgstr "<i>%1</i> bir yazıtipi değil."
+msgstr "<i>%1</i> bir yazı tipi değil."
 
 #: kcmfontinst/JobRunner.cpp:703
 #, kde-format
@@ -638,7 +641,7 @@ msgstr "<i>%1</i> ile ilgili ek dosyalar kaldırılamadı"
 #: kcmfontinst/JobRunner.cpp:705
 #, kde-format
 msgid "Failed to start the system daemon.<br><i>%1</i>"
-msgstr "Sistem ardalan süreci başlatılamadı.<br><i>%1</i>"
+msgstr "Sistem art alan süreci başlatılamadı.<br><i>%1</i>"
 
 #: kcmfontinst/JobRunner.cpp:708 kio/KioFonts.cpp:719
 #, kde-format
@@ -693,7 +696,7 @@ msgstr "Yazı Tiplerini Grup Olarak Devre Dışı Bırak…"
 #: kcmfontinst/KCmFontInst.cpp:241
 #, kde-format
 msgid "This displays a preview of the selected font."
-msgstr "Bu seçilen yazıtipinin önizlemesini gösterir."
+msgstr "Bu seçilen yazı tipinin ön izlemesini gösterir."
 
 #: kcmfontinst/KCmFontInst.cpp:258
 #, kde-format
@@ -723,7 +726,7 @@ msgstr "Yeni Yazı Tipleri Al…"
 #: kcmfontinst/KCmFontInst.cpp:262
 #, kde-format
 msgid "Download new fonts"
-msgstr "Yazı tiplerini indir"
+msgstr "Yeni Yazı Tipleri İndir"
 
 #: kcmfontinst/KCmFontInst.cpp:264
 #, kde-format
@@ -756,8 +759,8 @@ msgid ""
 "There are no printable fonts.\n"
 "You can only print non-bitmap and enabled fonts."
 msgstr ""
-"Yazdırılabilir yazıtipi yok.\n"
-"Yalnızca etkin olan ve bitmap olmayan yazıtiplerini yazdırabilirsiniz."
+"Yazdırılabilir yazı tipi yok.\n"
+"Yalnızca etkin olan ve bitmap olmayan yazı tiplerini yazdırabilirsiniz."
 
 #: kcmfontinst/KCmFontInst.cpp:582
 #, kde-format
@@ -778,7 +781,7 @@ msgstr "Silinecek Öge Yok"
 #, kde-format
 msgid "<p>Do you really want to delete</p><p>'<b>%1</b>'?</p>"
 msgstr ""
-"<p></p><p>“<b>%1</b>” yazıtipini silmeyi gerçekten istiyor musunuz?</p>"
+"<p></p><p>“<b>%1</b>” yazı tipini silmeyi gerçekten istiyor musunuz?</p>"
 
 #: kcmfontinst/KCmFontInst.cpp:615
 #, kde-format
@@ -789,8 +792,8 @@ msgstr "Yazı Tipini Sil"
 #, kde-format
 msgid "Do you really want to delete this font?"
 msgid_plural "Do you really want to delete these %1 fonts?"
-msgstr[0] "Bu yazıtipini silmeyi gerçekten istiyor musunuz?"
-msgstr[1] "Bu %1 yazıtipini silmeyi gerçekten istiyor musunuz?"
+msgstr[0] "Bu yazı tipini silmeyi gerçekten istiyor musunuz?"
+msgstr[1] "Bu %1 yazı tipini silmeyi gerçekten istiyor musunuz?"
 
 #: kcmfontinst/KCmFontInst.cpp:624
 #, kde-format
@@ -818,7 +821,7 @@ msgid ""
 "<p>Do you really want to move</p><p>'<b>%1</b>'</p><p>from <i>%2</i> to <i>"
 "%3</i>?</p>"
 msgstr ""
-"<p></p><p>“<b>%1</b>”</p><p> yazıtipini <i>%2</i> konumundan <i>%3</i> "
+"<p></p><p>“<b>%1</b>”</p><p> yazı tipini <i>%2</i> konumundan <i>%3</i> "
 "konumuna taşımayı gerçekten istiyor musunuz?</p>"
 
 #: kcmfontinst/KCmFontInst.cpp:659
@@ -838,10 +841,10 @@ msgid ""
 msgid_plural ""
 "<p>Do you really want to move these %1 fonts from <i>%2</i> to <i>%3</i>?</p>"
 msgstr[0] ""
-"<p>Bu yazıtipini <i>%2</i> konumundan <i>%3</i> konumuna taşımayı gerçekten "
+"<p>Bu yazı tipini <i>%2</i> konumundan <i>%3</i> konumuna taşımayı gerçekten "
 "istiyor musunuz?</p>"
 msgstr[1] ""
-"<p>Bu %1 yazıtipini <i>%2</i> konumundan <i>%3</i> konumuna taşımayı "
+"<p>Bu %1 yazı tipini <i>%2</i> konumundan <i>%3</i> konumuna taşımayı "
 "gerçekten istiyor musunuz?</p>"
 
 #: kcmfontinst/KCmFontInst.cpp:671
@@ -984,14 +987,14 @@ msgstr "Devre Dışı Bırakılacak Bir Şey Yok"
 #, kde-format
 msgid "<p>Do you really want to enable</p><p>'<b>%1</b>'?</p>"
 msgstr ""
-"<p></p><p>“<b>%1</b>” yazıtipini etkinleştirmeyi gerçekten istiyor musunuz?</"
-"p>"
+"<p></p><p>“<b>%1</b>” yazı tipini etkinleştirmeyi gerçekten istiyor musunuz?"
+"</p>"
 
 #: kcmfontinst/KCmFontInst.cpp:1108
 #, kde-format
 msgid "<p>Do you really want to disable</p><p>'<b>%1</b>'?</p>"
 msgstr ""
-"<p></p><p>“<b>%1</b>” yazıtipini devre dışı bırakmayı gerçekten istiyor "
+"<p></p><p>“<b>%1</b>” yazı tipini devre dışı bırakmayı gerçekten istiyor "
 "musunuz?</p>"
 
 #: kcmfontinst/KCmFontInst.cpp:1109
@@ -1026,15 +1029,15 @@ msgstr "Yazı Tipini Devre Dışı Bırak"
 #, kde-format
 msgid "Do you really want to enable this font?"
 msgid_plural "Do you really want to enable these %1 fonts?"
-msgstr[0] "Bu yazıtipini etkinleştirmeyi gerçekten istiyor musunuz?"
-msgstr[1] "Bu %1 yazıtipini etkinleştirmeyi gerçekten istiyor musunuz?"
+msgstr[0] "Bu yazı tipini etkinleştirmeyi gerçekten istiyor musunuz?"
+msgstr[1] "Bu %1 yazı tipini etkinleştirmeyi gerçekten istiyor musunuz?"
 
 #: kcmfontinst/KCmFontInst.cpp:1120
 #, kde-format
 msgid "Do you really want to disable this font?"
 msgid_plural "Do you really want to disable these %1 fonts?"
-msgstr[0] "Bu yazıtipini devre dışı bırakmayı gerçekten istiyor musunuz?"
-msgstr[1] "Bu %1 yazıtipini devre dışı bırakmayı gerçekten istiyor musunuz?"
+msgstr[0] "Bu yazı tipini devre dışı bırakmayı gerçekten istiyor musunuz?"
+msgstr[1] "Bu %1 yazı tipini devre dışı bırakmayı gerçekten istiyor musunuz?"
 
 #: kcmfontinst/KCmFontInst.cpp:1122
 #, kde-format
@@ -1045,11 +1048,11 @@ msgid_plural ""
 "<p>Do you really want to enable these %1 fonts contained within group '<b>"
 "%2</b>'?</p>"
 msgstr[0] ""
-"<p>“<b>%2</b>” grubundaki bu yazıtipini etkinleştirmeyi gerçekten istiyor "
+"<p>“<b>%2</b>” grubundaki bu yazı tipini etkinleştirmeyi gerçekten istiyor "
 "musunuz?</p>"
 msgstr[1] ""
-"<p>“<b>%2</b>” grubundaki bu %1 yazıtipini etkinleştirmeyi gerçekten istiyor "
-"musunuz?</p>"
+"<p>“<b>%2</b>” grubundaki bu %1 yazı tipini etkinleştirmeyi gerçekten "
+"istiyor musunuz?</p>"
 
 #: kcmfontinst/KCmFontInst.cpp:1126
 #, kde-format
@@ -1060,10 +1063,10 @@ msgid_plural ""
 "<p>Do you really want to disable these %1 fonts contained within group '<b>"
 "%2</b>'?</p>"
 msgstr[0] ""
-"<p>“<b>%2</b>” grubundaki bu yazıtipini devre dışı bırakmayı gerçekten "
+"<p>“<b>%2</b>” grubundaki bu yazı tipini devre dışı bırakmayı gerçekten "
 "istiyor musunuz?</p>"
 msgstr[1] ""
-"<p>“<b>%2</b>” grubundaki bu %1 yazıtipini devre dışı bırakmayı gerçekten "
+"<p>“<b>%2</b>” grubundaki bu %1 yazı tipini devre dışı bırakmayı gerçekten "
 "istiyor musunuz?</p>"
 
 #: kcmfontinst/KCmFontInst.cpp:1130 kcmfontinst/KCmFontInst.cpp:1132
@@ -1178,7 +1181,7 @@ msgstr "Yazı Tipleri"
 #: kio/KioFonts.cpp:705
 #, kde-format
 msgid "Failed to start the system daemon"
-msgstr "Sistem ardalan süreci başlatılamadı"
+msgstr "Sistem art alan süreci başlatılamadı"
 
 #: kio/KioFonts.cpp:707
 #, kde-format
@@ -1188,19 +1191,19 @@ msgstr "Arka uç öldü"
 #: kio/KioFonts.cpp:709
 #, kde-format
 msgid "%1 is a bitmap font, and these have been disabled on your system."
-msgstr "%1 bir bitmap yazıtipi ve bu yazıtipleri sisteminizde devre dışı."
+msgstr "%1 bir bitmap yazı tipi ve bu yazı tipleri sisteminizde devre dışı."
 
 #: kio/KioFonts.cpp:712
 #, kde-format
 msgid ""
 "%1 contains the font <b>%2</b>, which is already installed on your system."
 msgstr ""
-"%1, sisteminizde hâlihazırda kurulu olan <b>%2</b> yazıtipini içeriyor."
+"%1, sisteminizde hâlihazırda kurulu olan <b>%2</b> yazı tipini içeriyor."
 
 #: kio/KioFonts.cpp:714
 #, kde-format
 msgid "%1 is not a font."
-msgstr "%1 bir yazıtipi değil."
+msgstr "%1 bir yazı tipi değil."
 
 #: kio/KioFonts.cpp:716
 #, kde-format
@@ -1592,12 +1595,12 @@ msgstr "Yazı tipi okunamadı."
 #: viewpart/FontViewPart.cpp:395
 #, kde-format
 msgid "Preview String"
-msgstr "Dizgeyi Ön İzle"
+msgstr "Ön İzleme Dizgesi"
 
 #: viewpart/FontViewPart.cpp:395
 #, kde-format
 msgid "Please enter new string:"
-msgstr "Lütfen yeni ifade girin:"
+msgstr "Lütfen yeni dizge girin:"
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: viewpart/kfontviewpart.rc:4
@@ -1613,7 +1616,7 @@ msgstr "Ön İzleme Türü"
 #: viewpart/PreviewSelectAction.cpp:33
 #, kde-format
 msgid "Standard Preview"
-msgstr "Standart Önizleme"
+msgstr "Standart Ön İzleme"
 
 #: viewpart/PreviewSelectAction.cpp:34
 #, kde-format
@@ -2232,7 +2235,7 @@ msgstr "CJK Uyumluluk İdeogram Ekleri"
 
 #: viewpart/UnicodeBlocks.h:167
 msgid "Tags"
-msgstr "Etiketler"
+msgstr "Künyeler"
 
 #: viewpart/UnicodeBlocks.h:168
 msgid "Variation Selectors Supplement"
@@ -2297,3 +2300,11 @@ msgstr "Phags Pa"
 #: viewpart/UnicodeScripts.h:80
 msgid "Yi"
 msgstr "Yi"
+
+#~ msgctxt "@title application name"
+#~ msgid "Font Management"
+#~ msgstr "Yazı Tipi Yönetimi"
+
+#~ msgctxt "@info application description"
+#~ msgid "Install, manage, and preview fonts"
+#~ msgstr "Yazı tipleri kurun, onları yönetin ve ön izleyin"

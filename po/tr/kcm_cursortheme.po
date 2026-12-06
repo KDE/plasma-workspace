@@ -20,7 +20,7 @@ msgstr ""
 "Project-Id-Version: kcminput\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-16 00:46+0000\n"
-"PO-Revision-Date: 2026-06-13 19:40+0300\n"
+"PO-Revision-Date: 2026-12-03 19:45+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -28,7 +28,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #. i18n: ectx: label, entry (cursorTheme), group (Mouse)
 #: cursorthemesettings.kcfg:9
@@ -125,7 +125,7 @@ msgstr ""
 #: plasma-apply-cursortheme.cpp:44
 #, kde-format
 msgid "Use a specific size, rather than the theme default size"
-msgstr "Tema öntanımlı boyutu yerine belirli bir boyut kullan"
+msgstr "Tema varsayılan boyutu yerine belirli bir boyut kullan"
 
 #: plasma-apply-cursortheme.cpp:65
 #, kde-format
@@ -299,6 +299,11 @@ msgctxt ""
 "'Available sizes: 24' or 'Available sizes: 24, 36, 48'"
 msgid "(Available sizes: %1)"
 msgstr "(Kullanılabilir boyutlar: %1)"
+
+#~ msgctxt ""
+#~ "@option:radio a spinning busy indicator graphic from the pointer theme"
+#~ msgid "Busy spinner"
+#~ msgstr "Meşgûl döner göstergesi"
 
 #~ msgid ""
 #~ "You have to restart the Plasma session for these changes to take effect."

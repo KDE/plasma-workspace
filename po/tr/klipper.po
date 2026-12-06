@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 03:08+0000\n"
-"PO-Revision-Date: 2026-11-03 22:11+0300\n"
+"PO-Revision-Date: 2026-11-23 18:04+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -23,7 +23,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #: configdialog.cpp:84
 #, kde-format
@@ -69,15 +69,13 @@ msgstr ""
 "farenin orta düğmesi ile yapıştırılabilir."
 
 #: configdialog.cpp:125
-#, fuzzy, kde-format
-#| msgid "Text selected with the pointer or keyboard"
+#, kde-format
 msgctxt "@option:check Part of the setting 'Include in history:'"
 msgid "Text selected with the pointer or keyboard"
 msgstr "İşaretçi veya klavye ile metin seçilen metin"
 
 #: configdialog.cpp:127
-#, fuzzy, kde-format
-#| msgid "Include in history:"
+#, kde-format
 msgctxt "Followed e.g. by 'Text selected with the pointer or keyboard'"
 msgid "Include in history:"
 msgstr "Geçmişte içer:"
@@ -89,8 +87,7 @@ msgid ""
 msgstr "Parola dışındaki açıkça kopyalanan metinler her zaman kaydedilir."
 
 #: configdialog.cpp:134
-#, fuzzy, kde-format
-#| msgid "Image data copied explicitly"
+#, kde-format
 msgctxt "@option:check Part of the setting 'Include in history:'"
 msgid "Image data copied explicitly"
 msgstr "Açıkça kopyalanan görsel verisi"
@@ -132,7 +129,15 @@ msgid "Show action popup menu:"
 msgstr "Eylem açılır menüsünü göster:"
 
 #: configdialog.cpp:182
-#, kde-kuit-format
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info"
+#| msgid ""
+#| "When text that matches an action pattern is copied, selected or chosen "
+#| "from the clipboard history, automatically show the popup menu with "
+#| "applicable actions. For files, this only applies when they are copied or "
+#| "chosen from history.<nl/><nl/>The menu can also be reached by using the "
+#| "<shortcut>%1</shortcut> key shortcut or with a button for each matching "
+#| "entry in the history."
 msgctxt "@info"
 msgid ""
 "When text that matches an action pattern is selected or is chosen from the "
@@ -141,11 +146,12 @@ msgid ""
 "excluded window, then it can be shown by using the <shortcut>%1</shortcut> "
 "key shortcut."
 msgstr ""
-"Bir eylem dizgisiyle eşleşen metin seçildiğinde veya pano geçmişinden "
-"seçildiğinde, uygun eylemlerle birlikte açılır menüyü kendiliğinden "
-"gösterin. Burada otomatik menü kapalıysa veya dışlanan bir pencere için "
-"gösterilmiyorsa <shortcut>%1</shortcut> düğme kısayolu kullanılarak "
-"görüntülenebilir."
+"Bir eylem modeliyle eşleşen metin kopyalandığında, seçildiğinde veya pano "
+"geçmişinden seçildiğinde, ilgili eylemlerin bulunduğu açılır menü "
+"kendiliğinden gösterilir. Dosyalar için bu yalnızca kopyalandıklarında veya "
+"geçmişten seçildiğinde geçerlidir.<nl/><nl/>Menüye ayrıca <shortcut>%1</"
+"shortcut> düğme kısayolu kullanılarak veya geçmişteki eşleşen her giriş için "
+"bir düğme kullanılarak da ulaşılabilir."
 
 #: configdialog.cpp:194
 #, kde-format
@@ -179,12 +185,14 @@ msgid "Description"
 msgstr "Açıklama"
 
 #: configdialog.cpp:235
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Add Action…"
 msgid "Add Action..."
 msgstr "Eylem Ekle…"
 
 #: configdialog.cpp:239
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Edit Action…"
 msgid "Edit Action..."
 msgstr "Eylemi Düzenle…"
 
@@ -277,31 +285,31 @@ msgstr "Kopyala"
 #, kde-format
 msgctxt "@info:status"
 msgid "An image of the QR code has been copied to clipboard"
-msgstr "Kare kodun bir görseli panoya kopyalandı"
+msgstr "Karekodun bir görseli panoya kopyalandı"
 
 #: declarative/qml/BarcodePage.qml:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy QR code image to clipboard"
-msgstr "Kare kod görselini panoya kopyala"
+msgstr "Karekod görselini panoya kopyala"
 
 #: declarative/qml/BarcodePage.qml:116
 #, kde-format
 msgid "QR Code"
-msgstr "Kare Kod"
+msgstr "Karekod"
 
 #: declarative/qml/BarcodePage.qml:166
 #, kde-format
 msgid ""
 "There is not enough space to display the QR code. Try resizing this applet."
 msgstr ""
-"Kare Kodu görüntülemek için yeterli boşluk yok. Bu uygulamacığı yeniden "
+"Karekodu görüntülemek için yeterli boşluk yok. Bu uygulamacığı yeniden "
 "boyutlandırmayı deneyin."
 
 #: declarative/qml/BarcodePage.qml:166
 #, kde-format
 msgid "Creating QR code failed"
-msgstr "Kare Kod oluşturma başarısız"
+msgstr "Karekod oluşturma başarısız"
 
 #: declarative/qml/ClipboardItemDelegate.qml:204
 #, kde-format
@@ -331,12 +339,16 @@ msgid "Starred Only"
 msgstr "Yalnızca yıldızlılar"
 
 #: declarative/qml/ClipboardMenu.qml:372
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "The clipboard currently holds a sensitive piece of data that will not be "
+#| "stored in history."
 msgctxt "@info"
 msgid ""
 "The clipboard currently holds a sensitive piece of data that will not be "
 "stored in the history."
-msgstr "Panoda şu anda geçmişe kaydedilmeyecek hassas bir veri bulunmaktadır."
+msgstr "Panoda, şu anda geçmişe kaydedilmeyecek hassas veri bulunmaktadır."
 
 #: declarative/qml/ClipboardMenu.qml:381
 #, kde-format
@@ -362,7 +374,7 @@ msgstr "Eylemi Çağır"
 #: declarative/qml/DelegateToolButtons.qml:42
 #, kde-format
 msgid "Show QR code"
-msgstr "Kare Kodu Göster"
+msgstr "Karekodu Göster"
 
 #: declarative/qml/DelegateToolButtons.qml:48
 #, kde-format
@@ -510,12 +522,14 @@ msgstr ""
 "shortcut> düğme kısayolu ile el ile etkinleştirilen menüde bulunurlar."
 
 #: editactiondialog.cpp:269
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Add Command…"
 msgid "Add Command..."
 msgstr "Komut Ekle…"
 
 #: editactiondialog.cpp:274
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Edit Command…"
 msgid "Edit Command..."
 msgstr "Komutu Düzenle…"
 
@@ -590,7 +604,7 @@ msgstr "Yürütülen komutun standart çıktısına ne olacağı."
 #: editcommanddialog.cpp:117
 #, kde-format
 msgid "Reset the icon to the default for the command"
-msgstr "Komutun simgesini öntanımlıya sıfırla"
+msgstr "Komutun simgesini varsayılana sıfırla"
 
 #: editcommanddialog.cpp:123
 #, kde-format
@@ -611,7 +625,7 @@ msgstr "Pano Geçmişini Temizle"
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
-msgstr ""
+msgstr "Bir daha sorma"
 
 #: historymodel.cpp:403
 #, kde-format
@@ -689,9 +703,10 @@ msgid "up"
 msgstr "üstteki"
 
 #: klipper.cpp:429
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Current: "
 msgid "current"
-msgstr "geçerli"
+msgstr "Şu anki: "
 
 #: klipper.cpp:436
 #, kde-format
@@ -789,12 +804,15 @@ msgstr "Seçimden hemen sonra"
 
 #. i18n: ectx: tooltip, entry (URLGrabberEnabled), group (General)
 #: klipper.kcfg:43
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Show the popup menu of applicable actions if an entry is chosen from the "
+#| "clipboard history."
 msgid ""
 "Show the popup menu of applicable actions as soon as a selection is made."
 msgstr ""
-"Seçim yapıldığı anda uygulanabilir eylemlerin olduğu bir açılır menü "
-"gösterin."
+"Pano geçmişinden bir öge seçildiğinde uygulanabilir eylemlerin olduğu açılır "
+"menüyü gösterin."
 
 #. i18n: ectx: label, entry (TimeoutForActionPopups), group (General)
 #: klipper.kcfg:47
@@ -816,9 +834,12 @@ msgstr "Geçmiş boyutu:"
 
 #. i18n: ectx: tooltip, entry (MaxClipItems), group (General)
 #: klipper.kcfg:58
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "The clipboard history will store up to this many items. Maximum is 2048."
 msgid "The clipboard history will store up to this many items."
-msgstr "Pano geçmişi bu sayıda ögeye kadar depolayacaktır."
+msgstr ""
+"Pano geçmişi bu sayıda ögeye kadar depolayacaktır. En büyük değer 2048’dir."
 
 #. i18n: ectx: label, entry (ActionList), group (General)
 #: klipper.kcfg:61
@@ -846,9 +867,10 @@ msgstr ""
 
 #. i18n: ectx: label, entry (ReplayActionInHistory), group (Actions)
 #: klipper.kcfg:76
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "When an item is chosen from history"
 msgid "For an item chosen from history"
-msgstr "Geçmişten seçilen bir öge için"
+msgstr "Geçmişten bir öge seçildiğinde"
 
 #. i18n: ectx: tooltip, entry (ReplayActionInHistory), group (Actions)
 #: klipper.kcfg:78
@@ -887,14 +909,74 @@ msgstr "Pano Açılır Penceresi"
 msgid "&Cancel"
 msgstr "İ&ptal"
 
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "On the <interface>Actions Configuration</interface> page, enable the "
+#~ "<interface>Offer applications for copied links and files</interface> "
+#~ "setting or enable at least one action to make settings on this page have "
+#~ "any effect."
+#~ msgstr ""
+#~ "<interface>Eylemler Yapılandırması</interface> sayfasından, "
+#~ "<interface>Kopyalanan bağlantılar ve dosyalar için uygulamalar öner</"
+#~ "interface> ayarını etkinleştirin veya bu sayfadaki ayarların bir "
+#~ "etkisinin olması için en az bir eylemi etkinleştirin."
+
+#~ msgid "Configure Clipboard…"
+#~ msgstr "Panoyu Yapılandır…"
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The clipboard and the selection currently hold a sensitive piece of data "
+#~ "that will not be stored in history."
+#~ msgstr ""
+#~ "Panoda ve seçimde, şu anda geçmişe kaydedilmeyecek hassas veri "
+#~ "bulunmaktadır."
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The selection currently holds a sensitive piece of data that will not be "
+#~ "stored in history."
+#~ msgstr "Seçimde, şu anda geçmişe kaydedilmeyecek hassas veri bulunmaktadır."
+
+#~ msgctxt "@title shortcut group"
+#~ msgid "Clipboard"
+#~ msgstr "Pano"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Rotate History Down"
+#~ msgstr "Geçmişi Aşağı Döndür"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Rotate History Up"
+#~ msgstr "Geçmişi Yukarı Döndür"
+
+#~ msgid "Newer: "
+#~ msgstr "Yeniler: "
+
+#~ msgid "Older: "
+#~ msgstr "Eskiler: "
+
+#~ msgid "When text or a file is copied"
+#~ msgstr "Metin veya dosya kopyalandığında"
+
+#~ msgid "Show the popup menu as soon as text or file is copied."
+#~ msgstr "Bir metin veya dosya kopyalandığında anında açılır menüyü göster"
+
+#~ msgid "When text is selected"
+#~ msgstr "Metin seçildiğinde"
+
+#~ msgid ""
+#~ "Show the popup menu as soon as text is selected, without waiting for it "
+#~ "to be copied."
+#~ msgstr ""
+#~ "Bir metin seçildiğinde, onun kopyalanmasını beklemeden açılır menüyü "
+#~ "göster"
+
 #~ msgid "Text selection:"
 #~ msgstr "Metin seçimi:"
 
 #~ msgid "Only when explicitly copied"
 #~ msgstr "Yalnızca açıkça kopyalandığında"
-
-#~ msgid "Non-text selection:"
-#~ msgstr "Metin olmayan seçim:"
 
 #~ msgid "Never save in history"
 #~ msgstr "Asla geçmişe kaydetme"
@@ -1025,10 +1107,6 @@ msgstr "İ&ptal"
 
 #~ msgid "No actions for WM_CLASS"
 #~ msgstr "WM_CLASS için eylem yok"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "&Configure Klipper…"
-#~ msgstr "&Klipper Uygulamasını Yapılandır…"
 
 #~ msgctxt "@info"
 #~ msgid ""

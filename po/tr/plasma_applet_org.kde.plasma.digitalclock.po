@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-02 18:57+0000\n"
-"PO-Revision-Date: 2026-11-18 18:50+0300\n"
+"PO-Revision-Date: 2026-11-30 21:52+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -76,24 +76,32 @@ msgid "Information:"
 msgstr "Bilgi:"
 
 #: configAppearance.qml:63
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@option:check also @label:listbox"
+#| msgid "Show date:"
 msgid "Show date"
-msgstr "Tarihi göster"
+msgstr "Tarihi:"
 
 #: configAppearance.qml:72
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@item:inlistbox for Show date"
+#| msgid "Adaptive location"
 msgid "Adaptive location"
-msgstr "Uyarlanır konum"
+msgstr "Uyarlanır bir konumda göster"
 
 #: configAppearance.qml:73
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@item:inlistbox for Show date"
+#| msgid "Always beside time"
 msgid "Always beside time"
-msgstr "Her zaman zamanın yanında"
+msgstr "Her zaman zamanın yanında göster"
 
 #: configAppearance.qml:74
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@item:inlistbox for Show date"
+#| msgid "Always below time"
 msgid "Always below time"
-msgstr "Her zaman zamanın altında"
+msgstr "Her zaman zamanın altında göster"
 
 #: configAppearance.qml:87
 #, kde-format
@@ -101,51 +109,69 @@ msgid "Show seconds:"
 msgstr "Saniyeleri:"
 
 #: configAppearance.qml:89
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@item:inlistbox Show Seconds"
+#| msgid "Never"
 msgctxt "@option:check"
 msgid "Never"
-msgstr "Hiçbir zaman"
+msgstr "Asla gösterme"
 
 #: configAppearance.qml:90
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@item:inlistbox Show Seconds"
+#| msgid "Only in the tooltip"
 msgctxt "@option:check"
 msgid "Only in the tooltip"
-msgstr "Yalnızca araç ipucunda"
+msgstr "Yalnızca araç ipucunda göster"
 
 #: configAppearance.qml:91 configAppearance.qml:112
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@item:inlistbox Show Seconds"
+#| msgid "Always"
 msgid "Always"
-msgstr "Her zaman"
+msgstr "Her zaman göster"
 
 #: configAppearance.qml:101
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:group prefix for group of radio buttons, e.g. Always"
+#| msgid "Show time zone:"
 msgid "Show time zone:"
-msgstr "Zaman dilimini göster:"
+msgstr "Zaman dilimini:"
 
 #: configAppearance.qml:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@option:radio Show time zone"
+#| msgid "Only when different from local time zone"
 msgid "Only when different from local time zone"
-msgstr "Yalnızca yerel zaman diliminden farklı olduğunda"
+msgstr "Yalnızca yerel zaman diliminden farklıysa göster"
 
 #: configAppearance.qml:121
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label:listbox e.g. City"
+#| msgid "Display time zone as:"
 msgid "Display time zone as:"
-msgstr "Zaman dilimini şöyle göster:"
+msgstr "Zaman dilimini:"
 
 #: configAppearance.qml:131
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@item:inlistbox Display time zone as"
+#| msgid "Code"
 msgid "Code"
-msgstr "Kod"
+msgstr "Kod olarak göster"
 
 #: configAppearance.qml:132
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@item:inlistbox Display time zone as"
+#| msgid "City"
 msgid "City"
-msgstr "Kent"
+msgstr "Kent olarak göster"
 
 #: configAppearance.qml:133
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@item:inlistbox Display time zone as"
+#| msgid "Offset from UTC time"
 msgid "Offset from UTC time"
-msgstr "UTC zamanından sapma"
+msgstr "UTC değerinden sapma olarak göster"
 
 #: configAppearance.qml:141
 #, kde-format
@@ -169,7 +195,7 @@ msgstr "12 saat"
 #, kde-format
 msgctxt "@item:inlistbox time display option"
 msgid "Use region defaults"
-msgstr "Bölge öntanımlılarını kullan"
+msgstr "Bölge varsayılanlarını kullan"
 
 #: configAppearance.qml:162
 #, kde-format
@@ -216,7 +242,11 @@ msgid "Custom"
 msgstr "Özel"
 
 #: configAppearance.qml:253
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:usagetip"
+#| msgid ""
+#| "<a href=\"https://doc.qt.io/qt-6/qml-qtqml-qt.html#formatDateTime-method"
+#| "\">Time Format Documentation</a>"
 msgid ""
 "<a href=\"https://doc.qt.io/qt-6/qml-qtqml-qt.html#formatDateTime-method"
 "\">Time Format Documentation</a>"
@@ -242,7 +272,7 @@ msgctxt "@label"
 msgid ""
 "Text will follow the system font and expand to fill the available space."
 msgstr ""
-"Metin, sistem yazıtipini izler ve kullanılabilir alanı dolduracak biçimde "
+"Metin, sistem yazı tipini izler ve kullanılabilir alanı dolduracak biçimde "
 "genişler."
 
 #: configAppearance.qml:302
@@ -255,7 +285,7 @@ msgstr "El İle"
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose Style…"
-msgstr "Biçem Seç…"
+msgstr "Stil Seç…"
 
 #: configAppearance.qml:329
 #, kde-format
@@ -273,7 +303,7 @@ msgstr "Not: Panel yeterince kalın değilse boyut azaltılabilir."
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose a Font"
-msgstr "Bir Yazıtipi Seç"
+msgstr "Bir Yazı Tipi Seç"
 
 #: configCalendar.qml:50
 #, kde-format
@@ -297,7 +327,7 @@ msgstr "Haftanın ilk günü:"
 #, kde-format
 msgctxt "@item:inlistbox first day of week option"
 msgid "Use region defaults"
-msgstr "Bölge öntanımlılarını kullan"
+msgstr "Bölge varsayılanlarını kullan"
 
 #: configCalendar.qml:82
 #, kde-format
@@ -496,6 +526,22 @@ msgstr "%1:"
 msgctxt "@info:tooltip %1 is the name of a calendar application"
 msgid "Middle-click to open %1"
 msgstr "%1 uygulamasını açmak için orta tıklayın"
+
+#~ msgctxt "@action:button"
+#~ msgid "Collapse"
+#~ msgstr "Daralt"
+
+#~ msgctxt "@action:button"
+#~ msgid "Expand"
+#~ msgstr "Genişlet"
+
+#~ msgctxt "@option:check completes Show date …"
+#~ msgid "Below time"
+#~ msgstr "Zamanın altında göster"
+
+#~ msgctxt "@option:radio Show time zone"
+#~ msgid "Always"
+#~ msgstr "Her zaman göster"
 
 #~ msgid ""
 #~ "Tip: if you travel frequently, add your home time zone to this list. It "

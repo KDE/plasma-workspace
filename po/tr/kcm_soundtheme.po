@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-15 21:04+0000\n"
-"PO-Revision-Date: 2026-11-16 19:26+0300\n"
+"PO-Revision-Date: 2026-12-03 19:48+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -95,13 +95,13 @@ msgstr "Ön izle:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound \"%1\""
-msgstr "“%1” sesini önizle"
+msgstr "“%1” sesini ön izle"
 
 #: ui/main.qml:191
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview the demo sound for the theme \"%1\""
-msgstr "“%1” temasının tanıtım sesini önizle"
+msgstr "“%1” temasının tanıtım sesini ön izle"
 
 #: ui/main.qml:228
 #, kde-format
@@ -112,7 +112,7 @@ msgstr "%1 teması, “%2” sesini içermiyor"
 #: ui/main.qml:233
 #, kde-format
 msgid "Failed to preview sound: %1"
-msgstr "Ses önizlenemedi: %1"
+msgstr "Ses ön izlenemedi: %1"
 
 #: ui/main.qml:249
 #, kde-format
@@ -124,3 +124,19 @@ msgstr "Ses Teması Seç"
 #, kde-format
 msgid "Theme Files (*.tar.gz *.tar.bz2 *.tar.xz *.tar.lz *.zip)"
 msgstr "Tema dosyaları (*.tar.gz *.tar.bz2 *.tar.xz *.tar.lz *.zip)"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Remove sound theme"
+#~ msgstr "Ses temasını kaldır"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Cannot delete the active sound theme"
+#~ msgstr "Etkin ses teması silinemez"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Cannot delete system-installed sound themes"
+#~ msgstr "Sistem ile kurulu gelen ses temaları silinemez"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Don’t delete this sound theme"
+#~ msgstr "Bu ses temasını silme"

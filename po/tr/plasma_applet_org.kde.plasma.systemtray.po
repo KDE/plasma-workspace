@@ -2,13 +2,13 @@
 # This file is distributed under the same license as the PACKAGE package.
 #
 # Volkan Gezer <volkangezer@gmail.com>, 2013, 2014, 2015, 2017, 2021, 2022.
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025, 2026 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-28 00:48+0000\n"
-"PO-Revision-Date: 2026-04-29 14:40+0300\n"
+"PO-Revision-Date: 2026-12-04 17:39+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.08.2\n"
 "X-POOTLE-MTIME: 1413102226.000000\n"
 
 #: qml/BackgroundAppItem.qml:76
@@ -55,27 +55,37 @@ msgid "Never show (disabled)"
 msgstr "Hiçbir zaman gösterme (devre dışı)"
 
 #: qml/ConfigGeneral.qml:128
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:group section title"
+#| msgid "Application Status"
 msgid "Application Status"
 msgstr "Uygulama Durumu"
 
 #: qml/ConfigGeneral.qml:130
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:group section title"
+#| msgid "Communications"
 msgid "Communications"
 msgstr "İletişim"
 
 #: qml/ConfigGeneral.qml:132
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:group section title"
+#| msgid "System Services"
 msgid "System Services"
 msgstr "Sistem Hizmetleri"
 
 #: qml/ConfigGeneral.qml:134
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:group section title"
+#| msgid "Hardware Control"
 msgid "Hardware Control"
-msgstr "Donanım Denetimi"
+msgstr "Donanım Denetim"
 
 #: qml/ConfigGeneral.qml:137
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:group section title"
+#| msgid "Miscellaneous"
 msgid "Miscellaneous"
 msgstr "Çeşitli"
 
@@ -193,22 +203,30 @@ msgid "Direction:"
 msgstr "Yön:"
 
 #: qml/ConfigGeneral.qml:283
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@option:inlistbox tray orientation"
+#| msgid "Bottom-to-top"
 msgid "Bottom-to-top"
 msgstr "Aşağıdan yukarıya"
 
 #: qml/ConfigGeneral.qml:284
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@option:inlistbox tray orientation"
+#| msgid "Top-to-bottom"
 msgid "Top-to-bottom"
 msgstr "Yukarıdan aşağıya"
 
 #: qml/ConfigGeneral.qml:289 qml/ConfigGeneral.qml:296
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@option:inlistbox tray orientation"
+#| msgid "Left-to-right"
 msgid "Left-to-right"
 msgstr "Soldan sağa"
 
 #: qml/ConfigGeneral.qml:290 qml/ConfigGeneral.qml:295
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@option:inlistbox tray orientation"
+#| msgid "Right-to-left"
 msgid "Right-to-left"
 msgstr "Sağdan sola"
 
@@ -277,6 +295,44 @@ msgstr "%2 sütünda %1 ögeli ızgara"
 msgctxt "Some letters with tall characters, ascenders, descenders, etc"
 msgid "AILlmyjgGJP"
 msgstr "AİLlmyjgGJPŞĞM"
+
+#~ msgctxt "@item:inlistbox Icon size"
+#~ msgid "Tiny"
+#~ msgstr "Minik"
+
+#~ msgctxt "@action:button"
+#~ msgid "Search"
+#~ msgstr "Ara"
+
+#~ msgctxt "@title:menu Submenu for choosing how System Tray icons are ordered"
+#~ msgid "Icon order"
+#~ msgstr "Simge Sıralaması"
+
+#~ msgctxt ""
+#~ "@item:inlistbox Icons are grouped by category and sorted alphabetically "
+#~ "within each category"
+#~ msgid "Alphabetical by category"
+#~ msgstr "Kategoriye göre abecesel"
+
+#~ msgctxt "@item:inlistbox Icons are freely reordered by the user"
+#~ msgid "Custom order"
+#~ msgstr "Özel sıralama"
+
+#~ msgctxt "@action:button Clear the user-defined order of System Tray icons"
+#~ msgid "Clear custom order"
+#~ msgstr "Özel sıralamayı temizle"
+
+#~ msgctxt "@info:whatsthis %1 is the name of the system tray entry"
+#~ msgid "Reorder %1"
+#~ msgstr "%1 girdisini yeniden sıralayın."
+
+#~ msgctxt "@title:column"
+#~ msgid "Icons"
+#~ msgstr "Simgeler"
+
+#~ msgctxt "@action:button Restore the default order of System Tray icons"
+#~ msgid "Reset order"
+#~ msgstr "Sıralamayı Sıfırla"
 
 #~ msgid "Automatically enabled when in Touch Mode"
 #~ msgstr "Dokunmatik Kip’teyken kendiliğinden etkin"

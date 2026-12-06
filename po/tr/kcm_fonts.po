@@ -31,43 +31,43 @@ msgstr ""
 #: fontssettings.kcfg:9
 #, kde-format
 msgid "General font"
-msgstr "Genel yazıtipi"
+msgstr "Genel yazı tipi"
 
 #. i18n: ectx: label, entry (fixed), group (General)
 #: fontssettings.kcfg:17
 #, kde-format
 msgid "Fixed width font"
-msgstr "Eş aralıklı yazıtipi"
+msgstr "Eş aralıklı yazı tipi"
 
 #. i18n: ectx: label, entry (smallestReadableFont), group (General)
 #: fontssettings.kcfg:25
 #, kde-format
 msgid "Small font"
-msgstr "Küçük yazıtipi"
+msgstr "Küçük yazı tipi"
 
 #. i18n: ectx: label, entry (toolBarFont), group (General)
 #: fontssettings.kcfg:33
 #, kde-format
 msgid "Tool bar font"
-msgstr "Araç çubuğu yazıtipi"
+msgstr "Araç çubuğu yazı tipi"
 
 #. i18n: ectx: label, entry (menuFont), group (General)
 #: fontssettings.kcfg:41
 #, kde-format
 msgid "Menu font"
-msgstr "Menü yazıtipi"
+msgstr "Menü yazı tipi"
 
 #. i18n: ectx: label, entry (activeFont), group (WM)
 #: fontssettings.kcfg:51
 #, kde-format
 msgid "Window title font"
-msgstr "Pencere başlığı yazıtipi"
+msgstr "Pencere başlığı yazı tipi"
 
 #: kxftconfig.cpp:454
 #, kde-format
 msgctxt "use system subpixel setting"
 msgid "Vendor default"
-msgstr "Satıcı öntanımlısı"
+msgstr "Satıcı varsayılanı"
 
 #: kxftconfig.cpp:456
 #, kde-format
@@ -99,7 +99,7 @@ msgstr "Dikey BGR"
 #, kde-format
 msgctxt "use system hinting settings"
 msgid "Vendor default"
-msgstr "Sağlayıcı öntanımlısı"
+msgstr "Sağlayıcı varsayılanı"
 
 #: kxftconfig.cpp:494
 #, kde-format
@@ -142,18 +142,24 @@ msgid "Display"
 msgstr "Görüntü"
 
 #: ui/main.qml:44
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Adjust Global Scale…"
 msgid "Adjust Global Scale…"
 msgstr "Global Ölçeği Ayarla…"
 
 #: ui/main.qml:59
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:usagetip InlineMessage"
+#| msgid ""
+#| "Very large fonts may produce odd-looking results. Instead of using a very "
+#| "large font size, consider adjusting the global screen scale."
 msgid ""
 "Very large fonts may produce odd-looking results. Instead of using a very "
 "large font size, consider adjusting the global screen scale."
 msgstr ""
-"Çok büyük yazıtipleri tuhaf görünen sonuçlar üretebilir. Çok büyük bir "
-"yazıtipi puntosu kullanmak yerine global ekran ölçeğini ayarlamayı düşünün."
+"Çok büyük yazı tipleri tuhaf görünen sonuçlar üretebilir. Çok büyük bir yazı "
+"tipi puntosu kullanmak yerine global ekran ölçeğini ayarlamayı düşünün."
 
 #: ui/main.qml:77
 #, kde-kuit-format
@@ -163,9 +169,9 @@ msgid ""
 "Display_typeface'>not intended for use on computer displays</link>, and may "
 "produce odd results. Consider using a different font."
 msgstr ""
-"“Tabela” yazıtipleri <link url='https://wikipedia.org/wiki/"
+"“Tabela” (Display) yazı tipleri <link url='https://wikipedia.org/wiki/"
 "Display_typeface'>bilgisayar ekranlarında kullanım için değildir</link> ve "
-"garip sonuçlar verebilirler. Başka bir yazıtipi kullanmayı düşünün."
+"garip sonuçlar verebilirler. Başka bir yazı tipi kullanmayı düşünün."
 
 #: ui/main.qml:95
 #, kde-format
@@ -188,77 +194,107 @@ msgstr ""
 "punto kullanmak yerine global ekran ölçeğini ayarlamayı düşünün."
 
 #: ui/main.qml:137
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button opens dialog"
+#| msgid "&Adjust All Fonts…"
 msgid "&Adjust All Fonts…"
 msgstr "&Tüm Yazı Tiplerini Ayarla…"
 
 #: ui/main.qml:150
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:group General system font"
+#| msgid "General:"
 msgid "General:"
 msgstr "Genel:"
 
 #: ui/main.qml:151
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button opens dialog, tooltip/accessible only"
+#| msgid "Select general font"
 msgid "Select general font"
-msgstr "Genel yazıtipini seç"
+msgstr "Genel yazı tipini seçin"
 
 #: ui/main.qml:162
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:group Fixed width font"
+#| msgid "Fixed width:"
 msgid "Fixed width:"
 msgstr "Eş aralıklı:"
 
 #: ui/main.qml:163
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button opens dialog, tooltip/accessible only"
+#| msgid "Select fixed width font"
 msgid "Select fixed width font"
-msgstr "Eş aralıklı yazıtipi seç"
+msgstr "Eş aralıklı yazı tipi seçin"
 
 #: ui/main.qml:174
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:group Small font"
+#| msgid "Small:"
 msgid "Small:"
 msgstr "Küçük:"
 
 #: ui/main.qml:175
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button opens dialog, tooltip/accessible only"
+#| msgid "Select small font"
 msgid "Select small font"
-msgstr "Küçük yazıtipi seç"
+msgstr "Küçük yazı tipi seçin"
 
 #: ui/main.qml:186
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:group Toolbar font"
+#| msgid "Toolbar:"
 msgid "Toolbar:"
 msgstr "Araç çubuğu:"
 
 #: ui/main.qml:187
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button opens dialog, tooltip/accessible only"
+#| msgid "Select toolbar font"
 msgid "Select toolbar font"
-msgstr "Araç çubuğu yazıtipini seç"
+msgstr "Araç çubuğu yazı tipini seçin"
 
 #: ui/main.qml:198
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:group Menu font"
+#| msgid "Menu:"
 msgid "Menu:"
 msgstr "Menü:"
 
 #: ui/main.qml:199
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button opens dialog, tooltip/accessible only"
+#| msgid "Select menu font"
 msgid "Select menu font"
-msgstr "Menü yazıtipini seçin"
+msgstr "Menü yazı tipini seçin"
 
 #: ui/main.qml:209
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:group Window title font"
+#| msgid "Window title:"
 msgid "Window title:"
 msgstr "Pencere başlığı:"
 
 #: ui/main.qml:210
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button opens dialog, tooltip/accessible only"
+#| msgid "Select window title font"
 msgid "Select window title font"
-msgstr "Pencere başlığı yazıtipini seç"
+msgstr "Pencere başlığı yazı tipini seçin"
 
 #: ui/main.qml:225
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:group"
+#| msgid "Anti-Aliasing:"
 msgid "Anti-Aliasing:"
 msgstr "Kenar yumuşatma:"
 
 #: ui/main.qml:230
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@option:check completes Anti-Aliasing: …"
+#| msgid "Enable"
 msgid "Enable"
 msgstr "Etkin"
 
@@ -274,22 +310,30 @@ msgid ""
 msgstr ""
 "Görüntülerdeki pikseller genellikle bir ızgarada hizalanır. Bu nedenle, bu "
 "etkiyi azaltmak için <emphasis>kenar yumuşatma (anti-aliasing)</emphasis> "
-"teknikleri kullanılmadığı sürece, bu ızgarayla hizalanmayan yazıtiplerinin "
+"teknikleri kullanılmadığı sürece, bu ızgarayla hizalanmayan yazı tiplerinin "
 "şekilleri bloklu ve yanlış görünecektir. Sorunlara neden olmadıkça "
 "genellikle bu seçeneği etkin tutmak istersiniz."
 
 #: ui/main.qml:248
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@option:check followed by spinboxes; Exclude from x pt to y pt (from anti-"
+#| "aliasing)"
+#| msgid "Exclude range from"
 msgid "Exclude range from anti-aliasing"
 msgstr "Erimi kenar yumuşatmadan dışla"
 
 #: ui/main.qml:267 ui/main.qml:291
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label:valuesuffix, font point size"
+#| msgid "%1 pt"
 msgid "%1 pt"
 msgstr "%1 pnt"
 
 #: ui/main.qml:282
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label:spinbox, part of Exclude from … to …"
+#| msgid "to"
 msgid "to"
 msgstr "şuna:"
 
@@ -314,7 +358,7 @@ msgid ""
 msgstr ""
 "<para>TFT veya LCD ekranlarda her bir piksel aslında üç veya dört küçük "
 "monokrom ışıktan oluşur. Bu <emphasis>alt pikseller</emphasis>, görüntülenen "
-"yazıtiplerinin kalitesini daha da iyileştirmek için bağımsız olarak "
+"yazı tiplerinin kalitesini daha da iyileştirmek için bağımsız olarak "
 "değiştirilebilir.</para><para>Sunum kalitesi, yalnızca seçim, alt "
 "piksellerin biçimiyle eşleşirse iyileştirilir, ekranınız hizalanır. Çoğu "
 "ekranın <emphasis>RGB</emphasis> alt piksellerinin doğrusal sıralaması "
@@ -337,7 +381,7 @@ msgid ""
 "leads to sharper edges but the small letters will less closely resemble "
 "their shape at big sizes."
 msgstr ""
-"Piksel hizalaması; bir yazıtipine gömülü gölgelerin, özellikle küçük "
+"Piksel hizalaması; bir yazı tipine gömülü gölgelerin, özellikle küçük "
 "boyutlarda sunum kalitesini artırmak için kullanıldığı bir tekniktir. Daha "
 "güçlü gölgeler genellikle daha keskin kenarlara yol açar, ancak küçük "
 "harfler büyük boyutlarda şekillerine daha az benzeyecektir."

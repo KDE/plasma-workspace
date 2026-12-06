@@ -44,6 +44,14 @@ msgstr "Geçmişi Temizle"
 msgid "Configure Clipboard…"
 msgstr "Panoyu Yapılandır…"
 
+#~ msgctxt "@info"
+#~ msgid "The clipboard and the selection currently hold sensitive data"
+#~ msgstr "Pano ve geçerli seçim, şu anda hassas veri barındırıyor"
+
+#~ msgctxt "@info"
+#~ msgid "The selection currently holds sensitive data"
+#~ msgstr "Seçim, şu anda hassas veri barındırıyor"
+
 #~ msgid "QR Code"
 #~ msgstr "Kare Kod"
 
