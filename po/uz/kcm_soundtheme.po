@@ -102,30 +102,28 @@ msgid "Preview the demo sound for the theme \"%1\""
 msgstr "\"%1\" mavzusi uçun namoyiş ovozini oldindan eşitiş"
 
 #: ui/main.qml:208
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Choose Sound Theme"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove sound theme"
-msgstr "Tovuş mavzusini tanlaş"
+msgstr "Tovuş mavzusini olib taşlaş"
 
 #: ui/main.qml:210
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete the active sound theme"
-msgstr ""
+msgstr "Faol tovuş mavzusini öçirib bölmaydi"
 
 #: ui/main.qml:212
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete system-installed sound themes"
-msgstr ""
+msgstr "Tizimga örnatilgan tovuş mavzularini öçirib bölmaydi"
 
 #: ui/main.qml:220
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Don’t delete this sound theme"
-msgstr ""
+msgstr "Uşbu tovuş mavzusini öçirmaslik"
 
 #: ui/main.qml:254
 #, kde-format

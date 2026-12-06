@@ -55,7 +55,7 @@ msgstr "%1 (%2)"
 #, kde-format
 msgctxt "@info:status %1 is an application name"
 msgid "%1 is currently blocking shutdown."
-msgstr ""
+msgstr "%1 hozirda öçirişga tösqinlik qilmoqda."
 
 #: sessionmanagement.cpp:159
 #, kde-format
@@ -63,12 +63,10 @@ msgctxt ""
 "@info:status %1 is an application name, %2 is the reason it gives for "
 "blocking shutdown"
 msgid "%1 is currently blocking shutdown: %2"
-msgstr ""
+msgstr "%1 hozirda öçirişga tösqinlik qilmoqda: %2"
 
 #: sessionmanagement.cpp:170
-#, fuzzy, kde-format
-#| msgctxt "user: session type"
-#| msgid "%1: %2"
+#, kde-format
 msgctxt ""
 "@item %1 is an application name, %2 is the reason it gives for blocking "
 "shutdown"
@@ -83,3 +81,5 @@ msgid ""
 "The following applications are currently blocking shutdown:\n"
 "%1"
 msgstr ""
+"Quyidagi ilovalar hozirda öçirişga tösqinlik qilmoqda:\n"
+"%1"

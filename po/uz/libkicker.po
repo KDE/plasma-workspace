@@ -117,41 +117,40 @@ msgid "Favorites"
 msgstr "Saralanganlar"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:20
-#, fuzzy, kde-format
-#| msgid "Applications"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Show applications as:"
-msgstr "Ilovalar"
+msgstr "Ilovalarni quyidagiça körsatiş:"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:25
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name only"
-msgstr ""
+msgstr "Faqat nomi"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:26
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description only"
-msgstr ""
+msgstr "Faqat tavsifi"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:27
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
-msgstr ""
+msgstr "Nomi (Tavsifi)"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:28
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
-msgstr ""
+msgstr "Tavsifi (Nomi)"
 
 #: qml/FormEntries/HighlightNewEntry.qml:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
-msgstr ""
+msgstr "Yangi örnatilgan ilovalarni ajratib körsatiş"
 
 #: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
 #, kde-format
@@ -163,31 +162,31 @@ msgstr "Nişonça:"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
-msgstr ""
+msgstr "Matn yorliği:"
 
 #: qml/FormEntries/MenuLabelEntry.qml:29
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
-msgstr ""
+msgstr "Matn yorliği qöşiş uçun şu yerga yozing"
 
 #: qml/FormEntries/MenuLabelEntry.qml:36
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
-msgstr ""
+msgstr "Menyu yorliğini tiklaş"
 
 #: qml/FormEntries/MenuLabelEntry.qml:43
 #, kde-format
 msgctxt "@info"
 msgid "A text label cannot be set when the Panel is vertical."
-msgstr ""
+msgstr "Panel vertikal bölganida matn yorliğini örnatib bölmaydi."
 
 #: qml/FormEntries/SortEntry.qml:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
-msgstr ""
+msgstr "Ilovalarni alifbo tartibida saralaş"
 
 #: qml/FormEntries/SortEntry.qml:27
 #, kde-format
@@ -196,6 +195,8 @@ msgid ""
 "This doesn't affect how applications are sorted in either search results or "
 "the favorites page."
 msgstr ""
+"Bu ilovalarning qidiruv natijalarida yoki sevimlilar sahifasida qanday "
+"saralanişiga taʼsir qilmaydi."
 
 #: qml/IconButton.qml:41
 #, kde-format

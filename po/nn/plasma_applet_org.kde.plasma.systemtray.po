@@ -248,12 +248,10 @@ msgstr "Set automatisk til «stort» i trykkskjerm-modus"
 #, kde-format
 msgctxt "@title:column"
 msgid "Entries"
-msgstr ""
+msgstr "Oppføringar"
 
 #: qml/ConfigGeneral.qml:378
-#, fuzzy, kde-format
-#| msgctxt "@option:check, This is referring to system tray entries"
-#| msgid "Always show all"
+#, kde-format
 msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
 msgstr "Vis alltid alle"

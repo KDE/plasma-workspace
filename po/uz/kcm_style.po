@@ -317,11 +317,10 @@ msgid "Secondary toolbar label:"
 msgstr "Ikkilamçi asboblar paneli yorliği:"
 
 #: ui/GtkStylePage.qml:19
-#, fuzzy, kde-format
-#| msgid "GNOME/GTK Application Style"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "GNOME/GTK Application Style"
-msgstr "GNOME/GTK ilova uslubi"
+msgstr "GNOME/GTK ilovalari uslubi"
 
 #: ui/GtkStylePage.qml:44
 #, kde-format
@@ -346,8 +345,7 @@ msgid "Get New…"
 msgstr "Yangilarini oliş…"
 
 #: ui/GtkStylePage.qml:69
-#, fuzzy, kde-format
-#| msgid "GTK theme:"
+#, kde-format
 msgctxt "@label:listbox with trailing buttons"
 msgid "GTK theme:"
 msgstr "GTK mavzusi:"
@@ -362,42 +360,37 @@ msgstr "GTK %1"
 #, kde-format
 msgctxt "@action:button icon only remove theme"
 msgid "Remove Theme"
-msgstr ""
+msgstr "Mavzuni olib taşlaş"
 
 #: ui/GtkStylePage.qml:126
-#, fuzzy, kde-format
-#| msgid "Preview…"
+#, kde-format
 msgctxt "@action:button opens gtk preview window"
 msgid "Preview…"
 msgstr "Oldindan köriş…"
 
 #: ui/GtkStylePage.qml:132
-#, fuzzy, kde-format
-#| msgid "Preview supports GTK4 themes only"
+#, kde-format
 msgctxt "@info:tooltip for disabled preview button"
 msgid "Preview supports GTK4 themes only"
 msgstr "Oldindan köriş faqat GTK4 mavzularini qöllab-quvvatlaydi"
 
 #: ui/GtkStylePage.qml:140
-#, fuzzy, kde-format
-#| msgid "Apply the Plasma color-scheme to Adwaita styled GTK 4 apps."
+#, kde-format
 msgctxt "@option:check"
 msgid "Apply Plasma color scheme to Adwaita applications"
-msgstr "Adwaita uslubidagi GTK 4 ilovalariga Plasma rang sxemasini qöllaş."
+msgstr "Adwaita ilovalariga Plasma rang sxemasini qöllaş"
 
 #: ui/GtkStylePage.qml:157
-#, fuzzy, kde-format
-#| msgid "Select GTK Theme Archive"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Select GTK Theme Archive"
-msgstr "GTK mavzusi arxivini tanlang"
+msgstr "GTK mavzu arxivini tanlaş"
 
 #: ui/GtkStylePage.qml:159
-#, fuzzy, kde-format
-#| msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
+#, kde-format
 msgctxt "@label file type filter, don't translate extensions"
 msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
-msgstr "GTK mavzusi arxivi (*.tar.xz *.tar.gz *.tar.bz2)"
+msgstr "GTK mavzu arxivi (*.tar.xz *.tar.gz *.tar.bz2)"
 
 #: ui/main.qml:85
 #, kde-format

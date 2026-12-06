@@ -132,25 +132,21 @@ msgid "Display"
 msgstr "Displey"
 
 #: ui/main.qml:44
-#, fuzzy, kde-format
-#| msgid "Adjust Global Scale…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Adjust Global Scale…"
-msgstr "Global massştabni moslaştiriş…"
+msgstr "Umumiy miqyosni moslaş…"
 
 #: ui/main.qml:59
-#, fuzzy, kde-format
-#| msgid ""
-#| "Very large fonts may produce odd-looking results. Instead of using a very "
-#| "large font size, consider adjusting the global screen scale."
+#, kde-format
 msgctxt "@info:usagetip InlineMessage"
 msgid ""
 "Very large fonts may produce odd-looking results. Instead of using a very "
 "large font size, consider adjusting the global screen scale."
 msgstr ""
-"Juda katta şriftlar ğalati körinişga olib kelişi mumkin. Juda katta şrift "
-"hajmidan foydalaniş örniga ekranning umumiy massştabini moslaştirişni körib "
-"çiqing."
+"Juda katta şriftlar ğalati körinadigan natijalarga olib kelişi mumkin. Juda "
+"katta şrift ölçamidan foydalaniş örniga umumiy ekran miqyosini moslaşni "
+"öylab köring."
 
 #: ui/main.qml:77
 #, kde-kuit-format
@@ -187,106 +183,91 @@ msgstr ""
 "çiqing."
 
 #: ui/main.qml:134
-#, fuzzy, kde-format
-#| msgid "General:"
+#, kde-format
 msgctxt "@title:group General system font"
 msgid "General:"
 msgstr "Umumiy:"
 
 #: ui/main.qml:135
-#, fuzzy, kde-format
-#| msgid "Select general font"
+#, kde-format
 msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select general font"
-msgstr "Umumiy şriftni tanlang"
+msgstr "Umumiy şriftni tanlaş"
 
 #: ui/main.qml:147
-#, fuzzy, kde-format
-#| msgid "Fixed width:"
+#, kde-format
 msgctxt "@title:group Fixed width font"
 msgid "Fixed width:"
-msgstr "Bir xil kenglik:"
+msgstr "Qatʼiy enli:"
 
 #: ui/main.qml:148
-#, fuzzy, kde-format
-#| msgid "Select fixed width font"
+#, kde-format
 msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select fixed width font"
-msgstr "Bir xil kenglikdagi şriftni tanlang"
+msgstr "Qatʼiy enli şriftni tanlaş"
 
 #: ui/main.qml:160
-#, fuzzy, kde-format
-#| msgid "Small:"
+#, kde-format
 msgctxt "@title:group Small font"
 msgid "Small:"
 msgstr "Kiçik:"
 
 #: ui/main.qml:161
-#, fuzzy, kde-format
-#| msgid "Select small font"
+#, kde-format
 msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select small font"
-msgstr "Kiçik şriftni tanlang"
+msgstr "Kiçik şriftni tanlaş"
 
 #: ui/main.qml:173
-#, fuzzy, kde-format
-#| msgid "Toolbar:"
+#, kde-format
 msgctxt "@title:group Toolbar font"
 msgid "Toolbar:"
 msgstr "Asboblar paneli:"
 
 #: ui/main.qml:174
-#, fuzzy, kde-format
-#| msgid "Select toolbar font"
+#, kde-format
 msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select toolbar font"
-msgstr "Asboblar paneli şriftini tanlang"
+msgstr "Asboblar paneli şriftini tanlaş"
 
 #: ui/main.qml:186
-#, fuzzy, kde-format
-#| msgid "Menu:"
+#, kde-format
 msgctxt "@title:group Menu font"
 msgid "Menu:"
 msgstr "Menyu:"
 
 #: ui/main.qml:187
-#, fuzzy, kde-format
-#| msgid "Select menu font"
+#, kde-format
 msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select menu font"
-msgstr "Menyu şriftini tanlang"
+msgstr "Menyu şriftini tanlaş"
 
 #: ui/main.qml:198
-#, fuzzy, kde-format
-#| msgid "Window title:"
+#, kde-format
 msgctxt "@title:group Window title font"
 msgid "Window title:"
 msgstr "Oyna sarlavhasi:"
 
 #: ui/main.qml:199
-#, fuzzy, kde-format
-#| msgid "Select window title font"
+#, kde-format
 msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select window title font"
-msgstr "Oyna sarlavhasi şriftini tanlang"
+msgstr "Oyna sarlavhasi şriftini tanlaş"
 
 #: ui/main.qml:215
-#, fuzzy, kde-format
-#| msgid "&Adjust All Fonts…"
+#, kde-format
 msgctxt "@action:button opens dialog"
 msgid "&Adjust All Fonts…"
-msgstr "Barça şriftlarni &moslaştiriş…"
+msgstr "&Barça şriftlarni moslaş…"
 
 #: ui/main.qml:231
-#, fuzzy, kde-format
-#| msgid "Anti-Aliasing:"
+#, kde-format
 msgctxt "@title:group"
 msgid "Anti-Aliasing:"
-msgstr "Tekislaş (Anti-aliasing):"
+msgstr "Silliqlaş:"
 
 #: ui/main.qml:236
-#, fuzzy, kde-format
-#| msgid "Enable"
+#, kde-format
 msgctxt "@option:check completes Anti-Aliasing: …"
 msgid "Enable"
 msgstr "Yoqiş"
@@ -308,27 +289,24 @@ msgstr ""
 "holda qoldirişingiz tavsiya etiladi."
 
 #: ui/main.qml:258
-#, fuzzy, kde-format
-#| msgid "Exclude range from anti-aliasing"
+#, kde-format
 msgctxt ""
 "@option:check followed by spinboxes; Exclude from x pt to y pt (from anti-"
 "aliasing)"
 msgid "Exclude range from"
-msgstr "Bu ölçamlar oraliğida tekislaşni qöllamaslik"
+msgstr "Çiqarib taşlanadigan oraliq:"
 
 #: ui/main.qml:272 ui/main.qml:297
-#, fuzzy, kde-format
-#| msgid "%1 pt"
+#, kde-format
 msgctxt "@label:valuesuffix, font point size"
 msgid "%1 pt"
 msgstr "%1 pt"
 
 #: ui/main.qml:287
-#, fuzzy, kde-format
-#| msgid "to"
+#, kde-format
 msgctxt "@label:spinbox, part of Exclude from … to …"
 msgid "to"
-msgstr "dan"
+msgstr "gaça"
 
 #: ui/main.qml:314
 #, kde-format

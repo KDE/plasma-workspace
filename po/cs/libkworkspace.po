@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: libkworkspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 09:56+0000\n"
-"PO-Revision-Date: 2021-06-02 16:27+0200\n"
-"Last-Translator: Vit Pelcak <vit@pelcak.org>\n"
+"PO-Revision-Date: 2026-12-04 02:10+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
@@ -57,7 +57,7 @@ msgstr "%1 (%2)"
 #, kde-format
 msgctxt "@info:status %1 is an application name"
 msgid "%1 is currently blocking shutdown."
-msgstr ""
+msgstr "%1 právě brání vypnutí."
 
 #: sessionmanagement.cpp:159
 #, kde-format
@@ -65,12 +65,10 @@ msgctxt ""
 "@info:status %1 is an application name, %2 is the reason it gives for "
 "blocking shutdown"
 msgid "%1 is currently blocking shutdown: %2"
-msgstr ""
+msgstr "%1 právě brání vypnutí: %2"
 
 #: sessionmanagement.cpp:170
-#, fuzzy, kde-format
-#| msgctxt "user: session type"
-#| msgid "%1: %2"
+#, kde-format
 msgctxt ""
 "@item %1 is an application name, %2 is the reason it gives for blocking "
 "shutdown"
@@ -85,3 +83,5 @@ msgid ""
 "The following applications are currently blocking shutdown:\n"
 "%1"
 msgstr ""
+"Vypnutí systému v současné době blokují následující aplikace:\n"
+"%1"

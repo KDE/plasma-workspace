@@ -229,7 +229,7 @@ msgstr "Sakrovçi"
 msgctxt ""
 "@option:radio a spinning busy indicator graphic from the pointer theme"
 msgid "Busy spinner"
-msgstr ""
+msgstr "Bandlik aylanma indikatori"
 
 #: ui/LaunchFeedbackDialog.qml:109
 #, kde-format

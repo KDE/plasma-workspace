@@ -32,19 +32,19 @@ msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Restart"
-msgstr ""
+msgstr "Qayta işga tuşirib bölmaydi"
 
 #: ../startkde/plasma-shutdown/shutdown.cpp:120
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Shut Down"
-msgstr ""
+msgstr "Öçirib bölmaydi"
 
 #: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@info:status"
 msgid "An unknown application is currently preventing it."
-msgstr ""
+msgstr "Hozirda nomaʼlum ilova bunga tösqinlik qilmoqda."
 
 #: logout.cpp:260
 #, kde-format
