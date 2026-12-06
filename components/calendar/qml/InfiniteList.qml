@@ -201,27 +201,35 @@ ListView {
 
     /*----------------------------------------------------- alternative models ---------------------------------------------------------------*/
 
+    component AlternativeViewCalendar: PlasmaCalendar.Calendar {
+        days: root.backend.days
+        weeks: root.backend.weeks
+        firstDayOfWeek: root.backend.firstDayOfWeek
+        today: root.backend.today
+
+        function goToPreviousView() {
+            const month = root.modulo(root.backend.month - 1, 12);
+            const year = month === 12 ? root.backend.year - 1 : root.backend.year;
+            goToYearAndMonth(year, month);
+        }
+
+        function goToNextView() {
+            const month = root.modulo(root.backend.month + 1, 12);
+            const year = month === 1 ? root.backend.year + 1 : root.backend.year;
+            goToYearAndMonth(year, month);
+        }
+    }
+
     Loader {
         id: previousAlternativeBackend
 
         active: root.viewType === InfiniteList.ViewType.DayView
         asynchronous: true
 
-        sourceComponent: PlasmaCalendar.Calendar {
-            days: root.backend.days
-            weeks: root.backend.weeks
-            firstDayOfWeek: root.backend.firstDayOfWeek
-            today: root.backend.today
-
-            function goToPreviousView() {
-               const month = root.modulo(root.backend.month - 1, 12);
-               const year = month === 12 ? root.backend.year - 1 : root.backend.year;
-               goToYearAndMonth(year, month);
-            }
-        }
+        sourceComponent: AlternativeViewCalendar { }
         onStatusChanged: {
             if (status === Loader.Ready) {
-                item.goToPreviousView();
+                (item as AlternativeViewCalendar).goToPreviousView();
             }
         }
     }
@@ -232,22 +240,11 @@ ListView {
         active: root.viewType === InfiniteList.ViewType.DayView
         asynchronous: true
 
-        sourceComponent: PlasmaCalendar.Calendar {
-            days: root.backend.days
-            weeks: root.backend.weeks
-            firstDayOfWeek: root.backend.firstDayOfWeek
-            today: root.backend.today
-
-            function goToNextView() {
-                const month = root.modulo(root.backend.month + 1, 12);
-                const year = month === 1 ? root.backend.year + 1 : root.backend.year;
-                goToYearAndMonth(year, month);
-            }
-        }
+        sourceComponent: AlternativeViewCalendar { }
         onStatusChanged: {
             if (status === Loader.Ready) {
                 // clear other model names
-                item.goToNextView();
+                (item as AlternativeViewCalendar).goToNextView();
             }
         }
     }
@@ -293,8 +290,8 @@ ListView {
         enabled: root.viewType === InfiniteList.ViewType.DayView
 
         function onMonthChanged() {
-            previousAlternativeBackend.item.goToPreviousView();
-            nextAlternativeBackend.item.goToNextView();
+            (previousAlternativeBackend.item as AlternativeViewCalendar).goToPreviousView();
+            (nextAlternativeBackend.item as AlternativeViewCalendar).goToNextView();
         }
     }
 

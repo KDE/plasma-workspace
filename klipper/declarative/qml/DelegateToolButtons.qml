@@ -24,7 +24,7 @@ GridLayout {
         Remove
     }
 
-    required property PlasmaComponents3.ItemDelegate menuItem
+    required property ClipboardItemDelegate menuItem
     required property bool shouldUseOverflowButton
 
     // Constants for item types (from HistoryItemType enum in historyitem.h)
