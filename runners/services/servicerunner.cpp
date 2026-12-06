@@ -324,6 +324,7 @@ private:
         const auto weightedCards = {
             WeightedScoreCard{.cards = makeScores(name, queryList), .weight = 100.0},
             WeightedScoreCard{.cards = makeScores(service->untranslatedName(), queryList), .weight = 75.0},
+            WeightedScoreCard{.cards = makeScores(service->exec(), queryList), .weight = 75.0},
             WeightedScoreCard{.cards = makeScores(service->genericName(), queryList), .weight = 50.0},
             WeightedScoreCard{.cards = makeScoreFromList(queryList, service->keywords()), .weight = 25.0},
         };

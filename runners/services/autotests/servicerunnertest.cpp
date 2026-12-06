@@ -45,6 +45,7 @@ private Q_SLOTS:
     void cleanupTestCase();
 
     void testExecutableExactMatch();
+    void testExecField();
     void testKonsoleVsYakuakeComment();
     void testSystemSettings();
     void testSystemSettings2();
@@ -105,6 +106,14 @@ void ServiceRunnerTest::testExecutableExactMatch()
     const auto matches = launchQuery(QStringLiteral("Virtual Machine Manager ServiceRunnerTest")); // virt-manager.desktop
     QVERIFY(std::any_of(matches.cbegin(), matches.cend(), [](const KRunner::QueryMatch &match) {
         return match.text() == QLatin1String("Virtual Machine Manager ServiceRunnerTest") && match.relevance() >= 1;
+    }));
+}
+
+void ServiceRunnerTest::testExecField()
+{
+    const auto matches = launchQuery(u"virt-manager"_s);
+    QVERIFY(std::any_of(matches.cbegin(), matches.cend(), [](const KRunner::QueryMatch &match) {
+        return match.text() == QLatin1String("Virtual Machine Manager ServiceRunnerTest");
     }));
 }
 
