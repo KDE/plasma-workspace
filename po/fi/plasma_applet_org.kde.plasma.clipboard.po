@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-14 00:50+0000\n"
-"PO-Revision-Date: 2026-08-24 19:29+0300\n"
+"PO-Revision-Date: 2026-11-05 11:09+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -29,12 +29,10 @@ msgid "Clipboard is empty"
 msgstr "Leikepöytä on tyhjä"
 
 #: qml/main.qml:44
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "The clipboard currently holds sensitive data"
+#, kde-format
 msgctxt "@info"
 msgid "The clipboard and the selection currently hold sensitive data"
-msgstr "Leikepöydällä on arkaluontoista tietoa"
+msgstr "Leikepöydällä ja valinnassa on paraikaa arkaluontoista tietoa"
 
 #: qml/main.qml:46
 #, kde-format
@@ -43,12 +41,10 @@ msgid "The clipboard currently holds sensitive data"
 msgstr "Leikepöydällä on arkaluontoista tietoa"
 
 #: qml/main.qml:48
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "The clipboard currently holds sensitive data"
+#, kde-format
 msgctxt "@info"
 msgid "The selection currently holds sensitive data"
-msgstr "Leikepöydällä on arkaluontoista tietoa"
+msgstr "Valinnassa on paraikaa arkaluontoista tietoa"
 
 #: qml/main.qml:85
 #, kde-format

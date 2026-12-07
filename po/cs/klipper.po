@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2026-11-02 01:47+0100\n"
+"PO-Revision-Date: 2026-12-06 23:43+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: configdialog.cpp:86
 #, kde-format
@@ -318,7 +318,7 @@ msgstr "Rozvinout"
 #: declarative/qml/ClipboardMenu.qml:297
 #, kde-format
 msgid "Clear History"
-msgstr "Vyprázdnit historii"
+msgstr "Vymazat historii"
 
 #: declarative/qml/ClipboardMenu.qml:316
 #, kde-format

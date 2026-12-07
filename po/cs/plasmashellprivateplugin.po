@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:10+0000\n"
-"PO-Revision-Date: 2026-11-11 12:28+0100\n"
+"PO-Revision-Date: 2026-12-07 00:41+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -457,7 +457,7 @@ msgstr "Chyba instalace"
 #, kde-format
 msgctxt "@info:credit"
 msgid "© OpenStreetMap contributors"
-msgstr ""
+msgstr "© Přispěvatelé OpenStreetMap"
 
 #: timezoneselector/TimeZoneMapView.qml:230
 #, kde-format

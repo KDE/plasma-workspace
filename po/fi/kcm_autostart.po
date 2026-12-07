@@ -3,7 +3,7 @@
 # This file is distributed under the same license as the PACKAGE package.
 # Teemu Rytilahti <tpr@d5k.net>, 2008.
 # Teemu Rytilahti <teemu.rytilahti@kde-fi.org>, 2008.
-# SPDX-FileCopyrightText: 2011, 2017, 2020, 2021, 2022, 2023, 2024, 2025, 2026 Tommi Nieminen <translator@legisign.org>
+# SPDX-FileCopyrightText: 2011, 2017, 2020-2026 Tommi Nieminen <translator@legisign.org>
 # Lasse Liehu <lasse.liehu@gmail.com>, 2012, 2013, 2014, 2015.
 #
 # KDE Finnish translation sprint participants:
@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kcm_autostart\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-30 00:56+0000\n"
-"PO-Revision-Date: 2026-08-24 19:36+0300\n"
+"PO-Revision-Date: 2026-11-27 22:57+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.04.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: autostartmodel.cpp:378
 #, kde-format
@@ -236,7 +236,7 @@ msgstr "Ei automaattisesti käynnistyviksi asetettuja kohteita"
 #, kde-kuit-format
 msgctxt "@info 'some' refers to autostart items"
 msgid "Click the <interface>Add New</interface> button to add some"
-msgstr "Niitä voi lisätä napsauttamalla alta <interface>Lisää uusi</interface>"
+msgstr "Lisää niitä napsauttamalla <interface>Lisää uusi</interface>"
 
 #: ui/main.qml:232
 #, kde-format

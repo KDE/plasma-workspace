@@ -299,7 +299,9 @@ msgid "abcdefghijklmnopqrstuvwxyz"
 msgstr "abcdefghijklmnopqrstuvwxyzåäö"
 
 #: lib/FcEngine.cpp:1107
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Numbers and characters"
+#| msgid "0123456789.:,;(*!?'/\\\")£$€%^&-+@~#<>{}[]"
 msgctxt "Numbers and characters"
 msgid "0123456789.:,;(*!?'/\\\")£$€%^&-+@~#<>{}[]"
 msgstr "0123456789.:,;(*!?'’/\\\"”)£$€%^&-+@~#<·>{–}[—]…"

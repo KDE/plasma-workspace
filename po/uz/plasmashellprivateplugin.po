@@ -2,7 +2,7 @@
 # Copyright (C) 2026 KDE Community
 # This file is distributed under the same license as the package.
 #
-# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasmashellprivateplugin\n"
@@ -451,7 +451,7 @@ msgstr "Örnatişda xatolik"
 #, kde-format
 msgctxt "@info:credit"
 msgid "© OpenStreetMap contributors"
-msgstr ""
+msgstr "© OpenStreetMap hissa qöşuvçilari"
 
 #: timezoneselector/TimeZoneMapView.qml:230
 #, kde-format
