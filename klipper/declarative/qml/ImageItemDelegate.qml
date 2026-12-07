@@ -33,6 +33,7 @@ ClipboardItemDelegate {
             // right in RTL
             anchors.left: parent.left
 
+            asynchronous: true
             cache: false
             source: menuItem.decoration
             sourceSize.height: Math.min(menuItem.imageSize.height, Kirigami.Units.gridUnit * 4 + Kirigami.Units.smallSpacing * 2)
