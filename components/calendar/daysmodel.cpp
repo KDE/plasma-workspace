@@ -118,6 +118,8 @@ QVariant DaysModel::data(const QModelIndex &index, int role) const
             return currentData.yearNumber;
         case DayLabel:
             return QLocale::system().toString(currentData.dayNumber);
+        case EventColor:
+            return QString();
         default:
             break;
         }
