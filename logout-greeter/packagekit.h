@@ -13,7 +13,7 @@ class PackageKit : public QObject
     Q_OBJECT
     QML_ELEMENT
     QML_SINGLETON
-    Q_PROPERTY(bool softwareUpdatePending READ softwareUpdatePending NOTIFY softwareUpdatePendingChanged)
+    Q_PROPERTY(bool softwareUpdatePending READ softwareUpdatePending NOTIFY softwareUpdatePendingChanged FINAL)
 
 public:
     explicit PackageKit(QObject *parent = nullptr);

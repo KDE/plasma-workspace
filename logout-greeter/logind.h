@@ -16,10 +16,10 @@ class Logind : public QObject
     Q_OBJECT
     QML_ELEMENT
     QML_SINGLETON
-    Q_PROPERTY(bool rebootToFirmwareSetup READ rebootToFirmwareSetup NOTIFY rebootToFirmwareSetupChanged)
-    Q_PROPERTY(bool isUefi READ isUefi NOTIFY isUefiChanged)
-    Q_PROPERTY(bool rebootToBootLoaderMenu READ rebootToBootLoaderMenu NOTIFY rebootToBootLoaderMenuChanged)
-    Q_PROPERTY(QString rebootToBootLoaderEntry READ rebootToBootLoaderEntry NOTIFY rebootToBootLoaderEntryChanged)
+    Q_PROPERTY(bool rebootToFirmwareSetup READ rebootToFirmwareSetup NOTIFY rebootToFirmwareSetupChanged FINAL)
+    Q_PROPERTY(bool isUefi READ isUefi NOTIFY isUefiChanged FINAL)
+    Q_PROPERTY(bool rebootToBootLoaderMenu READ rebootToBootLoaderMenu NOTIFY rebootToBootLoaderMenuChanged FINAL)
+    Q_PROPERTY(QString rebootToBootLoaderEntry READ rebootToBootLoaderEntry NOTIFY rebootToBootLoaderEntryChanged FINAL)
 
 public:
     explicit Logind(QObject *parent = nullptr);
