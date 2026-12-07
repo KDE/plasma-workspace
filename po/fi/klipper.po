@@ -20,7 +20,7 @@ msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 03:08+0000\n"
-"PO-Revision-Date: 2026-10-06 10:17+0300\n"
+"PO-Revision-Date: 2026-11-05 11:08+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -636,12 +636,10 @@ msgid "Remove Starred Item"
 msgstr "Poista tähdykällinen kohde"
 
 #: klipper.cpp:73
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu Toggle automatic action"
-#| msgid "Automatic Action Popup Menu"
+#, kde-format
 msgctxt "@action:inmenu Toggle automatic action"
 msgid "Toggle Automatic Popping Up of Action Menu"
-msgstr "Automaattinen toimintoponnahdusvalikko"
+msgstr "Näytä tai piilota automaattinen toimintoponnahdusvalikko"
 
 #: klipper.cpp:92
 #, kde-format
