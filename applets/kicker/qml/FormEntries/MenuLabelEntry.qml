@@ -40,5 +40,10 @@ Kirigami.FormEntry {
             }
         }
     }
+    trailingItems: [
+        Kirigami.ContextualHelpButton {
+            toolTipText: i18ndc("libkicker", "@info:usagetip", "You can use basic html markup, like <tt>&&lt;b&&gt;</tt> to make text <b>bold</b>. To use an actual &&lt; character, type <tt>&&amp;lt;</tt>")
+        }
+    ]
     subtitle: enabled ? "" : i18ndc("libkicker", "@info", "A text label cannot be set when the Panel is vertical.")
 }
