@@ -451,6 +451,20 @@ QVariant AbstractNotificationsModel::data(const QModelIndex &index, int role) co
         return notification.dismissed();
     case Notifications::DismissableRole:
         return notification.resident() && notification.timeout() == 0;
+
+    // job roles, not relevant here
+    case Notifications::JobStateRole:
+        return 0;
+    case Notifications::PercentageRole:
+        return 0;
+    case Notifications::JobErrorRole:
+        return 0;
+    case Notifications::SuspendableRole:
+        return false;
+    case Notifications::KillableRole:
+        return false;
+    case Notifications::JobDetailsRole:
+        return QString();
     }
 
     return {};
