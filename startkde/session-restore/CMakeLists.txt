@@ -1,8 +1,13 @@
 # SPDX-FileCopyrightText: 2023 David Edmundson <davidedmundson@kde.org>
 # SPDX-License-Identifier: BSD-2-Clause
 
-ecm_qt_declare_logging_category(shared_debug_SRCS HEADER debug.h IDENTIFIER FALLBACK_SESSION_RESTORE CATEGORY_NAME org.kde.plasma-fallback-session-restore)
-
+ecm_qt_declare_logging_category(shared_debug_SRCS
+    HEADER debug.h
+    IDENTIFIER FALLBACK_SESSION_RESTORE
+    CATEGORY_NAME org.kde.plasma-fallback-session-restore
+    DESCRIPTION "Fallback session save/restore"
+    EXPORT PLASMAWORKSPACE
+)
 
 add_executable(plasma-fallback-session-save
     save.cpp
