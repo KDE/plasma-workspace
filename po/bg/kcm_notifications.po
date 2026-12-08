@@ -28,32 +28,28 @@ msgid "Other Applications"
 msgstr "Други програми"
 
 #: ui/ApplicationConfiguration.qml:106
-#, fuzzy, kde-format
-#| msgid "Show popups"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show popups"
 msgstr "Показване на изскачащи прозорци"
 
 #: ui/ApplicationConfiguration.qml:120
-#, fuzzy, kde-format
-#| msgid "Show in do not disturb mode"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show in do not disturb mode"
-msgstr "Показване в режим \"не безпокойте\""
+msgstr "Показване в режим „Не безпокойте“"
 
 #: ui/ApplicationConfiguration.qml:133
-#, fuzzy, kde-format
-#| msgid "Show in history"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show in history"
 msgstr "Показване в историята"
 
 #: ui/ApplicationConfiguration.qml:145
-#, fuzzy, kde-format
-#| msgid "Show notification badges"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show notification badges"
-msgstr "Показване на значки на известия"
+msgstr "Показване на значки за известия"
 
 #: ui/ApplicationConfiguration.qml:184
 #, kde-format
@@ -62,16 +58,13 @@ msgid "Configure Events"
 msgstr "Конфигуриране на събития"
 
 #: ui/ApplicationConfiguration.qml:192
-#, fuzzy, kde-format
-#| msgid ""
-#| "This application does not support configuring notifications on a per-"
-#| "event basis"
+#, kde-format
 msgctxt "@info PlaceholderMessage if no events are registered"
 msgid ""
 "This application does not support configuring notifications on a per-event "
 "basis"
 msgstr ""
-"Това приложение не поддържа конфигуриране на известия въз основа на събитие."
+"Това приложение не поддържа конфигуриране на известия за отделни събития"
 
 #: ui/ApplicationConfiguration.qml:254
 #, kde-format
@@ -98,18 +91,16 @@ msgid "This notification will not play a sound"
 msgstr "Това известие няма да възпроизвежда звук"
 
 #: ui/ApplicationConfiguration.qml:310
-#, fuzzy, kde-format
-#| msgid "Show a message in a pop-up"
+#, kde-format
 msgctxt "option:check"
 msgid "Show a message in a pop-up"
 msgstr "Показване на съобщение в изскачащ прозорец"
 
 #: ui/ApplicationConfiguration.qml:319
-#, fuzzy, kde-format
-#| msgid "Play a sound"
+#, kde-format
 msgctxt "@option:check"
 msgid "Play a sound"
-msgstr "Изпълнение на звук"
+msgstr "Възпроизвеждане на звук"
 
 #: ui/ApplicationConfiguration.qml:330
 #, kde-format
@@ -124,11 +115,10 @@ msgid "Reset"
 msgstr "Възстановяване"
 
 #: ui/ApplicationConfiguration.qml:368
-#, fuzzy, kde-format
-#| msgid "Choose sound file"
+#, kde-format
 msgctxt "@action:button opens file dialog"
 msgid "Choose sound file…"
-msgstr "Избор на аудио файл"
+msgstr "Избор на аудио файл…"
 
 #: ui/main.qml:47
 #, kde-format
@@ -143,20 +133,15 @@ msgid "Configure for Applications…"
 msgstr "Конфигуриране на приложения…"
 
 #: ui/main.qml:96
-#, fuzzy, kde-format
-#| msgid ""
-#| "Could not find a 'Notifications' widget, which is required for displaying "
-#| "notifications. Make sure that it is enabled either in your System Tray or "
-#| "as a standalone widget."
+#, kde-format
 msgctxt "@info:usagetip Inline message"
 msgid ""
 "Could not find a 'Notifications' widget, which is required for displaying "
 "notifications. Make sure that it is enabled either in your System Tray or as "
 "a standalone widget."
 msgstr ""
-"Не може да се намери уиджет \"Известия\", необходим за показване на "
-"известия. Уверете се, че е активиран в системната област или като "
-"самостоятелен уиджет."
+"Не може да се намери уиджет „Известия“, необходим за показване на известия. "
+"Проверка дали е активиран в системната област или като самостоятелен уиджет."
 
 #: ui/main.qml:107
 #, kde-format
@@ -165,8 +150,7 @@ msgid "Notifications are currently provided by '%1 %2' instead of Plasma."
 msgstr "Понастоящем известията се предоставят от \"%1 %2\" вместо от Plasma."
 
 #: ui/main.qml:112
-#, fuzzy, kde-format
-#| msgid "Notifications are currently not provided by Plasma."
+#, kde-format
 msgctxt ""
 "@info:status InlineMessage another notification provider is running but we "
 "don't have info which one"
@@ -218,36 +202,31 @@ msgid "Visibility conditions"
 msgstr "Условия за видимост"
 
 #: ui/main.qml:181
-#, fuzzy, kde-format
-#| msgid "Critical notifications:"
+#, kde-format
 msgctxt "@option:check prefix, completes … Show in Do Not Disturb mode"
 msgid "Critical notifications:"
 msgstr "Критични известия:"
 
 #: ui/main.qml:183
-#, fuzzy, kde-format
-#| msgid "Show in Do Not Disturb mode"
+#, kde-format
 msgctxt "@option:check for Critical notifications"
 msgid "Show in Do Not Disturb mode"
-msgstr "Показване в режим \"не безпокойте\""
+msgstr "Показване в режим „Не безпокойте“"
 
 #: ui/main.qml:195
-#, fuzzy, kde-format
-#| msgid "Low priority notifications:"
+#, kde-format
 msgctxt "@title:group"
 msgid "Low priority notifications:"
 msgstr "Известия с нисък приоритет:"
 
 #: ui/main.qml:197
-#, fuzzy, kde-format
-#| msgid "Show popup"
+#, kde-format
 msgctxt "option:check for low priority notifications"
 msgid "Show popup"
 msgstr "Показване на изскачащ прозорец"
 
 #: ui/main.qml:210
-#, fuzzy, kde-format
-#| msgid "Show in history"
+#, kde-format
 msgctxt "option:check for low priority notifications"
 msgid "Show in history"
 msgstr "Показване в историята"
@@ -303,39 +282,32 @@ msgid "Additional feedback"
 msgstr "Допълнителна обратна връзка"
 
 #: ui/main.qml:323
-#, fuzzy, kde-format
-#| msgid "Application progress:"
+#, kde-format
 msgctxt "@title:group:"
 msgid "Application progress:"
 msgstr "Прогрес на приложението:"
 
 #: ui/main.qml:326
-#, fuzzy, kde-format
-#| msgctxt "Show application jobs in notification widget"
-#| msgid "Show in notifications"
+#, kde-format
 msgctxt "@option:check Show application jobs in notification widget"
 msgid "Show in notifications"
 msgstr "Показване в известията"
 
 #: ui/main.qml:340
-#, fuzzy, kde-format
-#| msgctxt "Keep application job popup open for entire duration of job"
-#| msgid "Keep popup open during progress"
+#, kde-format
 msgctxt ""
 "@option:check Keep application job popup open for entire duration of job"
 msgid "Keep popup open during progress"
-msgstr "Задържане на изскачащото меню отворено по време на прогрес"
+msgstr "Задържане на изскачащия прозорец отворен по време на прогреса"
 
 #: ui/main.qml:352
-#, fuzzy, kde-format
-#| msgid "Notification badges:"
+#, kde-format
 msgctxt "@option:check prefix, completes …Show in task manager"
 msgid "Notification badges:"
-msgstr "Значки на известия:"
+msgstr "Значки за известия:"
 
 #: ui/main.qml:354
-#, fuzzy, kde-format
-#| msgid "Show in task manager"
+#, kde-format
 msgctxt "@option:check completes Notification badges: …"
 msgid "Show in task manager"
 msgstr "Показване в диспечера на задачите"

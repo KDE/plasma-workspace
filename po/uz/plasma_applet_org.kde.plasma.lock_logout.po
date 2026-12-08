@@ -101,7 +101,7 @@ msgstr "Kutiş rejimi (tezkor xotirada töxtatib turiş)"
 #: data.js:54
 #, kde-format
 msgid "Hibernate"
-msgstr "Gipenatsiya"
+msgstr "Gibernatsiya"
 
 #: data.js:55
 #, kde-format

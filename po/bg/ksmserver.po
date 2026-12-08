@@ -3,21 +3,21 @@
 #
 # Zlatko Popov <zlatkopopov@fsa-bg.org>, 2006, 2007, 2008.
 # Yasen Pramatarov <yasen@lindeas.com>, 2009, 2011.
-# SPDX-FileCopyrightText: 2022, 2023, 2024 Mincho Kondarev <mkondarev@yahoo.de>
+# SPDX-FileCopyrightText: 2022-2024, 2026 Mincho Kondarev <mkondarev@yahoo.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2024-11-10 20:12+0100\n"
+"PO-Revision-Date: 2026-12-06 14:44+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.11.70\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -33,19 +33,19 @@ msgstr "mkondarev@yahoo.de"
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Restart"
-msgstr ""
+msgstr "Невъзможно е рестартирането"
 
 #: ../startkde/plasma-shutdown/shutdown.cpp:120
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Shut Down"
-msgstr ""
+msgstr "Невъзможно е изключване"
 
 #: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@info:status"
 msgid "An unknown application is currently preventing it."
-msgstr ""
+msgstr "Неизвестно приложение в момента го предотвратява."
 
 #: logout.cpp:260
 #, kde-format

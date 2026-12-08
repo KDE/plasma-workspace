@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2026-10-19 11:33+0300\n"
+"PO-Revision-Date: 2026-11-29 14:59+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
@@ -138,6 +138,10 @@ msgid ""
 "<interface>Offer applications for copied links and files</interface> setting "
 "or enable at least one action to make settings on this page have any effect."
 msgstr ""
+"Για να ισχύσουν οι ρυθμίσεις αυτής της σελίδας, μεταβείτε στη σελίδα "
+"<interface>Διαμόρφωση ενεργειών</interface> και ενεργοποιήστε τη ρύθμιση "
+"<interface>Πρόταση εφαρμογών για συνδέσμους και αρχεία που αντιγράφηκαν</"
+"interface> ή τουλάχιστον μία ενέργεια."
 
 #: configdialog.cpp:194
 #, kde-format
@@ -145,14 +149,7 @@ msgid "Show action popup menu:"
 msgstr "Εμφάνιση αναδυόμενου μενού ενεργειών:"
 
 #: configdialog.cpp:211
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "When text that matches an action pattern is selected or is chosen from "
-#| "the clipboard history, automatically show the popup menu with applicable "
-#| "actions. If the automatic menu is turned off here, or it is not shown for "
-#| "an excluded window, then it can be shown by using the <shortcut>%1</"
-#| "shortcut> key shortcut."
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "When text that matches an action pattern is copied, selected or chosen from "
@@ -162,11 +159,13 @@ msgid ""
 "shortcut> key shortcut or with a button for each matching entry in the "
 "history."
 msgstr ""
-"Όταν επιλέγεται κείμενο που ταιριάζει με ένα μοτίβο ενέργειας ή επιλέγεται "
-"από το ιστορικό του πρόχειρου, εμφανίζεται αυτόματα το αναδυόμενο μενού με "
-"τις κατάλληλες ενέργειες. Εάν το αυτόματο μενού είναι απενεργοποιημένο εδώ ή "
-"δεν εμφανίζεται για ένα αποκλεισμένο παράθυρο, τότε μπορεί να εμφανιστεί με "
-"τη χρήση της συντόμευσης πλήκτρου <shortcut>%1</shortcut>."
+"Όταν αντιγράφετε ή επιλέγετε κείμενο που ταιριάζει με το μοτίβο μιας "
+"ενέργειας, ή το επιλέγετε από το ιστορικό του προχείρου, εμφανίζεται "
+"αυτόματα ένα αναδυόμενο μενού με τις διαθέσιμες ενέργειες. Για αρχεία, το "
+"μενού εμφανίζεται μόνο όταν τα αντιγράφετε ή τα επιλέγετε από το ιστορικό."
+"<nl/><nl/>Μπορείτε επίσης να ανοίξετε το μενού με τη συντόμευση <shortcut>"
+"%1</shortcut> ή με το κουμπί που εμφανίζεται δίπλα σε κάθε αντίστοιχη "
+"εγγραφή του ιστορικού."
 
 #: configdialog.cpp:228
 #, kde-format
@@ -200,16 +199,14 @@ msgid "Description"
 msgstr "Περιγραφή"
 
 #: configdialog.cpp:276
-#, fuzzy, kde-format
-#| msgid "Add Action..."
+#, kde-format
 msgid "Add Action…"
-msgstr "Προσθήκη ενέργειας..."
+msgstr "Προσθήκη ενέργειας…"
 
 #: configdialog.cpp:280
-#, fuzzy, kde-format
-#| msgid "Edit Action..."
+#, kde-format
 msgid "Edit Action…"
-msgstr "Επεξεργασία ενέργειας..."
+msgstr "Επεξεργασία ενέργειας…"
 
 #: configdialog.cpp:285
 #, kde-format
@@ -334,11 +331,9 @@ msgid "Clear History"
 msgstr "Εκκαθάριση ιστορικού"
 
 #: declarative/qml/ClipboardMenu.qml:316
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "&Configure Klipper…"
+#, kde-format
 msgid "Configure Clipboard…"
-msgstr "&Διαμόρφωση Klipper…"
+msgstr "Διαμόρφωση προχείρου…"
 
 #: declarative/qml/ClipboardMenu.qml:367
 #, kde-format
@@ -555,16 +550,14 @@ msgstr ""
 "χειροκίνητα με τη συντόμευση πλήκτρων <shortcut>%1</shortcut>."
 
 #: editactiondialog.cpp:269
-#, fuzzy, kde-format
-#| msgid "Add Command..."
+#, kde-format
 msgid "Add Command…"
-msgstr "Προσθήκη εντολής..."
+msgstr "Προσθήκη εντολής…"
 
 #: editactiondialog.cpp:274
-#, fuzzy, kde-format
-#| msgid "Edit Command..."
+#, kde-format
 msgid "Edit Command…"
-msgstr "Επεξεργασία εντολής..."
+msgstr "Επεξεργασία εντολής…"
 
 #: editactiondialog.cpp:280
 #, kde-format
@@ -843,24 +836,19 @@ msgstr "Αποθήκευση εικόνων στο ιστορικό του πρ�
 #: klipper.kcfg:38
 #, kde-format
 msgid "When text or a file is copied"
-msgstr ""
+msgstr "Κατά την αντιγραφή κειμένου ή αρχείου"
 
 #. i18n: ectx: tooltip, entry (URLGrabberEnabled), group (General)
 #: klipper.kcfg:39
-#, fuzzy, kde-format
-#| msgid ""
-#| "Show the popup menu of applicable actions as soon as a selection is made."
+#, kde-format
 msgid "Show the popup menu as soon as text or file is copied."
-msgstr ""
-"Εμφάνιση του αναδυόμενου μενού των εφαρμοζόμενων ενεργειών μόλις γίνει μια "
-"επιλογή."
+msgstr "Εμφάνιση του αναδυόμενου μενού μόλις αντιγραφεί κείμενο ή αρχείο."
 
 #. i18n: ectx: label, entry (ActionOnSelection), group (General)
 #: klipper.kcfg:43
-#, fuzzy, kde-format
-#| msgid "Non-text selection:"
+#, kde-format
 msgid "When text is selected"
-msgstr "Επιλογή μη κειμένου:"
+msgstr "Κατά την επιλογή κειμένου"
 
 #. i18n: ectx: tooltip, entry (ActionOnSelection), group (General)
 #: klipper.kcfg:44
@@ -869,6 +857,8 @@ msgid ""
 "Show the popup menu as soon as text is selected, without waiting for it to "
 "be copied."
 msgstr ""
+"Εμφάνιση του αναδυόμενου μενού μόλις επιλεγεί κείμενο, χωρίς αναμονή για "
+"αντιγραφή."
 
 #. i18n: ectx: label, entry (TimeoutForActionPopups), group (General)
 #: klipper.kcfg:48
@@ -924,10 +914,9 @@ msgstr ""
 
 #. i18n: ectx: label, entry (ReplayActionInHistory), group (Actions)
 #: klipper.kcfg:74
-#, fuzzy, kde-format
-#| msgid "For an item chosen from history"
+#, kde-format
 msgid "When an item is chosen from history"
-msgstr "Για ένα αντικείμενο που επιλέγεται από το ιστορικό"
+msgstr "Κατά την επιλογή στοιχείου από το ιστορικό"
 
 #. i18n: ectx: tooltip, entry (ReplayActionInHistory), group (Actions)
 #: klipper.kcfg:76

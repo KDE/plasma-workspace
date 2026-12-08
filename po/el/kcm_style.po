@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: kcmstyle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2026-10-12 18:09+0300\n"
+"PO-Revision-Date: 2026-11-29 14:59+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
@@ -266,7 +266,7 @@ msgstr "Εμφάνιση εικονιδίων στα μενού"
 #: stylesettings.kcfg:25
 #, kde-format
 msgid "Colorize Adwaita apps"
-msgstr ""
+msgstr "Χρωματισμός εφαρμογών με θέμα Adwaita"
 
 #. i18n: ectx: label, entry (toolButtonStyle), group (Toolbar style)
 #: stylesettings.kcfg:31
@@ -345,6 +345,8 @@ msgid ""
 "This theme does not support GTK %1. Applications built with those versions "
 "will fall back to GTK defaults."
 msgstr ""
+"Αυτό το θέμα δεν υποστηρίζει το GTK %1. Οι εφαρμογές που χρησιμοποιούν αυτές "
+"τις εκδόσεις θα εμφανίζονται με τις προεπιλογές του GTK."
 
 #: ui/GtkStylePage.qml:51
 #, kde-format
@@ -369,7 +371,7 @@ msgstr "Θέμα GTK:"
 #, kde-format
 msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
 msgid "GTK %1"
-msgstr ""
+msgstr "GTK %1"
 
 #: ui/GtkStylePage.qml:111
 #, kde-format
@@ -385,10 +387,10 @@ msgid "Preview…"
 msgstr "Προεπισκόπηση…"
 
 #: ui/GtkStylePage.qml:132
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip for disabled preview button"
 msgid "Preview supports GTK4 themes only"
-msgstr ""
+msgstr "Η προεπισκόπηση υποστηρίζει μόνο θέματα GTK4"
 
 #: ui/GtkStylePage.qml:140
 #, kde-format
