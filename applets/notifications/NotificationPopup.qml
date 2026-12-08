@@ -20,6 +20,7 @@ NotificationsApplet.NotificationWindow {
 
     property int popupWidth
     property bool showPopupTimeout
+    required property real shadowExtent
 
     // Maximum width the popup can take to not break out of the screen geometry.
     readonly property int availableWidth: NotificationsApplet.Globals.screenRect.width - NotificationsApplet.Globals.popupEdgeDistance * 2 - leftPadding - rightPadding
@@ -194,6 +195,8 @@ NotificationsApplet.NotificationWindow {
 
             contentItem: Delegates.DelegatePopup {
                 id: notificationItem
+
+                shadowExtent: notificationPopup.shadowExtent
 
                 Layout.preferredHeight: implicitHeight // Why is this necessary?
 

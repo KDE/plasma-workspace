@@ -22,6 +22,8 @@ import "../components" as Components
 BaseDelegate {
     id: delegateRoot
 
+    required property real shadowExtent
+
     Layout.preferredWidth: (footerLoader.item as Item)?.implicitWidth ?? -1
 
     body: bodyLabel
@@ -36,9 +38,11 @@ BaseDelegate {
     PlasmaExtras.PlasmoidHeading {
         id: heading
         topInset: 0
+        // Keep the button shadow inside the heading background.
+        bottomPadding: delegateRoot.modelInterface.closable || delegateRoot.modelInterface.configurable || delegateRoot.modelInterface.dismissable
+            ? delegateRoot.shadowExtent : 0
         Layout.fillWidth: true
         Layout.columnSpan: delegateRoot.__firstColumn + 2
-        bottomPadding: 0
         // We want the close button borders to touch popup borders
         leftPadding: Layout.mirrored ? -delegateRoot.modelInterface.popupLeftPadding : 0
         rightPadding: Layout.mirrored ? 0 : -delegateRoot.modelInterface.popupRightPadding

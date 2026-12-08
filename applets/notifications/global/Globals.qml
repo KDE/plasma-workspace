@@ -13,6 +13,7 @@ import QtQml
 import org.kde.plasma.core as PlasmaCore
 import org.kde.plasma.clock
 import org.kde.kirigami as Kirigami
+import org.kde.ksvg as KSvg
 
 import org.kde.notificationmanager as NotificationManager
 import org.kde.taskmanager as TaskManager
@@ -479,6 +480,16 @@ QtObject {
         }
     }
 
+    readonly property KSvg.FrameSvgItem buttonMetrics: KSvg.FrameSvgItem {
+        id: buttonMetrics
+
+        visible: false
+        imagePath: "widgets/button"
+        // Flat buttons draw an external shadow only with the fallback hover background.
+        prefix: ["toolbutton-hover", "shadow"]
+        readonly property real shadowExtent: usedPrefix === "shadow" ? margins.bottom : 0
+    }
+
     property Instantiator popupInstantiator: Instantiator {
         model: globals.popupNotificationsModel
         delegate: NotificationPopup {
@@ -529,6 +540,7 @@ QtObject {
 
             popupWidth: globals.popupWidth
             showPopupTimeout: globals.notificationSettings.showPopupTimeout
+            shadowExtent: buttonMetrics.shadowExtent
 
             isCritical: urgency === NotificationManager.Notifications.CriticalUrgency || (urgency === NotificationManager.Notifications.NormalUrgency && !globals.notificationSettings.inhibitNotificationsWhenFullscreen)
 
