@@ -408,7 +408,7 @@ bool handleEditApplicationAction(const QString &actionId, const KService::Ptr &s
 }
 
 #ifdef HAVE_APPSTREAMQT
-static QHash<QString, QString> appstreamComponents;
+static AppStream::Pool *appstreamPool = nullptr;
 
 void initAppstream()
 {
@@ -418,22 +418,13 @@ void initAppstream()
     }
     initialized = true;
 
-    auto pool = new AppStream::Pool(QCoreApplication::instance());
-    QObject::connect(pool, &AppStream::Pool::loadFinished, pool, [pool](const auto success) {
+    appstreamPool = new AppStream::Pool(QCoreApplication::instance());
+    QObject::connect(appstreamPool, &AppStream::Pool::loadFinished, appstreamPool, [](const auto success) {
         if (!success) {
-            qWarning() << "Failed to load AppStream metadata pool:" << pool->lastError();
-            return;
-        }
-
-        const auto components = pool->components().toList();
-        for (const auto &component : components) {
-            const auto desktopIds = component.launchable(AppStream::Launchable::KindDesktopId).entries();
-            for (const QString &desktopId : desktopIds) {
-                appstreamComponents.try_emplace(desktopId, component.id());
-            }
+            qWarning() << "Failed to load AppStream metadata pool:" << appstreamPool->lastError();
         }
     });
-    pool->loadAsync();
+    appstreamPool->loadAsync();
 }
 #else
 void initAppstream()
@@ -441,17 +432,12 @@ void initAppstream()
 }
 #endif
 
-#ifdef HAVE_APPSTREAMQT
-
-static QString appstreamComponentId(const KService::Ptr &service)
-{
-    return appstreamComponents.value(service->desktopEntryName() + QLatin1String(".desktop"));
-}
-#endif
-
 QVariantList appstreamActions(const KService::Ptr &service)
 {
 #ifdef HAVE_APPSTREAMQT
+    if (!appstreamPool) {
+        return {};
+    }
     const KService::Ptr appStreamHandler = KApplicationTrader::preferredService(QStringLiteral("x-scheme-handler/appstream"));
 
     // Don't show action if we can't find any app to handle appstream:// URLs.
@@ -459,7 +445,9 @@ QVariantList appstreamActions(const KService::Ptr &service)
         return {};
     }
 
-    if (appstreamComponentId(service).isEmpty()) {
+    const auto components =
+        appstreamPool->componentsByLaunchable(AppStream::Launchable::KindDesktopId, service->desktopEntryName() + QLatin1String(".desktop")).toList();
+    if (components.isEmpty()) {
         return {};
     }
 
@@ -478,11 +466,15 @@ bool handleAppstreamActions(const QString &actionId, const KService::Ptr &servic
         return false;
     }
 #ifdef HAVE_APPSTREAMQT
-    const auto componentId = appstreamComponentId(service);
-    if (componentId.isEmpty()) {
+    if (!appstreamPool) {
         return false;
     }
-    return QDesktopServices::openUrl(QUrl(QLatin1String("appstream://") + componentId));
+    const auto components =
+        appstreamPool->componentsByLaunchable(AppStream::Launchable::KindDesktopId, service->desktopEntryName() + QLatin1String(".desktop")).toList();
+    if (components.isEmpty()) {
+        return false;
+    }
+    return QDesktopServices::openUrl(QUrl(QLatin1String("appstream://") + components.first().id()));
 #else
     Q_UNUSED(service)
     return false;
