@@ -14,7 +14,9 @@ Item {
 
     property bool hasBattery
     property int percent
-    property bool pluggedIn
+    property bool charging
+    // Deprecated, use charging; kept so third-party lock screens still load
+    property alias pluggedIn: root.charging
     property string batteryType
     property bool isSomehowFullyCharged: false
     property bool active: false
@@ -62,7 +64,7 @@ Item {
                 name = "battery-000";
             }
 
-            if (root.pluggedIn) {
+            if (root.charging) {
                 name += "-charging";
             }
 

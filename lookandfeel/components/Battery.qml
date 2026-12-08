@@ -26,7 +26,8 @@ RowLayout {
     visible: batteryControl.hasInternalBatteries
 
     PW.BatteryIcon {
-        pluggedIn: batteryControl.pluggedIn
+        charging: batteryControl.pluggedIn
+            && (batteryControl.state === BatteryControlModel.Charging || batteryControl.state === BatteryControlModel.FullyCharged)
         hasBattery: batteryControl.hasCumulative
         percent: batteryControl.percent
 
