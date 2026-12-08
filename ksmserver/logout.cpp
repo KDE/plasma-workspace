@@ -430,5 +430,9 @@ void KSMServer::timeoutQuit()
 
 void KSMServer::resetLogout()
 {
+    if (state == Idle) {
+        return;
+    }
     state = Idle;
+    m_kwinInterface->setState(KWinSessionState::Normal);
 }
