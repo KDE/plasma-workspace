@@ -9,7 +9,6 @@
 #include <QObject>
 
 #include <KIconTheme>
-#include <KSharedDataCache>
 
 #include "iconssettings.h"
 
@@ -32,8 +31,6 @@ void IconsSettings::updateIconTheme()
 {
     if (m_themeDirty) {
         KIconTheme::reconfigure();
-
-        KSharedDataCache::deleteCache(QStringLiteral("icon-cache"));
 
         for (int i = 0; i < KIconLoader::LastGroup; i++) {
             KIconLoader::emitChange(KIconLoader::Group(i));
