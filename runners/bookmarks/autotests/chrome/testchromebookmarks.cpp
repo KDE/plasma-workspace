@@ -28,7 +28,7 @@ void TestChromeBookmarks::initTestCase()
 
 void TestChromeBookmarks::bookmarkFinderShouldFindEachProfileDirectory()
 {
-    FindChromeProfile findChrome(u"chromium"_s, m_configHome);
+    FindChromeProfile findChrome(QString(), u"chromium"_s, m_configHome);
     QString profileTemplate = m_configHome + u"/.config/%1/%2/Bookmarks";
 
     QList<Profile> profiles = findChrome.find();
@@ -39,7 +39,7 @@ void TestChromeBookmarks::bookmarkFinderShouldFindEachProfileDirectory()
 
 void TestChromeBookmarks::bookmarkFinderShouldReportNoProfilesOnErrors()
 {
-    FindChromeProfile findChrome(u"chromium"_s, u"./non-existent-directory"_s);
+    FindChromeProfile findChrome(QString(), u"chromium"_s, u"./non-existent-directory"_s);
     QList<Profile> profiles = findChrome.find();
     QCOMPARE(profiles.size(), 0);
 }

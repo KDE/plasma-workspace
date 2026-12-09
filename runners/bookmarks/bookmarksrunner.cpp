@@ -46,11 +46,14 @@ BookmarksRunner::BookmarksRunner(QObject *parent, const KPluginMetaData &metaDat
 
 void BookmarksRunner::prep()
 {
-    if (!m_browser || m_currentBrowserName != findBrowserName()) {
-        m_browser = findBrowser(findBrowserName());
+    const auto browserService = findBrowserService();
+    const QString browserId = browserService ? browserService->storageId() : QString();
+    if (!m_browser || m_currentBrowserId != browserId) {
+        m_browser = findBrowser(browserService);
         connect(this, &KRunner::AbstractRunner::teardown, this, [this]() {
             m_browser->teardown();
         });
+        m_currentBrowserId = browserId;
     }
     m_browser->prepare();
 }
@@ -68,10 +71,9 @@ void BookmarksRunner::match(KRunner::RunnerContext &context)
     }
 }
 
-QString BookmarksRunner::findBrowserName()
+KService::Ptr BookmarksRunner::findBrowserService()
 {
-    const auto service = KApplicationTrader::preferredService(QStringLiteral("x-scheme-handler/http"));
-    return service ? service->exec() : QString();
+    return KApplicationTrader::preferredService(QStringLiteral("x-scheme-handler/http"));
 }
 
 void BookmarksRunner::run(const KRunner::RunnerContext & /*context*/, const KRunner::QueryMatch &action)
@@ -103,28 +105,44 @@ void BookmarksRunner::run(const KRunner::RunnerContext & /*context*/, const KRun
     job->start();
 }
 
-static QString firefoxProfilesDirectory()
+static QString firefoxProfilesDirectory(const QString &appId)
 {
-    const QString homeDirectory = QDir::homePath() + QStringLiteral("/.mozilla/firefox");
-    if (QFileInfo::exists(homeDirectory + QStringLiteral("/profiles.ini"))) {
-        return homeDirectory;
+    const QString homeDir = QDir::homePath();
+    const QString nativeHome = homeDir + QStringLiteral("/.mozilla/firefox");
+    const QString nativeConfig = QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation) + QStringLiteral("/mozilla/firefox");
+
+    QStringList candidates;
+    candidates << nativeHome << nativeConfig;
+    if (!appId.isEmpty()) {
+        const QString flatpakBase = homeDir + QStringLiteral("/.var/app/") + appId;
+        candidates << flatpakBase + QStringLiteral("/.mozilla/firefox");
+        candidates << flatpakBase + QStringLiteral("/config/mozilla/firefox");
+    }
+
+    for (const QString &dir : candidates) {
+        if (QFileInfo::exists(dir + QStringLiteral("/profiles.ini"))) {
+            return dir;
+        }
     }
 
     // new path, fallback
-    return QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation) + QStringLiteral("/mozilla/firefox");
+    return nativeConfig;
 }
 
-std::unique_ptr<Browser> BookmarksRunner::findBrowser(const QString &browserName)
+std::unique_ptr<Browser> BookmarksRunner::findBrowser(const KService::Ptr &browserService)
 {
+    const QString browserName = browserService ? browserService->exec() : QString();
+    const QString browserAppId = browserService ? browserService->desktopEntryName() : QString();
+
     if (browserName.contains(QLatin1String("firefox"), Qt::CaseInsensitive) || browserName.contains(QLatin1String("iceweasel"), Qt::CaseInsensitive)) {
-        return std::make_unique<Firefox>(firefoxProfilesDirectory());
+        return std::make_unique<Firefox>(firefoxProfilesDirectory(browserAppId));
     } else if (browserName.contains(QLatin1String("opera"), Qt::CaseInsensitive)) {
         return std::make_unique<Opera>();
     } else if (browserName.contains(QLatin1String("chrome"), Qt::CaseInsensitive)) {
-        auto finder = std::make_unique<FindChromeProfile>(QStringLiteral("google-chrome"), QDir::homePath());
+        auto finder = std::make_unique<FindChromeProfile>(browserAppId, QStringLiteral("google-chrome"), QDir::homePath());
         return std::make_unique<Chrome>(std::move(finder));
     } else if (browserName.contains(QLatin1String("chromium"), Qt::CaseInsensitive)) {
-        auto finder = std::make_unique<FindChromeProfile>(QStringLiteral("chromium"), QDir::homePath());
+        auto finder = std::make_unique<FindChromeProfile>(browserAppId, QStringLiteral("chromium"), QDir::homePath());
         return std::make_unique<Chrome>(std::move(finder));
     } else if (browserName.contains(QLatin1String("falkon"), Qt::CaseInsensitive)) {
         return std::make_unique<Falkon>();

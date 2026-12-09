@@ -14,16 +14,26 @@
 #include <QJsonObject>
 #include <QVariantMap>
 
-FindChromeProfile::FindChromeProfile(const QString &applicationName, const QString &homeDirectory)
-    : m_applicationName(applicationName)
+FindChromeProfile::FindChromeProfile(const QString &applicationId, const QString &applicationName, const QString &homeDirectory)
+    : m_applicationId(applicationId)
+    , m_applicationName(applicationName)
     , m_homeDirectory(homeDirectory)
 {
 }
 
 QList<Profile> FindChromeProfile::find()
 {
-    QString configDirectory = QStringLiteral("%1/.config/%2").arg(m_homeDirectory, m_applicationName);
-    QString localStateFileName = QStringLiteral("%1/Local State").arg(configDirectory);
+    QList<Profile> profiles;
+    profiles << findProfilesIn(QStringLiteral("%1/.config/%2").arg(m_homeDirectory, m_applicationName));
+    if (!m_applicationId.isEmpty()) {
+        profiles << findProfilesIn(QStringLiteral("%1/.var/app/%2/config/%3").arg(m_homeDirectory, m_applicationId, m_applicationName));
+    }
+    return profiles;
+}
+
+QList<Profile> FindChromeProfile::findProfilesIn(const QString &configDirectory)
+{
+    const QString localStateFileName = QStringLiteral("%1/Local State").arg(configDirectory);
 
     QList<Profile> profiles;
 

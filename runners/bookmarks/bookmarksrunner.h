@@ -10,6 +10,8 @@
 #include <QMimeData>
 #include <krunner/abstractrunner.h>
 
+#include <KService>
+
 class Browser;
 
 /** This runner searches for bookmarks in browsers like Konqueror, Firefox and Opera */
@@ -27,13 +29,13 @@ private:
     /** @returns the browser to get the bookmarks from
      * @see Browser
      */
-    QString findBrowserName();
+    static KService::Ptr findBrowserService();
 
 private:
-    static std::unique_ptr<Browser> findBrowser(const QString &browserName);
+    static std::unique_ptr<Browser> findBrowser(const KService::Ptr &browserService);
 
     std::unique_ptr<Browser> m_browser;
-    QString m_currentBrowserName;
+    QString m_currentBrowserId;
 
 private Q_SLOTS:
     void prep();

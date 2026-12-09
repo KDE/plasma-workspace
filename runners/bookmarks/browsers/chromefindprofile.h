@@ -14,10 +14,12 @@
 class FindChromeProfile : public FindProfile
 {
 public:
-    explicit FindChromeProfile(const QString &applicationName, const QString &homeDirectory = QDir::homePath());
+    explicit FindChromeProfile(const QString &applicationId, const QString &applicationName, const QString &homeDirectory = QDir::homePath());
     QList<Profile> find() override;
 
 private:
+    QList<Profile> findProfilesIn(const QString &configDirectory);
+    QString const m_applicationId;
     QString const m_applicationName;
     QString const m_homeDirectory;
 };

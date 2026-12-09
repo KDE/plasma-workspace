@@ -11,6 +11,7 @@
 #include <KSharedConfig>
 #include <QDir>
 #include <QFile>
+#include <QFileInfo>
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QStandardPaths>
@@ -51,7 +52,13 @@ void Falkon::teardown()
 
 QString Falkon::getStartupProfileDir()
 {
-    const QString profilesIni = QStandardPaths::locate(QStandardPaths::ConfigLocation, QStringLiteral("/falkon/profiles/profiles.ini"));
+    QString profilesIni = QStandardPaths::locate(QStandardPaths::ConfigLocation, QStringLiteral("falkon/profiles/profiles.ini"));
+    if (profilesIni.isEmpty()) {
+        const QString flatpakProfilesIni = QDir::homePath() + QStringLiteral("/.var/app/org.kde.falkon/config/falkon/profiles/profiles.ini");
+        if (QFileInfo::exists(flatpakProfilesIni)) {
+            profilesIni = flatpakProfilesIni;
+        }
+    }
     const QString startupProfile = KSharedConfig::openConfig(profilesIni)->group(u"Profiles"_s).readEntry("startProfile", u"default"_s).remove(u'\"');
     return QFileInfo(profilesIni).dir().absoluteFilePath(startupProfile);
 }
