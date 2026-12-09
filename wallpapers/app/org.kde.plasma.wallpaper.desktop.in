@@ -1,0 +1,8 @@
+[Desktop Entry]
+Exec=@KDE_INSTALL_FULL_LIBEXECDIR/plasma-wallpaper
+Name=Plasma Wallpaper
+Type=Application
+StartupNotify=false
+OnlyShowIn=KDE;
+Icon=preferences-desktop-wallpaper
+NoDisplay=true

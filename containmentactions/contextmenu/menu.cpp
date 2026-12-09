@@ -8,6 +8,8 @@
 
 #include <QAction>
 #include <QCheckBox>
+#include <QDBusConnection>
+#include <QDBusPendingCallWatcher>
 #include <QDBusPendingReply>
 #include <QGuiApplication>
 #include <QVBoxLayout>
@@ -19,6 +21,7 @@
 #include <KNotificationJobUiDelegate>
 #include <KService>
 #include <KTerminalLauncherJob>
+#include <KWaylandExtras>
 #include <PlasmaActivities/Consumer>
 #include <QDebug>
 #include <QIcon>
@@ -105,6 +108,8 @@ void ContextMenu::restore(const KConfigGroup &config)
         m_actions.insert(it.key(), config.readEntry(it.key(), it.value()));
     }
 
+    maybeMonitorWallpaperActions();
+
     // everything below should only happen once, so check for it
     if (!m_runCommandAction) {
         m_runCommandAction = new QAction(i18nc("plasma_containmentactions_contextmenu", "Show KRunner"), this);
@@ -159,16 +164,15 @@ QList<QAction *> ContextMenu::contextualActions()
             actions << cont->contextualActions();
         }
         if (name == QLatin1String("_wallpaper")) {
-            if (!cont->wallpaperPlugin().isEmpty()) {
-                auto *wallpaperGraphicsObject = cont->property("wallpaperGraphicsObject").value<QObject *>();
-                if (wallpaperGraphicsObject) {
-                    auto l = wallpaperGraphicsObject->property("contextualActions").value<QQmlListProperty<QAction>>();
-                    int nActions = l.count(&l);
-                    for (int i = 0; i < nActions; ++i) {
-                        actions << l.at(&l, i);
-                    }
+            if (QString outputName = currentOutputName(); !outputName.isEmpty()) {
+                outputName.replace('-'_L1, '_'_L1);
+                const QString objectPath = u"/org/kde/plasma/wallpaper/views/%1"_s.arg(outputName);
+                if (m_wallpaperActionsObjectPath != objectPath) {
+                    setWallpaperActions(objectPath, m_wallpaperActionsByPath.value(objectPath));
                 }
             }
+
+            actions << m_wallpaperActions;
         } else if (QAction *a = action(name)) {
             // Bug 364292: show "Remove this Panel" option only when panelcontroller is opened
             if (name != QLatin1String("remove") || cont->isUserConfiguring()
@@ -265,7 +269,7 @@ void ContextMenu::startLogout()
     m_session->requestLogoutPrompt();
 }
 
-void ContextMenu::configureDisplays()
+QString ContextMenu::currentOutputName()
 {
     // HACK Get name of current screen...
     QString outputName;
@@ -273,11 +277,147 @@ void ContextMenu::configureDisplays()
     const auto screens = qGuiApp->screens();
     for (auto *screen : screens) {
         if (screen->geometry() == currentScreenGeometry) {
-            outputName = screen->name();
-            break;
+            return screen->name();
         }
     }
+    return {};
+}
 
+void ContextMenu::setWallpaperActions(const QString &objectPath, const QList<QVariantMap> &actions)
+{
+    qDeleteAll(m_wallpaperActions);
+    m_wallpaperActions.clear();
+    m_wallpaperActionsObjectPath = objectPath;
+
+    for (const QVariantMap &actionMap : actions) {
+        const QString actionId = actionMap.value(u"actionId"_s).toString();
+        auto *action = new QAction(actionMap.value(u"text"_s).toString(), this);
+        if (const QString iconName = actionMap.value(u"iconName"_s).toString(); !iconName.isEmpty()) {
+            action->setIcon(QIcon::fromTheme(iconName));
+        }
+        action->setToolTip(actionMap.value(u"toolTip"_s).toString());
+        QList<QKeySequence> shortcuts;
+        const QStringList shortcutStrings = actionMap.value(u"shortcuts"_s).toStringList();
+        for (const QString &shortcutString : shortcutStrings) {
+            shortcuts.append(QKeySequence::fromString(shortcutString, QKeySequence::PortableText));
+        }
+        action->setShortcuts(shortcuts);
+
+        connect(action, &QAction::triggered, this, [this, actionId, objectPath] {
+            KWaylandExtras::xdgActivationToken(nullptr, u"org.kde.plasma.wallpaper"_s).then(this, [actionId, objectPath](const QString &activationToken) {
+                QVariantMap platformData;
+                if (!activationToken.isEmpty()) {
+                    platformData.insert(u"activation-token"_s, activationToken);
+                }
+                QDBusMessage msg =
+                    QDBusMessage::createMethodCall(u"org.kde.plasma.wallpaper"_s, objectPath, u"org.kde.plasma.wallpaper.View"_s, u"TriggerContextualAction"_s);
+                msg.setArguments({actionId, platformData});
+                QDBusConnection::sessionBus().call(msg, QDBus::Block);
+            });
+        });
+        m_wallpaperActions << action;
+    }
+}
+
+void ContextMenu::onWallpaperPropertiesChanged(const QString &interfaceName,
+                                               const QVariantMap &changedProperties,
+                                               const QStringList &invalidatedProperties,
+                                               const QDBusMessage &message)
+{
+    Q_UNUSED(invalidatedProperties); // TODO?
+
+    if (!m_listeningForWallpaperActions || interfaceName != "org.kde.plasma.wallpaper.View"_L1 || !changedProperties.contains("ContextualActions"_L1)) {
+        return;
+    }
+
+    const auto actions = qdbus_cast<QList<QVariantMap>>(changedProperties.value(u"ContextualActions"_s));
+    const QString objectPath = message.path();
+    m_wallpaperActionsByPath.insert(objectPath, actions);
+
+    QString outputName = currentOutputName();
+    outputName.replace('-'_L1, '_'_L1);
+    const QString currentObjectPath = outputName.isEmpty() ? QString() : u"/org/kde/plasma/wallpaper/views/%1"_s.arg(outputName);
+    if (objectPath == currentObjectPath) {
+        setWallpaperActions(objectPath, actions);
+    }
+}
+
+void ContextMenu::maybeMonitorWallpaperActions()
+{
+    const bool enabled = m_actions.value(u"_wallpaper"_s);
+
+    if (!enabled) {
+        if (m_listeningForWallpaperActions) {
+            QDBusConnection::sessionBus().disconnect(u"org.kde.plasma.wallpaper"_s,
+                                                     QString(),
+                                                     u"org.freedesktop.DBus.Properties"_s,
+                                                     u"PropertiesChanged"_s,
+                                                     this,
+                                                     SLOT(onWallpaperPropertiesChanged(QString, QVariantMap, QStringList, QDBusMessage)));
+            m_listeningForWallpaperActions = false;
+        }
+        m_wallpaperActionsByPath.clear();
+        setWallpaperActions({}, {});
+        return;
+    }
+
+    if (m_listeningForWallpaperActions) {
+        return;
+    }
+
+    m_listeningForWallpaperActions = QDBusConnection::sessionBus().connect(u"org.kde.plasma.wallpaper"_s,
+                                                                           QString(),
+                                                                           u"org.freedesktop.DBus.Properties"_s,
+                                                                           u"PropertiesChanged"_s,
+                                                                           this,
+                                                                           SLOT(onWallpaperPropertiesChanged(QString, QVariantMap, QStringList, QDBusMessage)));
+    if (m_listeningForWallpaperActions) {
+        cacheCurrentWallpaperActions();
+    } else {
+        qWarning() << "Failed to listen for wallpaper contextual actions";
+    }
+}
+
+void ContextMenu::cacheCurrentWallpaperActions()
+{
+    if (QString outputName = currentOutputName(); !outputName.isEmpty()) {
+        outputName.replace('-'_L1, '_'_L1);
+        const QString objectPath = u"/org/kde/plasma/wallpaper/views/%1"_s.arg(outputName);
+        QDBusMessage msg = QDBusMessage::createMethodCall(u"org.kde.plasma.wallpaper"_s, objectPath, u"org.freedesktop.DBus.Properties"_s, u"Get"_s);
+        msg.setArguments({u"org.kde.plasma.wallpaper.View"_s, u"ContextualActions"_s});
+
+        auto *watcher = new QDBusPendingCallWatcher(QDBusConnection::sessionBus().asyncCall(msg), this);
+        connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, objectPath](QDBusPendingCallWatcher *watcher) {
+            const QDBusPendingReply<QDBusVariant> reply = *watcher;
+            watcher->deleteLater();
+
+            if (!m_listeningForWallpaperActions) {
+                return;
+            }
+            if (reply.isError()) {
+                qWarning() << "Failed to get wallpaper actions:" << reply.error().name() << reply.error().message();
+                return;
+            }
+
+            // A PropertiesChanged signal may have arrived while the initial Get was in flight.
+            if (!m_wallpaperActionsByPath.contains(objectPath)) {
+                const auto actions = qdbus_cast<QList<QVariantMap>>(reply.value().variant());
+                m_wallpaperActionsByPath.insert(objectPath, actions);
+
+                QString currentOutputName = this->currentOutputName();
+                currentOutputName.replace('-'_L1, '_'_L1);
+                const QString currentObjectPath = currentOutputName.isEmpty() ? QString() : u"/org/kde/plasma/wallpaper/views/%1"_s.arg(currentOutputName);
+                if (objectPath == currentObjectPath) {
+                    setWallpaperActions(objectPath, actions);
+                }
+            }
+        });
+    }
+}
+
+void ContextMenu::configureDisplays()
+{
+    const QString outputName = currentOutputName();
     QStringList args;
     args << QStringLiteral("kcm_kscreen");
     if (!outputName.isEmpty()) {
@@ -345,6 +485,7 @@ void ContextMenu::configurationAccepted()
             m_actions.insert(b->property("actionName").toString(), b->isChecked());
         }
     }
+    maybeMonitorWallpaperActions();
 }
 
 void ContextMenu::save(KConfigGroup &config)
