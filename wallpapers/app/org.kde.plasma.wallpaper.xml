@@ -1,0 +1,19 @@
+<!DOCTYPE node PUBLIC "-//freedesktop//DTD D-BUS Object Introspection 1.0//EN" "http://www.freedesktop.org/standards/dbus/1.0/introspect.dtd">
+<!--
+SPDX-License-Identifier: BSD-3-Clause
+SPDX-FileCopyrightText: 2026 Kai Uwe Broulik <kde@broulik.de>
+-->
+<node>
+  <interface name="org.kde.plasma.wallpaper">
+    <property name="AccentColor" type="u" access="read" direction="out"/>
+
+    <method name="ReloadConfiguration"/>
+
+    <!-- TODO should replace the sending random JS to plasmashell from WallpaperFileItemAction
+    but we need plasmashell to be aware that we've changed the config... right now config is
+    unidirectional shell->wallpaper -->
+    <!--<method name="SetWallpaperImage">
+      <arg name="url" type="s" direction="in"/>
+    </method>-->
+  </interface>
+</node>

@@ -9,8 +9,11 @@
 /* Define to 1 if you have libxcrypt with crypt_gensalt and the shadow package is linked against it */
 #cmakedefine01 HAVE_CRYPT_GENSALT
 
+#cmakedefine01 HAVE_SYSTEMD
+
 /* place where plasma-frameworks things are installed */
 #define PLASMA_RELATIVE_DATA_INSTALL_DIR "@PLASMA_RELATIVE_DATA_INSTALL_DIR@"
+#define PLASMA_WALLPAPER_EXECUTABLE "@KDE_INSTALL_FULL_LIBEXECDIR@/plasma-wallpaper"
 
 #define WORKSPACE_VERSION_STRING "${PROJECT_VERSION}"
 #define PROJECT_VERSION_MAJOR ${PROJECT_VERSION_MAJOR}

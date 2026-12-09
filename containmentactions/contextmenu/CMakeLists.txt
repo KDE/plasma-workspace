@@ -28,4 +28,5 @@ target_link_libraries(plasma_containmentactions_contextmenu
                       Plasma::Plasma
                       KF6::KIOCore
                       KF6::KIOGui
+                      KF6::WindowSystem
                       PW::KWorkspace)

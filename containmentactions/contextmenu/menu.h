@@ -7,6 +7,7 @@
 #pragma once
 
 #include <QButtonGroup>
+#include <QDBusMessage>
 #include <QHash>
 #include <plasma/containmentactions.h>
 
@@ -34,7 +35,18 @@ public Q_SLOTS:
     void startLogout();
     void configureDisplays();
 
+private Q_SLOTS:
+    void onWallpaperPropertiesChanged(const QString &interfaceName,
+                                      const QVariantMap &changedProperties,
+                                      const QStringList &invalidatedProperties,
+                                      const QDBusMessage &message);
+
 private:
+    QString currentOutputName();
+    void setWallpaperActions(const QString &objectPath, const QList<QVariantMap> &actions);
+    void maybeMonitorWallpaperActions();
+    void cacheCurrentWallpaperActions();
+
     QAction *m_openTerminalAction = nullptr;
     QAction *m_runCommandAction = nullptr;
     QAction *m_lockScreenAction = nullptr;
@@ -50,4 +62,8 @@ private:
     QStringList m_actionOrder;
     QButtonGroup *m_buttons = nullptr;
     SessionManagement *const m_session;
+    QList<QAction *> m_wallpaperActions;
+    QHash<QString, QList<QVariantMap>> m_wallpaperActionsByPath;
+    QString m_wallpaperActionsObjectPath;
+    bool m_listeningForWallpaperActions = false;
 };

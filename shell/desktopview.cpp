@@ -40,7 +40,7 @@ DesktopView::DesktopView(Plasma::Corona *corona, QScreen *targetScreen)
 {
     QObject::setParent(corona);
 
-    setColor(Qt::black);
+    setColor(Qt::transparent);
     setFlags(Qt::Window | Qt::FramelessWindowHint);
 
     m_layerWindow = LayerShellQt::Window::get(this);
