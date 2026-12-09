@@ -9,8 +9,10 @@
 #include <QIcon>
 #include <QImage>
 
+#include <KConfigGroup>
 #include <KFileItem>
 #include <KIO/PreviewJob>
+#include <KSharedConfig>
 
 using namespace Qt::StringLiterals;
 
@@ -41,7 +43,10 @@ AsyncPreviewImageResponse::AsyncPreviewImageResponse(const QString &path, const 
         return;
     }
 
-    KIO::PreviewJob *job = KIO::filePreview(KFileItemList{fileItem}, requestedSize);
+    const KConfigGroup previewSettings(KSharedConfig::openConfig(u"dolphinrc"_s), u"PreviewSettings"_s);
+    const QStringList enabledPlugins = previewSettings.readEntry("Plugins", KIO::PreviewJob::defaultPlugins());
+
+    KIO::PreviewJob *job = KIO::filePreview(KFileItemList{fileItem}, requestedSize, &enabledPlugins);
     job->setIgnoreMaximumSize(true);
     connect(job, &KIO::PreviewJob::generated, this, [this](const KFileItem &, const QImage &preview) {
         saveImage(preview);
