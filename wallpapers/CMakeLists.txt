@@ -14,3 +14,5 @@ target_link_libraries(plasma_defaultwallpaper
 
 add_subdirectory(image)
 plasma_install_package(color org.kde.color wallpapers wallpaper)
+
+add_subdirectory(app)

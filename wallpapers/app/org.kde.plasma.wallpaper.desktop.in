@@ -1,0 +1,13 @@
+[Desktop Entry]
+# SPDX-License-Identifier: CC0-1.0
+# SPDX-FileCopyrightText: None
+Exec=@KDE_INSTALL_FULL_LIBEXECDIR@/plasma-wallpaper
+X-DBUS-StartupType=Unique
+X-DBUS-ServiceName=org.kde.plasma.wallpaper
+Name=Plasma Wallpaper
+Type=Application
+StartupNotify=false
+OnlyShowIn=KDE;
+Icon=preferences-desktop-wallpaper
+NoDisplay=true
+X-systemd-skip=true

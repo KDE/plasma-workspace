@@ -133,8 +133,11 @@ pkg_check_modules(DBus dbus-1 REQUIRED IMPORTED_TARGET)
 find_package(KWinDBusInterface CONFIG REQUIRED)
 find_package(ScreenSaverDBusInterface CONFIG REQUIRED)
 
-# Used in kcm_autostart
-pkg_check_modules(SYSTEMD "systemd")
+# Used in kcm_autostart and plasma-wallpaper
+pkg_check_modules(LIBSYSTEMD IMPORTED_TARGET libsystemd)
+if (LIBSYSTEMD_FOUND)
+    set(HAVE_SYSTEMD 1)
+endif()
 
 find_package(Canberra)
 set_package_properties(Canberra PROPERTIES
