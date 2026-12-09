@@ -4,19 +4,20 @@
 #
 # Frank Weng (a.k.a. Franklin) <franklin at goodhorse dot idv dot tw>, 2007, 2008.
 # Chaoting Liu <brli@chakralinux.org>, 2021.
+# SPDX-FileCopyrightText: 2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: libkworkspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 09:56+0000\n"
-"PO-Revision-Date: 2021-09-06 02:14+0800\n"
-"Last-Translator: Chaoting Liu <brli@chakralinux.org>\n"
-"Language-Team: Chinese <kde-i18n-doc@kde.org>\n"
+"PO-Revision-Date: 2026-12-09 00:10+0900\n"
+"Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
+"Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 21.08.1\n"
+"X-Generator: Lokalize 27.03.70\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: kdisplaymanager.cpp:767
@@ -58,7 +59,7 @@ msgstr "%1 (%2)"
 #, kde-format
 msgctxt "@info:status %1 is an application name"
 msgid "%1 is currently blocking shutdown."
-msgstr ""
+msgstr "%1 正在阻擋關機。"
 
 #: sessionmanagement.cpp:159
 #, kde-format
@@ -66,12 +67,10 @@ msgctxt ""
 "@info:status %1 is an application name, %2 is the reason it gives for "
 "blocking shutdown"
 msgid "%1 is currently blocking shutdown: %2"
-msgstr ""
+msgstr "%1 正在阻擋關機：%2"
 
 #: sessionmanagement.cpp:170
-#, fuzzy, kde-format
-#| msgctxt "user: session type"
-#| msgid "%1: %2"
+#, kde-format
 msgctxt ""
 "@item %1 is an application name, %2 is the reason it gives for blocking "
 "shutdown"
@@ -86,3 +85,5 @@ msgid ""
 "The following applications are currently blocking shutdown:\n"
 "%1"
 msgstr ""
+"以下應用程式正在阻擋關機：\n"
+"%1"

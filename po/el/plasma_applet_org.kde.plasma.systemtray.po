@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 12:13+0000\n"
-"PO-Revision-Date: 2026-10-19 11:35+0300\n"
+"PO-Revision-Date: 2026-12-08 10:32+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
@@ -56,36 +56,31 @@ msgid "Never show (disabled)"
 msgstr "Να μην εμφανίζεται ποτέ (απενεργοποιημένο)"
 
 #: qml/ConfigGeneral.qml:139
-#, fuzzy, kde-format
-#| msgid "Application Status"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "Application Status"
 msgstr "Κατάσταση εφαρμογής"
 
 #: qml/ConfigGeneral.qml:141
-#, fuzzy, kde-format
-#| msgid "Communications"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "Communications"
 msgstr "Επικοινωνίες"
 
 #: qml/ConfigGeneral.qml:143
-#, fuzzy, kde-format
-#| msgid "System Services"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "System Services"
 msgstr "Υπηρεσίες συστήματος"
 
 #: qml/ConfigGeneral.qml:145
-#, fuzzy, kde-format
-#| msgid "Hardware Control"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "Hardware Control"
 msgstr "Έλεγχος υλικού"
 
 #: qml/ConfigGeneral.qml:148
-#, fuzzy, kde-format
-#| msgid "Miscellaneous"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "Miscellaneous"
 msgstr "Διάφορα"
@@ -211,29 +206,25 @@ msgid "Direction:"
 msgstr "Κατεύθυνση:"
 
 #: qml/ConfigGeneral.qml:325
-#, fuzzy, kde-format
-#| msgid "Bottom-to-top"
+#, kde-format
 msgctxt "@option:inlistbox tray orientation"
 msgid "Bottom-to-top"
 msgstr "Από κάτω προς τα πάνω"
 
 #: qml/ConfigGeneral.qml:326
-#, fuzzy, kde-format
-#| msgid "Top-to-bottom"
+#, kde-format
 msgctxt "@option:inlistbox tray orientation"
 msgid "Top-to-bottom"
 msgstr "Από πάνω προς τα κάτω"
 
 #: qml/ConfigGeneral.qml:331 qml/ConfigGeneral.qml:338
-#, fuzzy, kde-format
-#| msgid "Left-to-right"
+#, kde-format
 msgctxt "@option:inlistbox tray orientation"
 msgid "Left-to-right"
 msgstr "Από αριστερά προς τα δεξιά"
 
 #: qml/ConfigGeneral.qml:332 qml/ConfigGeneral.qml:337
-#, fuzzy, kde-format
-#| msgid "Right-to-left"
+#, kde-format
 msgctxt "@option:inlistbox tray orientation"
 msgid "Right-to-left"
 msgstr "Από δεξιά προς τα αριστερά"
@@ -251,9 +242,7 @@ msgid "Entries"
 msgstr "Καταχωρήσεις"
 
 #: qml/ConfigGeneral.qml:378
-#, fuzzy, kde-format
-#| msgctxt "@option:check, This is referring to system tray entries"
-#| msgid "Always show all"
+#, kde-format
 msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
 msgstr "Να εμφανίζονται πάντα όλα"
@@ -262,13 +251,13 @@ msgstr "Να εμφανίζονται πάντα όλα"
 #, kde-format
 msgctxt "@action:button"
 msgid "Search"
-msgstr ""
+msgstr "Αναζήτηση"
 
 #: qml/ConfigGeneral.qml:397
 #, kde-format
 msgctxt "@title:menu Submenu for choosing how System Tray icons are ordered"
 msgid "Icon order"
-msgstr ""
+msgstr "Σειρά εικονιδίων"
 
 #: qml/ConfigGeneral.qml:413
 #, kde-format
@@ -276,25 +265,25 @@ msgctxt ""
 "@item:inlistbox Icons are grouped by category and sorted alphabetically "
 "within each category"
 msgid "Alphabetical by category"
-msgstr ""
+msgstr "Αλφαβητικά ανά κατηγορία"
 
 #: qml/ConfigGeneral.qml:421
 #, kde-format
 msgctxt "@item:inlistbox Icons are freely reordered by the user"
 msgid "Custom order"
-msgstr ""
+msgstr "Προσαρμοσμένη σειρά"
 
 #: qml/ConfigGeneral.qml:428
 #, kde-format
 msgctxt "@action:button Clear the user-defined order of System Tray icons"
 msgid "Clear custom order"
-msgstr ""
+msgstr "Εκκαθάριση προσαρμοσμένης σειράς"
 
 #: qml/ConfigGeneral.qml:552
 #, kde-format
 msgctxt "@info:whatsthis %1 is the name of the system tray entry"
 msgid "Reorder %1"
-msgstr ""
+msgstr "Αλλαγή σειράς του «%1»"
 
 #: qml/ExpandedRepresentation.qml:60
 #, kde-format

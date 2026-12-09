@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2026-06-17 13:00+0900\n"
+"PO-Revision-Date: 2026-12-09 00:07+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 26.07.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #. i18n: ectx: label, entry (cursorTheme), group (Mouse)
 #: cursorthemesettings.kcfg:9
@@ -220,7 +220,7 @@ msgstr "彈跳"
 msgctxt ""
 "@option:radio a spinning busy indicator graphic from the pointer theme"
 msgid "Busy spinner"
-msgstr ""
+msgstr "忙碌游標"
 
 #: ui/LaunchFeedbackDialog.qml:109
 #, kde-format

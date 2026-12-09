@@ -10,13 +10,13 @@
 # Franklin Weng <franklin@mail.everfocus.com.tw>, 2012, 2014.
 # Jeff Huang <s8321414@gmail.com>, 2016.
 # pan93412 <pan93412@gmail.com>, 2018, 2020.
-# SPDX-FileCopyrightText: 2023, 2024 Kisaragi Hiu <mail@kisaragi-hiu.com>
+# SPDX-FileCopyrightText: 2023-2024, 2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2024-10-02 17:26+0900\n"
+"PO-Revision-Date: 2026-12-09 00:09+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -25,7 +25,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "dot tw>\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 24.04.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -45,20 +45,19 @@ msgstr ""
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Restart"
-msgstr ""
+msgstr "無法重新啟動"
 
 #: ../startkde/plasma-shutdown/shutdown.cpp:120
-#, fuzzy, kde-format
-#| msgid "Shut Down"
+#, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Shut Down"
-msgstr "關機"
+msgstr "無法關機"
 
 #: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@info:status"
 msgid "An unknown application is currently preventing it."
-msgstr ""
+msgstr "被未知的應用程式阻擋。"
 
 #: logout.cpp:260
 #, kde-format

@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 13:04+0000\n"
-"PO-Revision-Date: 2026-12-02 18:32+0900\n"
+"POT-Creation-Date: 2026-12-08 22:26+0000\n"
+"PO-Revision-Date: 2026-12-09 00:10+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -121,41 +121,40 @@ msgid "Favorites"
 msgstr "我的最愛"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:20
-#, fuzzy, kde-format
-#| msgid "Applications"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Show applications as:"
-msgstr "應用程式"
+msgstr "應用程式顯示方式："
 
 #: qml/FormEntries/AppNameFormatEntry.qml:25
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name only"
-msgstr ""
+msgstr "僅顯示名稱"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:26
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description only"
-msgstr ""
+msgstr "僅顯示描述"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:27
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
-msgstr ""
+msgstr "名稱（描述）"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:28
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
-msgstr ""
+msgstr "描述（名稱）"
 
 #: qml/FormEntries/HighlightNewEntry.qml:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
-msgstr ""
+msgstr "突顯新安裝的應用程式"
 
 #: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
 #, kde-format
@@ -167,31 +166,39 @@ msgstr "圖示："
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
-msgstr ""
+msgstr "文字標籤："
 
 #: qml/FormEntries/MenuLabelEntry.qml:29
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
-msgstr ""
+msgstr "在此輸入文字來新增文字標籤"
 
 #: qml/FormEntries/MenuLabelEntry.qml:36
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
+msgstr "重設選單標籤"
+
+#: qml/FormEntries/MenuLabelEntry.qml:45
+#, kde-format
+msgctxt "@info:usagetip"
+msgid ""
+"You can use basic html markup, like <tt>&&lt;b&&gt;</tt> to make text "
+"<b>bold</b>. To use an actual &&lt; character, type <tt>&&amp;lt;</tt>"
 msgstr ""
 
-#: qml/FormEntries/MenuLabelEntry.qml:43
+#: qml/FormEntries/MenuLabelEntry.qml:48
 #, kde-format
 msgctxt "@info"
 msgid "A text label cannot be set when the Panel is vertical."
-msgstr ""
+msgstr "面板垂直時無法設定文字標籤。"
 
 #: qml/FormEntries/SortEntry.qml:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
-msgstr ""
+msgstr "依字母排序應用程式"
 
 #: qml/FormEntries/SortEntry.qml:27
 #, kde-format
@@ -199,7 +206,7 @@ msgctxt "@info:whatsthis"
 msgid ""
 "This doesn't affect how applications are sorted in either search results or "
 "the favorites page."
-msgstr ""
+msgstr "這不會影響搜尋結果或最愛頁面中應用程式的排序。"
 
 #: qml/IconButton.qml:41
 #, kde-format

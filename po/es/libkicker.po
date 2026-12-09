@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkicker\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 13:04+0000\n"
+"POT-Creation-Date: 2026-12-08 22:26+0000\n"
 "PO-Revision-Date: 2026-12-03 23:53+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -179,7 +179,15 @@ msgctxt "@action:button"
 msgid "Reset menu label"
 msgstr "Reiniciar etiqueta del menú"
 
-#: qml/FormEntries/MenuLabelEntry.qml:43
+#: qml/FormEntries/MenuLabelEntry.qml:45
+#, kde-format
+msgctxt "@info:usagetip"
+msgid ""
+"You can use basic html markup, like <tt>&&lt;b&&gt;</tt> to make text "
+"<b>bold</b>. To use an actual &&lt; character, type <tt>&&amp;lt;</tt>"
+msgstr ""
+
+#: qml/FormEntries/MenuLabelEntry.qml:48
 #, kde-format
 msgctxt "@info"
 msgid "A text label cannot be set when the Panel is vertical."

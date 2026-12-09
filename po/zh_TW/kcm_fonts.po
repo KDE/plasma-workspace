@@ -10,13 +10,13 @@
 # Franklin Weng <franklin@goodhorse.idv.tw>, 2011, 2012, 2014.
 # Jeff Huang <s8321414@gmail.com>, 2017.
 # pan93412 <pan93412@gmail.com>, 2018, 2019, 2020.
-# SPDX-FileCopyrightText: 2022, 2023, 2025 Kisaragi Hiu <mail@kisaragi-hiu.com>
+# SPDX-FileCopyrightText: 2022-2023, 2025-2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmfonts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2025-06-08 23:56+0900\n"
+"PO-Revision-Date: 2026-12-09 00:08+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 25.07.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #. i18n: ectx: label, entry (font), group (General)
 #: fontssettings.kcfg:9
@@ -141,17 +141,13 @@ msgid "Display"
 msgstr "Display"
 
 #: ui/main.qml:44
-#, fuzzy, kde-format
-#| msgid "Adjust Global Scale…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Adjust Global Scale…"
 msgstr "調整全域縮放…"
 
 #: ui/main.qml:59
-#, fuzzy, kde-format
-#| msgid ""
-#| "Very large fonts may produce odd-looking results. Instead of using a very "
-#| "large font size, consider adjusting the global screen scale."
+#, kde-format
 msgctxt "@info:usagetip InlineMessage"
 msgid ""
 "Very large fonts may produce odd-looking results. Instead of using a very "
@@ -191,106 +187,91 @@ msgstr ""
 "型。"
 
 #: ui/main.qml:134
-#, fuzzy, kde-format
-#| msgid "General:"
+#, kde-format
 msgctxt "@title:group General system font"
 msgid "General:"
 msgstr "一般："
 
 #: ui/main.qml:135
-#, fuzzy, kde-format
-#| msgid "Select general font"
+#, kde-format
 msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select general font"
 msgstr "選擇一般字型"
 
 #: ui/main.qml:147
-#, fuzzy, kde-format
-#| msgid "Fixed width:"
+#, kde-format
 msgctxt "@title:group Fixed width font"
 msgid "Fixed width:"
 msgstr "等寬字型："
 
 #: ui/main.qml:148
-#, fuzzy, kde-format
-#| msgid "Select fixed width font"
+#, kde-format
 msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select fixed width font"
 msgstr "選擇等寬字型"
 
 #: ui/main.qml:160
-#, fuzzy, kde-format
-#| msgid "Small:"
+#, kde-format
 msgctxt "@title:group Small font"
 msgid "Small:"
 msgstr "小型字："
 
 #: ui/main.qml:161
-#, fuzzy, kde-format
-#| msgid "Select small font"
+#, kde-format
 msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select small font"
 msgstr "選擇小字用字型"
 
 #: ui/main.qml:173
-#, fuzzy, kde-format
-#| msgid "Toolbar:"
+#, kde-format
 msgctxt "@title:group Toolbar font"
 msgid "Toolbar:"
 msgstr "工具列："
 
 #: ui/main.qml:174
-#, fuzzy, kde-format
-#| msgid "Select toolbar font"
+#, kde-format
 msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select toolbar font"
 msgstr "選擇工具列字型"
 
 #: ui/main.qml:186
-#, fuzzy, kde-format
-#| msgid "Menu:"
+#, kde-format
 msgctxt "@title:group Menu font"
 msgid "Menu:"
 msgstr "選單："
 
 #: ui/main.qml:187
-#, fuzzy, kde-format
-#| msgid "Select menu font"
+#, kde-format
 msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select menu font"
 msgstr "選擇選單字型"
 
 #: ui/main.qml:198
-#, fuzzy, kde-format
-#| msgid "Window title:"
+#, kde-format
 msgctxt "@title:group Window title font"
 msgid "Window title:"
 msgstr "視窗標題："
 
 #: ui/main.qml:199
-#, fuzzy, kde-format
-#| msgid "Select window title font"
+#, kde-format
 msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select window title font"
 msgstr "選擇視窗標題字型"
 
 #: ui/main.qml:215
-#, fuzzy, kde-format
-#| msgid "&Adjust All Fonts…"
+#, kde-format
 msgctxt "@action:button opens dialog"
 msgid "&Adjust All Fonts…"
-msgstr "調整所有字型...(&A)"
+msgstr "調整所有字型(&A)…"
 
 #: ui/main.qml:231
-#, fuzzy, kde-format
-#| msgid "Anti-Aliasing:"
+#, kde-format
 msgctxt "@title:group"
 msgid "Anti-Aliasing:"
 msgstr "防鋸齒："
 
 #: ui/main.qml:236
-#, fuzzy, kde-format
-#| msgid "Enable"
+#, kde-format
 msgctxt "@option:check completes Anti-Aliasing: …"
 msgid "Enable"
 msgstr "啟用"
@@ -310,8 +291,7 @@ msgstr ""
 "般建議開啟此功能，除非它產生其他問題。"
 
 #: ui/main.qml:258
-#, fuzzy, kde-format
-#| msgid "Exclude range from anti-aliasing"
+#, kde-format
 msgctxt ""
 "@option:check followed by spinboxes; Exclude from x pt to y pt (from anti-"
 "aliasing)"
@@ -319,15 +299,13 @@ msgid "Exclude range from"
 msgstr "不對以下範圍進行防鋸齒"
 
 #: ui/main.qml:272 ui/main.qml:297
-#, fuzzy, kde-format
-#| msgid "%1 pt"
+#, kde-format
 msgctxt "@label:valuesuffix, font point size"
 msgid "%1 pt"
 msgstr "%1 pt"
 
 #: ui/main.qml:287
-#, fuzzy, kde-format
-#| msgid "to"
+#, kde-format
 msgctxt "@label:spinbox, part of Exclude from … to …"
 msgid "to"
 msgstr "至"
