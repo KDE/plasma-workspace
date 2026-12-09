@@ -18,6 +18,17 @@
 
 #include "config.h"
 
+static void saveRestoreInformation()
+{
+    OrgKdeKWinSessionInterface kwinInterface(QStringLiteral("org.kde.KWin"), QStringLiteral("/Session"), QDBusConnection::sessionBus());
+    kwinInterface.setTimeout(INT32_MAX);
+    auto reply = kwinInterface.saveRestoreInformation();
+    reply.waitForFinished();
+    if (reply.isError()) {
+        qCWarning(PLASMA_SESSION) << "KWin failed to save restore information:" << reply.error().message();
+    }
+}
+
 Shutdown::Shutdown(QObject *parent)
     : QObject(parent)
 {
@@ -150,10 +161,7 @@ void Shutdown::saveSession()
     OrgKdeKSMServerInterfaceInterface ksmserver(QStringLiteral("org.kde.ksmserver"), QStringLiteral("/KSMServer"), QDBusConnection::sessionBus());
     ksmserver.saveCurrentSession(); // note this is an async call, we just don't need to keep in sync or handle the result
 
-    int ret = QProcess::execute(QStringLiteral(PLASMA_FALLBACK_SESSION_SAVE_BIN));
-    if (ret) {
-        qCWarning(PLASMA_SESSION) << "plasma-fallback-session-save failed with return code" << ret;
-    }
+    saveRestoreInformation();
     qApp->quit();
 }
 
@@ -183,10 +191,7 @@ void Shutdown::closeWindows()
 
     if (c.readEntry("loginMode", "restorePreviousLogout") == QLatin1String("restorePreviousLogout")) {
         // Now record windows that are not session managed
-        int ret = QProcess::execute(QStringLiteral(PLASMA_FALLBACK_SESSION_SAVE_BIN));
-        if (ret) {
-            qCWarning(PLASMA_SESSION) << "plasma-fallback-session-save failed with return code" << ret;
-        }
+        saveRestoreInformation();
     }
 
     OrgKdeKWinSessionInterface kwinInterface(QStringLiteral("org.kde.KWin"), QStringLiteral("/Session"), QDBusConnection::sessionBus());
