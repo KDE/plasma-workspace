@@ -24,7 +24,6 @@ ColumnLayout {
         styleColor: root.softwareRendering ? Kirigami.Theme.backgroundColor : "transparent" //no outline, doesn't matter
         font.pointSize: Math.round(Kirigami.Theme.defaultFont.pointSize * 7.2)
         font.weight: Font.DemiBold
-        font.letterSpacing: -3.0
         font.wordSpacing: 3.0
         font.features: Object.assign({}, Kirigami.Theme.defaultFont.features, { "tnum": 1 })
         renderType: Text.NativeRendering // looks better than QtTextRendering at large size, while CurveRendering suffers from jagged diagonals with some fonts (QTBUG-146898)
