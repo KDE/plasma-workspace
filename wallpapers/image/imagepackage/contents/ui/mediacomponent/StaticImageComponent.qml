@@ -23,6 +23,7 @@ BaseMediaComponent {
 
         fillMode: staticImageComponent.fillMode
         source: staticImageComponent.source
+        asynchronous: false
     }
 
     Loader {

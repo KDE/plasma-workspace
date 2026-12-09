@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: CC0-1.0
+# SPDX-FileCopyrightText: none
+[Unit]
+Description=KDE Plasma Wallpaper
+# TODO after plasma-kactivitymanagerd.service?
+After=plasma-kwin_wayland.service
+PartOf=graphical-session.target
+StartLimitIntervalSec=60s
+StartLimitBurst=3
+
+[Service]
+ExecStart=@CMAKE_INSTALL_FULL_LIBEXECDIR@/plasma-wallpaper
+Restart=on-failure
+Type=notify
+Slice=session.slice
+TimeoutSec=40sec
+
+[Install]
+WantedBy=plasma-core.target
+
+
