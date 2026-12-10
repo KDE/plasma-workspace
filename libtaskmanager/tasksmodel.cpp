@@ -1394,6 +1394,11 @@ void TasksModel::setLauncherList(const QStringList &launchers)
     d->initLauncherTasksModel();
     d->launcherTasksModel->setLauncherList(launchers);
     d->launchersEverSet = true;
+
+    if (d->sortMode == SortManual && (d->launchInPlace || !d->separateLaunchers)) {
+        d->updateManualSortMap();
+        d->forceResort();
+    }
 }
 
 bool TasksModel::requestAddLauncher(const QUrl &url)
