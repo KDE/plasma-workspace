@@ -7,8 +7,9 @@ set(screenpoolmanualtest_SRCS
     ${CMAKE_CURRENT_BINARY_DIR}/../screenpool-debug.cpp
     )
 add_executable(screenpoolmanualtest)
-qt6_generate_wayland_protocol_client_sources(screenpoolmanualtest FILES
-    ${PLASMA_WAYLAND_PROTOCOLS_DIR}/kde-output-order-v1.xml)
+qt6_generate_wayland_protocol_client_sources(screenpoolmanualtest
+    PRIVATE_CODE
+    FILES ${PLASMA_WAYLAND_PROTOCOLS_DIR}/kde-output-order-v1.xml)
 
 target_sources(screenpoolmanualtest PRIVATE ${screenpoolmanualtest_SRCS})
 target_link_libraries(screenpoolmanualtest
