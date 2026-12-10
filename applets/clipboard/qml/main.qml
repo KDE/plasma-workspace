@@ -50,7 +50,7 @@ PlasmoidItem {
         historyModel.currentText
     }
     toolTipTextFormat: Text.PlainText
-    Plasmoid.icon: "klipper-symbolic"
+    Plasmoid.icon: clipboardHasPassword || selectionHasPassword ? "klipper-password-symbolic" : "klipper-symbolic"
 
     readonly property Private.ClipboardMenu clipboardMenu: main.fullRepresentationItem?.clipboardMenu as Private.ClipboardMenu
 
