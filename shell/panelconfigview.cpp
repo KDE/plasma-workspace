@@ -65,7 +65,7 @@ void PanelRulerView::syncPanelLocation()
     }
 
     QScreen *screen = m_panelView->screen();
-    const int screenId = m_panelView->containment()->screen();
+    const int screenId = m_panelView->screenId();
     if (screenId == -1) {
         return;
     }
@@ -174,12 +174,12 @@ PanelConfigView::PanelConfigView(Plasma::Containment *containment, PanelView *pa
     , m_engine(PlasmaQuick::globalEngine())
 {
     auto *c = qobject_cast<ShellCorona *>(m_containment->corona());
-    setProperty("restrictedPopupGeometry", QVariant(c->availableScreenRect(m_containment->screen())));
-    connect(m_containment, &Plasma::Containment::screenChanged, this, [this, c](uint screen) {
-        setProperty("restrictedPopupGeometry", QVariant(c->availableScreenRect(screen)));
+    setProperty("restrictedPopupGeometry", QVariant(c->availableScreenRect(m_panelView->screenId())));
+    connect(m_containment, &Plasma::Containment::screenChanged, this, [this, c]() {
+        setProperty("restrictedPopupGeometry", QVariant(c->availableScreenRect(m_panelView->screenId())));
     });
     connect(m_containment->corona(), &Plasma::Corona::availableScreenRectChanged, this, [this, c](uint screen) {
-        if (screen == m_containment->screen()) {
+        if (m_panelView && int(screen) == m_panelView->screenId()) {
             setProperty("restrictedPopupGeometry", QVariant(c->availableScreenRect(screen)));
         }
     });
@@ -191,8 +191,9 @@ PanelConfigView::PanelConfigView(Plasma::Containment *containment, PanelView *pa
     connect(panelView, &QWindow::screenChanged, &m_screenSyncTimer, QOverload<>::of(&QTimer::start));
     m_screenSyncTimer.setSingleShot(true);
     m_screenSyncTimer.setInterval(150ms);
-    connect(&m_screenSyncTimer, &QTimer::timeout, [this, panelView]() {
+    connect(&m_screenSyncTimer, &QTimer::timeout, [this, panelView, c]() {
         setScreen(panelView->screen());
+        setProperty("restrictedPopupGeometry", QVariant(c->availableScreenRect(panelView->screenId())));
         syncGeometry();
     });
 

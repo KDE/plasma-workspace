@@ -75,6 +75,7 @@ public:
     Q_INVOKABLE QRegion availableScreenRegion(uint id) const override;
     Q_INVOKABLE QRect availableScreenRect(uint id) const override;
     QRect strictAvailableScreenRect(uint id) const;
+    QScreen *activeScreen() const override;
 
     // plasmashellCorona's value
     QRegion _availableScreenRegion(uint id) const;
@@ -86,6 +87,16 @@ public:
     bool shouldPanelReserveSpace(PanelView *panel);
 
     PanelView *panelView(Plasma::Containment *containment) const;
+    // Every panel view, including the additional views of panels shown on all screens
+    QList<PanelView *> panelViews() const;
+    // The view of a panel that shows its dialogs: of a panel shown on all screens, the one
+    // already showing its configuration, else the one on the screen the user is working on
+    PanelView *panelViewForDialogs(const Plasma::Containment *containment) const;
+    // Gives the panels shown on all screens an additional view on each screen but their own
+    void updateAdditionalPanelViews();
+    // A view changed the panel's settings: its other views read them again
+    void panelSettingsChanged(PanelView *view);
+    void setPointerPanelView(PanelView *view);
     void savePreviousWindow();
     void restorePreviousWindow();
     void clearPreviousWindow();
@@ -280,6 +291,7 @@ private Q_SLOTS:
     void handleScreenOrderChanged(QList<QScreen *> screens);
 
 private:
+    PanelView *createPanelView(Plasma::Containment *containment, QScreen *screen, bool additional);
     void sanitizeScreenLayout(const QString &configFileName);
     void destroyDesktopsAndPanels();
     void updateStruts();
@@ -307,6 +319,10 @@ private:
     QString m_shell;
     KActivities::Controller *m_activityController;
     QMap<const Plasma::Containment *, PanelView *> m_panelViews;
+    // Views of panels shown on all screens, on the screens other than the panel's own
+    QMultiHash<const Plasma::Containment *, PanelView *> m_additionalPanelViews;
+    // The panel view the pointer was in last
+    QPointer<PanelView> m_pointerPanelView;
     // map from QScreen to desktop view
     QHash<uint, DesktopView *> m_desktopViewForScreen;
     KConfigGroup m_desktopDefaultsConfig;

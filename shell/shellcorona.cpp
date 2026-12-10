@@ -1014,6 +1014,10 @@ void ShellCorona::destroyDesktopsAndPanels()
     // First clear the members, then delete them.
     auto desktopViewForScreen = std::move(m_desktopViewForScreen);
     qDeleteAll(desktopViewForScreen);
+    for (const auto panelViews = std::move(m_additionalPanelViews); auto panelView : panelViews) {
+        panelView->disconnect(this);
+        delete panelView;
+    }
     for (const auto panelViews = std::move(m_panelViews); auto panelView : panelViews) {
         panelView->disconnect(this);
         delete panelView;
@@ -1216,7 +1220,8 @@ QRegion ShellCorona::_availableScreenRegion(uint id) const
         return screen ? screen->availableGeometry() : QRegion();
     }
 
-    return std::accumulate(m_panelViews.cbegin(), m_panelViews.cend(), QRegion(screen->geometry()), [screen](const QRegion &a, const PanelView *v) {
+    const QList<PanelView *> views = panelViews();
+    return std::accumulate(views.cbegin(), views.cend(), QRegion(screen->geometry()), [screen](const QRegion &a, const PanelView *v) {
         if (v->isVisible() && screen == v->screen() && v->visibilityMode() != PanelView::AutoHide) {
             // if the panel is being moved around, we still want to calculate it from the edge
             return a - v->geometryByDistance(0);
@@ -1258,6 +1263,107 @@ QRect ShellCorona::availableScreenRect(uint id) const
     return m_strutManager->availableScreenRect(id);
 }
 
+QScreen *ShellCorona::activeScreen() const
+{
+    auto message = QDBusMessage::createMethodCall(u"org.kde.KWin"_s, u"/KWin"_s, u"org.kde.KWin"_s, u"activeOutputName"_s);
+    QDBusReply<QString> reply = QDBusConnection::sessionBus().call(message);
+    if (!reply.isValid()) {
+        return nullptr;
+    }
+    const auto screenId = m_screenPool->idForName(reply.value());
+    return screenId ? m_screenPool->screenForId(*screenId) : nullptr;
+}
+
+QList<PanelView *> ShellCorona::panelViews() const
+{
+    return m_panelViews.values() + m_additionalPanelViews.values();
+}
+
+void ShellCorona::setPointerPanelView(PanelView *view)
+{
+    m_pointerPanelView = view;
+}
+
+PanelView *ShellCorona::panelViewForDialogs(const Plasma::Containment *containment) const
+{
+    PanelView *view = m_panelViews.value(containment);
+    QList<PanelView *> views = m_additionalPanelViews.values(containment);
+    if (!view || views.isEmpty()) {
+        return view;
+    }
+    views.prepend(view);
+
+    for (PanelView *v : std::as_const(views)) {
+        if (v->isUserConfiguring()) {
+            return v;
+        }
+    }
+    // Opened with the pointer, for example clicking the panel in edit mode or from its context menu
+    if (views.contains(m_pointerPanelView)) {
+        return m_pointerPanelView;
+    }
+    QScreen *screen = activeScreen();
+    for (PanelView *v : std::as_const(views)) {
+        if (v->screenToFollow() == screen) {
+            return v;
+        }
+    }
+    return view;
+}
+
+void ShellCorona::updateAdditionalPanelViews()
+{
+    auto oldViews = std::exchange(m_additionalPanelViews, {});
+
+    // The screens a panel can be on, as in createWaitingPanels()
+    QList<QScreen *> screens;
+    for (DesktopView *desktopView : std::as_const(m_desktopViewForScreen)) {
+        if (desktopView->containment() && desktopView->containment()->isUiReady()) {
+            screens << desktopView->screenToFollow();
+        }
+    }
+
+    const auto panels = m_panelViews;
+    for (PanelView *panel : panels) {
+        Plasma::Containment *cont = panel->containment();
+        if (m_closingDown || !cont || cont->destroyed() || !panel->showOnAllScreens()) {
+            continue;
+        }
+        for (QScreen *screen : std::as_const(screens)) {
+            if (screen == panel->screenToFollow()) {
+                continue;
+            }
+            auto viewIt = std::find_if(oldViews.begin(), oldViews.end(), [cont, screen](PanelView *view) {
+                return view->containment() == cont && view->screenToFollow() == screen;
+            });
+            if (viewIt != oldViews.end()) {
+                m_additionalPanelViews.insert(cont, *viewIt);
+                oldViews.erase(viewIt);
+            } else {
+                createPanelView(cont, screen, true);
+            }
+        }
+    }
+
+    for (PanelView *view : std::as_const(oldViews)) {
+        const int screen = view->screenId();
+        view->disconnect(this);
+        view->destroy();
+        if (!m_closingDown && !m_screenReorderInProgress) {
+            Q_EMIT availableScreenRectChanged(screen);
+        }
+    }
+}
+
+void ShellCorona::panelSettingsChanged(PanelView *view)
+{
+    for (PanelView *other : panelViews()) {
+        if (other != view && other->containment() == view->containment()) {
+            other->restore();
+        }
+    }
+}
+
 QRect ShellCorona::_availableScreenRect(uint id) const
 {
     QScreen *screen = m_screenPool->screenForId(id);
@@ -1284,7 +1390,7 @@ QRect ShellCorona::_availableScreenRect(uint id) const
     QRect r = screen->geometry();
     int topThickness, leftThickness, rightThickness, bottomThickness;
     topThickness = leftThickness = rightThickness = bottomThickness = 0;
-    for (PanelView *v : m_panelViews) {
+    for (PanelView *v : panelViews()) {
         if (v->isVisible() && v->screen() == screen && v->visibilityMode() != PanelView::AutoHide) {
             switch (v->location()) {
             case Plasma::Types::LeftEdge:
@@ -1464,6 +1570,9 @@ void ShellCorona::handleScreenOrderChanged(QList<QScreen *> screens)
     m_screenReorderInProgress = false;
     Q_EMIT screenOrderChanged(screens);
 
+    // Panels shown on all screens whose screen is gone move to another one, and follow the new screens
+    createWaitingPanels();
+
     Q_ASSERT(m_desktopViewForScreen.count() == screens.count());
     for (int i = 0; i < screens.count(); ++i) {
         Q_EMIT screenGeometryChanged(i);
@@ -1600,6 +1709,10 @@ void ShellCorona::createWaitingPanels()
         }
 
         QScreen *screen = m_screenPool->screenForId(requestedScreen);
+        // A panel shown on all screens stays as long as there is a screen: it moves to the first one
+        if (!screen && PanelView::isShownOnAllScreens(this, cont) && (screen = m_screenPool->screenForId(0))) {
+            cont->setScreen(0);
+        }
         DesktopView *desktopView = desktopForScreen(screen);
         if (!screen || !desktopView || !desktopView->containment()->isUiReady()) {
             stillWaitingPanels << cont;
@@ -1608,29 +1721,7 @@ void ShellCorona::createWaitingPanels()
 
         // TODO: does a similar check make sense?
         // Q_ASSERT(qBound(0, requestedScreen, m_screenPool->count() - 1) == requestedScreen);
-        auto *panel = new PanelView(this, screen);
-        if (panel->rendererInterface()->graphicsApi() != QSGRendererInterface::Software) {
-            connect(panel, &QQuickWindow::sceneGraphError, this, &ShellCorona::glInitializationFailed);
-        }
-        auto rectNotify = [this, panel]() {
-            Q_ASSERT(qobject_cast<PanelView *>(panel)); // https://bugreports.qt.io/browse/QTBUG-118841
-            if (!m_screenReorderInProgress && panel->containment()) {
-                Q_EMIT availableScreenRectChanged(panel->containment()->screen());
-            }
-        };
-
-        m_panelViews[cont] = panel;
-        panel->setContainment(cont);
-        Q_EMIT cont->screenGeometryChanged(cont->screenGeometry());
-
-        rectNotify();
-
-        connect(panel, &QWindow::visibleChanged, this, rectNotify);
-        connect(panel, &QWindow::screenChanged, this, rectNotify);
-        connect(panel, &PanelView::locationChanged, this, rectNotify);
-        connect(panel, &PanelView::visibilityModeChanged, this, rectNotify);
-        connect(panel, &PanelView::thicknessChanged, this, rectNotify);
-        connect(panel, &PanelView::userConfiguringChanged, this, &ShellCorona::panelBeingConfiguredChanged);
+        PanelView *panel = createPanelView(cont, screen, false);
 
         auto checkUiReady = [this, panel = QPointer{panel}](bool visible) {
             // Be mindful of what you capture in this lambda. At the time of writing the connects only ensures 'this'
@@ -1656,6 +1747,44 @@ void ShellCorona::createWaitingPanels()
         connect(panel, &QWindow::visibleChanged, this, checkUiReady);
     }
     m_waitingPanels = stillWaitingPanels;
+
+    updateAdditionalPanelViews();
+}
+
+PanelView *ShellCorona::createPanelView(Plasma::Containment *containment, QScreen *screen, bool additional)
+{
+    auto *panel = new PanelView(this, screen);
+    if (panel->rendererInterface()->graphicsApi() != QSGRendererInterface::Software) {
+        connect(panel, &QQuickWindow::sceneGraphError, this, &ShellCorona::glInitializationFailed);
+    }
+    auto rectNotify = [this, panel]() {
+        Q_ASSERT(qobject_cast<PanelView *>(panel)); // https://bugreports.qt.io/browse/QTBUG-118841
+        if (!m_screenReorderInProgress && panel->containment()) {
+            Q_EMIT availableScreenRectChanged(panel->screenId());
+        }
+    };
+
+    panel->setAdditionalView(additional);
+    if (additional) {
+        m_additionalPanelViews.insert(containment, panel);
+    } else {
+        m_panelViews[containment] = panel;
+    }
+    panel->setContainment(containment);
+    if (!additional) {
+        Q_EMIT containment->screenGeometryChanged(containment->screenGeometry());
+    }
+
+    rectNotify();
+
+    connect(panel, &QWindow::visibleChanged, this, rectNotify);
+    connect(panel, &QWindow::screenChanged, this, rectNotify);
+    connect(panel, &PanelView::locationChanged, this, rectNotify);
+    connect(panel, &PanelView::visibilityModeChanged, this, rectNotify);
+    connect(panel, &PanelView::thicknessChanged, this, rectNotify);
+    connect(panel, &PanelView::userConfiguringChanged, this, &ShellCorona::panelBeingConfiguredChanged);
+
+    return panel;
 }
 
 void ShellCorona::panelContainmentDestroyed(QObject *obj)
@@ -1679,6 +1808,7 @@ void ShellCorona::panelContainmentDestroyed(QObject *obj)
     if (!m_closingDown && !m_screenReorderInProgress) {
         Q_EMIT availableScreenRectChanged(screen);
     }
+    updateAdditionalPanelViews();
 }
 
 void ShellCorona::handleContainmentAdded(Plasma::Containment *c)
@@ -1707,6 +1837,7 @@ void ShellCorona::handleContainmentAdded(Plasma::Containment *c)
                 Q_EMIT availableScreenRectChanged(c->screen());
             }
         }
+        updateAdditionalPanelViews();
         const QString snapshotPath = containmentPreviewPath(c);
         if (!snapshotPath.isEmpty()) {
             QFile f(snapshotPath);
@@ -2310,7 +2441,7 @@ void ShellCorona::showAddPanelContextMenu(const QPoint pos)
 
 PanelView *ShellCorona::panelBeingConfigured() const
 {
-    for (PanelView *panel : m_panelViews) {
+    for (PanelView *panel : panelViews()) {
         if (panel->isUserConfiguring()) {
             return panel;
         }
@@ -2549,11 +2680,10 @@ void ShellCorona::clonePanelTo(PanelView *oldPanelView, Plasma::Types::Location 
 bool ShellCorona::shouldPanelReserveSpace(PanelView *panel)
 {
     PanelView *thickestVisiblePanel = nullptr;
-    for (auto it = m_panelViews.constBegin(); it != m_panelViews.constEnd(); ++it) {
-        if ((*it)->screenToFollow() == panel->screenToFollow() && (*it)->location() == panel->location() && (*it)->visibilityMode() == PanelView::NormalPanel
-            && (*it)) {
-            if ((thickestVisiblePanel && (*it)->thickness() > thickestVisiblePanel->thickness()) || !thickestVisiblePanel) {
-                thickestVisiblePanel = (*it);
+    for (PanelView *view : panelViews()) {
+        if (view->screenToFollow() == panel->screenToFollow() && view->location() == panel->location() && view->visibilityMode() == PanelView::NormalPanel) {
+            if ((thickestVisiblePanel && view->thickness() > thickestVisiblePanel->thickness()) || !thickestVisiblePanel) {
+                thickestVisiblePanel = view;
             }
         }
     }
@@ -2590,9 +2720,9 @@ Plasma::Containment *ShellCorona::addPanel(const QString &plugin)
     QList<Plasma::Types::Location> availableLocations;
     availableLocations << Plasma::Types::BottomEdge << Plasma::Types::TopEdge << Plasma::Types::LeftEdge << Plasma::Types::RightEdge;
 
-    for (auto it = m_panelViews.constBegin(); it != m_panelViews.constEnd(); ++it) {
-        if ((*it)->screenToFollow() == wantedScreen) {
-            availableLocations.removeAll((*it)->location());
+    for (PanelView *view : panelViews()) {
+        if (view->screenToFollow() == wantedScreen) {
+            availableLocations.removeAll(view->location());
         }
     }
 
@@ -2685,6 +2815,7 @@ void ShellCorona::setScreenForContainment(Plasma::Containment *containment, uint
             // Didn't have a view, createWaitingPanels() will create it if needed
             createWaitingPanels();
         }
+        updateAdditionalPanelViews();
 
     } else {
         // Desktop case: a bit more complicate because we may have to swap
@@ -2941,7 +3072,7 @@ QString ShellCorona::defaultContainmentPlugin() const
 
 void ShellCorona::updateStruts()
 {
-    for (PanelView *view : std::as_const(m_panelViews)) {
+    for (PanelView *view : panelViews()) {
         view->updateExclusiveZone();
     }
 }
@@ -2975,13 +3106,15 @@ void ShellCorona::activateLauncherMenu(const QString &screenName)
 
     QList<Plasma::Containment *> conts = containments();
 
-    // Sort key: containments on the active screen first, then panels before desktops, then by id.
+    // Sort key: containments on the active screen (or panels on all screens) first, then panels before desktops, then by id.
     // Requires strict weak ordering; to avoid bugs like https://gcc.gnu.org/bugzilla/show_bug.cgi?id=59391
-    std::sort(conts.begin(), conts.end(), [screenId](Plasma::Containment *conta, Plasma::Containment *contb) {
-        const auto key = [screenId](Plasma::Containment *cont) {
+    std::sort(conts.begin(), conts.end(), [this, screenId](Plasma::Containment *conta, Plasma::Containment *contb) {
+        const auto key = [this, screenId](Plasma::Containment *cont) {
             const auto type = cont->containmentType();
             const bool isPanel = type == Plasma::Containment::Panel || type == Plasma::Containment::CustomPanel;
-            return std::tuple(cont->screen() != screenId, !isPanel, cont->id());
+            const PanelView *view = m_panelViews.value(cont);
+            const bool onScreen = cont->screen() == screenId || (view && view->showOnAllScreens());
+            return std::tuple(!onScreen, !isPanel, cont->id());
         };
 
         return key(conta) < key(contb);

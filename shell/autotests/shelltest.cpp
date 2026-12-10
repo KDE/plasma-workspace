@@ -73,7 +73,7 @@ private Q_SLOTS:
     void testReorderContainments();
     void testPanelSizeModes();
     void testOutputOrderChanged();
-    void testClonedPanelKeepsItsScreen();
+    void testPanelOnAllScreens();
     void testActivateLauncherMenu();
 #if USE_SCRIPTING
     void testScriptPanelKeepsItsScreen();
@@ -821,8 +821,8 @@ void ShellTest::testOutputOrderChanged()
 
 QCOMPOSITOR_TEST_MAIN(ShellTest)
 
-// A copy of a panel made for another screen stays on that screen.
-void ShellTest::testClonedPanelKeepsItsScreen()
+// A panel shown on all screens has a view with its own items on every screen and follows the screens.
+void ShellTest::testPanelOnAllScreens()
 {
     insertScreen(QRect(1920, 0, 1920, 1080), QStringLiteral("DP-1"));
     setScreenOrder({u"WL-1"_s, u"DP-1"_s}, true);
@@ -830,19 +830,58 @@ void ShellTest::testClonedPanelKeepsItsScreen()
 
     auto *panelCont = addTestPanel(QStringLiteral("org.kde.plasma.testpanel"));
     QCOMPARE(panelCont->screen(), 0);
-    QScreen *secondScreen = m_corona->m_screenPool->screenForId(1);
-    m_corona->clonePanelTo(m_corona->m_panelViews[panelCont], Plasma::Types::TopEdge, secondScreen);
+    PanelView *panel = m_corona->m_panelViews[panelCont];
+    panel->setShowOnAllScreens(true);
 
-    QCOMPARE(m_corona->m_panelViews.size(), 2);
-    const Plasma::Containment *clone = nullptr;
-    for (auto it = m_corona->m_panelViews.constBegin(); it != m_corona->m_panelViews.constEnd(); ++it) {
-        if (it.key() != panelCont) {
-            clone = it.key();
-        }
-    }
-    QVERIFY(clone);
-    QCOMPARE(clone->screen(), 1);
-    QCOMPARE(m_corona->m_panelViews[clone]->screen(), secondScreen);
+    QTRY_COMPARE(m_corona->m_additionalPanelViews.count(panelCont), 1);
+    PanelView *second = m_corona->m_additionalPanelViews.value(panelCont);
+    QCOMPARE(second->screen(), m_corona->m_screenPool->screenForId(1));
+    QCOMPARE(second->screenId(), 1);
+    QVERIFY(second->showOnAllScreens());
+    QCOMPARE(m_corona->m_panelViews.size(), 1);
+    QCOMPARE(panelCont->screen(), 0);
+
+    // Same containment, but each view has its own items
+    QCOMPARE(second->containment(), panelCont);
+    QQuickItem *item = panel->containmentItem();
+    QQuickItem *secondItem = second->containmentItem();
+    QVERIFY(item);
+    QVERIFY(secondItem);
+    QVERIFY(item != secondItem);
+    QCOMPARE(item->window(), panel);
+    QCOMPARE(secondItem->window(), second);
+
+    // Panel settings are shared
+    panel->setThickness(60);
+    QCOMPARE(second->thickness(), 60);
+    second->setFloating(!second->floating());
+    QCOMPARE(panel->floating(), second->floating());
+
+    // A new screen gets a view too
+    insertScreen(QRect(3840, 0, 1920, 1080), QStringLiteral("DP-2"));
+    setScreenOrder({u"WL-1"_s, u"DP-1"_s, u"DP-2"_s}, true);
+    QTRY_VERIFY(m_corona->isScreenUiReady(2));
+    QTRY_COMPARE(m_corona->m_additionalPanelViews.count(panelCont), 2);
+    QVERIFY(m_corona->m_additionalPanelViews.contains(panelCont, second));
+
+    // Unplugging the panel's own screen keeps the panel on the others
+    QSignalSpy removedSpy(m_corona, &ShellCorona::screenRemoved);
+    exec([this] {
+        remove(output(0));
+    });
+    QTRY_COMPARE(removedSpy.size(), 1);
+    setScreenOrder({u"DP-1"_s, u"DP-2"_s}, false);
+    QTRY_VERIFY(m_corona->m_panelViews.contains(panelCont));
+    QCOMPARE(panelCont->screen(), 0);
+    QTRY_COMPARE(m_corona->m_panelViews[panelCont]->screen(), m_corona->m_screenPool->screenForId(0));
+    QTRY_COMPARE(m_corona->m_additionalPanelViews.count(panelCont), 1);
+    QCOMPARE(m_corona->m_additionalPanelViews.value(panelCont)->screen(), m_corona->m_screenPool->screenForId(1));
+
+    // Unchecking removes the views on the other screens
+    m_corona->m_panelViews[panelCont]->setShowOnAllScreens(false);
+    QTRY_VERIFY(!m_corona->m_additionalPanelViews.contains(panelCont));
+    QCOMPARE(m_corona->m_panelViews.size(), 1);
+    QCOMPARE(panelCont->screen(), 0);
 }
 
 // Opening the launcher by shortcut (as the Meta key does) must activate the launcher that belongs to

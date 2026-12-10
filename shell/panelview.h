@@ -141,6 +141,10 @@ class PanelView : public PlasmaQuick::ContainmentView
      */
     Q_PROPERTY(bool floatingApplets READ floatingApplets WRITE setFloatingApplets NOTIFY floatingAppletsChanged)
 
+    /**
+     * Whether the panel is shown on every screen, with the same widgets and settings
+     */
+    Q_PROPERTY(bool showOnAllScreens READ showOnAllScreens WRITE setShowOnAllScreens NOTIFY showOnAllScreensChanged)
 
 public:
     enum VisibilityMode {
@@ -199,6 +203,13 @@ public:
 
     bool floatingApplets() const;
     void setFloatingApplets(bool floatingApplets);
+
+    bool showOnAllScreens() const;
+    void setShowOnAllScreens(bool showOnAllScreens);
+    static bool isShownOnAllScreens(ShellCorona *corona, Plasma::Containment *containment);
+
+    // The screen this view is on: the panel's screen, or another one for an additional view
+    int screenId() const;
 
     int minThickness() const;
 
@@ -273,6 +284,7 @@ Q_SIGNALS:
     void enabledBordersChanged();
     void floatingChanged();
     void floatingAppletsChanged();
+    void showOnAllScreensChanged();
     void minThicknessChanged();
 
     void geometryChanged();
@@ -324,6 +336,8 @@ private:
     QPointF positionAdjustedForContainment(const QPointF &point) const;
     bool edgeActivated() const;
     void positionConfigView();
+    // Tells the panel's other views, on other screens, to show the changed settings
+    void shareSettings();
 
     int m_offset;
     int m_maxLength;
@@ -346,6 +360,8 @@ private:
     bool m_initCompleted;
     bool m_floating;
     bool m_floatingApplets;
+    bool m_showOnAllScreens = false;
+    bool m_restoring = false;
     bool m_containsMouse = false;
     bool m_containsDrag = false;
     bool m_fakeEventPending = false;

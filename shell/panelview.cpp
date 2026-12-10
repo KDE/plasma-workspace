@@ -27,6 +27,7 @@
 #include <QQmlContext>
 #include <QQmlEngine>
 #include <QRegularExpression>
+#include <QScopedValueRollback>
 #include <QScreen>
 
 #include <KLocalizedString>
@@ -216,6 +217,7 @@ void PanelView::setAlignment(Qt::Alignment alignment)
     resolutionIndependentConfig().writeEntry("alignment", (int)m_alignment);
     Q_EMIT alignmentChanged();
     positionPanel();
+    shareSettings();
 }
 
 int PanelView::offset() const
@@ -245,7 +247,8 @@ void PanelView::setOffset(int offset)
     positionPanel();
     Q_EMIT offsetChanged();
     m_corona->requestApplicationConfigSync();
-    Q_EMIT m_corona->availableScreenRegionChanged(containment()->screen());
+    Q_EMIT m_corona->availableScreenRegionChanged(screenId());
+    shareSettings();
 }
 
 int PanelView::thickness() const
@@ -276,6 +279,7 @@ void PanelView::setThickness(int value)
         // For thickness, always use the default thickness value for horizontal/vertical panel
         configDefaults().writeEntry("thickness", value);
         m_corona->requestApplicationConfigSync();
+        shareSettings();
     }
     updateThickness();
 }
@@ -332,6 +336,7 @@ void PanelView::setMaximumLength(int length)
     m_corona->requestApplicationConfigSync();
 
     positionAndResizePanel();
+    shareSettings();
 }
 
 int PanelView::minimumLength() const
@@ -356,6 +361,7 @@ void PanelView::setMinimumLength(int length)
     m_corona->requestApplicationConfigSync();
 
     positionAndResizePanel();
+    shareSettings();
 }
 
 bool PanelView::floating() const
@@ -379,6 +385,7 @@ void PanelView::setFloating(bool floating)
     updateFloating();
     updateEnabledBorders();
     updateMask();
+    shareSettings();
 }
 
 bool PanelView::floatingApplets() const
@@ -398,6 +405,50 @@ void PanelView::setFloatingApplets(bool floatingApplets)
         m_corona->requestApplicationConfigSync();
     }
     Q_EMIT floatingAppletsChanged();
+    shareSettings();
+}
+
+bool PanelView::showOnAllScreens() const
+{
+    return m_showOnAllScreens;
+}
+
+void PanelView::setShowOnAllScreens(bool showOnAllScreens)
+{
+    if (m_showOnAllScreens == showOnAllScreens) {
+        return;
+    }
+
+    m_showOnAllScreens = showOnAllScreens;
+    if (hasConfig()) {
+        resolutionIndependentConfig().writeEntry("showOnAllScreens", showOnAllScreens);
+        m_corona->requestApplicationConfigSync();
+    }
+    Q_EMIT showOnAllScreensChanged();
+    shareSettings();
+    // Later: this view itself can go away, and it can be called from its configuration dialog
+    QMetaObject::invokeMethod(m_corona, &ShellCorona::updateAdditionalPanelViews, Qt::QueuedConnection);
+}
+
+bool PanelView::isShownOnAllScreens(ShellCorona *corona, Plasma::Containment *containment)
+{
+    KConfigGroup views(corona->applicationConfig(), u"PlasmaViews"_s);
+    return KConfigGroup(&views, QStringLiteral("Panel %1").arg(containment->id())).readEntry("showOnAllScreens", false);
+}
+
+int PanelView::screenId() const
+{
+    if (!isAdditionalView() && containment()) {
+        return containment()->screen();
+    }
+    return m_corona->screenPool()->idForScreen(m_screenToFollow).value_or(-1);
+}
+
+void PanelView::shareSettings()
+{
+    if (!m_restoring) {
+        m_corona->panelSettingsChanged(this);
+    }
 }
 
 int PanelView::minThickness() const
@@ -475,6 +526,7 @@ void PanelView::setVisibilityMode(PanelView::VisibilityMode mode)
     Q_EMIT visibilityModeChanged();
 
     restoreAutoHide();
+    shareSettings();
 }
 
 PanelView::VisibilityMode PanelView::visibilityMode() const
@@ -509,6 +561,7 @@ void PanelView::setOpacityMode(PanelView::OpacityMode mode)
             m_corona->requestApplicationConfigSync();
         }
         Q_EMIT opacityModeChanged();
+        shareSettings();
     }
 }
 
@@ -522,7 +575,8 @@ void PanelView::setLengthMode(PanelView::LengthMode mode)
         }
         Q_EMIT lengthModeChanged();
         positionAndResizePanel();
-        Q_EMIT m_corona->availableScreenRegionChanged(containment()->screen());
+        Q_EMIT m_corona->availableScreenRegionChanged(screenId());
+        shareSettings();
     }
 }
 
@@ -652,7 +706,7 @@ void PanelView::positionPanel()
     setPosition(pos);
     updateMask();
     Q_EMIT geometryChanged();
-    Q_EMIT m_corona->availableScreenRegionChanged(containment()->screen());
+    Q_EMIT m_corona->availableScreenRegionChanged(screenId());
 
     KWindowEffects::slideWindow(this, slideLocation(), -1);
 }
@@ -694,7 +748,7 @@ void PanelView::positionAndResizePanel()
     if (geomChanged) {
         Q_EMIT geometryChanged();
     }
-    Q_EMIT m_corona->availableScreenRegionChanged(containment()->screen());
+    Q_EMIT m_corona->availableScreenRegionChanged(screenId());
 
     KWindowEffects::slideWindow(this, slideLocation(), -1);
 }
@@ -823,6 +877,8 @@ void PanelView::restore()
     if (!panelConfig.isValid()) {
         return;
     }
+    // Reading the settings changes nothing for the other views
+    const QScopedValueRollback restoring(m_restoring, true);
     panelConfig.parent().writeEntry("shell", m_corona->shell());
     m_corona->requestApplicationConfigSync();
 
@@ -866,6 +922,10 @@ void PanelView::restore()
     setVisibilityMode((VisibilityMode)panelConfig.parent().readEntry<int>("panelVisibility", panelConfig.readEntry<int>("panelVisibility", (int)NormalPanel)));
     setOpacityMode((OpacityMode)resolutionIndependentConfig().readEntry<int>("panelOpacity", defaultOpacityMode()));
     setLengthMode((LengthMode)resolutionIndependentConfig().readEntry<int>("panelLengthMode", PanelView::LengthMode::FillAvailable));
+    if (const bool showOnAllScreens = resolutionIndependentConfig().readEntry("showOnAllScreens", false); showOnAllScreens != m_showOnAllScreens) {
+        m_showOnAllScreens = showOnAllScreens;
+        Q_EMIT showOnAllScreensChanged();
+    }
     positionAndResizePanel();
 
     Q_EMIT maximumLengthChanged();
@@ -883,6 +943,11 @@ void PanelView::showConfigurationInterface(Plasma::Applet *applet)
     auto *cont = qobject_cast<Plasma::Containment *>(applet);
 
     const bool isPanelConfig = (cont && cont == containment() && cont->isContainment());
+
+    // A panel shown on all screens opens its dialogs once
+    if (m_corona->panelViewForDialogs(containment()) != this) {
+        return;
+    }
 
     if (isPanelConfig) {
         if (m_panelConfigView && m_panelConfigView->isVisible()) {
@@ -943,7 +1008,7 @@ void PanelView::showConfigurationInterface(Plasma::Applet *applet)
 
 void PanelView::positionConfigView()
 {
-    QQuickItem *contObject = PlasmaQuick::AppletQuickItem::itemForApplet(containment());
+    QQuickItem *contObject = containmentItem();
     auto *tb = contObject->property("toolBox").value<QQuickItem *>();
     if (tb && containment()->formFactor() != Plasma::Types::Vertical) {
         m_panelConfigView->setVisualParent(tb);
@@ -1005,7 +1070,7 @@ void PanelView::resizeEvent(QResizeEvent *ev)
         // TODO: Can be removed? It's still relevant on wayland because of popup positioning.
         const QPoint pos = geometryByDistance(0).topLeft();
         setPosition(pos);
-        Q_EMIT m_corona->availableScreenRegionChanged(containment()->screen());
+        Q_EMIT m_corona->availableScreenRegionChanged(screenId());
 
         m_strutsTimer.start(STRUTSTIMERDELAY);
     }
@@ -1071,7 +1136,9 @@ void PanelView::updateEditModeLabel()
     if (!action) {
         return;
     }
-    if (m_panelConfigView && m_panelConfigView->isVisible() && editMode) {
+    // Any view of a panel shown on all screens can show its configuration
+    const PanelView *configuring = m_corona->panelBeingConfigured();
+    if (configuring && configuring->containment() == containment() && editMode) {
         action->setText(i18nc("@action:inmenu", "Hide Panel Configuration"));
     } else {
         action->setText(i18nc("@action:inmenu", "Show Panel Configuration"));
@@ -1174,6 +1241,7 @@ bool PanelView::event(QEvent *e)
         break;
     case QEvent::Enter:
         m_containsMouse = true;
+        m_corona->setPointerPanelView(this);
         if (edgeActivated()) {
             m_unhideTimer.stop();
         }
@@ -1333,7 +1401,7 @@ bool PanelView::event(QEvent *e)
 
 bool PanelView::containmentContainsPosition(const QPointF &point) const
 {
-    QQuickItem *containmentItem = PlasmaQuick::AppletQuickItem::itemForApplet(containment());
+    QQuickItem *containmentItem = PanelView::containmentItem();
 
     if (!containmentItem) {
         return false;
@@ -1352,7 +1420,7 @@ bool PanelView::containmentContainsPosition(const QPointF &point) const
 
 QPointF PanelView::positionAdjustedForContainment(const QPointF &point) const
 {
-    QQuickItem *containmentItem = PlasmaQuick::AppletQuickItem::itemForApplet(containment());
+    QQuickItem *containmentItem = PanelView::containmentItem();
 
     if (!containmentItem) {
         return point;
