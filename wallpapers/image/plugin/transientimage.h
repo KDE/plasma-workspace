@@ -101,6 +101,7 @@ class TransientImage : public QQuickItem
     Q_PROPERTY(Status status READ status NOTIFY statusChanged)
     Q_PROPERTY(QUrl source READ source WRITE setSource NOTIFY sourceChanged)
     Q_PROPERTY(FillMode fillMode READ fillMode WRITE setFillMode NOTIFY fillModeChanged)
+    Q_PROPERTY(bool asynchronous READ asynchronous WRITE setAsynchronous NOTIFY asynchronousChanged)
 
 public:
     enum Status {
@@ -134,6 +135,9 @@ public:
     FillMode fillMode() const;
     void setFillMode(FillMode mode);
 
+    bool asynchronous() const;
+    void setAsynchronous(bool asynchronous);
+
     bool isTextureProvider() const override;
     QSGTextureProvider *textureProvider() const override;
     bool eventFilter(QObject *watched, QEvent *event) override;
@@ -143,6 +147,7 @@ Q_SIGNALS:
     void sourceChanged();
     void statusChanged();
     void fillModeChanged();
+    void asynchronousChanged();
 
 protected:
     void componentComplete() override;
@@ -166,6 +171,7 @@ private:
     QUrl m_source;
     Status m_status = Status::Null;
     FillMode m_fillMode = FillMode::PreserveAspectCrop;
+    bool m_asynchronous = true; // was the default before.
     bool m_exposed = false;
 
     std::optional<QImage> m_image;

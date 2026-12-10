@@ -135,6 +135,19 @@ void TransientImage::setFillMode(FillMode mode)
     }
 }
 
+bool TransientImage::asynchronous() const
+{
+    return m_asynchronous;
+}
+
+void TransientImage::setAsynchronous(bool asynchronous)
+{
+    if (m_asynchronous != asynchronous) {
+        m_asynchronous = asynchronous;
+        Q_EMIT asynchronousChanged();
+    }
+}
+
 bool TransientImage::isTextureProvider() const
 {
     return true;
@@ -372,20 +385,24 @@ void TransientImage::load()
         return;
     }
 
-    m_reader = std::make_unique<TransientImageReader>(options);
-    connect(m_reader.get(), &TransientImageReader::finished, this, [this](const QImage &image) {
-        const TransientImageOptions options = m_reader->options();
-        m_reader.reset();
+    if (m_asynchronous) {
+        m_reader = std::make_unique<TransientImageReader>(options);
+        connect(m_reader.get(), &TransientImageReader::finished, this, [this](const QImage &image) {
+            const TransientImageOptions options = m_reader->options();
+            m_reader.reset();
 
-        if (options == requestedOptions()) {
-            apply(image, options);
-        } else {
-            load();
-        }
-    });
+            if (options == requestedOptions()) {
+                apply(image, options);
+            } else {
+                load();
+            }
+        });
 
-    setStatus(Status::Loading);
-    m_reader->start();
+        setStatus(Status::Loading);
+        m_reader->start();
+    } else {
+        apply(loadImage(options), options);
+    }
 }
 
 void TransientImage::clear()
