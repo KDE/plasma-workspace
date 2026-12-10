@@ -91,6 +91,36 @@ bool ItemContainer::dragActive() const
     return m_dragActive;
 }
 
+bool ItemContainer::blurEnabled() const
+{
+    return m_blurEnabled;
+}
+
+void ItemContainer::setBlurEnabled(bool enabled)
+{
+    if (enabled == m_blurEnabled) {
+        return;
+    }
+
+    m_blurEnabled = enabled;
+    Q_EMIT blurEnabledChanged();
+}
+
+QRegion ItemContainer::blurMask() const
+{
+    return m_blurMask;
+}
+
+void ItemContainer::setBlurMask(const QRegion &mask)
+{
+    if (mask == m_blurMask) {
+        return;
+    }
+
+    m_blurMask = mask;
+    Q_EMIT blurMaskChanged();
+}
+
 void ItemContainer::cancelEdit()
 {
     // if something is grabbing the mouse, make sure to release it.
