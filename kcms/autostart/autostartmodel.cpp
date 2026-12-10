@@ -395,6 +395,9 @@ void AutostartModel::addScript(const QUrl &url, AutostartModel::AutostartEntrySo
     }
 
     QString fileName = url.fileName();
+    while (fileName.startsWith(QLatin1Char('.'))) {
+        fileName.remove(0, 1);
+    }
 
     if (kind == AutostartModel::AutostartEntrySource::XdgScripts) {
         int lastLoginScript = -1;
