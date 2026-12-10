@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-02 18:57+0000\n"
+"POT-Creation-Date: 2026-12-09 20:12+0000\n"
 "PO-Revision-Date: 2026-04-26 20:33+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -429,18 +429,18 @@ msgstr ""
 "시간대가 설정되지 않았습니다. 클릭하여 날짜 및 시간 설정을 열어서 설정하십시"
 "오"
 
-#: plugin/clipboardmenu.cpp:111
+#: plugin/clipboardmenu.cpp:107
 #, kde-format
 msgid "Other Calendars"
 msgstr "기타 달력"
 
-#: plugin/clipboardmenu.cpp:119
+#: plugin/clipboardmenu.cpp:115
 #, kde-format
 msgctxt "unix timestamp (seconds since 1.1.1970)"
 msgid "%1 (UNIX Time)"
 msgstr "%1(유닉스 시간)"
 
-#: plugin/clipboardmenu.cpp:122
+#: plugin/clipboardmenu.cpp:118
 #, kde-format
 msgctxt "for astronomers (days and decimals since ~7000 years ago)"
 msgid "%1 (Julian Date)"

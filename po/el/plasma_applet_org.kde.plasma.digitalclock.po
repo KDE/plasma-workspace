@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-02 18:57+0000\n"
+"POT-Creation-Date: 2026-12-09 20:12+0000\n"
 "PO-Revision-Date: 2026-10-13 21:57+0300\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-doc@kde.org>\n"
@@ -447,18 +447,18 @@ msgstr ""
 "Δεν έχει οριστεί ζώνη ώρας. Κάντε κλικ εδώ για να ανοίξετε τις ρυθμίσεις "
 "Ημερομηνίας και ώρας και να ορίσετε μία."
 
-#: plugin/clipboardmenu.cpp:111
+#: plugin/clipboardmenu.cpp:107
 #, kde-format
 msgid "Other Calendars"
 msgstr "Άλλα ημερολόγια"
 
-#: plugin/clipboardmenu.cpp:119
+#: plugin/clipboardmenu.cpp:115
 #, kde-format
 msgctxt "unix timestamp (seconds since 1.1.1970)"
 msgid "%1 (UNIX Time)"
 msgstr "%1 (Χρόνος UNIX)"
 
-#: plugin/clipboardmenu.cpp:122
+#: plugin/clipboardmenu.cpp:118
 #, kde-format
 msgctxt "for astronomers (days and decimals since ~7000 years ago)"
 msgid "%1 (Julian Date)"

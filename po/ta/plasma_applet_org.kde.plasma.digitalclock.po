@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-02 18:57+0000\n"
+"POT-Creation-Date: 2026-12-09 20:12+0000\n"
 "PO-Revision-Date: 2026-05-02 17:53+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -433,18 +433,18 @@ msgid ""
 msgstr ""
 "நேர மண்டலம் அமைக்கப்படவில்லை; தேதி மற்றும் நேரம் அமைப்புகளை திறக்க இங்கு கிளிக் செய்யவும்"
 
-#: plugin/clipboardmenu.cpp:111
+#: plugin/clipboardmenu.cpp:107
 #, kde-format
 msgid "Other Calendars"
 msgstr "மற்ற நாள்காட்டிகள்"
 
-#: plugin/clipboardmenu.cpp:119
+#: plugin/clipboardmenu.cpp:115
 #, kde-format
 msgctxt "unix timestamp (seconds since 1.1.1970)"
 msgid "%1 (UNIX Time)"
 msgstr "%1 (யூனிக்ஸ் நேரம்)"
 
-#: plugin/clipboardmenu.cpp:122
+#: plugin/clipboardmenu.cpp:118
 #, kde-format
 msgctxt "for astronomers (days and decimals since ~7000 years ago)"
 msgid "%1 (Julian Date)"
