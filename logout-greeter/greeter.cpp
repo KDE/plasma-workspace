@@ -10,7 +10,7 @@
 #include "greeter.h"
 
 #include <PlasmaQuick/PlasmaQuick>
-#include <QApplication>
+#include <QCoreApplication>
 #include <QDebug>
 #include <QScreen>
 
@@ -48,7 +48,7 @@ void Greeter::init()
     // just reply to the dbus message and exit
     if (QDBusConnection::sessionBus().interface()->isServiceRegistered(u"org.kde.Shutdown"_s)) {
         qCWarning(LOGOUT_GREETER) << "org.kde.Shutdown D-Bus service is already registered; quitting";
-        QApplication::quit();
+        QCoreApplication::quit();
         return;
     }
 

@@ -7,7 +7,6 @@
 
 #include "shutdowndlg.h"
 
-#include <QApplication>
 #include <QDBusConnection>
 #include <QDBusPendingReply>
 #include <QFile>

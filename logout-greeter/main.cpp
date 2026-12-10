@@ -9,10 +9,10 @@
 #include <KPackage/PackageLoader>
 #include <KSharedConfig>
 
-#include <QApplication>
 #include <QCommandLineParser>
 #include <QDBusConnection>
 #include <QDBusConnectionInterface>
+#include <QGuiApplication>
 #include <QLibraryInfo>
 #include <QOpenGLContext>
 #include <QQuickWindow>

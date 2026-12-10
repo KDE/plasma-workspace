@@ -12,7 +12,6 @@ qt_add_dbus_adaptor( LOGOUT_GREETER_SRCS org.kde.LogoutPrompt.xml greeter.h Gree
 add_executable(ksmserver-logout-greeter ${LOGOUT_GREETER_SRCS})
 target_link_libraries(ksmserver-logout-greeter
     PW::KWorkspace
-    Qt::Widgets
     Qt::Quick
     Qt::DBus
     KF6::I18n
@@ -21,7 +20,6 @@ target_link_libraries(ksmserver-logout-greeter
     KF6::Package
     KF6::WindowSystem
     KF6::ConfigCore
-    X11::X11
     LayerShellQt::Interface
 )
 
