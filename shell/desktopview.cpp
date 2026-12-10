@@ -62,6 +62,11 @@ DesktopView::DesktopView(Plasma::Corona *corona, QScreen *targetScreen)
     connect(this, &ContainmentView::containmentChanged, this, &DesktopView::slotContainmentChanged);
 
     QObject::connect(corona, &Plasma::Corona::kPackageChanged, this, &DesktopView::coronaPackageChanged);
+    connect(corona, &Plasma::Corona::availableScreenRectChanged, this, [this](uint id) {
+        if (m_containment && m_containment->screen() == id) {
+            updateGeometry();
+        }
+    });
 
     auto *m_activityController = new KActivities::Controller(this);
 
@@ -137,7 +142,7 @@ void DesktopView::adaptToScreen()
         return;
     }
 
-    screenGeometryChanged();
+    updateGeometry();
 }
 
 bool DesktopView::usedInAccentColor() const
@@ -327,9 +332,10 @@ QRect DesktopView::strictAvailableScreenRect() const
     const uint screenId = m_containment->screen();
 
     QRect rect = static_cast<ShellCorona *>(corona())->strictAvailableScreenRect(screenId);
-    // make it relative
-    QRect geometry = corona()->screenGeometry(screenId);
-    rect.moveTo(rect.topLeft() - geometry.topLeft());
+    // The view itself is already inset to the available screen area via the
+    // layer-shell margins, so make the rect relative to the view rather than
+    // to the full screen.
+    rect.moveTo(mapFromGlobal(rect.topLeft()));
     return rect;
 }
 
@@ -518,6 +524,10 @@ void DesktopView::slotContainmentChanged()
         connect(m_containment, &Plasma::Containment::screenChanged, this, &DesktopView::usedInAccentColorChanged);
         Q_EMIT usedInAccentColorChanged();
         connect(m_containment, &Plasma::Containment::availableRelativeScreenRectChanged, this, &DesktopView::strictAvailableScreenRectChanged);
+        connect(m_containment, &Plasma::Containment::screenChanged, this, [this]() {
+            updateGeometry();
+        });
+        updateGeometry();
 
         auto *desktopEditMode = new QAction(QIcon::fromTheme(QStringLiteral("document-edit")), i18n("Enter Edit Mode"), m_containment);
         QAction *editMode = m_containment->corona()->action(QStringLiteral("edit mode"));
@@ -569,8 +579,38 @@ bool DesktopView::enteredEditMode() const
 
 void DesktopView::screenGeometryChanged()
 {
-    setGeometry(m_screenToFollow->geometry());
+    updateGeometry();
     Q_EMIT geometryChanged();
+}
+
+void DesktopView::updateGeometry()
+{
+    if (!m_screenToFollow) {
+        return;
+    }
+
+    const QRect screenGeom = m_screenToFollow->geometry();
+    QRect available = screenGeom;
+
+    auto *shellCorona = qobject_cast<ShellCorona *>(corona());
+    if (shellCorona) {
+        const std::optional<uint> screenId =
+            m_containment ? std::optional<uint>(m_containment->screen()) : shellCorona->screenPool()->idForScreen(m_screenToFollow);
+        if (screenId.has_value()) {
+            const QRect candidate = shellCorona->availableScreenRect(*screenId);
+            if (candidate.isValid() && !candidate.isEmpty()) {
+                available = candidate;
+            }
+        }
+    }
+
+    // Turn availableScreenRect back into relative to the screen. FIXME is there a better way?
+    const QMargins margins(qMax(0, available.left() - screenGeom.left()),
+                           qMax(0, available.top() - screenGeom.top()),
+                           qMax(0, screenGeom.right() - available.right()),
+                           qMax(0, screenGeom.bottom() - available.bottom()));
+    m_layerWindow->setMargins(margins);
+    setGeometry(available);
 }
 
 void DesktopView::coronaPackageChanged(const KPackage::Package &package)
