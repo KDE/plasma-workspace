@@ -1971,6 +1971,7 @@ void ShellCorona::setWallpaper(const QString &wallpaperPlugin, const QVariantMap
     }
 
     if (config) {
+        config->setNotify(true);
         const auto items = config->keys();
         for (const auto &itemName : items) {
             auto it = parameters.find(itemName);
@@ -1992,6 +1993,9 @@ void ShellCorona::setWallpaper(const QString &wallpaperPlugin, const QVariantMap
         config->writeConfig();
     }
     containment->setWallpaperPlugin(wallpaperPlugin);
+    // The standalone wallpaper process has no direct view of this containment,
+    // so make sure the plugin change is announced to other processes as well.
+    containment->config().writeEntry(QStringLiteral("wallpaperplugin"), wallpaperPlugin, KConfigBase::Notify);
     containment->config().sync();
 
     Q_EMIT wallpaperChanged(screenNum);
