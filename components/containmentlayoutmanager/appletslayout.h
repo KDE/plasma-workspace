@@ -166,6 +166,7 @@ public:
     void setEditMode(bool edit);
 
     Q_INVOKABLE void save();
+    Q_INVOKABLE void scheduleBlurMaskUpdate();
     Q_INVOKABLE void showPlaceHolderAt(const QRectF &geom);
     Q_INVOKABLE void showPlaceHolderForItem(ItemContainer *item);
     Q_INVOKABLE void hidePlaceHolder();
@@ -221,6 +222,8 @@ private Q_SLOTS:
 private:
     AppletContainer *createContainerForApplet(PlasmaQuick::AppletQuickItem *appletItem);
 
+    void updateBlurMask();
+
     void handleMoveEvent(const QPointF &scenePosition);
     void handleReleaseEvent();
 
@@ -240,6 +243,7 @@ private:
     QPointer<QQuickItem> m_eventManagerToFilter;
 
     QTimer *m_pressAndHoldTimer;
+    QTimer *m_blurMaskTimer;
 
     QJSValue m_acceptsAppletCallback;
 
