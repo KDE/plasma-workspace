@@ -1313,6 +1313,7 @@ PanelView *ShellCorona::panelViewForDialogs(const Plasma::Containment *containme
 
 void ShellCorona::updateAdditionalPanelViews()
 {
+    // Start from no views, reusing the old ones where still needed
     auto oldViews = std::exchange(m_additionalPanelViews, {});
 
     // The screens a panel can be on, as in createWaitingPanels()
@@ -1323,6 +1324,7 @@ void ShellCorona::updateAdditionalPanelViews()
         }
     }
 
+    // Each panel shown on all screens needs a view on every screen but its own
     const auto panels = m_panelViews;
     for (PanelView *panel : panels) {
         Plasma::Containment *cont = panel->containment();
@@ -1333,6 +1335,7 @@ void ShellCorona::updateAdditionalPanelViews()
             if (screen == panel->screenToFollow()) {
                 continue;
             }
+            // Keep the view it already has there, or make one
             auto viewIt = std::find_if(oldViews.begin(), oldViews.end(), [cont, screen](PanelView *view) {
                 return view->containment() == cont && view->screenToFollow() == screen;
             });
@@ -1345,6 +1348,7 @@ void ShellCorona::updateAdditionalPanelViews()
         }
     }
 
+    // The views left over are no longer needed
     for (PanelView *view : std::as_const(oldViews)) {
         const int screen = view->screenId();
         view->disconnect(this);
@@ -2561,119 +2565,6 @@ void ShellCorona::addPanel(QAction *action)
 #endif
         if (!plugin.isEmpty()) {
         addPanel(plugin);
-    }
-}
-
-void ShellCorona::clonePanelTo(PanelView *oldPanelView, Plasma::Types::Location location, QScreen *wantedScreen)
-{
-    Plasma::Containment *targetPanel = createContainment(QStringLiteral("org.kde.panel"));
-    if (!targetPanel) {
-        return;
-    }
-
-    // We copy all the containment configuration options, we add the same
-    // applet as the old panel, and we make sure to change the old applet
-    // ids to new ones.
-
-    auto *oldPanel = oldPanelView->containment();
-
-    KConfigGroup oldPanelConfig = oldPanel->config();
-    KConfigGroup targetConfig = targetPanel->config();
-    oldPanelConfig.copyTo(&targetConfig);
-
-    KConfigGroup targetAppletsConfig = targetConfig.group(QStringLiteral("Applets"));
-    KConfigGroup targetGeneralConfig = targetConfig.group(QStringLiteral("General"));
-    QString appletsOrder = targetGeneralConfig.readEntry(QStringLiteral("AppletOrder"), QStringLiteral());
-    QStringList appletsOrderList = appletsOrder.split(QStringLiteral(";"));
-
-    for (auto applet : oldPanel->applets()) {
-        auto newApplet = targetPanel->createApplet(applet->pluginName());
-
-        for (int i = 0; i < appletsOrderList.size(); ++i) {
-            if (appletsOrderList[i] == QString::number(applet->id())) {
-                appletsOrderList[i] = QString::number(newApplet->id());
-            }
-        }
-
-        KConfigGroup oldAppletConfig = targetAppletsConfig.group(QString::number(applet->id()));
-        KConfigGroup newAppletConfig = targetAppletsConfig.group(QString::number(newApplet->id()));
-
-        auto *oldTrayContainment = qobject_cast<Plasma::Containment *>(applet);
-        auto *newTrayContainment = qobject_cast<Plasma::Containment *>(newApplet);
-        if (oldTrayContainment && newTrayContainment && newTrayContainment->pluginName() == u"org.kde.plasma.systemtray") {
-            auto newTrayConfig = newTrayContainment->config();
-            auto oldTrayConfig = oldTrayContainment->config();
-            oldTrayConfig.copyTo(&newTrayConfig);
-
-            for (auto oldTrayApplet : oldTrayContainment->applets()) {
-                auto oldTrayAppletConfig = newTrayConfig.group(QStringLiteral("Applets")).group(QString::number(oldTrayApplet->id()));
-                KConfigGroup newTrayAppletConfig;
-
-                Plasma::Applet *newTrayApplet = nullptr;
-
-                for (auto a : newTrayContainment->applets()) {
-                    if (oldTrayApplet->pluginName() == a->pluginName()) {
-                        newTrayApplet = a;
-                    }
-                }
-
-                if (newTrayApplet == nullptr) {
-                    newTrayApplet = newTrayContainment->createApplet(oldTrayApplet->pluginName());
-                }
-
-                newTrayAppletConfig = newTrayConfig.group(QStringLiteral("Applets")).group(QString::number(newTrayApplet->id()));
-                oldTrayAppletConfig.copyTo(&newTrayAppletConfig);
-
-                if (applicationConfig()->group(QStringLiteral("Applets")).hasGroup(QString::number(oldTrayApplet->id()))) {
-                    auto oldCoronaConfig = applicationConfig()->group(QStringLiteral("Applets")).group(QString::number(oldTrayApplet->id()));
-                    auto newCoronaConfig = applicationConfig()->group(QStringLiteral("Applets")).group(QString::number(newTrayApplet->id()));
-                    oldCoronaConfig.copyTo(&newCoronaConfig);
-                }
-
-                Q_EMIT newTrayApplet->configScheme()->configChanged();
-                oldTrayAppletConfig.deleteGroup();
-            }
-            Q_EMIT newTrayContainment->configScheme()->configChanged();
-        } else {
-            // All the applet ids are different, so we re-parent their settings.
-            oldAppletConfig.copyTo(&newAppletConfig);
-
-            if (applicationConfig()->group(QStringLiteral("Applets")).hasGroup(QString::number(applet->id()))) {
-                auto oldCoronaConfig = applicationConfig()->group(QStringLiteral("Applets")).group(QString::number(applet->id()));
-                auto newCoronaConfig = applicationConfig()->group(QStringLiteral("Applets")).group(QString::number(newApplet->id()));
-                oldCoronaConfig.copyTo(&newCoronaConfig);
-            }
-        }
-        oldAppletConfig.deleteGroup();
-        newApplet->configChanged();
-    }
-
-    targetGeneralConfig.writeEntry("AppletOrder", appletsOrderList.join(QStringLiteral(";")));
-
-    Q_ASSERT(targetPanel);
-    // The screen is what the panel is restored on, so the copy gets the screen it is made for.
-    const uint targetScreen = wantedScreen ? m_screenPool->idForScreen(wantedScreen).value_or(oldPanel->screen()) : oldPanel->screen();
-    targetPanel->setScreen(targetScreen);
-    m_waitingPanels << targetPanel;
-    // immediately create the panel here so that we have access to the panel view
-    createWaitingPanels();
-
-    // Now that we created the Panel View too, we will copy its
-    // config files; this includes alignment, thickness, and such.
-    if (m_panelViews.contains(targetPanel)) {
-        PanelView *targetPanelView = m_panelViews.value(targetPanel);
-
-        KConfigGroup viewConfig = oldPanelView->resolutionIndependentConfig();
-        KConfigGroup targetViewConfig = targetPanelView->resolutionIndependentConfig();
-
-        viewConfig.copyTo(&targetViewConfig);
-
-        if (wantedScreen) {
-            targetPanelView->setScreenToFollow(wantedScreen);
-            targetPanel->setLocation(location);
-        }
-
-        targetPanelView->restore();
     }
 }
 

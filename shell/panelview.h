@@ -240,8 +240,6 @@ public:
      */
     Q_INVOKABLE QRect dogdeGeometryByDistance(int distance) const;
 
-    Q_INVOKABLE void clonePanelTo(Plasma::Types::Location location, QScreen *screen);
-
     /* Both Shared with script/panel.cpp */
     static KConfigGroup panelConfig(ShellCorona *corona, Plasma::Containment *containment, QScreen *screen);
     static KConfigGroup panelConfigDefaults(ShellCorona *corona, Plasma::Containment *containment, QScreen *screen);

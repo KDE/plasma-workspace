@@ -461,11 +461,6 @@ int PanelView::minThickness() const
     return 0;
 }
 
-void PanelView::clonePanelTo(Plasma::Types::Location location, QScreen *screen)
-{
-    m_corona->clonePanelTo(this, location, screen);
-}
-
 QRect PanelView::relativeConfigRect() const
 {
     if (!m_screenToFollow) {
