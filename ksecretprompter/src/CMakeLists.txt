@@ -48,4 +48,4 @@ ecm_generate_dbus_service_file(
     DESTINATION ${KDE_INSTALL_DBUSSERVICEDIR}
 )
 
-install(FILES org.kde.secretprompter.desktop DESTINATION ${KDE_INSTALL_APPDIR})
+ecm_install_configured_files(INPUT org.kde.secretprompter.desktop @ONLY DESTINATION ${KDE_INSTALL_APPDIR})

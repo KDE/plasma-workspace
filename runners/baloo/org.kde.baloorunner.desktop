@@ -58,5 +58,6 @@ Name[uz]=Fayl qidiruvi
 Name[zh_CN]=文件搜索
 Name[zh_TW]=檔案搜尋
 Type=Application
+Exec=@CMAKE_INSTALL_FULL_LIBEXECDIR@/baloorunner
 Icon=baloo
 NoDisplay=true

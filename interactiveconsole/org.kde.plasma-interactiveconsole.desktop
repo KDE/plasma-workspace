@@ -1,5 +1,6 @@
 [Desktop Entry]
 Type=Application
+Exec=plasma-interactiveconsole
 Name=Desktop Shell Scripting Console
 Name[ar]=طرفية برمجة صدفة سطح المكتب
 Name[az]=İş masası sessiya skript konsolu
