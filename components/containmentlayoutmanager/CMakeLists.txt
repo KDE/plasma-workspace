@@ -34,6 +34,7 @@ target_link_libraries(containmentlayoutmanagerplugin
             Qt::Core
         PRIVATE
             Qt::Qml Qt::Quick
+            KF6::WindowSystem
             Plasma::Plasma Plasma::PlasmaQuick
     )
 

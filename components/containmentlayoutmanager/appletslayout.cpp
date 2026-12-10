@@ -9,6 +9,7 @@
 #include "containmentlayoutmanager_debug.h"
 #include "gridlayoutmanager.h"
 
+#include <KWindowEffects>
 #include <QGuiApplication>
 #include <QQmlContext>
 #include <QQmlEngine>
@@ -105,6 +106,14 @@ AppletsLayout::AppletsLayout(QQuickItem *parent)
     connect(m_pressAndHoldTimer, &QTimer::timeout, this, [this]() {
         setEditMode(true);
     });
+
+    m_blurMaskTimer = new QTimer(this);
+    m_blurMaskTimer->setSingleShot(true);
+    m_blurMaskTimer->setInterval(0);
+    connect(m_blurMaskTimer, &QTimer::timeout, this, &AppletsLayout::updateBlurMask);
+
+    connect(this, &QQuickItem::xChanged, this, &AppletsLayout::scheduleBlurMaskUpdate);
+    connect(this, &QQuickItem::yChanged, this, &AppletsLayout::scheduleBlurMaskUpdate);
 }
 
 AppletsLayout::~AppletsLayout() = default;
@@ -495,6 +504,8 @@ void AppletsLayout::releaseSpace(ItemContainer *item)
 
 void AppletsLayout::geometryChange(const QRectF &newGeometry, const QRectF &oldGeometry)
 {
+    scheduleBlurMaskUpdate();
+
     // Ignore completely moves without resize
     if (newGeometry.size() == oldGeometry.size()) {
         QQuickItem::geometryChange(newGeometry, oldGeometry);
@@ -726,6 +737,7 @@ void AppletsLayout::appletRemoved(Plasma::Applet *applet)
         appletItem->setParentItem(nullptr);
     }
     container->deleteLater();
+    scheduleBlurMaskUpdate();
 }
 
 AppletContainer *AppletsLayout::createContainerForApplet(PlasmaQuick::AppletQuickItem *appletItem)
@@ -797,7 +809,55 @@ AppletContainer *AppletsLayout::createContainerForApplet(PlasmaQuick::AppletQuic
     container->setVisible(true);
     appletItem->setVisible(true);
 
+    connect(container, &QQuickItem::xChanged, this, &AppletsLayout::scheduleBlurMaskUpdate);
+    connect(container, &QQuickItem::yChanged, this, &AppletsLayout::scheduleBlurMaskUpdate);
+    connect(container, &QQuickItem::widthChanged, this, &AppletsLayout::scheduleBlurMaskUpdate);
+    connect(container, &QQuickItem::heightChanged, this, &AppletsLayout::scheduleBlurMaskUpdate);
+    connect(container, &QQuickItem::visibleChanged, this, &AppletsLayout::scheduleBlurMaskUpdate);
+    connect(container, &QQuickItem::opacityChanged, this, &AppletsLayout::scheduleBlurMaskUpdate);
+    connect(container, &QQuickItem::scaleChanged, this, &AppletsLayout::scheduleBlurMaskUpdate);
+    connect(container, &QQuickItem::rotationChanged, this, &AppletsLayout::scheduleBlurMaskUpdate);
+    connect(container, &ItemContainer::blurEnabledChanged, this, &AppletsLayout::scheduleBlurMaskUpdate);
+    connect(container, &ItemContainer::blurMaskChanged, this, &AppletsLayout::scheduleBlurMaskUpdate);
+
     return container;
+}
+
+void AppletsLayout::scheduleBlurMaskUpdate()
+{
+    m_blurMaskTimer->start();
+}
+
+void AppletsLayout::updateBlurMask()
+{
+    QRegion region;
+    const auto children = childItems();
+    for (QQuickItem *child : children) {
+        auto *container = qobject_cast<ItemContainer *>(child);
+        if (!container || container == m_placeHolder || !container->isVisible() || !container->blurEnabled() || container->opacity() <= 0.0) {
+            continue;
+        }
+
+        QRegion localMask = container->blurMask();
+        if (localMask.isEmpty()) { // TODO Is this supposed to happen?
+            localMask = QRegion(container->boundingRect().toRect());
+        }
+
+        QRegion containerRegion;
+        for (const QRect &rect : localMask) {
+            // Need this to take rotation into account.
+            // TODO optimize when widget is not rotated?
+            QPolygonF polygon;
+            polygon << container->mapToScene(rect.topLeft());
+            polygon << container->mapToScene(rect.topRight());
+            polygon << container->mapToScene(rect.bottomRight());
+            polygon << container->mapToScene(rect.bottomLeft());
+            containerRegion += QRegion(polygon.toPolygon());
+        }
+        region += containerRegion;
+    }
+
+    KWindowEffects::enableBlurBehind(window(), !region.isEmpty(), region);
 }
 
 void AppletsLayout::handleReleaseEvent()

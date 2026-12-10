@@ -10,7 +10,6 @@ import QtQuick
 import QtQuick.Layouts
 import QtQuick.Window
 import Qt5Compat.GraphicalEffects
-import QtQuick.Effects as Effects
 
 import org.kde.plasma.plasmoid
 import org.kde.plasma.core as PlasmaCore
@@ -75,6 +74,9 @@ ContainmentLayoutManager.AppletContainer {
     rightPadding: background.margins.right
     bottomPadding: background.margins.bottom
 
+    blurEnabled: background.blurEnabled
+    blurMask: blurMask.mask
+
     // render via a layer if we're at an angle
     // resize handles are rendered outside this item, so also disable when they're showing to avoid clipping
     layer.enabled: (rotation % 90 !== 0) && !(configOverlayItem && configOverlayItem.visible)
@@ -83,11 +85,19 @@ ContainmentLayoutManager.AppletContainer {
     initialSize.width: applet.switchWidth + layout.cellWidth + leftPadding + rightPadding
     initialSize.height: applet.switchHeight + layout.cellHeight + topPadding + bottomPadding
 
+    KSvg.FrameSvgItem {
+        id: blurMask
+        imagePath: "widgets/background"
+        prefix: "blurred-mask"
+        width: background.width
+        height: background.height
+        visible: false
+    }
+
     background: KSvg.FrameSvgItem {
         id: background
 
         property bool blurEnabled: false
-        property Item maskItem: null
 
         prefix: blurEnabled ? "blurred" : ""
 
@@ -107,27 +117,13 @@ ContainmentLayoutManager.AppletContainer {
         function bindBlurEnabled() {
             // bind to api and hints automatically, refresh non-observable prefix manually
             blurEnabled = Qt.binding(() =>
-                   GraphicsInfo.api !== GraphicsInfo.Software
-                && (appletContainer.applet.plasmoid.effectiveBackgroundHints & PlasmaCore.Types.StandardBackground)
+                (appletContainer.applet.plasmoid.effectiveBackgroundHints & PlasmaCore.Types.StandardBackground)
                 && hasElementPrefix("blurred")
             );
         }
 
         Component.onCompleted: bindBlurEnabled()
         onRepaintNeeded: bindBlurEnabled()
-
-        onBlurEnabledChanged: {
-            if (blurEnabled) {
-                if (maskItem === null) {
-                    maskItem = maskComponent.createObject(this);
-                }
-            } else {
-                if (maskItem !== null) {
-                    maskItem.destroy();
-                    maskItem = null;
-                }
-            }
-        }
 
         DropShadow {
             anchors {
@@ -151,128 +147,6 @@ ContainmentLayoutManager.AppletContainer {
             source: appletContainer.applet && appletContainer.applet.plasmoid.effectiveBackgroundHints & PlasmaCore.Types.ShadowBackground
                 ? appletContainer.applet : null
             visible: source !== null
-        }
-    }
-
-    Component {
-        id: maskComponent
-
-        Effects.MultiEffect {
-            id: backgroundEffect
-
-            readonly property rect appletContainerScreenRect: {
-                const win = appletContainer.Window.window;
-                let sceneSize = Qt.size(appletContainer.width, appletContainer.height)
-                if (win) {
-                    sceneSize = Qt.size(win.width, win.height)
-                }
-                const position = appletContainer.Kirigami.ScenePosition;
-                return clipRect(
-                    boundsForTransformedRect(
-                        Qt.rect(
-                            position.x - parent.Kirigami.ScenePosition.x,
-                            position.y - parent.Kirigami.ScenePosition.y,
-                            appletContainer.width,
-                            appletContainer.height),
-                        appletContainer.rotation,
-                        appletContainer.scale),
-                    sceneSize);
-            }
-
-            /** Apply geometry transformations, and return a bounding rectangle for a resulting shape. */
-            // Note: It's basically a custom QMatrix::mapRect implementation, and for
-            // simplicity's sake should be replaced when/if mapRect becomes available in QML.
-            function boundsForTransformedRect(rect: rect, angle: real, scale: real): rect {
-                if (angle === 0 && scale === 1) {
-                    return rect; // hot path optimization
-                }
-                let cosa = Math.abs(Math.cos(angle * (Math.PI / 180))) * scale;
-                let sina = Math.abs(Math.sin(angle * (Math.PI / 180))) * scale;
-                let newSize = Qt.size(
-                    rect.width * cosa + rect.height * sina,
-                    rect.width * sina + rect.height * cosa);
-                return Qt.rect(
-                    rect.left + (rect.width - newSize.width) / 2,
-                    rect.top + (rect.height - newSize.height) / 2,
-                    newSize.width,
-                    newSize.height);
-            }
-
-            /** Clip given rectangle to the bounds of given size, assuming bounds position {0,0}.
-             * This is a pure library function, similar to QRect::intersected,
-             * which Qt should've exposed in QML stdlib.
-             */
-            function clipRect(rect: rect, bounds: size): rect {
-                return Qt.rect(
-                    Math.max(0, Math.min(bounds.width, rect.x)),
-                    Math.max(0, Math.min(bounds.height, rect.y)),
-                    Math.max(0, rect.width
-                                + Math.min(0, rect.x)
-                                + Math.min(0, bounds.width - (rect.x + rect.width))),
-                    Math.max(0, rect.height
-                                + Math.min(0, rect.y)
-                                + Math.min(0, bounds.height - (rect.y + rect.height))),
-                );
-            }
-
-            parent: appletContainer.layout.containmentItem
-            x: appletContainerScreenRect.x
-            y: appletContainerScreenRect.y
-            width: appletContainerScreenRect.width
-            height: appletContainerScreenRect.height
-            visible: appletContainer.visible
-
-            z: -2
-
-            maskEnabled: true
-            maskSource: mask
-            // In the config they are more or less from 0 to 2, here from -1 to 1
-            contrast: ContainmentLayoutManager.PlasmaBackground.backgroundContrast - 1.0
-            saturation: ContainmentLayoutManager.PlasmaBackground.backgroundSaturation - 1.0
-
-            Item {
-                id: mask
-                // optimized (clipped) blurred-mask
-
-                layer.enabled: true
-                width: backgroundEffect.appletContainerScreenRect.width
-                height: backgroundEffect.appletContainerScreenRect.height
-
-                clip: true
-
-                KSvg.FrameSvgItem {
-                    imagePath: "widgets/background"
-                    prefix: "blurred-mask"
-
-                    x: appletContainer.Kirigami.ScenePosition.x - backgroundEffect.appletContainerScreenRect.x - appletContainer.layout.containmentItem.Kirigami.ScenePosition.x
-                    y: appletContainer.Kirigami.ScenePosition.y - backgroundEffect.appletContainerScreenRect.y - appletContainer.layout.containmentItem.Kirigami.ScenePosition.y
-
-                    width: background.width
-                    height: background.height
-
-                    rotation: appletContainer.rotation
-                    scale: appletContainer.scale
-                }
-            }
-
-            source: Effects.MultiEffect {
-                // Blur needs to be a separate MultiEffect because otherwise it blurs
-                // the mask as well
-                width: backgroundEffect.appletContainerScreenRect.width
-                height: backgroundEffect.appletContainerScreenRect.height
-                autoPaddingEnabled: false
-
-                blurEnabled: true
-                blur: 1
-                blurMax: 128
-
-                source: ShaderEffectSource {
-                    width: backgroundEffect.appletContainerScreenRect.width
-                    height: backgroundEffect.appletContainerScreenRect.height
-                    sourceRect: backgroundEffect.appletContainerScreenRect
-                    sourceItem: appletContainer.layout.containmentItem.wallpaper
-                }
-            }
         }
     }
 

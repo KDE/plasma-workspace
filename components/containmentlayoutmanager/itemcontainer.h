@@ -28,6 +28,10 @@ class ItemContainer : public QQuickItem
     Q_PROPERTY(ItemContainer::EditModeCondition editModeCondition READ editModeCondition WRITE setEditModeCondition NOTIFY editModeConditionChanged)
     Q_PROPERTY(bool editMode READ editMode WRITE setEditMode NOTIFY editModeChanged)
     Q_PROPERTY(bool dragActive READ dragActive NOTIFY dragActiveChanged)
+
+    Q_PROPERTY(bool blurEnabled READ blurEnabled WRITE setBlurEnabled NOTIFY blurEnabledChanged)
+    Q_PROPERTY(QRegion blurMask READ blurMask WRITE setBlurMask NOTIFY blurMaskChanged)
+
     Q_PROPERTY(AppletsLayout::PreferredLayoutDirection preferredLayoutDirection READ preferredLayoutDirection WRITE setPreferredLayoutDirection NOTIFY
                    preferredLayoutDirectionChanged)
     Q_PROPERTY(AppletsLayout::WrapDirection wrapDirection READ wrapDirection WRITE setWrapDirection NOTIFY wrapDirectionChanged)
@@ -86,6 +90,12 @@ public:
     void setEditMode(bool edit);
 
     bool dragActive() const;
+
+    bool blurEnabled() const;
+    void setBlurEnabled(bool enabled);
+
+    QRegion blurMask() const;
+    void setBlurMask(const QRegion &mask);
 
     Q_INVOKABLE void cancelEdit();
 
@@ -167,6 +177,8 @@ Q_SIGNALS:
     void userDrag(const QPointF &newPosition, const QPointF &dragCenter);
 
     void dragActiveChanged();
+    void blurEnabledChanged();
+    void blurMaskChanged();
 
     /**
      * The attached layout object changed some of its size hints
@@ -249,4 +261,6 @@ private:
     bool m_mouseDown = false;
     bool m_mouseSynthetizedFromTouch = false;
     bool m_dragActive = false;
+    bool m_blurEnabled = false;
+    QRegion m_blurMask;
 };

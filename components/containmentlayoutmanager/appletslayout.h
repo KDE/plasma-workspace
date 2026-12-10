@@ -221,6 +221,9 @@ private Q_SLOTS:
 private:
     AppletContainer *createContainerForApplet(PlasmaQuick::AppletQuickItem *appletItem);
 
+    void scheduleBlurMaskUpdate();
+    void updateBlurMask();
+
     void handleMoveEvent(const QPointF &scenePosition);
     void handleReleaseEvent();
 
@@ -240,6 +243,7 @@ private:
     QPointer<QQuickItem> m_eventManagerToFilter;
 
     QTimer *m_pressAndHoldTimer;
+    QTimer *m_blurMaskTimer;
 
     QJSValue m_acceptsAppletCallback;
 
