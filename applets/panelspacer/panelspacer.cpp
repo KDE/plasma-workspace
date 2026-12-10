@@ -17,13 +17,6 @@ PanelSpacer::PanelSpacer(QObject *parent, const KPluginMetaData &data, const QVa
 {
 }
 
-PlasmaQuick::AppletQuickItem *PanelSpacer::containmentGraphicObject() const
-{
-    if (!containment())
-        return nullptr; // Return nothing if there is no containment to prevent a Segmentation Fault
-    return PlasmaQuick::AppletQuickItem::itemForApplet(containment());
-}
-
 K_PLUGIN_CLASS_WITH_JSON(PanelSpacer, "metadata.json")
 
 #include "panelspacer.moc"

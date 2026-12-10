@@ -104,10 +104,10 @@ ContainmentItem {
         delegate: Connections {
             required property QtObject applet
             required property int row
-            target: applet
+            target: root.itemFor(applet)
             function onExpandedChanged(expanded: bool) {
                 if (expanded) {
-                    systemTrayState.setActiveApplet(applet, row)
+                    systemTrayState.setActiveApplet(target, row)
                 }
             }
         }
@@ -120,10 +120,10 @@ ContainmentItem {
         delegate: Connections {
             required property QtObject applet
             required property int row
-            target: applet
+            target: root.itemFor(applet)
             function onExpandedChanged(expanded: bool) {
                 if (expanded) {
-                    systemTrayState.setActiveApplet(applet, row)
+                    systemTrayState.setActiveApplet(target, row)
                 }
             }
         }

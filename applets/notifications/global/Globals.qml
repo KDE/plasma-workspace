@@ -126,7 +126,7 @@ QtObject {
     }
 
     readonly property rect screenRect: {
-        if (!plasmoid) {
+        if (!plasmoid || !plasmoidItem) {
             return Qt.rect(0, 0, -1, -1);
         }
 
@@ -134,11 +134,11 @@ QtObject {
         if (!containment) {
             return Qt.rect(0, 0, -1, -1);
         }
-        // NOTE this is our "plasmoid" property from above, don't port this to Plasmoid attached property!
-        let rect = Qt.rect(containment.screenGeometry.x + containment.availableScreenRect.x,
-                           containment.screenGeometry.y + containment.availableScreenRect.y,
-                           containment.availableScreenRect.width,
-                           containment.availableScreenRect.height);
+        // The screen of this item, not of the containment: a panel can be shown on all screens
+        let rect = Qt.rect(plasmoidItem.screenGeometry.x + plasmoidItem.availableScreenRect.x,
+                           plasmoidItem.screenGeometry.y + plasmoidItem.availableScreenRect.y,
+                           plasmoidItem.availableScreenRect.width,
+                           plasmoidItem.availableScreenRect.height);
 
         // When no explicit screen corner is configured,
         // restrict notification popup position by horizontal panel width
@@ -161,7 +161,8 @@ QtObject {
             return null;
         }
         // NOTE this is our "plasmoid" property from above, don't port this to Plasmoid attached property!
-        return (plasmoid && plasmoid.systemTrayRepresentation)
+        // The tray this item is in: the tray can be shown on more than one screen
+        return (plasmoid && plasmoid.systemTrayRepresentation && plasmoidItem.containmentItem)
             || plasmoidItem.compactRepresentationItem
             || plasmoidItem.fullRepresentationItem;
     }
@@ -243,7 +244,7 @@ QtObject {
             }
 
             // Prefer plasmoids on primary screen
-            if (plasmoid && plasmoid.containment.screen === 0) {
+            if (plasmoidItem.screen === 0) {
                 ++score;
             }
 

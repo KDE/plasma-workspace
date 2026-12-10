@@ -17,7 +17,8 @@ import org.kde.plasma.plasmoid
 AbstractItem {
     id: plasmoidContainer
 
-    property Item applet: model?.applet ?? null
+    // The item of the applet in this view: the tray can be shown on more than one screen
+    property Item applet: model?.applet ? root.itemFor(model.applet) : null
     text: applet?.Plasmoid.title ?? ""
 
     itemId: applet?.Plasmoid.pluginName ?? ""

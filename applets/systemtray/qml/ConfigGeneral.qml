@@ -652,15 +652,15 @@ KCMUtils.ScrollViewKCM {
 
                     visible: listItem.isPlasmoid
                     enabled: visibilityComboBox.currentValue !== "disabled"
-                    readonly property string originalKeySequence: listItem.applet ? listItem.applet.plasmoid.globalShortcut : ""
-                    keySequence: iconsPage.changedShortcuts.has(listItem.applet?.plasmoid) ? iconsPage.changedShortcuts.get(listItem.applet?.plasmoid) : originalKeySequence
+                    readonly property string originalKeySequence: listItem.applet ? listItem.applet.globalShortcut : ""
+                    keySequence: iconsPage.changedShortcuts.has(listItem.applet) ? iconsPage.changedShortcuts.get(listItem.applet) : originalKeySequence
 
                     onCaptureFinished: {
                         if (listItem.applet) {
-                            if (keySequence !== listItem.applet.plasmoid.globalShortcut) {
-                                iconsPage.changedShortcuts.set(listItem.applet.plasmoid, keySequence.toString());
+                            if (keySequence !== listItem.applet.globalShortcut) {
+                                iconsPage.changedShortcuts.set(listItem.applet, keySequence.toString());
                             } else {
-                                iconsPage.changedShortcuts.delete(listItem.applet.plasmoid);
+                                iconsPage.changedShortcuts.delete(listItem.applet);
                             }
                             iconsPage.changedShortcutsChanged();
 
@@ -676,7 +676,7 @@ KCMUtils.ScrollViewKCM {
                 }
 
                 QQC2.Button {
-                    readonly property QtObject configureAction: (listItem.applet && listItem.applet.plasmoid.internalAction("configure")) || null
+                    readonly property QtObject configureAction: (listItem.applet && listItem.applet.internalAction("configure")) || null
 
                     Accessible.name: configureAction ? configureAction.text : ""
                     icon.name: "configure"

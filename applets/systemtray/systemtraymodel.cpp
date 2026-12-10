@@ -22,7 +22,6 @@
 #include <KService>
 #include <KWaylandExtras>
 #include <Plasma/Applet>
-#include <PlasmaQuick/AppletQuickItem>
 
 #include <QIcon>
 #include <QQuickItem>
@@ -163,7 +162,7 @@ QVariant PlasmoidModel::data(const QModelIndex &index, int role) const
 
     switch (static_cast<Role>(role)) {
     case Role::Applet:
-        return applet ? QVariant::fromValue(PlasmaQuick::AppletQuickItem::itemForApplet(applet)) : QVariant();
+        return applet ? QVariant::fromValue(applet) : QVariant();
     case Role::HasApplet:
         return applet != nullptr;
     default:
