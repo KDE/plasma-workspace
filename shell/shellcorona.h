@@ -260,7 +260,7 @@ protected Q_SLOTS:
     void showAlternativesForApplet(Plasma::Applet *applet);
 
 private Q_SLOTS:
-    void createWaitingPanels();
+    void createPanelViews();
     void handleContainmentAdded(Plasma::Containment *c);
     void syncAppConfig();
     void checkActivities();
@@ -311,7 +311,6 @@ private:
     QHash<uint, DesktopView *> m_desktopViewForScreen;
     KConfigGroup m_desktopDefaultsConfig;
     KConfigGroup m_lnfDefaultsConfig;
-    QList<QPointer<Plasma::Containment>> m_waitingPanels;
     QHash<QString, QString> m_activityContainmentPlugins;
     QAction *m_addPanelAction;
     std::unique_ptr<QMenu> m_addPanelsMenu;
@@ -320,7 +319,6 @@ private:
     bool m_blockRestorePreviousWindow = false;
     bool m_editModeShowedDesktop = false;
 
-    QTimer m_waitingPanelsTimer;
     QTimer m_appConfigSyncTimer;
 
     // For getting the active window on Wayland

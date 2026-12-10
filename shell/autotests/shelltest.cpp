@@ -184,7 +184,7 @@ void ShellTest::resetScreen()
     screenOrderChangedSpy.wait();
 }
 
-// Adds a panel and waits for the waitingPanels to be empty
+// Adds a panel and waits for it to become ready
 Plasma::Containment *ShellTest::addTestPanel(const QString &plugin)
 {
     QSignalSpy uiReadySpy(m_corona, &ShellCorona::screenUiReadyChanged);
@@ -282,7 +282,6 @@ void ShellTest::cleanup()
             c->destroy();
         }
     }
-    m_corona->m_waitingPanels.clear();
 
     QCOMPARE(m_corona->m_panelViews.size(), 0);
     QCOMPARE(m_corona->numScreens(), 0);
