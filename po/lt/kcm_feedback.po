@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-22 21:11+0000\n"
-"PO-Revision-Date: 2026-04-11 13:30+0300\n"
+"PO-Revision-Date: 2026-12-09 15:09+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: none\n"
 "Language: lt\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 
 #: ui/main.qml:28
 #, kde-format
@@ -33,26 +33,18 @@ msgid "Plasma"
 msgstr "Plasma"
 
 #: ui/main.qml:45
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "You can help KDE improve Plasma by contributing information on how you "
-#| "use it, so we can focus on things that matter to you.<nl/><nl/"
-#| ">Contributing this information is optional and entirely anonymous. We "
-#| "never collect your personal data, files you use, websites you visit, or "
-#| "information that could identify you.<nl/>"
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Help KDE improve Plasma by sending system and usage information. This is "
 "optional and entirely anonymous—we never collect your personal data, files "
 "you use, websites you visit, or information that could identify you."
 msgstr ""
-"Galite padėti KDE tobulinti Plasma pateikdami informaciją apie tai, kaip "
-"naudojatės Plasma darbalaukio aplinka, kad tokiu būdu mes galėtume sutelkti "
-"dėmesį į dalykus, kurie jums svarbūs.<nl/><nl/>Šios informacijos pateikimas "
-"yra laisvanoriškas ir visiškai anoniminis. Mes niekada nerenkame jūsų "
-"asmeninių duomenų, jūsų naudojamų failų, jūsų aplankytų internetinių "
-"svetainių ar informacijos, kuri galėtų jus identifikuoti.<nl/>"
+"Galite padėti KDE tobulinti Plasma aplinką siųsdami informaciją apie sistemą "
+"ir apie tai, kaip naudojatės Plasma darbalaukio aplinka. Šios informacijos "
+"pateikimas yra laisvanoriškas ir visiškai anoniminis – mes niekada nerenkame "
+"jūsų asmeninių duomenų, jūsų naudojamų failų, jūsų aplankytų internetinių "
+"svetainių ar informacijos, kuri galėtų jus identifikuoti."
 
 #: ui/main.qml:54
 #, kde-format

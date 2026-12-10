@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 22:26+0000\n"
+"POT-Creation-Date: 2026-12-09 06:22+0000\n"
 "PO-Revision-Date: 2026-05-16 20:55+0100\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -58,7 +58,7 @@ msgstr "Uită fișierele recente"
 msgid "Edit Application…"
 msgstr "Modifică aplicația…"
 
-#: actionlist.cpp:466
+#: actionlist.cpp:454
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"

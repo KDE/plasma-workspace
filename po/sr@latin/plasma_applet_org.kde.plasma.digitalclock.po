@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.digitalclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 17:46+0000\n"
+"POT-Creation-Date: 2026-12-09 20:11+0000\n"
 "PO-Revision-Date: 2026-11-19 09:26+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -479,18 +479,18 @@ msgstr ""
 "Vremenska zona nije postavljena; kliknite ovde da otvorite postavke datuma i "
 "vremena i postavite je"
 
-#: plugin/clipboardmenu.cpp:111
+#: plugin/clipboardmenu.cpp:107
 #, kde-format
 msgid "Other Calendars"
 msgstr "Drugi kalendari"
 
-#: plugin/clipboardmenu.cpp:119
+#: plugin/clipboardmenu.cpp:115
 #, kde-format
 msgctxt "unix timestamp (seconds since 1.1.1970)"
 msgid "%1 (UNIX Time)"
 msgstr "%1 (Unix vreme)"
 
-#: plugin/clipboardmenu.cpp:122
+#: plugin/clipboardmenu.cpp:118
 #, kde-format
 msgctxt "for astronomers (days and decimals since ~7000 years ago)"
 msgid "%1 (Julian Date)"

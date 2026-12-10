@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:10+0000\n"
-"PO-Revision-Date: 2026-11-18 09:05+0100\n"
+"PO-Revision-Date: 2026-12-06 17:15+0100\n"
 "Last-Translator: Luigi Toscano <luigi.toscano@tiscali.it>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -452,7 +452,7 @@ msgstr "Installazione non riuscita"
 #, kde-format
 msgctxt "@info:credit"
 msgid "© OpenStreetMap contributors"
-msgstr ""
+msgstr "© Contributori di OpenStreetMap"
 
 #: timezoneselector/TimeZoneMapView.qml:230
 #, kde-format

@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: kcmstyle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2026-09-14 16:18+0300\n"
+"PO-Revision-Date: 2026-12-09 15:35+0200\n"
 "Last-Translator: Moo\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: gtkpage.cpp:83
 #, kde-format
@@ -253,7 +253,7 @@ msgstr "Rodyti piktogramas meniu"
 #: stylesettings.kcfg:25
 #, kde-format
 msgid "Colorize Adwaita apps"
-msgstr ""
+msgstr "Spalvinti Adwaita programas"
 
 #. i18n: ectx: label, entry (toolButtonStyle), group (Toolbar style)
 #: stylesettings.kcfg:31
@@ -319,8 +319,7 @@ msgid "Secondary toolbar label:"
 msgstr "Antrinės įrankių juostos etiketė:"
 
 #: ui/GtkStylePage.qml:19
-#, fuzzy, kde-format
-#| msgid "GNOME/GTK Application Style"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "GNOME/GTK Application Style"
 msgstr "GNOME/GTK programų stilius"
@@ -332,6 +331,8 @@ msgid ""
 "This theme does not support GTK %1. Applications built with those versions "
 "will fall back to GTK defaults."
 msgstr ""
+"Šis apipavidalinimas nepalaiko GTK %1. Programos, sudarytos naudojant tas "
+"versijas, naudos numatytąsias GTK reikšmes."
 
 #: ui/GtkStylePage.qml:51
 #, kde-format
@@ -346,8 +347,7 @@ msgid "Get New…"
 msgstr "Gauti naujų…"
 
 #: ui/GtkStylePage.qml:69
-#, fuzzy, kde-format
-#| msgid "GTK theme:"
+#, kde-format
 msgctxt "@label:listbox with trailing buttons"
 msgid "GTK theme:"
 msgstr "GTK apipavidalinimas:"
@@ -356,17 +356,16 @@ msgstr "GTK apipavidalinimas:"
 #, kde-format
 msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
 msgid "GTK %1"
-msgstr ""
+msgstr "GTK %1"
 
 #: ui/GtkStylePage.qml:111
 #, kde-format
 msgctxt "@action:button icon only remove theme"
 msgid "Remove Theme"
-msgstr ""
+msgstr "Šalinti apipavidalinimą"
 
 #: ui/GtkStylePage.qml:126
-#, fuzzy, kde-format
-#| msgid "Preview…"
+#, kde-format
 msgctxt "@action:button opens gtk preview window"
 msgid "Preview…"
 msgstr "Peržiūra…"
@@ -375,24 +374,22 @@ msgstr "Peržiūra…"
 #, kde-format
 msgctxt "@info:tooltip for disabled preview button"
 msgid "Preview supports GTK4 themes only"
-msgstr ""
+msgstr "Peržiūra palaiko tik GTK4 apipavidalinimus"
 
 #: ui/GtkStylePage.qml:140
 #, kde-format
 msgctxt "@option:check"
 msgid "Apply Plasma color scheme to Adwaita applications"
-msgstr ""
+msgstr "Taikyti Adwaita programoms Plasma spalvų rinkinį"
 
 #: ui/GtkStylePage.qml:157
-#, fuzzy, kde-format
-#| msgid "Select GTK Theme Archive"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Select GTK Theme Archive"
-msgstr "Pasirinkti GTK apipavidalinimo archyvą"
+msgstr "Pasirinkite GTK apipavidalinimo archyvą"
 
 #: ui/GtkStylePage.qml:159
-#, fuzzy, kde-format
-#| msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
+#, kde-format
 msgctxt "@label file type filter, don't translate extensions"
 msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
 msgstr "GTK apipavidalinimo archyvas (*.tar.xz *.tar.gz *.tar.bz2)"

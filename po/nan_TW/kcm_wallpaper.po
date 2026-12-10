@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-13 00:52+0000\n"
+"POT-Creation-Date: 2026-12-09 21:10+0000\n"
 "PO-Revision-Date: 2026-10-16 21:00+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Min Nan Chinese <zh-l10n@lists.slat.org>\n"
@@ -23,20 +23,24 @@ msgctxt "@title:window"
 msgid "Wallpaper"
 msgstr "桌面背景"
 
-#: ui/main.qml:43
+#: ui/main.qml:44
 #, kde-format
 msgctxt "@option:check Set the wallpaper for all screens"
 msgid "Set for all screens"
 msgstr "Uī 所有 ê 螢幕設定"
 
-#: ui/main.qml:95
+#: ui/main.qml:68
 #, kde-format
-msgctxt "@label:listbox"
-msgid "Wallpaper type:"
-msgstr "背景類型："
+msgctxt "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
+msgid "Type: %1"
+msgstr ""
 
-#: ui/main.qml:113
+#: ui/main.qml:115
 #, kde-format
 msgctxt "@action:button"
 msgid "Get New Plugins…"
 msgstr "取得新的外掛程式…"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Wallpaper type:"
+#~ msgstr "背景類型："

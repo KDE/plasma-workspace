@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 22:26+0000\n"
+"POT-Creation-Date: 2026-12-09 06:22+0000\n"
 "PO-Revision-Date: 2026-06-28 11:15+0200\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -61,7 +61,7 @@ msgid "Edit Application…"
 msgstr "Rediger program …"
 
 # Det er snakk om anten å avinstallera *programmet* eller å handsama (installera) programtillegg (for programmet). Det er altså ikkje snakk om å avinstallera programtillegg. Derfor er det mellomrom rundt skråstreken.
-#: actionlist.cpp:466
+#: actionlist.cpp:454
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"

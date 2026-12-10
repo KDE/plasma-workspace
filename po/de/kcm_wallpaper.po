@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-13 00:52+0000\n"
+"POT-Creation-Date: 2026-12-09 21:10+0000\n"
 "PO-Revision-Date: 2025-10-29 12:54+0100\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -24,20 +24,24 @@ msgctxt "@title:window"
 msgid "Wallpaper"
 msgstr "Hintergrundbild"
 
-#: ui/main.qml:43
+#: ui/main.qml:44
 #, kde-format
 msgctxt "@option:check Set the wallpaper for all screens"
 msgid "Set for all screens"
 msgstr "Für alle Bildschirme"
 
-#: ui/main.qml:95
+#: ui/main.qml:68
 #, kde-format
-msgctxt "@label:listbox"
-msgid "Wallpaper type:"
-msgstr "Hintergrundbild-Typ:"
+msgctxt "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
+msgid "Type: %1"
+msgstr ""
 
-#: ui/main.qml:113
+#: ui/main.qml:115
 #, kde-format
 msgctxt "@action:button"
 msgid "Get New Plugins…"
 msgstr "Neue Module holen …"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Wallpaper type:"
+#~ msgstr "Hintergrundbild-Typ:"

@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: l 10n\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 12:13+0000\n"
-"PO-Revision-Date: 2026-10-16 14:54+0300\n"
+"PO-Revision-Date: 2026-12-09 16:21+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: qml/BackgroundAppItem.qml:84
 #, kde-format
@@ -57,36 +57,31 @@ msgid "Never show (disabled)"
 msgstr "Niekada nerodyti (išjungtas)"
 
 #: qml/ConfigGeneral.qml:139
-#, fuzzy, kde-format
-#| msgid "Application Status"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "Application Status"
 msgstr "Programos būsena"
 
 #: qml/ConfigGeneral.qml:141
-#, fuzzy, kde-format
-#| msgid "Communications"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "Communications"
 msgstr "Ryšiai"
 
 #: qml/ConfigGeneral.qml:143
-#, fuzzy, kde-format
-#| msgid "System Services"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "System Services"
 msgstr "Sistemos tarnybos"
 
 #: qml/ConfigGeneral.qml:145
-#, fuzzy, kde-format
-#| msgid "Hardware Control"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "Hardware Control"
 msgstr "Aparatinės įrangos valdymas"
 
 #: qml/ConfigGeneral.qml:148
-#, fuzzy, kde-format
-#| msgid "Miscellaneous"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "Miscellaneous"
 msgstr "Įvairūs"
@@ -213,29 +208,25 @@ msgid "Direction:"
 msgstr "Kryptis:"
 
 #: qml/ConfigGeneral.qml:325
-#, fuzzy, kde-format
-#| msgid "Bottom-to-top"
+#, kde-format
 msgctxt "@option:inlistbox tray orientation"
 msgid "Bottom-to-top"
 msgstr "Iš apačios į viršų"
 
 #: qml/ConfigGeneral.qml:326
-#, fuzzy, kde-format
-#| msgid "Top-to-bottom"
+#, kde-format
 msgctxt "@option:inlistbox tray orientation"
 msgid "Top-to-bottom"
 msgstr "Iš viršaus į apačią"
 
 #: qml/ConfigGeneral.qml:331 qml/ConfigGeneral.qml:338
-#, fuzzy, kde-format
-#| msgid "Left-to-right"
+#, kde-format
 msgctxt "@option:inlistbox tray orientation"
 msgid "Left-to-right"
 msgstr "Iš kairės į dešinę"
 
 #: qml/ConfigGeneral.qml:332 qml/ConfigGeneral.qml:337
-#, fuzzy, kde-format
-#| msgid "Right-to-left"
+#, kde-format
 msgctxt "@option:inlistbox tray orientation"
 msgid "Right-to-left"
 msgstr "Iš dešinės į kairę"
@@ -253,9 +244,7 @@ msgid "Entries"
 msgstr "Elementai"
 
 #: qml/ConfigGeneral.qml:378
-#, fuzzy, kde-format
-#| msgctxt "@option:check, This is referring to system tray entries"
-#| msgid "Always show all"
+#, kde-format
 msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
 msgstr "Visada rodyti visus"
@@ -264,13 +253,13 @@ msgstr "Visada rodyti visus"
 #, kde-format
 msgctxt "@action:button"
 msgid "Search"
-msgstr ""
+msgstr "Ieškoti"
 
 #: qml/ConfigGeneral.qml:397
 #, kde-format
 msgctxt "@title:menu Submenu for choosing how System Tray icons are ordered"
 msgid "Icon order"
-msgstr ""
+msgstr "Piktogramų tvarka"
 
 #: qml/ConfigGeneral.qml:413
 #, kde-format
@@ -278,25 +267,25 @@ msgctxt ""
 "@item:inlistbox Icons are grouped by category and sorted alphabetically "
 "within each category"
 msgid "Alphabetical by category"
-msgstr ""
+msgstr "Abėcėlės tvarka pagal kategoriją"
 
 #: qml/ConfigGeneral.qml:421
 #, kde-format
 msgctxt "@item:inlistbox Icons are freely reordered by the user"
 msgid "Custom order"
-msgstr ""
+msgstr "Tinkinta tvarka"
 
 #: qml/ConfigGeneral.qml:428
 #, kde-format
 msgctxt "@action:button Clear the user-defined order of System Tray icons"
 msgid "Clear custom order"
-msgstr ""
+msgstr "Išvalyti tinkintą tvarką"
 
 #: qml/ConfigGeneral.qml:552
 #, kde-format
 msgctxt "@info:whatsthis %1 is the name of the system tray entry"
 msgid "Reorder %1"
-msgstr ""
+msgstr "Pertvarkyti %1"
 
 #: qml/ExpandedRepresentation.qml:60
 #, kde-format

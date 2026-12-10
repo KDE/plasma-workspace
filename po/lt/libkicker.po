@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KDE Frameworks 5 Applications\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 22:26+0000\n"
-"PO-Revision-Date: 2026-04-25 23:29+0300\n"
+"POT-Creation-Date: 2026-12-09 06:22+0000\n"
+"PO-Revision-Date: 2026-12-09 16:30+0200\n"
 "Last-Translator: Mindaugas Baranauskas <opensuse.lietuviu.kalba@gmail.com>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 
 #: actionlist.cpp:93
 #, kde-format
@@ -60,7 +60,7 @@ msgstr "Išvalyti paskiausiai naudotų failų sąrašą"
 msgid "Edit Application…"
 msgstr "Taisyti programą…"
 
-#: actionlist.cpp:466
+#: actionlist.cpp:454
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
@@ -121,71 +121,64 @@ msgid "Favorites"
 msgstr "Žymelės"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:20
-#, fuzzy, kde-format
-#| msgid "Show applications as:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Show applications as:"
 msgstr "Programų rodymo būdas:"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:25
-#, fuzzy, kde-format
-#| msgid "Name only"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name only"
 msgstr "Tik pavadinimas"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:26
-#, fuzzy, kde-format
-#| msgid "Description only"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description only"
-msgstr "TIk aprašymas"
+msgstr "Tik aprašas"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:27
-#, fuzzy, kde-format
-#| msgid "Name (Description)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
-msgstr "Pavadinimas (aprašymas)"
+msgstr "Pavadinimas (aprašas)"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:28
-#, fuzzy, kde-format
-#| msgid "Description (Name)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
-msgstr "Aprašymas (pavadinimas)"
+msgstr "Aprašas (pavadinimas)"
 
 #: qml/FormEntries/HighlightNewEntry.qml:22
-#, fuzzy, kde-format
-#| msgid "Often Used Applications"
+#, kde-format
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
-msgstr "Dažniausios programos"
+msgstr "Paryškinti naujai įdiegtas programas"
 
 #: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
-#, fuzzy, kde-format
-#| msgid "Icon"
+#, kde-format
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
-msgstr "Ženkliukas"
+msgstr "Piktograma:"
 
 #: qml/FormEntries/MenuLabelEntry.qml:24
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
-msgstr ""
+msgstr "Tekstinė etiketė:"
 
 #: qml/FormEntries/MenuLabelEntry.qml:29
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
-msgstr ""
+msgstr "Rašykite norėdami pridėti tekstinį užrašą"
 
 #: qml/FormEntries/MenuLabelEntry.qml:36
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
-msgstr ""
+msgstr "Atstatyti meniu etiketę"
 
 #: qml/FormEntries/MenuLabelEntry.qml:45
 #, kde-format
@@ -194,19 +187,23 @@ msgid ""
 "You can use basic html markup, like <tt>&&lt;b&&gt;</tt> to make text "
 "<b>bold</b>. To use an actual &&lt; character, type <tt>&&amp;lt;</tt>"
 msgstr ""
+"Galite naudoti pagrindinį html ženklinimą, pavyzdžiui, naudokite <tt>&&lt;"
+"b&&gt;</tt>, kad paverstumėte tekstą <b>pusjuodžiu</b>. Norėdami naudoti "
+"konkrečiai &&lt; simbolį, rašykite <tt>&&amp;lt;</tt>"
 
 #: qml/FormEntries/MenuLabelEntry.qml:48
 #, kde-format
 msgctxt "@info"
 msgid "A text label cannot be set when the Panel is vertical."
 msgstr ""
+"Tekstinė etiketė negali būti nustatyta, kai skydelis yra vertikalioje "
+"padėtyje."
 
 #: qml/FormEntries/SortEntry.qml:22
-#, fuzzy, kde-format
-#| msgid "Sort alphabetically"
+#, kde-format
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
-msgstr "Rikiuoti pagal abėcėlę"
+msgstr "Rikiuoti programas pagal abėcėlę"
 
 #: qml/FormEntries/SortEntry.qml:27
 #, kde-format
@@ -215,12 +212,14 @@ msgid ""
 "This doesn't affect how applications are sorted in either search results or "
 "the favorites page."
 msgstr ""
+"Tai nepaveikia to, kaip programos yra rikiuojamos paieškos rezultatuose ar "
+"mėgstamų puslapyje."
 
 #: qml/IconButton.qml:41
 #, kde-format
 msgctxt "@action:button %1 is widget name"
 msgid "Change %1's icon"
-msgstr ""
+msgstr "Keisti %1 piktogramą"
 
 #: qml/IconButton.qml:42
 #, kde-format
@@ -229,36 +228,38 @@ msgid ""
 "Current icon is %1. Click to open menu to change the current icon or reset "
 "to the default icon."
 msgstr ""
+"Dabartinė piktograma yra %1. Spustelėkite norėdami atverti meniu, kad "
+"pakeistumėte dabartinę piktogramą ar atstatytumėte numatytąją piktogramą."
 
 #: qml/IconButton.qml:46
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Icon name is \"%1\""
-msgstr ""
+msgstr "Piktogramos pavadinimas yra „%1“"
 
 #: qml/IconButton.qml:113
 #, kde-format
 msgctxt "@item:inmenu Open icon chooser dialog"
 msgid "Choose…"
-msgstr ""
+msgstr "Pasirinkti…"
 
 #: qml/IconButton.qml:115
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose an icon for %1"
-msgstr ""
+msgstr "Pasirinkti piktogramą, skirtą %1"
 
 #: qml/IconButton.qml:119
 #, kde-format
 msgctxt "@item:inmenu Reset icon to default"
 msgid "Reset to default icon"
-msgstr ""
+msgstr "Atstatyti į numatytąją piktogramą"
 
 #: qml/IconButton.qml:125
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove icon"
-msgstr ""
+msgstr "Šalinti piktogramą"
 
 #: recentusagemodel.cpp:143
 #, kde-format

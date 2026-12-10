@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 22:26+0000\n"
-"PO-Revision-Date: 2026-12-03 19:52+0300\n"
+"POT-Creation-Date: 2026-12-09 06:22+0000\n"
+"PO-Revision-Date: 2026-12-09 21:38+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -59,7 +59,7 @@ msgstr "Son Kullanılan Dosyaları Unut"
 msgid "Edit Application…"
 msgstr "Uygulamayı Düzenle…"
 
-#: actionlist.cpp:466
+#: actionlist.cpp:454
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
@@ -186,6 +186,9 @@ msgid ""
 "You can use basic html markup, like <tt>&&lt;b&&gt;</tt> to make text "
 "<b>bold</b>. To use an actual &&lt; character, type <tt>&&amp;lt;</tt>"
 msgstr ""
+"Metni <b>kalın</b> yapmak için temel HTML işaretlerini kullanabilirsiniz; "
+"örneğin: <tt>&&lt;b&&gt;</tt>. Gerçek bir &&lt; karakteri girmek için "
+"<tt>&&amp;lt;</tt> yazın."
 
 #: qml/FormEntries/MenuLabelEntry.qml:48
 #, kde-format

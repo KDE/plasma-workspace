@@ -3,7 +3,7 @@
 # Andrea Rizzi <rizzi@kde.org>, 2003, 2004, 2005, 2007.
 # Andrea Celli <andrea.celli@libero.it>, 2007.
 # Luca Bellonda <lbellonda@gmail.com>, 2008.
-# SPDX-FileCopyrightText: 2009, 2015, 2018, 2020, 2023, 2024 Vincenzo Reale <smart2128vr@gmail.com>
+# SPDX-FileCopyrightText: 2009, 2015, 2018, 2020, 2023-2024, 2026 Vincenzo Reale <smart2128vr@gmail.com>
 # Nicola Ruggero <nicola@nxnt.org>, 2009, 2010.
 # Pino Toscano <toscano.pino@tiscali.it>, 2012, 2013.
 #
@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2024-09-25 13:04+0200\n"
+"PO-Revision-Date: 2026-12-05 09:38+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 24.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -37,20 +37,19 @@ msgstr "smart2128vr@gmail.com,,,,"
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Restart"
-msgstr ""
+msgstr "Impossibile riavviare"
 
 #: ../startkde/plasma-shutdown/shutdown.cpp:120
-#, fuzzy, kde-format
-#| msgid "Shut Down"
+#, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Shut Down"
-msgstr "Spegni"
+msgstr "Impossibile spegnere"
 
 #: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@info:status"
 msgid "An unknown application is currently preventing it."
-msgstr ""
+msgstr "Un'applicazione sconosciuta lo sta impedendo al momento."
 
 #: logout.cpp:260
 #, kde-format

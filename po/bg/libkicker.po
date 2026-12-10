@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 22:26+0000\n"
-"PO-Revision-Date: 2026-12-06 14:41+0100\n"
+"POT-Creation-Date: 2026-12-09 06:22+0000\n"
+"PO-Revision-Date: 2026-12-09 15:16+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -57,7 +57,7 @@ msgstr "Забравяне на последните файлове"
 msgid "Edit Application…"
 msgstr "Редактиране на приложение…"
 
-#: actionlist.cpp:466
+#: actionlist.cpp:454
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
@@ -184,6 +184,9 @@ msgid ""
 "You can use basic html markup, like <tt>&&lt;b&&gt;</tt> to make text "
 "<b>bold</b>. To use an actual &&lt; character, type <tt>&&amp;lt;</tt>"
 msgstr ""
+"Можете да използвате базисно HTML маркиране, например <tt>&lt;b&gt;</tt>, за "
+"да направите текста <b>получер</b>. За да използвате самия знак &lt;, "
+"въведете <tt>&amp;lt;</tt>"
 
 #: qml/FormEntries/MenuLabelEntry.qml:48
 #, kde-format

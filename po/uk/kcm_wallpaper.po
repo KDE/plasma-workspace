@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-13 00:52+0000\n"
+"POT-Creation-Date: 2026-12-09 21:10+0000\n"
 "PO-Revision-Date: 2025-10-07 16:25+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -24,20 +24,24 @@ msgctxt "@title:window"
 msgid "Wallpaper"
 msgstr "Фонове зображення"
 
-#: ui/main.qml:43
+#: ui/main.qml:44
 #, kde-format
 msgctxt "@option:check Set the wallpaper for all screens"
 msgid "Set for all screens"
 msgstr "Встановити для усіх екранів"
 
-#: ui/main.qml:95
+#: ui/main.qml:68
 #, kde-format
-msgctxt "@label:listbox"
-msgid "Wallpaper type:"
-msgstr "Тип фонового зображення:"
+msgctxt "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
+msgid "Type: %1"
+msgstr ""
 
-#: ui/main.qml:113
+#: ui/main.qml:115
 #, kde-format
 msgctxt "@action:button"
 msgid "Get New Plugins…"
 msgstr "Отримати нові додатки…"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Wallpaper type:"
+#~ msgstr "Тип фонового зображення:"

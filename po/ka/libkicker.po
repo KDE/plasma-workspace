@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 22:26+0000\n"
-"PO-Revision-Date: 2026-12-03 05:37+0100\n"
+"POT-Creation-Date: 2026-12-09 06:22+0000\n"
+"PO-Revision-Date: 2026-12-09 05:46+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -58,7 +58,7 @@ msgstr "ბოლო ფაილების დავიწყება"
 msgid "Edit Application…"
 msgstr "აპლიკაციის ჩასწორება…"
 
-#: actionlist.cpp:466
+#: actionlist.cpp:454
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
@@ -185,6 +185,9 @@ msgid ""
 "You can use basic html markup, like <tt>&&lt;b&&gt;</tt> to make text "
 "<b>bold</b>. To use an actual &&lt; character, type <tt>&&amp;lt;</tt>"
 msgstr ""
+"შეგიძლიათ, გამოიყენოთ ისეთი საბაზისო html-ის მარკირება, როგორიცაა <tt>&&lt;"
+"b&&gt;</tt>, ტექსტის <b>გასასქელებლად</b>. სიმბოლოს &&lt; გამოსაყენებლად "
+"აკრიფეთ <tt>&&amp;lt;</tt>"
 
 #: qml/FormEntries/MenuLabelEntry.qml:48
 #, kde-format

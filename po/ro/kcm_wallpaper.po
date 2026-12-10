@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-13 00:52+0000\n"
+"POT-Creation-Date: 2026-12-09 21:10+0000\n"
 "PO-Revision-Date: 2026-01-29 01:23+0000\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -24,20 +24,24 @@ msgctxt "@title:window"
 msgid "Wallpaper"
 msgstr "Tapet"
 
-#: ui/main.qml:43
+#: ui/main.qml:44
 #, kde-format
 msgctxt "@option:check Set the wallpaper for all screens"
 msgid "Set for all screens"
 msgstr "Stabilește pentru toate ecranele"
 
-#: ui/main.qml:95
+#: ui/main.qml:68
 #, kde-format
-msgctxt "@label:listbox"
-msgid "Wallpaper type:"
-msgstr "Tipul tapetului:"
+msgctxt "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
+msgid "Type: %1"
+msgstr ""
 
-#: ui/main.qml:113
+#: ui/main.qml:115
 #, kde-format
 msgctxt "@action:button"
 msgid "Get New Plugins…"
 msgstr "Obține extensii noi…"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Wallpaper type:"
+#~ msgstr "Tipul tapetului:"

@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 22:26+0000\n"
-"PO-Revision-Date: 2026-12-03 09:42+0100\n"
+"POT-Creation-Date: 2026-12-09 06:22+0000\n"
+"PO-Revision-Date: 2026-12-09 07:30+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -60,7 +60,7 @@ msgstr "Pozabi nedavne datoteke"
 msgid "Edit Application…"
 msgstr "Uredi program…"
 
-#: actionlist.cpp:466
+#: actionlist.cpp:454
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
@@ -187,6 +187,8 @@ msgid ""
 "You can use basic html markup, like <tt>&&lt;b&&gt;</tt> to make text "
 "<b>bold</b>. To use an actual &&lt; character, type <tt>&&amp;lt;</tt>"
 msgstr ""
+"Uporabite lahko osnovne oznake HTML, na primer <tt><b></tt>, da besedilo "
+"<b>poudarite</b>. Če želite zapisati dejanski znak <, vnesite <tt>&lt;</tt>."
 
 #: qml/FormEntries/MenuLabelEntry.qml:48
 #, kde-format

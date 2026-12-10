@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: trunk-kf 5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:10+0000\n"
-"PO-Revision-Date: 2026-11-12 15:25+0200\n"
+"PO-Revision-Date: 2026-12-09 16:23+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -459,7 +459,7 @@ msgstr "Įdiegimo nesėkmė"
 #, kde-format
 msgctxt "@info:credit"
 msgid "© OpenStreetMap contributors"
-msgstr ""
+msgstr "© OpenStreetMap talkininkai"
 
 #: timezoneselector/TimeZoneMapView.qml:230
 #, kde-format
