@@ -24,10 +24,6 @@ target_link_libraries(kcm_colors PRIVATE
     KF6::ColorScheme
 )
 
-if(HAVE_X11)
-    target_link_libraries(kcm_colors PRIVATE X11::X11 Qt::GuiPrivate)
-endif()
-
 target_sources(kcm_colors PRIVATE
     ../kcms-common.cpp
     colors.cpp
@@ -62,7 +58,6 @@ target_link_libraries(plasma-apply-colorscheme
     Qt::Core
     Qt::DBus
     Qt::Gui
-    Qt::GuiPrivate
     KF6::GuiAddons
     KF6::KCMUtils
     KF6::I18n
@@ -70,7 +65,6 @@ target_link_libraries(plasma-apply-colorscheme
     KF6::DBusAddons
     KF6::ColorScheme
     PW::KWorkspace
-    X11::X11
 )
 
 kcoreaddons_add_plugin(plasma_accentcolor_service INSTALL_NAMESPACE "kf6/kded")
@@ -86,7 +80,6 @@ target_sources(plasma_accentcolor_service PRIVATE
 target_link_libraries(plasma_accentcolor_service
     Qt::Core
     Qt::DBus
-    Qt::GuiPrivate
     KF6::GuiAddons
     KF6::KCMUtils
     KF6::I18n
@@ -95,7 +88,6 @@ target_link_libraries(plasma_accentcolor_service
     KF6::DBusAddons
     KF6::ColorScheme
     PW::KWorkspace
-    X11::X11
 )
 
 install(FILES colorssettings.kcfg DESTINATION ${KDE_INSTALL_KCFGDIR})
