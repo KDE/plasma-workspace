@@ -10,6 +10,7 @@ list(GET VERSION_LIST 2 PROJECT_VERSION_PATCH)
 set(PROJECT_DEP_VERSION "6.7.90")
 set(QT_MIN_VERSION "6.11.0")
 set(KF6_MIN_VERSION "6.30.0")
+option(INSTALL_MDDM_WAYLAND_SESSION OFF)
 option(INSTALL_SDDM_WAYLAND_SESSION OFF)
 option(WITH_X11 "Build with X11 support. Building without is experimental" ON)
 
@@ -379,6 +380,13 @@ configure_file(config-appstream.h.cmake ${CMAKE_CURRENT_BINARY_DIR}/config-appst
 configure_file(config-KDECI_BUILD.h.cmake ${CMAKE_CURRENT_BINARY_DIR}/config-KDECI_BUILD.h )
 add_subdirectory(login-sessions)
 add_subdirectory(lookandfeel)
+
+if (INSTALL_MDDM_WAYLAND_SESSION)
+    message(STATUS "INSTALL_MDDM_WAYLAND_SESSION is enabled. MDDM will use KWin for its greeter session.")
+    install(FILES mddm-wayland-session/plasma-wayland.conf DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/mddm/mddm.conf.d)
+else()
+    message(STATUS "INSTALL_MDDM_WAYLAND_SESSION is disabled. MDDM will not use KWin for its greeter session.")
+endif()
 
 if (INSTALL_SDDM_WAYLAND_SESSION)
     install(FILES sddm-wayland-session/plasma-wayland.conf DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/sddm/sddm.conf.d)
