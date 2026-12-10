@@ -10,6 +10,8 @@
 #include <QAction>
 #include <QCommandLineParser>
 #include <QDebug>
+#include <QGuiApplication>
+#include <QScreen>
 
 #include <KActionCollection>
 #include <KLocalizedString>
@@ -137,8 +139,9 @@ void PlasmaWindowedCorona::activateRequested(const QStringList &arguments, const
 QRect PlasmaWindowedCorona::screenGeometry(uint id) const
 {
     Q_UNUSED(id);
-    // TODO?
-    return {};
+    // There is only one window, so every screen id means the screen it is on
+    const QScreen *screen = m_view ? m_view->screen() : QGuiApplication::primaryScreen();
+    return screen ? screen->geometry() : QRect();
 }
 
 void PlasmaWindowedCorona::load()
