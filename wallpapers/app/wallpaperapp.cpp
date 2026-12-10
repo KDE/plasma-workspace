@@ -7,6 +7,7 @@
     SPDX-License-Identifier: GPL-2.0-or-later
 */
 
+#include <QColor>
 #include <QCommandLineParser>
 #include <QDBusConnection>
 #include <QDBusConnectionInterface>
@@ -20,6 +21,7 @@
 #include <QQmlContext>
 #include <QQuickItem>
 #include <QSet>
+#include <QUrl>
 
 #include <KConfigGroup>
 #include <KConfigLoader>
