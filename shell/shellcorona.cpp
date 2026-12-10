@@ -146,10 +146,6 @@ void ShellCorona::init()
     // leave containments pointing to the correct screens
     connect(this, &Corona::configSynced, this, &ShellCorona::syncAppConfig);
 
-    m_waitingPanelsTimer.setSingleShot(true);
-    m_waitingPanelsTimer.setInterval(250ms);
-    connect(&m_waitingPanelsTimer, &QTimer::timeout, this, &ShellCorona::createWaitingPanels);
-
     connect(this, &Corona::containmentAdded, this, [this](Plasma::Containment *cont) {
         if (cont->containmentType() == Plasma::Containment::Panel || cont->containmentType() == Plasma::Containment::CustomPanel) {
             connect(cont, &QObject::destroyed, this, &ShellCorona::panelContainmentDestroyed);
@@ -824,16 +820,6 @@ void ShellCorona::load()
         processUpdateScripts();
     } else {
         processUpdateScripts();
-        const auto containments = this->containments();
-
-        // Don't give a view to containments that don't want one (negative lastscreen)
-        // (this is pretty mucha special case for the systray)
-        // also, make sure we don't have a view already.
-        // this will be true for first startup as the view has already been created at the new Panel JS call
-        std::copy_if(containments.constBegin(), containments.constEnd(), std::back_inserter(m_waitingPanels), [this](Plasma::Containment *containment) {
-            return ((containment->containmentType() == Plasma::Containment::Panel || containment->containmentType() == Plasma::Containment::CustomPanel)
-                    && !m_waitingPanels.contains(containment) && !m_panelViews.contains(containment));
-        });
     }
 
     // NOTE: this is needed in case loadLayout() did *not* call loadDefaultLayout()
@@ -852,6 +838,11 @@ void ShellCorona::load()
             addOutput(screen);
         }
     }
+
+    // Wallpapers are handled by a separate process now, so there is no reason
+    // to delay panel creation until the desktop views are ready.
+    createPanelViews();
+
     connect(m_screenPool, &ScreenPool::screenOrderChanged, this, &ShellCorona::handleScreenOrderChanged, Qt::UniqueConnection);
     connect(m_screenPool, &ScreenPool::screenRemoved, this, &ShellCorona::handleScreenRemoved, Qt::UniqueConnection);
 
@@ -1018,8 +1009,6 @@ void ShellCorona::destroyDesktopsAndPanels()
         panelView->disconnect(this);
         delete panelView;
     }
-
-    m_waitingPanels.clear();
 }
 
 KSharedConfig::Ptr ShellCorona::applicationConfig()
@@ -1336,7 +1325,6 @@ void ShellCorona::removeDesktop(DesktopView *desktopView)
         PanelView *panelView = it.value();
 
         if (panelView->containment()->screen() == screenId) {
-            m_waitingPanels << panelView->containment();
             it.remove();
             panelView->destroy();
             if (m_screensWithUiReady.contains(screenId)) {
@@ -1449,7 +1437,6 @@ void ShellCorona::handleScreenOrderChanged(QList<QScreen *> screens)
             v->setVisible(true);
             m_panelViews[v->containment()] = v;
         } else {
-            m_waitingPanels << v->containment();
             v->destroy();
         }
     }
@@ -1462,6 +1449,10 @@ void ShellCorona::handleScreenOrderChanged(QList<QScreen *> screens)
     }
 
     m_screenReorderInProgress = false;
+
+    // Recreate panels whose screen has become available again.
+    createPanelViews();
+
     Q_EMIT screenOrderChanged(screens);
 
     Q_ASSERT(m_desktopViewForScreen.count() == screens.count());
@@ -1519,6 +1510,10 @@ void ShellCorona::addOutput(QScreen *screen)
 
     Q_ASSERT(screen == view->screen());
 
+    // Create any panels for this screen right away instead of waiting for the
+    // desktop view to finish loading.
+    createPanelViews();
+
     checkAllDesktopsUiReady();
 
     if (!m_screenReorderInProgress) {
@@ -1536,19 +1531,10 @@ void ShellCorona::checkAllDesktopsUiReady()
         return;
     }
 
-    // Finish initialization of all pending panels that were blocked by
-    // a desktop containment still loading
-    createWaitingPanels();
-
     qCDebug(PLASMASHELL) << "Plasma Shell startup completed";
     QDBusConnection::sessionBus().unregisterService(QStringLiteral("org.kde.PlasmaLoading"));
 
-    m_waitingPanels.removeAll(nullptr);
-    if (!m_waitingPanels.isEmpty()) {
-        m_waitingPanelsTimer.start();
-    }
-
-    // Emit screenUiReadyChanged for all screens that don't have any waiting panel
+    // Emit screenUiReadyChanged for all screens that are ready
     for (uint i = 0; i < numScreens(); ++i) {
         if (isScreenUiReady(i) && !m_screensWithUiReady.contains(i)) {
             m_screensWithUiReady.insert(i);
@@ -1586,23 +1572,30 @@ Plasma::Containment *ShellCorona::createContainmentForActivity(const QString &ac
     return containment;
 }
 
-void ShellCorona::createWaitingPanels()
+void ShellCorona::createPanelViews()
 {
-    m_waitingPanels.removeAll(nullptr);
+    const auto panelContainments = containments();
 
-    QList<QPointer<Plasma::Containment>> stillWaitingPanels;
+    for (Plasma::Containment *cont : panelContainments) {
+        if (cont->destroyed()) {
+            continue;
+        }
+        if (cont->containmentType() != Plasma::Containment::Panel && cont->containmentType() != Plasma::Containment::CustomPanel) {
+            continue;
+        }
+        if (m_panelViews.contains(cont)) {
+            continue;
+        }
 
-    for (Plasma::Containment *cont : std::as_const(m_waitingPanels)) {
-        // ignore non existing (yet?) screens
+        // Ignore non existing (yet?) screens. If a screen appears later,
+        // createPanelViews() is called again from the screen layout handlers.
         int requestedScreen = cont->screen();
         if (requestedScreen < 0) {
             requestedScreen = 0;
         }
 
         QScreen *screen = m_screenPool->screenForId(requestedScreen);
-        DesktopView *desktopView = desktopForScreen(screen);
-        if (!screen || !desktopView || !desktopView->containment()->isUiReady()) {
-            stillWaitingPanels << cont;
+        if (!screen) {
             continue;
         }
 
@@ -1655,7 +1648,6 @@ void ShellCorona::createWaitingPanels()
         connect(cont, &Plasma::Containment::uiReadyChanged, this, checkUiReady);
         connect(panel, &QWindow::visibleChanged, this, checkUiReady);
     }
-    m_waitingPanels = stillWaitingPanels;
 }
 
 void ShellCorona::panelContainmentDestroyed(QObject *obj)
@@ -1695,8 +1687,7 @@ void ShellCorona::handleContainmentAdded(Plasma::Containment *c)
     // add the PanelView back.
     connect(c, &Plasma::Containment::destroyedChanged, this, [this, c](bool destroyed) {
         if (!destroyed) {
-            this->m_waitingPanels << c;
-            this->createWaitingPanels();
+            this->createPanelViews();
             return;
         }
         auto view = this->m_panelViews.take(c);
@@ -2339,12 +2330,6 @@ bool ShellCorona::isScreenUiReady(uint screen)
         return false;
     }
 
-    for (const QPointer<Plasma::Containment> &cont : std::as_const(m_waitingPanels)) {
-        if (cont && cont->screen() == screen) {
-            return false;
-        }
-    }
-
     for (auto it = m_panelViews.constBegin(); it != m_panelViews.constEnd(); ++it) {
         if (it.key()->screen() == screen && (!it.value()->isVisible() || !it.value()->containment()->isUiReady())) {
             return false;
@@ -2523,9 +2508,8 @@ void ShellCorona::clonePanelTo(PanelView *oldPanelView, Plasma::Types::Location 
     // The screen is what the panel is restored on, so the copy gets the screen it is made for.
     const uint targetScreen = wantedScreen ? m_screenPool->idForScreen(wantedScreen).value_or(oldPanel->screen()) : oldPanel->screen();
     targetPanel->setScreen(targetScreen);
-    m_waitingPanels << targetPanel;
     // immediately create the panel here so that we have access to the panel view
-    createWaitingPanels();
+    createPanelViews();
 
     // Now that we created the Panel View too, we will copy its
     // config files; this includes alignment, thickness, and such.
@@ -2617,13 +2601,12 @@ Plasma::Containment *ShellCorona::addPanel(const QString &plugin)
     Q_ASSERT(panel);
     const int screen = m_screenPool->idForScreen(wantedScreen).value_or(0);
     panel->setScreen(screen);
-    m_waitingPanels << panel;
     if (m_screensWithUiReady.contains(screen)) {
         m_screensWithUiReady.remove(screen);
         screenUiReadyChanged(screen, false);
     }
     // immediately create the panel here so that we have access to the panel view
-    createWaitingPanels();
+    createPanelViews();
 
     if (m_panelViews.contains(panel)) {
         m_panelViews.value(panel)->setScreenToFollow(wantedScreen);
@@ -2673,17 +2656,15 @@ void ShellCorona::setScreenForContainment(Plasma::Containment *containment, uint
             if (newScreen) {
                 panelView->setScreenToFollow(newScreen);
             } else {
-                // Not on a connected screen: destroy the panel
-                if (!m_waitingPanels.contains(containment)) {
-                    m_waitingPanels << containment;
-                }
+                // Not on a connected screen: destroy the panel. The view is
+                // recreated when the screen becomes available again.
                 m_panelViews.remove(containment);
                 panelView->destroy();
                 checkReadyChanged(newScreenId);
             }
         } else {
-            // Didn't have a view, createWaitingPanels() will create it if needed
-            createWaitingPanels();
+            // Didn't have a view, create it if the screen is available
+            createPanelViews();
         }
 
     } else {
