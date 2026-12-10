@@ -68,6 +68,7 @@ public:
 
     void adaptToScreen();
     void showEvent(QShowEvent *) override;
+    void updateGeometry();
 
     bool usedInAccentColor() const;
 
