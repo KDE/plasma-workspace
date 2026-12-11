@@ -28,6 +28,7 @@ class OutputOrderWatcher;
 class QScreen;
 class QQmlEngine;
 class WallpaperWindow;
+class WallpaperAdaptor;
 
 namespace KActivities
 {
@@ -72,6 +73,7 @@ private:
     QString m_output;
     QList<QScreen *> m_screens;
     QHash<QScreen *, WallpaperWindow *> m_windows;
+    QHash<QScreen *, WallpaperAdaptor *> m_adaptors;
     QHash<QScreen *, uint> m_screenIds;
     std::shared_ptr<QQmlEngine> m_engine;
     KSharedConfig::Ptr m_config;

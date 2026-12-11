@@ -35,6 +35,8 @@ public Q_SLOTS:
     void configureDisplays();
 
 private:
+    QString currentOutputName();
+
     QAction *m_openTerminalAction = nullptr;
     QAction *m_runCommandAction = nullptr;
     QAction *m_lockScreenAction = nullptr;
@@ -50,4 +52,5 @@ private:
     QStringList m_actionOrder;
     QButtonGroup *m_buttons = nullptr;
     SessionManagement *const m_session;
+    QList<QAction *> m_wallpaperActions;
 };

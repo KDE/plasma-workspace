@@ -20,6 +20,10 @@ int main(int argc, char **argv)
     QSurfaceFormat::setDefaultFormat(format);
 
     QCoreApplication::setApplicationVersion(QStringLiteral(WORKSPACE_VERSION_STRING));
+
+    qputenv("QSG_TRANSIENT_IMAGES", "1");
+    qputenv("QSG_ATLAS_WIDTH", "512");
+    qputenv("QSG_ATLAS_HEIGHT", "512");
     WallpaperApp app(argc, argv);
 
     return app.exec();

@@ -8,6 +8,7 @@
 */
 
 #include <QCommandLineParser>
+#include <QDBusConnection>
 #include <QDBusConnectionInterface>
 #include <QDebug>
 #include <QFile>
@@ -30,9 +31,11 @@
 
 #include <algorithm>
 
+#include "wallpaperadaptor.h"
+#include "wallpaperapp.h"
 #include "wallpaperwindow.h"
 
-#include "wallpaperapp.h"
+#include "debug.h"
 
 #if 1 // TODO SYSTEMD_FOUND
 #include <systemd/sd-daemon.h>
@@ -50,6 +53,12 @@ QString defaultShell()
     const QString value = startupConfGroup.readEntry(u"ShellPackage"_s, defaultValue);
     return value.isEmpty() ? defaultValue : value;
 }
+
+QString defaultWallpaperPlugIn()
+{
+    return u"org.kde.image"_s;
+}
+
 } // namespace
 
 WallpaperApp::WallpaperApp(int &argc, char **argv)
@@ -95,6 +104,9 @@ WallpaperApp::WallpaperApp(int &argc, char **argv)
 
     connect(m_outputOrderWatcher.get(), &OutputOrderWatcher::outputOrderChanged, this, &WallpaperApp::updateScreens);
     connect(qApp, &QGuiApplication::screenAdded, this, &WallpaperApp::updateScreens);
+    connect(qApp, &QGuiApplication::screenRemoved, this, [this](QScreen *screen) {
+        delete m_adaptors.take(screen);
+    });
 
     // PlasmaShell emits this when it changes wallpaper plugin/settings via DBus.
     // This is more robust than relying only on KConfigWatcher+Notify.
@@ -106,6 +118,8 @@ WallpaperApp::WallpaperApp(int &argc, char **argv)
                                           SLOT(onWallpaperChanged(uint)));
 
     updateScreens();
+
+    QDBusConnection::sessionBus().registerService(u"org.kde.plasma.wallpaper"_s);
 }
 
 WallpaperApp::~WallpaperApp() = default;
@@ -199,6 +213,11 @@ void WallpaperApp::reloadConfig()
 
 void WallpaperApp::applyConfiguration()
 {
+    const WallpaperEntry defaultEntry{
+        QString(),
+        defaultWallpaperPlugIn(),
+    };
+
     for (uint screenId = 0; screenId < m_screens.size(); ++screenId) {
         QScreen *screen = m_screens.at(screenId);
 
@@ -206,28 +225,41 @@ void WallpaperApp::applyConfiguration()
             continue;
         }
 
-        const auto entry = wallpaperEntryForScreen(screenId);
+        auto entry = wallpaperEntryForScreen(screenId);
         m_screenIds.insert(screen, screenId);
 
         WallpaperWindow *window = m_windows.value(screen);
 
         if (!entry) {
-            if (window) {
-                m_windows.remove(screen);
-                discardWindow(window);
-            }
-            continue;
+            qCInfo(WALLPAPER_APP) << "No config for screen" << screen << "on" << screen->name() << "(yet), using default";
+            // No entry (yet), use default.
+            entry = defaultEntry;
         }
 
         if (!window || window->pluginId() != entry->plugin || window->containmentId() != entry->containmentId) {
             // A different plugin means a different QML source, so we might as well
             // create a new window and have KWin do a transition.
             // Activity switch could reuse the QML but for now let's only change config on the existing windows and nothing else.
+            if (window) {
+                qCDebug(WALLPAPER_APP) << "Replacing wallpaper on" << screen->name();
+            }
             replaceWindow(screen, *entry);
             window = m_windows.value(screen);
         } else {
             updateWindowConfiguration(window, *entry);
         }
+
+        auto *adaptor = m_adaptors.value(screen);
+        if (!adaptor) {
+            QString objectPath = screen->name();
+            // TODO sanitize
+            objectPath.replace('-'_L1, '_'_L1);
+            objectPath.prepend(QStringLiteral("/org/kde/plasma/wallpaper/views/"));
+            adaptor = new WallpaperAdaptor(objectPath);
+            m_adaptors.insert(screen, adaptor);
+        }
+
+        adaptor->handleWallpaperItem(window->wallpaperItem());
 
         if (window && !window->isVisible()) {
             window->show();
@@ -269,11 +301,10 @@ std::optional<WallpaperApp::WallpaperEntry> WallpaperApp::wallpaperEntryForScree
     KConfigGroup containments(m_config, QStringLiteral("Containments"));
 
     const auto makeEntry = [](const KConfigGroup &containment, const QString &containmentId) {
-        QString plugin = containment.readEntry(QStringLiteral("wallpaperplugin"), QStringLiteral("org.kde.image"));
+        QString plugin = containment.readEntry(QStringLiteral("wallpaperplugin"), defaultWallpaperPlugIn());
         if (plugin.isEmpty()) {
-            plugin = u"org.kde.image"_s;
+            plugin = defaultWallpaperPlugIn();
         }
-        // plugin = QStringLiteral("org.kde.color");
 
         WallpaperEntry entry;
         entry.containmentId = containmentId;

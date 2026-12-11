@@ -21,6 +21,7 @@ class WallpaperWindow : public QQuickView
 public:
     WallpaperWindow(QScreen *screen, QQmlEngine *engine);
 
+    QQuickItem *wallpaperItem() const;
     QString pluginId() const;
     QString containmentId() const;
 

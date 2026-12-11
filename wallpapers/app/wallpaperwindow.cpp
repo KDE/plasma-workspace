@@ -31,6 +31,11 @@ WallpaperWindow::WallpaperWindow(QScreen *screen, QQmlEngine *engine)
     }
 }
 
+QQuickItem *WallpaperWindow::wallpaperItem() const
+{
+    return m_wallpaperItem;
+}
+
 QString WallpaperWindow::pluginId() const
 {
     return m_pluginId;

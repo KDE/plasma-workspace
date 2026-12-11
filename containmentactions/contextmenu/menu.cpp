@@ -8,6 +8,7 @@
 
 #include <QAction>
 #include <QCheckBox>
+#include <QDBusConnection>
 #include <QDBusPendingReply>
 #include <QGuiApplication>
 #include <QVBoxLayout>
@@ -159,16 +160,43 @@ QList<QAction *> ContextMenu::contextualActions()
             actions << cont->contextualActions();
         }
         if (name == QLatin1String("_wallpaper")) {
-            if (!cont->wallpaperPlugin().isEmpty()) {
-                auto *wallpaperGraphicsObject = cont->property("wallpaperGraphicsObject").value<QObject *>();
-                if (wallpaperGraphicsObject) {
-                    auto l = wallpaperGraphicsObject->property("contextualActions").value<QQmlListProperty<QAction>>();
-                    int nActions = l.count(&l);
-                    for (int i = 0; i < nActions; ++i) {
-                        actions << l.at(&l, i);
+            qDeleteAll(m_wallpaperActions);
+            m_wallpaperActions.clear();
+
+            if (QString outputName = currentOutputName(); !outputName.isEmpty()) {
+                outputName.replace('-'_L1, '_'_L1);
+                const QString objectPath = u"/org/kde/plasma/wallpaper/views/%1"_s.arg(outputName);
+                // FIXME listen and fetch them when they change instead so we're not stuck while plasma-wallpaper is loading a new image.
+                QDBusMessage msg = QDBusMessage::createMethodCall(u"org.kde.plasma.wallpaper"_s, objectPath, u"org.freedesktop.DBus.Properties"_s, u"Get"_s);
+                msg.setArguments({u"org.kde.plasma.wallpaper.View"_s, u"ContextualActions"_s});
+
+                const auto reply = QDBusConnection::sessionBus().call(msg);
+                if (reply.type() == QDBusMessage::ErrorMessage) {
+                    qWarning() << "Failed to get wallpaper actions:" << reply.errorName() << reply.errorMessage();
+                } else {
+                    // wtf
+                    const auto actions = qdbus_cast<QList<QVariantMap>>(reply.arguments().first().value<QDBusVariant>().variant());
+                    for (const QVariantMap &actionMap : actions) {
+                        const QString actionId = actionMap.value(u"actionId"_s).toString();
+                        auto *action = new QAction(actionMap.value(u"text"_s).toString(), this);
+                        if (const QString iconName = actionMap.value(u"iconName"_s).toString(); !iconName.isEmpty()) {
+                            action->setIcon(QIcon::fromTheme(iconName));
+                        };
+                        connect(action, &QAction::triggered, action, [actionId, objectPath] {
+                            QVariantMap platformData; // TODO xdg activation
+                            QDBusMessage msg = QDBusMessage::createMethodCall(u"org.kde.plasma.wallpaper"_s,
+                                                                              objectPath,
+                                                                              u"org.kde.plasma.wallpaper.View"_s,
+                                                                              u"TriggerContextualAction"_s);
+                            msg.setArguments({actionId, platformData});
+                            QDBusConnection::sessionBus().call(msg, QDBus::Block);
+                        });
+                        m_wallpaperActions << action;
                     }
                 }
             }
+
+            actions << m_wallpaperActions;
         } else if (QAction *a = action(name)) {
             // Bug 364292: show "Remove this Panel" option only when panelcontroller is opened
             if (name != QLatin1String("remove") || cont->isUserConfiguring()
@@ -265,7 +293,7 @@ void ContextMenu::startLogout()
     m_session->requestLogoutPrompt();
 }
 
-void ContextMenu::configureDisplays()
+QString ContextMenu::currentOutputName()
 {
     // HACK Get name of current screen...
     QString outputName;
@@ -273,11 +301,15 @@ void ContextMenu::configureDisplays()
     const auto screens = qGuiApp->screens();
     for (auto *screen : screens) {
         if (screen->geometry() == currentScreenGeometry) {
-            outputName = screen->name();
-            break;
+            return screen->name();
         }
     }
+    return {};
+}
 
+void ContextMenu::configureDisplays()
+{
+    const QString outputName = currentOutputName();
     QStringList args;
     args << QStringLiteral("kcm_kscreen");
     if (!outputName.isEmpty()) {

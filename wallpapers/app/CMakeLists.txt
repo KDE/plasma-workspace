@@ -3,18 +3,29 @@
 
 add_executable(plasma-wallpaper)
 
+ecm_qt_declare_logging_category(plasma-wallpaper
+    HEADER debug.h
+    IDENTIFIER WALLPAPER_APP
+    CATEGORY_NAME org.kde.plasma.wallpaper
+    DESCRIPTION "Plasma Wallpaper"
+)
+
 target_sources(plasma-wallpaper PRIVATE
     main.cpp
     wallpaperapp.cpp
     wallpaperwindow.cpp
+    wallpaperadaptor.cpp
 )
+
+set(wallpaper_dbus_SRCS)
+qt_add_dbus_adaptor(wallpaper_dbus_SRCS "org.kde.plasma.wallpaper.View.xml" wallpaperadaptor.h WallpaperAdaptor)
+target_sources(plasma-wallpaper PRIVATE ${wallpaper_dbus_SRCS})
 
 target_link_libraries(plasma-wallpaper PRIVATE
     Qt::Core
     Qt::Gui
     Qt::DBus
     Qt::Quick
-    KF6::WindowSystem
     KF6::CoreAddons
     KF6::Package
     KF6::I18nQml

@@ -12,6 +12,7 @@ StartLimitBurst=3
 ExecStart=@CMAKE_INSTALL_FULL_LIBEXECDIR@/plasma-wallpaper
 Restart=on-failure
 Type=notify
+BusName=org.kde.plasma.wallpaper
 Slice=session.slice
 TimeoutSec=40sec
 

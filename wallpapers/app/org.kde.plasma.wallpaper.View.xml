@@ -1,0 +1,29 @@
+<!DOCTYPE node PUBLIC "-//freedesktop//DTD D-BUS Object Introspection 1.0//EN" "http://www.freedesktop.org/standards/dbus/1.0/introspect.dtd">
+<!--
+SPDX-License-Identifier: BSD-3-Clause
+SPDX-FileCopyrightText: 2026 Kai Uwe Broulik <kde@broulik.de>
+-->
+<node>
+  <interface name="org.kde.plasma.wallpaper.View">
+    <property name="ContextualActions" type="aa{sv}" access="read" direction="out">
+      <annotation name="org.qtproject.QtDBus.QtTypeName" value="QList&lt;QVariantMap&gt;"/>
+    </property>
+
+    <method name="TriggerContextualAction">
+      <arg name="action_id" type="s" direction="in"/>
+      <arg name="platform_data" type="a{sv}" direction="in"/>
+      <annotation name="org.qtproject.QtDBus.QtTypeName.In1" value="QVariantMap"/>
+    </method>
+
+    <method name="RequestOpenUrl">
+      <arg name="url" type="s" direction="in"/>
+      <arg name="platform_data" type="a{sv}" direction="in"/>
+      <annotation name="org.qtproject.QtDBus.QtTypeName.In1" value="QVariantMap"/>
+    </method>
+
+    <method name="SupportsMimeType">
+      <arg name="mimeType" type="s" direction="in"/>
+      <arg name="supports" type="b" direction="out"/>
+    </method>
+  </interface>
+</node>
