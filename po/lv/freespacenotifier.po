@@ -39,17 +39,15 @@ msgstr "Konfigurēt brīdinājumu..."
 #: freespacenotifier.kcfg:9
 #, kde-format
 msgid "Minimum free space before user starts being notified."
-msgstr ""
-"Minimālās brīvās vietas daudzums, pēc kura pārsniegšanas ir jābrīdina "
-"lietotājs."
+msgstr "Minimālais brīvās vietas daudzums, zem kura lietotājs tiek brīdināts."
 
 #. i18n: ectx: label, entry (minimumSpacePercentage), group (General)
 #: freespacenotifier.kcfg:15
 #, kde-format
 msgid "Minimum percentage free space before user starts being notified."
 msgstr ""
-"Minimālās brīvās vietas daudzums procentuāli, pēc kura pārsniegšanas ir "
-"jābrīdina lietotājs."
+"Minimālais brīvās vietas daudzums procentos, zem kura lietotājs tiek "
+"brīdināts."
 
 #. i18n: ectx: label, entry (enableNotification), group (General)
 #: freespacenotifier.kcfg:21
@@ -67,7 +65,7 @@ msgstr "Ieslēgt mazas brīvās vietas brīdinājumu"
 #: freespacenotifier_prefs_base.ui:27
 #, kde-format
 msgid "Warn when free space is below:"
-msgstr "Brīdināt kad brīvā vieta ir mazāk par:"
+msgstr "Brīdināt, kad brīvā vieta ir mazāka par:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_minimumSpace)
 #: freespacenotifier_prefs_base.ui:37
@@ -94,8 +92,8 @@ msgid ""
 "The system will notify you if the free space drops below the specified MiB "
 "and the specified percentage of available space."
 msgstr ""
-"Sistēma brīdinās, ja brīvā vieta samazināsies zem noteiktajiem brīvās vietas "
-"MiB un procentuālās izteiksmes."
+"Sistēma jūs brīdinās, ja brīvā vieta kļūs mazāka par norādīto MiB daudzumu "
+"un norādīto procentuālo daļu."
 
 #: module.cpp:122
 #, kde-format

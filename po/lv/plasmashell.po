@@ -141,7 +141,8 @@ msgid ""
 msgstr ""
 "Vai tiešām vēlaties pavisam paslēpt priekšskatījuma baneri?<nl/><nl/>Šo "
 "darbību atcelt varēsiet tikai, konfigurācijas datnē <filename>kdeglobals</"
-"filename> noņemot sākumu rindai ar <icode>ShowDesktopPreviewBanner</icode>."
+"filename> noņemot rindu, kas sākas ar <icode>ShowDesktopPreviewBanner</"
+"icode>."
 
 #: desktopview.cpp:305
 #, kde-format
@@ -182,7 +183,7 @@ msgstr "Ielādēt norādīto čaulas spraudni piespiedu kārtā"
 #: main.cpp:155
 #, kde-format
 msgid "Replace an existing instance"
-msgstr "Aizvietot jau eksistējošu"
+msgstr "Aizstāt jau eksistējošu instanci"
 
 #: main.cpp:158
 #, kde-format
@@ -202,8 +203,8 @@ msgid ""
 "Please check that your graphic drivers are set up correctly."
 msgstr ""
 "„Plasma“ nespēja palaisties, jo nebija iespējams korekti izmantot „OpenGL 2“ "
-"vai rezerves programmatūras versiju\n"
-"Pārbaudiet, vai grafiskās kartes dzinēji ir korekti iestatīti."
+"vai rezerves programmatūras versiju.\n"
+"Pārbaudiet, vai grafiskās kartes draiveri ir korekti iestatīti."
 
 #: osd.cpp:70
 #, kde-format
@@ -239,7 +240,7 @@ msgstr "Skārienpaliktnis ir ieslēgts"
 #, kde-format
 msgctxt "touchpad was disabled, keep short"
 msgid "Touchpad Off"
-msgstr "Skārienpaliknis ir izslēgts"
+msgstr "Skārienpaliktnis ir izslēgts"
 
 #: osd.cpp:168
 #, kde-format
@@ -321,7 +322,7 @@ msgstr "Līdzsvarotais jaudas režīms"
 #, kde-format
 msgctxt "Power profile was changed to performance mode, keep short"
 msgid "Performance Mode"
-msgstr "Jaudas režīms"
+msgstr "Veiktspējas režīms"
 
 #: panelview.cpp:1075
 #, kde-format
@@ -418,7 +419,7 @@ msgstr "Izmanto programmatūras renderētāju"
 #, kde-format
 msgctxt "Tooltip telling user their GL drivers are broken"
 msgid "Rendering may be degraded"
-msgstr "Renderēšana var būt degradēta"
+msgstr "Renderēšanas kvalitāte var būt pazemināta"
 
 #: softwarerendernotifier.cpp:46
 #, kde-format

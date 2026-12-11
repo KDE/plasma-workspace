@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 06:22+0000\n"
-"PO-Revision-Date: 2026-12-03 17:50+0100\n"
+"PO-Revision-Date: 2026-12-10 15:59+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -184,6 +184,9 @@ msgid ""
 "You can use basic html markup, like <tt>&&lt;b&&gt;</tt> to make text "
 "<b>bold</b>. To use an actual &&lt; character, type <tt>&&amp;lt;</tt>"
 msgstr ""
+"U kunt eenvoudige HTML-opmaak gebruiken, zoals <tt>&lt;b&gt;</tt>, om tekst "
+"<b>vet</b> te maken. Om een ​​daadwerkelijk <-teken te gebruiken, typ je "
+"<tt>&amp;lt;</tt>"
 
 #: qml/FormEntries/MenuLabelEntry.qml:48
 #, kde-format

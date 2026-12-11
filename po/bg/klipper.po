@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2026-11-07 23:36+0200\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -370,12 +370,12 @@ msgctxt "@action:button"
 msgid "Clear Secret Data"
 msgstr "Изчистване на секретни данни"
 
-#: declarative/qml/ClipboardMenu.qml:532
+#: declarative/qml/ClipboardMenu.qml:533
 #, kde-format
 msgid "No matches"
 msgstr "Няма съвпадения"
 
-#: declarative/qml/ClipboardMenu.qml:532
+#: declarative/qml/ClipboardMenu.qml:533
 #, kde-format
 msgid "Clipboard is empty"
 msgstr "Буферът е празен"

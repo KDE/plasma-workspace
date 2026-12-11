@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:10+0000\n"
-"PO-Revision-Date: 2026-11-11 21:04+0400\n"
+"PO-Revision-Date: 2026-12-10 09:20+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -456,7 +456,7 @@ msgstr "فشل التّثبيت"
 #, kde-format
 msgctxt "@info:credit"
 msgid "© OpenStreetMap contributors"
-msgstr ""
+msgstr "© مساهمو OpenStreetMap"
 
 #: timezoneselector/TimeZoneMapView.qml:230
 #, kde-format

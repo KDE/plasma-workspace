@@ -27,7 +27,7 @@ msgstr "Pārslēgties uz aktivitāti „%1“"
 #, kde-format
 msgctxt "@action:inmenu widget context menu"
 msgid "Show Activity Manager"
-msgstr "Rāda aktivitāšu pārvaldnieku"
+msgstr "Rādīt aktivitāšu pārvaldnieku"
 
 #: qml/main.qml:113
 #, kde-format

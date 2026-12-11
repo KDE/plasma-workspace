@@ -67,7 +67,7 @@ msgstr "Pārstartē datoru"
 msgctxt ""
 "KRunner keywords (split by semicolons without whitespace) to lock the screen"
 msgid "lock;lock screen"
-msgstr "slēgt; bloķēt; slēgt ekrānu"
+msgstr "slēgt;bloķēt;slēgt ekrānu"
 
 #: sessionrunner.cpp:44
 #, kde-format

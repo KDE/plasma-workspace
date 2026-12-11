@@ -24,7 +24,7 @@ msgstr ""
 #: autostartmodel.cpp:378
 #, kde-format
 msgid "\"%1\" is not an absolute url."
-msgstr "„%1“ ir absolūta URL adrese."
+msgstr "„%1“ nav absolūta URL adrese."
 
 #: autostartmodel.cpp:381
 #, kde-format
@@ -231,7 +231,7 @@ msgstr "Nav lietotāja iestatītu automātiskas palaišanās vienumu"
 #, kde-kuit-format
 msgctxt "@info 'some' refers to autostart items"
 msgid "Click the <interface>Add New</interface> button to add some"
-msgstr "Spiediet uz <interface>Pievienot jaunu...</interface>, lai pievienotu"
+msgstr "Spiediet uz <interface>Pievienot jaunu</interface>, lai pievienotu"
 
 #: ui/main.qml:232
 #, kde-format

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 20:11+0000\n"
+"POT-Creation-Date: 2026-12-10 21:15+0000\n"
 "PO-Revision-Date: 2026-06-28 11:16+0200\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -447,7 +447,19 @@ msgstr ""
 msgid "Choose Time Zone"
 msgstr "Vel tidssone"
 
-#: main.qml:83
+#: main.qml:68
+#, kde-format
+msgctxt "@info time in another time zone, where it is already the next day"
+msgid "%1 tomorrow"
+msgstr ""
+
+#: main.qml:70
+#, kde-format
+msgctxt "@info time in another time zone, where it is still the previous day"
+msgid "%1 yesterday"
+msgstr ""
+
+#: main.qml:91
 #, kde-format
 msgctxt "@info offset from current time"
 msgid " • %1 hour later"
@@ -455,13 +467,13 @@ msgid_plural " • %1 hours later"
 msgstr[0] " – %1 time etter"
 msgstr[1] " – %1 timar etter"
 
-#: main.qml:85
+#: main.qml:93
 #, kde-format
 msgctxt "@info offset from current time in hours and minutes"
 msgid " • %1:%2 later"
 msgstr " – %1:%2 etter"
 
-#: main.qml:89
+#: main.qml:97
 #, kde-format
 msgctxt "@info offset from current time"
 msgid " • %1 hour earlier"
@@ -469,13 +481,13 @@ msgid_plural " • %1 hours earlier"
 msgstr[0] " – %1 time før"
 msgstr[1] " – %1 timar før"
 
-#: main.qml:91
+#: main.qml:99
 #, kde-format
 msgctxt "@info offset from current time in hours and minutes"
 msgid " • %1:%2 earlier"
 msgstr " – %1:%2 før"
 
-#: main.qml:195
+#: main.qml:203
 #, kde-format
 msgid "Copy to Clipboard"
 msgstr "Kopier til utklippstavla"

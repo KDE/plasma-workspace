@@ -57,7 +57,7 @@ msgstr "„%1“ „%2“ (%3) ir atvienots."
 #: devicenotifications.cpp:602
 #, kde-format
 msgid "%1 has been connected."
-msgstr "„%1“ ir atvienots."
+msgstr "„%1“ ir pievienots."
 
 #: devicenotifications.cpp:602
 #, kde-format

@@ -36,7 +36,7 @@ msgstr "KRunner"
 #: main.cpp:58
 #, kde-format
 msgid "Run Command interface"
-msgstr "Palaist komandu saskarni"
+msgstr "Komandu palaišanas saskarne"
 
 #: main.cpp:64
 #, kde-format
@@ -46,7 +46,7 @@ msgstr "„KRunner“ vaicājumiem izmantot starpliktuves saturu"
 #: main.cpp:65
 #, kde-format
 msgid "Start KRunner in the background, don't show it."
-msgstr "Palaist „KRunner“ fonā, to neparādot"
+msgstr "Palaist „KRunner“ fonā, to neparādot."
 
 #: main.cpp:66
 #, kde-format
@@ -82,7 +82,7 @@ msgstr "Rādīt lietošanas pamācību"
 #: qml/RunCommand.qml:130
 #, kde-format
 msgid "Showing only results from %1"
-msgstr "Rādīt tikai rezultātus no %1"
+msgstr "Rāda tikai rezultātus no %1"
 
 #: qml/RunCommand.qml:145
 #, kde-format

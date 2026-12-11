@@ -64,7 +64,7 @@ msgstr "[Citas darbības]"
 #, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "Wallpaper Actions"
-msgstr "Darbvirsmas tapetes darbības"
+msgstr "Fona attēla darbības"
 
 #: menu.cpp:317
 #, kde-format

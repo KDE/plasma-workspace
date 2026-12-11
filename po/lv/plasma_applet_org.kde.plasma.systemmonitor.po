@@ -48,4 +48,4 @@ msgstr "%1: %2"
 #, kde-format
 msgctxt "@action"
 msgid "Open System Monitor…"
-msgstr "Atver sistēmas pārraugu..."
+msgstr "Atvērt sistēmas pārraugu…"

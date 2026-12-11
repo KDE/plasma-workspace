@@ -61,7 +61,7 @@ msgid ""
 "accidentally setting it to one that is either not available, or which is "
 "already set."
 msgstr ""
-"Šis rīks ļauj iestatīt šīs „Plasma“ sesijas motīvu, to nejaušo neiestatot uz "
+"Šis rīks ļauj iestatīt šīs „Plasma“ sesijas motīvu, to nejauši neiestatot uz "
 "nepieejamu vai jau iestatītu motīvu."
 
 #: plasma-apply-desktoptheme.cpp:37
@@ -70,8 +70,8 @@ msgid ""
 "The name of the theme you wish to set for your current Plasma session "
 "(passing a full path will only use the last part of the path)"
 msgstr ""
-"Tēmas, kuru vēlaties pielietot šai „Plasma“ sesijai, nosaukums (norādot "
-"pilnu ceļu, vērā tiks ņemt tikai šī ceļa beigu daļa)"
+"Motīva, kuru vēlaties pielietot šai „Plasma“ sesijai, nosaukums (norādot "
+"pilnu ceļu, vērā tiks ņemta tikai šī ceļa beigu daļa)"
 
 #: plasma-apply-desktoptheme.cpp:38
 #, kde-format

@@ -7,8 +7,8 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 21:10+0000\n"
-"PO-Revision-Date: 2025-10-12 20:11+0200\n"
-"Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
+"PO-Revision-Date: 2026-12-10 07:48+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -34,7 +34,7 @@ msgstr "Использовать на всех экранах"
 #, kde-format
 msgctxt "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
 msgid "Type: %1"
-msgstr ""
+msgstr "Тип: %1"
 
 #: ui/main.qml:115
 #, kde-format

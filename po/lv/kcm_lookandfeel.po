@@ -162,13 +162,13 @@ msgid ""
 "The chosen light Global Theme will be used during the day, and the dark one "
 "will be used at night."
 msgstr ""
-"Diena laikā sistēma lietos izvēlēto gaišo globālu motīvu, bet naktī — tumšo."
+"Dienas laikā sistēma lietos izvēlēto gaišo globālo motīvu, bet naktī — tumšo."
 
 #: ui/DayNightLookAndFeel.qml:55
 #, kde-format
 msgctxt "@action:button Configure day-night cycle times"
 msgid "Configure Day/Night Cycle…"
-msgstr "Konfigurējiet dienas/nakts ciklu…"
+msgstr "Konfigurēt dienas/nakts ciklu…"
 
 #: ui/DayNightLookAndFeel.qml:68
 #, kde-format
@@ -201,13 +201,13 @@ msgstr[2] "%1 sekunžu"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Minimizes interruptions when actively using the computer."
-msgstr "Samazinā traucēšanu, ja ierīci aktīvi lietojat."
+msgstr "Samazina traucēšanu, ja ierīci aktīvi lietojat."
 
 #: ui/LookAndFeelSelector.qml:24
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Light Global Theme"
-msgstr "Izvēlēties gaišo globālo motīvu"
+msgstr "Izvēlieties gaišo globālo motīvu"
 
 #: ui/LookAndFeelSelector.qml:26
 #, kde-format
@@ -338,8 +338,8 @@ msgid ""
 "Applying a Desktop layout will delete the current set of desktops, panels, "
 "docks, and widgets, replacing them with what the theme specifies."
 msgstr ""
-"Darbvirsmas izkārtojuma pielietošana aizvieto pašreizējās darbvirsmas, "
-"paneļus, peldošos paneļus un logdaļas ar motīvam specifiskajiem."
+"Lietojot darbvirsmas izkārtojumu, pašreizējās darbvirsmas, paneļi, peldošie "
+"paneļi un logrīki tiks dzēsti un aizstāti ar motīvā norādītajiem."
 
 #: ui/MoreOptions.qml:66
 #, kde-format
@@ -354,7 +354,7 @@ msgstr "Krāsas"
 #: ui/MoreOptions.qml:70
 #, kde-format
 msgid "Application Style"
-msgstr "Programmas stils"
+msgstr "Programmu stils"
 
 #: ui/MoreOptions.qml:71
 #, kde-format
@@ -399,7 +399,7 @@ msgstr "Ielādēšanās ekrāns"
 #: ui/SimpleOptions.qml:19
 #, kde-format
 msgid "The following will be applied by this Global Theme:"
-msgstr "Vai atļaut šim globālajam motīvam izmainīt:"
+msgstr "Šis globālais motīvs pielietos:"
 
 #: ui/SimpleOptions.qml:33
 #, kde-format
@@ -421,7 +421,7 @@ msgstr "Darbvirsmas un logu izkārtojumu"
 #, kde-format
 msgctxt "List item"
 msgid "• Desktop and window layout"
-msgstr "• Darbvirsma un logu izkārtojums"
+msgstr "• Darbvirsmas un logu izkārtojums"
 
 #: ui/SimpleOptions.qml:71
 #, kde-format

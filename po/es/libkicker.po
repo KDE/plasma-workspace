@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: libkicker\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 06:22+0000\n"
-"PO-Revision-Date: 2026-12-03 23:53+0100\n"
+"PO-Revision-Date: 2026-12-10 01:32+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -186,6 +186,9 @@ msgid ""
 "You can use basic html markup, like <tt>&&lt;b&&gt;</tt> to make text "
 "<b>bold</b>. To use an actual &&lt; character, type <tt>&&amp;lt;</tt>"
 msgstr ""
+"Puede usar marcas HTML básicas, como <tt>&&lt;b&&gt;</tt> para poner texto "
+"en <b>negrita</b>. Para usar un carácter &&lt; real, escriba <tt>&&amp;lt;</"
+"tt>."
 
 #: qml/FormEntries/MenuLabelEntry.qml:48
 #, kde-format

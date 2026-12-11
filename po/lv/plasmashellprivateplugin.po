@@ -384,7 +384,7 @@ msgstr "Starpliktuve"
 #: shellprivate/widgetexplorer.cpp:132
 msgctxt "applet category"
 msgid "Tasks"
-msgstr "Uzzdevumi"
+msgstr "Uzdevumi"
 
 #: shellprivate/widgetexplorer.cpp:148
 #, kde-format
@@ -403,7 +403,7 @@ msgctxt ""
 "installed from the system, which are usually installed by the user to a "
 "local place."
 msgid "User-installed"
-msgstr "Lietotāja instalēta"
+msgstr "Lietotāja instalētās"
 
 #: shellprivate/widgetexplorer.cpp:162
 #, kde-format
@@ -411,7 +411,7 @@ msgctxt ""
 "@item:inmenu used in the widget filter. Filter widgets that can were "
 "recently installed."
 msgid "Recently installed"
-msgstr "Nesen instalēts"
+msgstr "Nesen instalētās"
 
 #: shellprivate/widgetexplorer.cpp:166
 #, kde-format

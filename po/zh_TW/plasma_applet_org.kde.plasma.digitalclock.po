@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 20:11+0000\n"
+"POT-Creation-Date: 2026-12-10 21:15+0000\n"
 "PO-Revision-Date: 2026-12-02 18:32+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -423,10 +423,22 @@ msgstr "使用這個功能不會改變系統時區。旅行時，請切換系統
 msgid "Choose Time Zone"
 msgstr "選擇時區"
 
+#: main.qml:68
+#, kde-format
+msgctxt "@info time in another time zone, where it is already the next day"
+msgid "%1 tomorrow"
+msgstr ""
+
+#: main.qml:70
+#, kde-format
+msgctxt "@info time in another time zone, where it is still the previous day"
+msgid "%1 yesterday"
+msgstr ""
+
 # later 是 +, +8 = 8 hours later than UTC = 比 UTC 快/早 8 小時
 # ie. it's exactly backwards when accurate
 # --Kisaragi
-#: main.qml:83
+#: main.qml:91
 #, kde-format
 msgctxt "@info offset from current time"
 msgid " • %1 hour later"
@@ -436,7 +448,7 @@ msgstr[0] " • 快 %1 個小時"
 # later 是 +, +8 = 8 hours later than UTC = 比 UTC 快/早 8 小時
 # ie. it's exactly backwards when accurate
 # --Kisaragi
-#: main.qml:85
+#: main.qml:93
 #, kde-format
 msgctxt "@info offset from current time in hours and minutes"
 msgid " • %1:%2 later"
@@ -445,20 +457,20 @@ msgstr " • 快 %1:%2"
 # earlier 是 -, -4 = 4 hours earlier than UTC = 比 UTC 慢/晚 4 小時
 # ie. it's exactly backwards when accurate
 # --Kisaragi
-#: main.qml:89
+#: main.qml:97
 #, kde-format
 msgctxt "@info offset from current time"
 msgid " • %1 hour earlier"
 msgid_plural " • %1 hours earlier"
 msgstr[0] " • 慢 %1 個小時"
 
-#: main.qml:91
+#: main.qml:99
 #, kde-format
 msgctxt "@info offset from current time in hours and minutes"
 msgid " • %1:%2 earlier"
 msgstr " • 慢 %1:%2"
 
-#: main.qml:195
+#: main.qml:203
 #, kde-format
 msgid "Copy to Clipboard"
 msgstr "複製到剪貼簿"

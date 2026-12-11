@@ -33,8 +33,8 @@ msgid ""
 "tabs."
 msgstr ""
 "„<command>%1</command>“ izbeidza „Linux“ kodols, jo sistēmai sāka trūkt "
-"atmiņas. Apsveriet aizvērt atvērtās programmas, kuras nelietojat, vai "
-"pārlūkprogrammas cilnes."
+"atmiņas. Ieteicams aizvērt neizmantotās programmas vai pārlūkprogrammas "
+"cilnes."
 
 #: module.cpp:77
 #, kde-kuit-format
@@ -45,8 +45,8 @@ msgid ""
 "applications or browser tabs."
 msgstr ""
 "Fona servisu „<command>%1</command>“ izbeidza „Linux“ kodols, jo sistēmai "
-"sāka trūkt atmiņas. Apsveriet aizvērt atvērtās programmas, kuras nelietojat, "
-"vai pārlūkprogrammas cilnes."
+"sāka trūkt atmiņas. Ieteicams aizvērt neizmantotās programmas vai "
+"pārlūkprogrammas cilnes."
 
 #: module.cpp:85
 #, kde-format

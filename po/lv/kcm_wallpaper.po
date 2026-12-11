@@ -7,8 +7,8 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 21:10+0000\n"
-"PO-Revision-Date: 2026-01-19 16:51+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-09 18:08+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,13 +16,13 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.12.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #: ui/main.qml:27
 #, kde-format
 msgctxt "@title:window"
 msgid "Wallpaper"
-msgstr "Ekrāntapete"
+msgstr "Fona attēls"
 
 #: ui/main.qml:44
 #, kde-format
@@ -44,4 +44,4 @@ msgstr "Iegūt jaunus spraudņus…"
 
 #~ msgctxt "@label:listbox"
 #~ msgid "Wallpaper type:"
-#~ msgstr "Tapetes veids:"
+#~ msgstr "Fona attēla veids:"

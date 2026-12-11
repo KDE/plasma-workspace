@@ -51,7 +51,7 @@ msgstr "Piemontēt un atvērt"
 #: actions/mountandopenaction.cpp:182
 #, kde-format
 msgid "Eject"
-msgstr "Izņemt"
+msgstr "Izgrūst"
 
 #: actions/mountandopenaction.cpp:184
 #, kde-format
@@ -97,7 +97,7 @@ msgstr "Jums nav tiesību piemontēt šo ierīci."
 #: messageinfo.cpp:133
 #, kde-format
 msgid "You are not authorized to eject this disc."
-msgstr "Jums nav tiesību izgrūst šo disku"
+msgstr "Jums nav tiesību izgrūst šo disku."
 
 #: messageinfo.cpp:136
 #, kde-format
@@ -154,7 +154,7 @@ msgstr "Neizdodas izgrūst disku."
 #, kde-format
 msgctxt "Remove is less technical for unmount"
 msgid "Could not remove this device."
-msgstr "Ierīci neizdodas izņemt"
+msgstr "Ierīci neizdodas izņemt."
 
 #: messageinfo.cpp:206
 #, kde-format
@@ -202,7 +202,7 @@ msgstr "Izņem…"
 #: qml/DeviceItem.qml:113
 #, kde-format
 msgid "Don't unplug yet! Files are still being transferred…"
-msgstr "Vēl neatvieno! Joprojām notiek datņu pārsūtīšana…"
+msgstr "Vēl neatvienojiet! Joprojām notiek datņu pārsūtīšana…"
 
 #: qml/FullRepresentation.qml:47 qml/main.qml:127
 #, kde-format
@@ -212,7 +212,7 @@ msgstr "Noņemt visus"
 #: qml/FullRepresentation.qml:48
 #, kde-format
 msgid "Click to safely remove all devices"
-msgstr "Spiediet, lai droši izņemtu visas iekārtas"
+msgstr "Spiediet, lai droši izņemtu visas ierīces"
 
 #: qml/FullRepresentation.qml:163
 #, kde-format
@@ -258,7 +258,7 @@ msgstr "Visas ierīces"
 #: qml/main.qml:182
 #, kde-format
 msgid "Show popup when new device is plugged in"
-msgstr "Pievienojot jaunu ierīci, rādīt uzlecošo paziņojumu"
+msgstr "Pievienojot jaunu ierīci, rādīt uznirstošo paziņojumu"
 
 #~ msgctxt "@action:button Mount a disk without verifying for errors"
 #~ msgid "Mount without verifying"

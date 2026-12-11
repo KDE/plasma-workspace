@@ -32,7 +32,7 @@ msgid ""
 "symbols such as +, -, /, *, ! and ^."
 msgstr ""
 "Aprēķina :q: vērtību, ja tas sastāv no skaitļiem un matemātiskajiem "
-"simboliem, piemēram, +, - , / , * un ^."
+"simboliem, piemēram, +, -, /, *, ! un ^."
 
 #: calculatorrunner.cpp:36
 #, kde-format

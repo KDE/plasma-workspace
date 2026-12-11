@@ -25,7 +25,7 @@ msgstr ""
 #: recentdocuments.cpp:35
 #, kde-format
 msgid "Open Containing Folder"
-msgstr "Atvērt saturošu mapi"
+msgstr "Atvērt saturošo mapi"
 
 #: recentdocuments.cpp:37
 #, kde-format

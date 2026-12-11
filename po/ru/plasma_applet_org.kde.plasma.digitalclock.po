@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_dig_clock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 20:11+0000\n"
+"POT-Creation-Date: 2026-12-10 21:15+0000\n"
 "PO-Revision-Date: 2026-11-29 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -436,7 +436,19 @@ msgstr ""
 msgid "Choose Time Zone"
 msgstr "Выбор часового пояса"
 
-#: main.qml:83
+#: main.qml:68
+#, kde-format
+msgctxt "@info time in another time zone, where it is already the next day"
+msgid "%1 tomorrow"
+msgstr ""
+
+#: main.qml:70
+#, kde-format
+msgctxt "@info time in another time zone, where it is still the previous day"
+msgid "%1 yesterday"
+msgstr ""
+
+#: main.qml:91
 #, kde-format
 msgctxt "@info offset from current time"
 msgid " • %1 hour later"
@@ -446,13 +458,13 @@ msgstr[1] " • через %1 часа"
 msgstr[2] " • через %1 часов"
 msgstr[3] " • через %1 час"
 
-#: main.qml:85
+#: main.qml:93
 #, kde-format
 msgctxt "@info offset from current time in hours and minutes"
 msgid " • %1:%2 later"
 msgstr "• Через %1:%2"
 
-#: main.qml:89
+#: main.qml:97
 #, kde-format
 msgctxt "@info offset from current time"
 msgid " • %1 hour earlier"
@@ -462,13 +474,13 @@ msgstr[1] " • На %1 часа раньше"
 msgstr[2] " • На %1 часов раньше"
 msgstr[3] " • На %1 час раньше"
 
-#: main.qml:91
+#: main.qml:99
 #, kde-format
 msgctxt "@info offset from current time in hours and minutes"
 msgid " • %1:%2 earlier"
 msgstr "• ранее на %1:%2"
 
-#: main.qml:195
+#: main.qml:203
 #, kde-format
 msgid "Copy to Clipboard"
 msgstr "Копировать в буфер обмена"

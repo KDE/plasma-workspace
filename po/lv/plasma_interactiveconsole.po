@@ -83,7 +83,7 @@ msgstr "Saglabāt skripta datni"
 #: interactiveconsole.cpp:538
 #, kde-format
 msgid "Executing script at %1"
-msgstr "Izpildīt skriptu %1"
+msgstr "Izpilda skriptu %1"
 
 #: interactiveconsole.cpp:590
 #, no-c-format, kde-format

@@ -269,7 +269,7 @@ msgstr ""
 #: plugin/imagebackend.cpp:42
 #, kde-format
 msgid "Next Wallpaper Image"
-msgstr "Nākamais tapetes attēls"
+msgstr "Nākamais fona attēls"
 
 #. i18n people, this isn't a "word puzzle". there is a specific string format for QFileDialog::setNameFilters
 #: plugin/imagebackend.cpp:384
@@ -300,12 +300,12 @@ msgstr "no Z līdz A"
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:72
 #, kde-format
 msgid "Date modified (newest first)"
-msgstr "Izmaņu datums (jaunākās pirmās)"
+msgstr "Izmaiņu datums (jaunākās pirmās)"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:76
 #, kde-format
 msgid "Date modified (oldest first)"
-msgstr "Izmaņu datums (vecākās pirmās)"
+msgstr "Izmaiņu datums (vecākās pirmās)"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:101
 #, kde-format
@@ -349,9 +349,9 @@ msgid ""
 "change wallpapers manually with the <interface>Next Wallpaper Image</"
 "interface> menu item in the desktop context menu."
 msgstr ""
-"Lai izslēgtu automātisku darbvirsmas tapetes nomaiņu, visus laikus iestatiet "
-"kā 0. Joprojām varēsiet manuāli nomainīt ekrāntapetes ar <interface> "
-"Nākamais tapetes attēls</interface> izvēlni darbvirsmas konteksta izvēlnē."
+"Lai izslēgtu automātisku fona attēla nomaiņu, visus laikus iestatiet kā 0. "
+"Joprojām varēsiet manuāli nomainīt fona attēlu ar darbvirsmas konteksta "
+"izvēlnes vienumu <interface>Nākamais fona attēls</interface>."
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:207
 #, kde-format
@@ -373,7 +373,7 @@ msgstr "Pievienot mapi…"
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:250
 #, kde-format
 msgid "Remove Folder"
-msgstr "Noņemt mapi..."
+msgstr "Noņemt mapi"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:261
 #, kde-format
@@ -389,7 +389,7 @@ msgstr "Nav konfigurēta tapetes atrašanās vieta"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Set as Wallpaper"
-msgstr "Uzlikt jaunu tapeti"
+msgstr "Iestatīt kā fona attēlu"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:50
 #, kde-format

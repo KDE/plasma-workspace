@@ -59,7 +59,7 @@ msgstr "Izrakstīšanos atcēla „%1“"
 #, kde-format
 msgctxt "@info:status"
 msgid "Session is exiting"
-msgstr "Iziet no sesijas"
+msgstr "Sesija tiek beigta"
 
 #: main.cpp:69 main.cpp:77
 #, kde-format
@@ -136,7 +136,7 @@ msgid ""
 "exhausted the system's session restoration resources. Please report this to "
 "the app's developers."
 msgstr ""
-"Neizdodas atjaunot <application>%1</application> , jo tā nedarbojas un ir "
+"Neizdodas atjaunot <application>%1</application>, jo tā nedarbojas un ir "
 "iztērējusi sistēmas sesijas atjaunošanas resursus. Ziņojiet par to "
 "programmas izstrādātājiem."
 

@@ -31,7 +31,7 @@ msgstr "Neizdevās nokopēt ikonu logdaļas darbvirsmas datni no „%1“ uz „
 #: iconapplet.cpp:355
 #, kde-format
 msgid "Open Containing Folder"
-msgstr "Atver saturošo mapi"
+msgstr "Atvērt saturošo mapi"
 
 #: iconapplet.cpp:578
 #, kde-format

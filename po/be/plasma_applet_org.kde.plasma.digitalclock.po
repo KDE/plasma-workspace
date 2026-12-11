@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fc57ad16a28d02dea100ceb1c60de14e\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 20:11+0000\n"
+"POT-Creation-Date: 2026-12-10 21:15+0000\n"
 "PO-Revision-Date: 2024-11-06 22:00\n"
 "Last-Translator: Zmicier <zmicerturok@gmail.com>\n"
 "Language-Team: Belarusian\n"
@@ -452,7 +452,19 @@ msgstr ""
 msgid "Choose Time Zone"
 msgstr "Часавыя паясы"
 
-#: main.qml:83
+#: main.qml:68
+#, kde-format
+msgctxt "@info time in another time zone, where it is already the next day"
+msgid "%1 tomorrow"
+msgstr ""
+
+#: main.qml:70
+#, kde-format
+msgctxt "@info time in another time zone, where it is still the previous day"
+msgid "%1 yesterday"
+msgstr ""
+
+#: main.qml:91
 #, kde-format
 msgctxt "@info offset from current time"
 msgid " • %1 hour later"
@@ -462,13 +474,13 @@ msgstr[1] ""
 msgstr[2] ""
 msgstr[3] ""
 
-#: main.qml:85
+#: main.qml:93
 #, kde-format
 msgctxt "@info offset from current time in hours and minutes"
 msgid " • %1:%2 later"
 msgstr ""
 
-#: main.qml:89
+#: main.qml:97
 #, kde-format
 msgctxt "@info offset from current time"
 msgid " • %1 hour earlier"
@@ -478,13 +490,13 @@ msgstr[1] ""
 msgstr[2] ""
 msgstr[3] ""
 
-#: main.qml:91
+#: main.qml:99
 #, kde-format
 msgctxt "@info offset from current time in hours and minutes"
 msgid " • %1:%2 earlier"
 msgstr ""
 
-#: main.qml:195
+#: main.qml:203
 #, kde-format
 msgid "Copy to Clipboard"
 msgstr "Скапіяваць у буфер абмену"

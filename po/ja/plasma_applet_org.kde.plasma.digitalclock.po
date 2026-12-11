@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.digitalclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 20:11+0000\n"
+"POT-Creation-Date: 2026-12-10 21:15+0000\n"
 "PO-Revision-Date: 2026-07-04 12:23+0900\n"
 "Last-Translator: Ryuichi Yamada <ryuichi_ya220@outlook.jp>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -442,33 +442,45 @@ msgstr ""
 msgid "Choose Time Zone"
 msgstr "タイムゾーンを選択"
 
-#: main.qml:83
+#: main.qml:68
+#, kde-format
+msgctxt "@info time in another time zone, where it is already the next day"
+msgid "%1 tomorrow"
+msgstr ""
+
+#: main.qml:70
+#, kde-format
+msgctxt "@info time in another time zone, where it is still the previous day"
+msgid "%1 yesterday"
+msgstr ""
+
+#: main.qml:91
 #, kde-format
 msgctxt "@info offset from current time"
 msgid " • %1 hour later"
 msgid_plural " • %1 hours later"
 msgstr[0] " • %1時間早い"
 
-#: main.qml:85
+#: main.qml:93
 #, kde-format
 msgctxt "@info offset from current time in hours and minutes"
 msgid " • %1:%2 later"
 msgstr " • %1:%2 早い"
 
-#: main.qml:89
+#: main.qml:97
 #, kde-format
 msgctxt "@info offset from current time"
 msgid " • %1 hour earlier"
 msgid_plural " • %1 hours earlier"
 msgstr[0] " • %1時間遅い"
 
-#: main.qml:91
+#: main.qml:99
 #, kde-format
 msgctxt "@info offset from current time in hours and minutes"
 msgid " • %1:%2 earlier"
 msgstr " • %1:%2 遅い"
 
-#: main.qml:195
+#: main.qml:203
 #, kde-format
 msgid "Copy to Clipboard"
 msgstr "クリップボードにコピー"

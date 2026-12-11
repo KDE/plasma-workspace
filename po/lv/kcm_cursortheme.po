@@ -102,7 +102,7 @@ msgid ""
 "session (passing a full path will only use the last part of the path)"
 msgstr ""
 "Rādītāja motīva nosaukums, kuru vēlaties iestatīt šai „Plasma“ sesijai "
-"(norādot pilnu ceļu, vērā tiks ņemta tika šī ceļa beigu daļa)"
+"(norādot pilnu ceļu, vērā tiks ņemta tikai šī ceļa beigu daļa)"
 
 #: plasma-apply-cursortheme.cpp:42
 #, kde-format
@@ -189,7 +189,7 @@ msgstr "Palaišanas animācija"
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Configure the animations played while an application is launching."
-msgstr "Pielāgojiet animāciju, kas ir redzama, slēdzot programmas."
+msgstr "Pielāgojiet animāciju, kas ir redzama, palaižot programmas."
 
 #: ui/LaunchFeedbackDialog.qml:50
 #, kde-format

@@ -48,13 +48,13 @@ msgid ""
 "A problem occurred during the installation process; however, most of the "
 "themes in the archive have been installed"
 msgstr ""
-"Gadījās problēma motīva instalācijas procesā, bet lielākā daļa no motīva ir "
+"Instalēšanas laikā radās problēma, tomēr lielākā daļa arhīvā esošo motīvu ir "
 "instalēta"
 
 #: main.cpp:181
 #, kde-format
 msgid "Theme installed successfully."
-msgstr "Motīvs ir veiksmīgi ieinstalēts"
+msgstr "Motīvs ir veiksmīgi ieinstalēts."
 
 #: main.cpp:227
 #, kde-format
@@ -69,7 +69,7 @@ msgstr "Instalē motīvu „%1“..."
 #: ui/main.qml:67
 #, kde-format
 msgid "Install from File…"
-msgstr "Instalē no datnes..."
+msgstr "Instalēt no datnes…"
 
 #: ui/main.qml:72
 #, kde-format

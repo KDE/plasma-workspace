@@ -81,9 +81,9 @@ msgctxt ""
 "from"
 msgid "Based on: %2"
 msgid_plural "Based on: %2"
-msgstr[0] "Balstītas: %2"
-msgstr[1] "Balstītas: %2"
-msgstr[2] "Balstītas: %2"
+msgstr[0] "Balstīts uz: %2"
+msgstr[1] "Balstīts uz: %2"
+msgstr[2] "Balstīts uz: %2"
 
 #: ui/main.qml:154
 #, kde-format

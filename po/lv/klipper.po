@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2026-11-17 15:31+0200\n"
 "Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -40,7 +40,7 @@ msgstr[2] "%v ierakstu"
 #: configdialog.cpp:101
 #, kde-format
 msgid "Selection and Clipboard:"
-msgstr "Atlasīšana un starpliktuve:"
+msgstr "Atlase un starpliktuve:"
 
 #: configdialog.cpp:108
 #, kde-kuit-format
@@ -65,8 +65,9 @@ msgstr ""
 "informāciju varat ielīmēt, izmantojot <interface>Ielīmēšanu</interface>. <nl/"
 "><nl/>Ieslēdzot šo iespēju, atlase un starpliktuve kļūst par vienu vienību, "
 "tāpēc atlase kļūst uzreiz pieejama ielīmēšanai jebkādā veidā. Ja šī iespēja "
-"ir izslēgta, atlase joprojām var tikt saglabāta starpliktuves vēsturē (ņemot "
-"vērā apstiprināto opciju), bet to ielīmēt var tikai ar peles vidējo pogu."
+"ir izslēgta, atlase joprojām var tikt saglabāta starpliktuves vēsturē "
+"(atkarībā no tālāk esošās opcijas), bet to ielīmēt var tikai ar peles vidējo "
+"pogu."
 
 #: configdialog.cpp:127
 #, kde-format
@@ -85,7 +86,7 @@ msgstr "Iekļaut vēsturē:"
 msgid ""
 "Text copied explicitly is always saved unless it is marked as a password."
 msgstr ""
-"Tekstu, kas ir nokopēts ar speciālu darbību, tiek vienmēr saglabāts, "
+"Teksts, kas ir nokopēts ar speciālu darbību, tiek vienmēr saglabāts, "
 "izņemot, ja tas ir atzīmēts kā parole."
 
 #: configdialog.cpp:136
@@ -116,12 +117,13 @@ msgid ""
 "it."
 msgstr ""
 "Starpliktuve vienmēr ļaus kopēt attēlu datnes kā datņu nosaukumus un parādīs "
-"to sīktēlus.  Šis iestatījums apskata gadījumus, kuros attēli tiek glabāti "
-"tiešā veidā kā dati.  Dažas lietojumprogrammas atbalsta abus gadījumus, bet "
-"citas attēlus pieņemt tikai kā datus.<nl/><nl/>Tāpat arī ievērojiet, ka "
-"„Spectacle“ ekrānattēlu uzņemšanas rīks ignorēs šo iestatījumu, ja tas tiks "
-"konfigurēts, lai ekrānattēlus saglabātu starpliktuvē. To ignorē arī visas "
-"lietojumprogrammas, kas nosūta tekstu kopā ar attēliem."
+"to sīktēlus.  Šis iestatījums attiecas uz gadījumiem, kuros attēli tiek "
+"glabāti tiešā veidā kā dati.  Dažas lietojumprogrammas atbalsta abus "
+"gadījumus, bet citas attēlus pieņem tikai kā datus.<nl/><nl/>Tāpat arī "
+"ievērojiet, ka „Spectacle“ ekrānattēlu uzņemšanas rīks ignorēs šo "
+"iestatījumu, ja tas tiks konfigurēts, lai ekrānattēlus saglabātu "
+"starpliktuvē. To ignorē arī visas lietojumprogrammas, kas nosūta tekstu kopā "
+"ar attēliem."
 
 #: configdialog.cpp:173
 #, kde-kuit-format
@@ -153,7 +155,7 @@ msgid ""
 "history."
 msgstr ""
 "Kad tiek nokopēts, atlasīts vai starpliktuves vēsturē izvēlēts teksts, kas "
-"atbilst kādas darbības modelim, automātiski parādīt uznirstošo paziņojumu ar "
+"atbilst kādas darbības šablonam, automātiski parādīt uznirstošo izvēlni ar "
 "piedāvātām darbībām. Datņu gadījumā tas ir piemērojams tikai tad, ja tās "
 "tiek kopētas vai izvēlētas no vēstures.<nl/><nl/>Šo izvēlni iespējams atvērt "
 "arī lietojot <shortcut>%1</shortcut> taustiņu kombināciju vai ar pogu katram "
@@ -183,7 +185,7 @@ msgstr "Iespējas:"
 #, kde-format
 msgctxt "@title:column"
 msgid "Match pattern and commands"
-msgstr "Atbilsmes paraugs un komandas"
+msgstr "Atbilstības šablons un komandas"
 
 #: configdialog.cpp:270
 #, kde-format
@@ -218,7 +220,7 @@ msgstr ""
 #: configdialog.cpp:471
 #, kde-format
 msgid "Confirm Delete Action"
-msgstr "Apstiprināt dzēšanas darbību"
+msgstr "Apstiprināt darbības dzēšanu"
 
 #: configdialog.cpp:529
 #, kde-format
@@ -267,7 +269,7 @@ msgstr "Saīsņu konfigurācija"
 #: declarative/qml/BarcodePage.qml:43
 #, kde-format
 msgid "Return to Clipboard"
-msgstr "Atgriezties uz starpliktuvi"
+msgstr "Atgriezties pie starpliktuves"
 
 #: declarative/qml/BarcodePage.qml:67
 #, kde-format
@@ -285,7 +287,7 @@ msgstr "Kvadrātkoda attēls ir nokopēts starpliktuvē"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy QR code image to clipboard"
-msgstr "Kopēt kvadrātkoda attēlu starpilktuvē"
+msgstr "Kopēt kvadrātkoda attēlu starpliktuvē"
 
 #: declarative/qml/BarcodePage.qml:111
 #, kde-format
@@ -367,12 +369,12 @@ msgctxt "@action:button"
 msgid "Clear Secret Data"
 msgstr "Notīrīt slepenos datus"
 
-#: declarative/qml/ClipboardMenu.qml:532
+#: declarative/qml/ClipboardMenu.qml:533
 #, kde-format
 msgid "No matches"
-msgstr "Nav atbilsmju"
+msgstr "Nav atbilstību"
 
-#: declarative/qml/ClipboardMenu.qml:532
+#: declarative/qml/ClipboardMenu.qml:533
 #, kde-format
 msgid "Clipboard is empty"
 msgstr "Starpliktuve ir tukša"
@@ -405,7 +407,7 @@ msgstr "Noņemt zvaigznīti"
 #: declarative/qml/DelegateToolButtons.qml:60
 #, kde-format
 msgid "Star"
-msgstr "Atzīmēt"
+msgstr "Atzīmēt ar zvaigznīti"
 
 #: declarative/qml/EditPage.qml:61
 #, kde-format
@@ -477,19 +479,19 @@ msgid ""
 "command is executed."
 msgstr ""
 "Darbība ieslēdzas, kad tiek noteikta starpliktuves satura atbilstība ar "
-"<interface>atbilstības paraugu</interface>. Tam notiekot, darbības "
+"<interface>atbilstības šablonu</interface>. Tam notiekot, darbības "
 "<interface>komandas</interface> parādās „Klipper“ uznirstošajā izvēlnē. "
-"Atlasot kādu no šīm darbībām, tā izpildās."
+"Izvēloties kādu no tām, komanda tiek izpildīta."
 
 #: editactiondialog.cpp:210
 #, kde-format
 msgid "Enter a pattern to match against the clipboard"
-msgstr "Ievadiet paraugu, pret kuru salīdzināt starpliktuvi"
+msgstr "Ievadiet šablonu, ar ko salīdzināt starpliktuves saturu"
 
 #: editactiondialog.cpp:212
 #, kde-format
 msgid "Match pattern:"
-msgstr "Atbilsmes paraugs:"
+msgstr "Atbilstības šablons:"
 
 #: editactiondialog.cpp:215
 #, kde-kuit-format
@@ -499,7 +501,7 @@ msgid ""
 "<link url=\"https://en.wikipedia.org/wiki/Regular_expression\">Wikipedia "
 "entry</link> for this topic."
 msgstr ""
-"Atbilsmes paraugs ir regulārā izteiksme. Lai iegūtu vairāk informācijas, "
+"Atbilstības šablons ir regulārā izteiksme. Lai iegūtu vairāk informācijas, "
 "apmeklējiet <link url=\"https://en.wikipedia.org/wiki/Regular_expression"
 "\">Vikipēdijas rakstu</link>."
 
@@ -516,7 +518,7 @@ msgstr "Apraksts:"
 #: editactiondialog.cpp:230
 #, kde-format
 msgid "Include in automatic popup"
-msgstr "Iekļaut automātisku uznirstošo izvēlni"
+msgstr "Iekļaut automātiskajā uznirstošajā izvēlnē"
 
 #: editactiondialog.cpp:234
 #, kde-kuit-format
@@ -528,11 +530,12 @@ msgid ""
 "the automatic popup but they will be included if the popup is activated "
 "manually with the <shortcut>%1</shortcut> key shortcut."
 msgstr ""
-"Komandas šai atbilsmei būs iekļautas automātisko darbību uznirstošajā "
+"Komandas šai atbilstībai būs iekļautas automātisko darbību uznirstošajā "
 "izvēlnē, ja tā ir ieslēgta <interface>Darbību izvēlne</interface> lapā. Ja "
-"šī iespēja ir izslēgta, tad šīs atbilsmes komandas netiks iekļautas "
-"automātiskajā uzlecošajā izvēlnē, bet tiks iekļauts tad, ja šī izvēlne tiks "
-"aktivēt manuāli, izmantojot <shortcut>%1</shortcut> taustiņu kombināciju."
+"šī iespēja ir izslēgta, tad šīs atbilstības komandas netiks iekļautas "
+"automātiskajā uznirstošajā izvēlnē, bet tiks iekļautas tad, ja šī izvēlne "
+"tiks atvērta manuāli, izmantojot <shortcut>%1</shortcut> taustiņu "
+"kombināciju."
 
 #: editactiondialog.cpp:269
 #, kde-format
@@ -553,7 +556,7 @@ msgstr "Dzēst komandu"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Delete the selected command <resource>%1</resource>?"
-msgstr "Dzēst atlasīto komandu <resource>%1</resource>?"
+msgstr "Vai dzēst atlasīto komandu <resource>%1</resource>?"
 
 #: editactiondialog.cpp:398
 #, kde-format
@@ -584,8 +587,8 @@ msgid ""
 "corresponding captured texts from the match pattern."
 msgstr ""
 "<b>&#37;s</b> zīmi komandā aizvietos viss starpliktuves saturs. No "
-"<b>&#37;0</b> līdz <b>&#37;9</b> aizvietos attiecīgais teksts no atbilsmes "
-"parauga."
+"<b>&#37;0</b> līdz <b>&#37;9</b> aizvietos attiecīgais teksts no atbilstības "
+"šablona."
 
 #: editcommanddialog.cpp:83
 #, kde-format
@@ -595,12 +598,12 @@ msgstr "Ievadiet komandas aprakstu"
 #: editcommanddialog.cpp:93
 #, kde-format
 msgid "Output from command:"
-msgstr "Komandas izvade"
+msgstr "Komandas izvade:"
 
 #: editcommanddialog.cpp:95
 #, kde-format
 msgid "Replace current clipboard"
-msgstr "Aizvietot šo starpliktuvi"
+msgstr "Aizstāt pašreizējo starpliktuvi"
 
 #: editcommanddialog.cpp:99
 #, kde-format
@@ -666,7 +669,7 @@ msgstr "Starpliktuve"
 #, kde-format
 msgctxt "@action:inmenu Toggle automatic action"
 msgid "Toggle Automatic Popping Up of Action Menu"
-msgstr "Pārslēgt darbības izvēlnes automātisku uznirstošo lodziņu"
+msgstr "Pārslēgt darbību izvēlnes automātisku parādīšanos"
 
 #: klipper.cpp:96
 #, kde-format
@@ -708,7 +711,7 @@ msgstr "Rotēt vēsturi augšup"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Clipboard Items at Mouse Position"
-msgstr "Atvērt starpliktuves vienumu pie peles kursora"
+msgstr "Rādīt starpliktuves vienumus pie peles kursora"
 
 #: klipper.cpp:402 klipper.cpp:412
 #, kde-format
@@ -783,7 +786,7 @@ msgid ""
 msgstr ""
 "Ar rādītāju atlasītais saturs tiek automātiski iekopēts starpliktuvē, lai to "
 "varētu ievietot ar <i>ielīmēšanu</i> vai peles vidējo pogu.<br/><a href="
-"\"1\">Vairāk ar atlasi un starpliktuvi</a>."
+"\"1\">Vairāk par atlasi un starpliktuvi</a>."
 
 #. i18n: ectx: label, entry (SaveSelection), group (General)
 #: klipper.kcfg:28
@@ -823,7 +826,7 @@ msgstr "Kad tiek kopēts teksts vai datne"
 #: klipper.kcfg:39
 #, kde-format
 msgid "Show the popup menu as soon as text or file is copied."
-msgstr "Rādīt uznirstošo izvēli uzreiz pēc teksta vai datnes nokopēšanas."
+msgstr "Rādīt uznirstošo izvēlni uzreiz pēc teksta vai datnes nokopēšanas."
 
 #. i18n: ectx: label, entry (ActionOnSelection), group (General)
 #: klipper.kcfg:43
@@ -838,8 +841,8 @@ msgid ""
 "Show the popup menu as soon as text is selected, without waiting for it to "
 "be copied."
 msgstr ""
-"Tiklīdz teksts ir atlasīt, parādīt uznirstošo izvēli, negaidot, kad tas tiks "
-"nokopēts."
+"Tiklīdz teksts ir atlasīts, parādīt uznirstošo izvēlni, negaidot, kad tas "
+"tiks nokopēts."
 
 #. i18n: ectx: label, entry (TimeoutForActionPopups), group (General)
 #: klipper.kcfg:48
@@ -919,9 +922,9 @@ msgid ""
 "applications that can open them will be offered alongside your matching "
 "actions, if any."
 msgstr ""
-"Attiecībā uz saiti, kas sākas ar <i>http://</i> vai <i>https://</i> vai "
-"datnēm, līdz ar attiecīgām darbībām tiks piedāvātas atbilstošas "
-"lietojumprogrammas, kas tās atver kas tās atver."
+"Saitēm, kas sākas ar <i>http://</i> vai <i>https://</i>, un datnēm līdz ar "
+"atbilstošajām darbībām (ja tādas ir) tiks piedāvātas lietojumprogrammas, kas "
+"tās var atvērt."
 
 #: klipperpopup.cpp:36
 #, kde-format

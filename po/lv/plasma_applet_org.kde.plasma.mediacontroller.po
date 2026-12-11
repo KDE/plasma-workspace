@@ -136,7 +136,7 @@ msgid ""
 "Scroll to adjust volume"
 msgstr ""
 "izpilda %1 (pauzēts, %2)\n"
-"Pauze ar peles vidējo pogu\n"
+"Atskaņot ar peles vidējo pogu\n"
 "Ritiniet, lai mainītu skaļumu"
 
 #: main.qml:64
@@ -148,7 +148,7 @@ msgid ""
 "Scroll to adjust volume"
 msgstr ""
 "Pauzēts (%1)\n"
-"Pauze ar peles vidējo pogu\n"
+"Atskaņot ar peles vidējo pogu\n"
 "Ritiniet, lai mainītu skaļumu"
 
 #: main.qml:107

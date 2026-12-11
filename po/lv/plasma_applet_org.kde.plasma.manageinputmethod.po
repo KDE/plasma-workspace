@@ -64,7 +64,7 @@ msgid ""
 "Configured not to show automatically\n"
 "Click or tap to configure on-screen keyboard settings"
 msgstr ""
-"Konfigurēt, lai automātiski nerādītu\n"
+"Iestatīta netikt rādīta automātiski\n"
 "Klikšķiniet vai pieskarieties, lai konfigurētu ekrāna tastatūru"
 
 #: qml/main.qml:156
@@ -76,9 +76,9 @@ msgid ""
 "No supported text field is currently active\n"
 "Click or tap to show in hardware keyboard emulation mode."
 msgstr ""
-"Šobrīd nav atbalstītu teksta lauku\n"
-"Klikšķiniet vai pieskarieties, lai parādītu aparatūras tastatūras emulācijas "
-"režīmu."
+"Šobrīd nav aktīva neviena atbalstīta teksta lauka\n"
+"Klikšķiniet vai pieskarieties, lai to parādītu aparatūras tastatūras "
+"emulācijas režīmā."
 
 #: qml/main.qml:167
 #, kde-format
@@ -88,7 +88,7 @@ msgid ""
 "Click or tap to hide the on-screen keyboard."
 msgstr ""
 "Ekrāna tastatūra ir redzama\n"
-"Klikšķiniet vai pieskarieties ekrāna tastatūrai."
+"Klikšķiniet vai pieskarieties, lai paslēptu ekrāna tastatūru."
 
 #: qml/main.qml:177
 #, kde-format
@@ -107,7 +107,7 @@ msgid ""
 "Shows automatically when interacting with a text field\n"
 "Click or tap to configure on-screen keyboard settings"
 msgstr ""
-"Rādīt automātiski, mijiedarbojoties ar teksta lauku\n"
+"Rāda automātiski, mijiedarbojoties ar teksta lauku\n"
 "Klikšķiniet vai pieskarieties, lai konfigurētu ekrāna tastatūru"
 
 #~ msgid "Virtual Keyboard: unavailable"

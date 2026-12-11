@@ -29,7 +29,7 @@ msgstr "Palaist termināļa logā"
 #: shellrunner.cpp:34
 #, kde-format
 msgid "Finds commands that match :q:, using common shell syntax"
-msgstr "Atrod komandas, kas atbilst :q:, izmanto parasto komandrindas sintaksi"
+msgstr "Atrod komandas, kas atbilst :q:, izmantojot parasto čaulas sintaksi"
 
 #: shellrunner.cpp:47
 #, kde-format

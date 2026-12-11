@@ -60,12 +60,12 @@ msgstr ""
 #: src/fingerprintmodel.cpp:321
 #, kde-format
 msgid "The device was disconnected."
-msgstr "Ierīce ir atslēgta."
+msgstr "Ierīce ir atvienota."
 
 #: src/fingerprintmodel.cpp:326
 #, kde-format
 msgid "An unknown error has occurred."
-msgstr "Nezināma kļūda"
+msgstr "Nezināma kļūda."
 
 #: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:249
 #, kde-format
@@ -95,7 +95,7 @@ msgstr "Parolēm ir jāsakrīt"
 #: src/ui/ChangeWalletPassword.qml:18
 #, kde-format
 msgid "Change Wallet Password?"
-msgstr "Vai mainīt maciņa paroli?"
+msgstr "Vai mainīt maka paroli?"
 
 #: src/ui/ChangeWalletPassword.qml:29
 #, kde-format
@@ -123,14 +123,14 @@ msgid ""
 msgstr ""
 "„KWallet“ ir paroļu pārvaldnieks, kas glabā paroles bezvadu tīkliem un "
 "citiem šifrētiem resursiem. Tas ir bloķēts ar savu paroli, kas var "
-"atšķirties no ierakstīšanās paroles. Ja abas paroles sakrīt, šis maciņš var "
+"atšķirties no ierakstīšanās paroles. Ja abas paroles sakrīt, šis maks var "
 "automātiski atslēgties ierakstīšanās brīdī, tāpēc nevajadzēs atsevišķi "
-"ievadīt „KWaller“ paroli."
+"ievadīt „KWallet“ paroli."
 
 #: src/ui/ChangeWalletPassword.qml:60
 #, kde-format
 msgid "Change Wallet Password"
-msgstr "Mainīt maciņa paroli"
+msgstr "Mainīt maka paroli"
 
 #: src/ui/ChangeWalletPassword.qml:69
 #, kde-format
@@ -159,8 +159,8 @@ msgid ""
 "Only lowercase letters, digits, dashes, and underscores are allowed. Invalid "
 "characters were removed."
 msgstr ""
-"Atļauti ir tikai burti, cipari, defises un pasvītras. Nederīgās rakstzīmes "
-"ir noņemtas."
+"Atļauti ir tikai mazie burti, cipari, defises un pasvītras. Nederīgās "
+"rakstzīmes ir noņemtas."
 
 #: src/ui/CreateUser.qml:82
 #, kde-format
@@ -169,8 +169,8 @@ msgid ""
 "Usernames must be lowercase. Uppercase characters were converted to "
 "lowercase."
 msgstr ""
-"Lietotāji ir rakstāmi ar mazajiem burtiem. Visi lielie burti ir pārvērsti "
-"par mazajiem."
+"Lietotājvārdi ir rakstāmi ar mazajiem burtiem. Visi lielie burti ir "
+"pārvērsti par mazajiem."
 
 #: src/ui/CreateUser.qml:88
 #, kde-format
@@ -234,7 +234,7 @@ msgstr ""
 msgid ""
 "Please repeatedly press your right middle finger on the fingerprint sensor."
 msgstr ""
-"Vairākkārt uzspiediet labās rokas vidējo pirkstu uz pirkstu nospieduma "
+"Vairākkārt uzspiediet labās rokas vidējo pirkstu uz pirkstu nospiedumu "
 "sensora."
 
 #: src/ui/EnrollFeedback.qml:32
@@ -270,7 +270,7 @@ msgstr ""
 msgid ""
 "Please repeatedly press your left middle finger on the fingerprint sensor."
 msgstr ""
-"Vairākkārt uzspiediet kreisās rokas vidējo pirkstu uz pirkstu nospieduma "
+"Vairākkārt uzspiediet kreisās rokas vidējo pirkstu uz pirkstu nospiedumu "
 "sensora."
 
 #: src/ui/EnrollFeedback.qml:42
@@ -393,7 +393,7 @@ msgid ""
 "programs that request them.<nl/><nl/>Logging into the system with your "
 "fingerprint is not yet supported."
 msgstr ""
-"Pirkstu nospiedumi var tikt izmantot paroļu vietā, lai atbloķētu ekrānu un "
+"Pirkstu nospiedumi var tikt izmantot paroļu vietā, lai atslēgtu ekrānu un "
 "programmām sniegtu administratora atļaujas, kad tās to lūdz.<nl/><nl/"
 ">Pagaidām vēl nav atbalstīta ierakstīšanās sistēmā, izmantojot pirkstu "
 "nospiedumu."
@@ -434,7 +434,7 @@ msgstr "Pievienot jaunu lietotāju…"
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Press Space to edit the user profile"
-msgstr "Spiediet atstarpes taustiņu, lai rediģēti lietotāja profilu"
+msgstr "Spiediet atstarpes taustiņu, lai rediģētu lietotāja profilu"
 
 #: src/ui/PickFinger.qml:28
 #, kde-format
@@ -619,7 +619,7 @@ msgid ""
 "account instead?<nl/><nl/>This will make %1 unable to log in again, and they "
 "may experience strange behaviors until they log out."
 msgstr ""
-"%1 šobrīd ir pieslēdzies(-usies), tāpēc šī lietotājs datnes dzēst nevarat. "
+"%1 šobrīd ir ierakstījies(-usies), tāpēc šī lietotāja datnes dzēst nevarat. "
 "Vai tā vietā dzēst tikai šī lietotāja kontu?<nl/><nl/>Šāda rīcība lietotājam "
 "%1 pēc izrakstīšanās no sistēmas vairs neļaus tajā ierakstīties, kā arī "
 "lietotājs līdz izrakstīšanās brīdim var saskarties ar dažādām problēmām."
@@ -663,7 +663,7 @@ msgid ""
 "Cannot change the username of a logged-in user; wait until this user logs "
 "out first."
 msgstr ""
-"Nevar mainīt tāda lietotāja lietotājvārdu, kas ir ierakstījies. Uzgaidiet "
+"Nevar mainīt tāda lietotāja lietotājvārdu, kas ir ierakstījies. Uzgaidiet, "
 "līdz lietotājs izrakstās."
 
 #: src/ui/UserDetailsPage.qml:209
@@ -678,9 +678,9 @@ msgid ""
 "other Administrator account on the system. Without one, authentication would "
 "become impossible or require the insecure use of the root password."
 msgstr ""
-"Nav iespējams konta veidu nomainīt uz „Standarta“ kamēr sistēmā nav neviena "
-"cita „Administratora“ konta. Bez šāda konta ierakstīšanās kļūtu neiespējama "
-"vai prasītu nedrošu saknes paroles izmantošanu."
+"Nav iespējams konta veidu nomainīt uz „Standarta“, kamēr sistēmā nav neviena "
+"cita „Administratora“ konta. Bez šāda konta autentifikācija kļūtu "
+"neiespējama vai prasītu nedrošu saknes paroles izmantošanu."
 
 #: src/ui/UserDetailsPage.qml:268
 #, kde-format
@@ -709,8 +709,8 @@ msgid ""
 "Cannot delete yourself! Log out and then log in as another user to delete "
 "this user account."
 msgstr ""
-"Nav iespējams sevi izdzēst! Lai dzēstu šo profilu, izrakstieties, tad "
-"ierakstieties kā citas lietotājs."
+"Nav iespējams sevi izdzēst! Lai dzēstu šo lietotāja kontu, izrakstieties, "
+"tad ierakstieties kā cits lietotājs."
 
 #: src/user.cpp:141
 #, kde-format
@@ -741,7 +741,7 @@ msgstr "Neizdevās mainīt attēla izmēru: kļūda, rakstot pagaidu datnē"
 #: src/usermodel.cpp:170
 #, kde-format
 msgid "Your Account"
-msgstr "Tavs konts"
+msgstr "Jūsu konts"
 
 #: src/usermodel.cpp:170
 #, kde-format
