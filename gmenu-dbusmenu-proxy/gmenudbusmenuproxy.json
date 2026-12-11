@@ -14,7 +14,7 @@
         "Description[ka]": "პროქსავს GTK D-Bus-ის მენიუებს Plasma-ის მიერ წაკითხვად ფორმატში",
         "Description[ko]": "GTK D-Bus 메뉴를 Plasma에서 읽을 수 있는 형식으로 프록시",
         "Description[lt]": "Perkeičia GTK D-Bus meniu į Plasma apdorojamą formatą",
-        "Description[lv]": "Starpnieku „GTK D-Bus“ izvēlnes „Plasma“ lasāmā formātā",
+        "Description[lv]": "Pārveido „GTK D-Bus“ izvēlnes „Plasma“ lasāmā formātā",
         "Description[nl]": "Proxies GTK-D-Bus-menu's naar een Plasma-leesbaar formaat",
         "Description[nn]": "Gjer om GTK D-Bus-menyar til eit format Plasma forstår",
         "Description[pl]": "Przekształca menu D-Bus GTK do postaci odczytywalnej przez Plazmę",
