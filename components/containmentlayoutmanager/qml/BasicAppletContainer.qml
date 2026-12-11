@@ -63,6 +63,8 @@ ContainmentLayoutManager.AppletContainer {
             return applet.Layout.minimumHeight + topPadding + bottomPadding;
         }
     }
+    Layout.horizontalStretchFactor: applet.Layout.horizontalStretchFactor
+    Layout.verticalStretchFactor: applet.Layout.verticalStretchFactor
 
     Layout.preferredWidth: Math.max(applet.Layout.minimumWidth, applet.Layout.preferredWidth)
     Layout.preferredHeight: Math.max(applet.Layout.minimumHeight, applet.Layout.preferredHeight)
