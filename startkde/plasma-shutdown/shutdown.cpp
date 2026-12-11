@@ -104,6 +104,13 @@ bool Shutdown::prepareLogout(ShutdownType shutdownType)
 
 void Shutdown::startLogout()
 {
+    const KConfigGroup c(KSharedConfig::openConfig(QStringLiteral("ksmserverrc")), QStringLiteral("General"));
+
+    if (c.readEntry("loginMode", "restorePreviousLogout") == QLatin1String("restorePreviousLogout")) {
+        // Now record windows that are not session managed
+        saveRestoreInformation();
+    }
+
     OrgKdeKSMServerInterfaceInterface ksmserverIface(QStringLiteral("org.kde.ksmserver"), QStringLiteral("/KSMServer"), QDBusConnection::sessionBus());
     ksmserverIface.setTimeout(
         INT32_MAX); // KSMServer closeSession can take a long time to reply, as apps may have prompts.  Value corresponds to DBUS_TIMEOUT_INFINITE
@@ -187,13 +194,6 @@ void Shutdown::ksmServerComplete()
 
 void Shutdown::closeWindows()
 {
-    const KConfigGroup c(KSharedConfig::openConfig(QStringLiteral("ksmserverrc")), QStringLiteral("General"));
-
-    if (c.readEntry("loginMode", "restorePreviousLogout") == QLatin1String("restorePreviousLogout")) {
-        // Now record windows that are not session managed
-        saveRestoreInformation();
-    }
-
     OrgKdeKWinSessionInterface kwinInterface(QStringLiteral("org.kde.KWin"), QStringLiteral("/Session"), QDBusConnection::sessionBus());
     kwinInterface.setTimeout(INT32_MAX);
     auto reply = kwinInterface.closeWaylandWindows();

@@ -14,6 +14,7 @@ target_link_libraries( plasma-fallback-session-restore
     KF6::KIOGui
     KF6::ConfigCore
     KF6::ConfigGui
+    KF6::CoreAddons
 )
 
 install(TARGETS plasma-fallback-session-restore DESTINATION ${KDE_INSTALL_FULL_LIBEXECDIR})
