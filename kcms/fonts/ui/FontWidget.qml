@@ -24,7 +24,7 @@ Kirigami.FormEntry {
         readOnly: true
         Layout.fillWidth: true
         Kirigami.Theme.inherit: true
-        text: i18nc("%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans 10pt", "%1 %2pt", root.font.family, root.font.pointSize)
+        text: i18nc("%1 is the the size in points (pt), %2 is the name of a font type. Ex: 10pt Noto Sans", "%1pt %2", root.font.pointSize, root.font.family)
         font: root.font
     }
 
