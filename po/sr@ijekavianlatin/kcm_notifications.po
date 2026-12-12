@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 10:57+0000\n"
-"PO-Revision-Date: 2026-10-02 15:10+0200\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavianlatin\n"
@@ -28,29 +28,25 @@ msgid "Other Applications"
 msgstr "Ostali programi"
 
 #: ui/ApplicationConfiguration.qml:106
-#, fuzzy, kde-format
-#| msgid "Show popups"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show popups"
 msgstr "Prikaži iskakače"
 
 #: ui/ApplicationConfiguration.qml:120
-#, fuzzy, kde-format
-#| msgid "Show in do not disturb mode"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show in do not disturb mode"
 msgstr "Prikaži u režimu „Ne uznemiravaj“"
 
 #: ui/ApplicationConfiguration.qml:133
-#, fuzzy, kde-format
-#| msgid "Show in history"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show in history"
 msgstr "Prikaži u istorijatu"
 
 #: ui/ApplicationConfiguration.qml:145
-#, fuzzy, kde-format
-#| msgid "Show notification badges"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show notification badges"
 msgstr "Prikaži značke obavještenja"
@@ -62,10 +58,7 @@ msgid "Configure Events"
 msgstr "Podešavanje događaja"
 
 #: ui/ApplicationConfiguration.qml:192
-#, fuzzy, kde-format
-#| msgid ""
-#| "This application does not support configuring notifications on a per-"
-#| "event basis"
+#, kde-format
 msgctxt "@info PlaceholderMessage if no events are registered"
 msgid ""
 "This application does not support configuring notifications on a per-event "
@@ -97,15 +90,13 @@ msgid "This notification will not play a sound"
 msgstr "Uz ovo obavještenje neće biti pušten zvuk"
 
 #: ui/ApplicationConfiguration.qml:310
-#, fuzzy, kde-format
-#| msgid "Show a message in a pop-up"
+#, kde-format
 msgctxt "option:check"
 msgid "Show a message in a pop-up"
 msgstr "Prikaži iskačuću poruku"
 
 #: ui/ApplicationConfiguration.qml:319
-#, fuzzy, kde-format
-#| msgid "Play a sound"
+#, kde-format
 msgctxt "@option:check"
 msgid "Play a sound"
 msgstr "Pusti zvuk"
@@ -123,11 +114,10 @@ msgid "Reset"
 msgstr "Resetuj"
 
 #: ui/ApplicationConfiguration.qml:368
-#, fuzzy, kde-format
-#| msgid "Choose sound file"
+#, kde-format
 msgctxt "@action:button opens file dialog"
 msgid "Choose sound file…"
-msgstr "Izaberi zvučni fajl"
+msgstr "Izaberi zvučni fajl…"
 
 #: ui/main.qml:47
 #, kde-format
@@ -142,11 +132,7 @@ msgid "Configure for Applications…"
 msgstr "Podesi za programe…"
 
 #: ui/main.qml:96
-#, fuzzy, kde-format
-#| msgid ""
-#| "Could not find a 'Notifications' widget, which is required for displaying "
-#| "notifications. Make sure that it is enabled either in your System Tray or "
-#| "as a standalone widget."
+#, kde-format
 msgctxt "@info:usagetip Inline message"
 msgid ""
 "Could not find a 'Notifications' widget, which is required for displaying "
@@ -164,8 +150,7 @@ msgid "Notifications are currently provided by '%1 %2' instead of Plasma."
 msgstr "Obavještenja trenutno pruža „%1 %2“ umjesto Plasme."
 
 #: ui/main.qml:112
-#, fuzzy, kde-format
-#| msgid "Notifications are currently not provided by Plasma."
+#, kde-format
 msgctxt ""
 "@info:status InlineMessage another notification provider is running but we "
 "don't have info which one"
@@ -217,36 +202,31 @@ msgid "Visibility conditions"
 msgstr "Uslovi vidljivosti"
 
 #: ui/main.qml:181
-#, fuzzy, kde-format
-#| msgid "Critical notifications:"
+#, kde-format
 msgctxt "@option:check prefix, completes … Show in Do Not Disturb mode"
 msgid "Critical notifications:"
 msgstr "Kritična obavještenja:"
 
 #: ui/main.qml:183
-#, fuzzy, kde-format
-#| msgid "Show in Do Not Disturb mode"
+#, kde-format
 msgctxt "@option:check for Critical notifications"
 msgid "Show in Do Not Disturb mode"
 msgstr "Prikaži u režimu „Ne uznemiravaj“"
 
 #: ui/main.qml:195
-#, fuzzy, kde-format
-#| msgid "Low priority notifications:"
+#, kde-format
 msgctxt "@title:group"
 msgid "Low priority notifications:"
 msgstr "Obavještenja niskog prioriteta:"
 
 #: ui/main.qml:197
-#, fuzzy, kde-format
-#| msgid "Show popup"
+#, kde-format
 msgctxt "option:check for low priority notifications"
 msgid "Show popup"
 msgstr "Prikaži iskakač"
 
 #: ui/main.qml:210
-#, fuzzy, kde-format
-#| msgid "Show in history"
+#, kde-format
 msgctxt "option:check for low priority notifications"
 msgid "Show in history"
 msgstr "Prikaži u istorijatu"
@@ -304,39 +284,32 @@ msgid "Additional feedback"
 msgstr "Dodatni odziv"
 
 #: ui/main.qml:323
-#, fuzzy, kde-format
-#| msgid "Application progress:"
+#, kde-format
 msgctxt "@title:group:"
 msgid "Application progress:"
 msgstr "Napredak programa:"
 
 #: ui/main.qml:326
-#, fuzzy, kde-format
-#| msgctxt "Show application jobs in notification widget"
-#| msgid "Show in notifications"
+#, kde-format
 msgctxt "@option:check Show application jobs in notification widget"
 msgid "Show in notifications"
 msgstr "Prikaži u obavještenjima"
 
 #: ui/main.qml:340
-#, fuzzy, kde-format
-#| msgctxt "Keep application job popup open for entire duration of job"
-#| msgid "Keep popup open during progress"
+#, kde-format
 msgctxt ""
 "@option:check Keep application job popup open for entire duration of job"
 msgid "Keep popup open during progress"
 msgstr "Drži iskakač otvoren tokom napretka"
 
 #: ui/main.qml:352
-#, fuzzy, kde-format
-#| msgid "Notification badges:"
+#, kde-format
 msgctxt "@option:check prefix, completes …Show in task manager"
 msgid "Notification badges:"
 msgstr "Značke obavještenja:"
 
 #: ui/main.qml:354
-#, fuzzy, kde-format
-#| msgid "Show in task manager"
+#, kde-format
 msgctxt "@option:check completes Notification badges: …"
 msgid "Show in task manager"
 msgstr "Prikaži u menadžeru zadataka"

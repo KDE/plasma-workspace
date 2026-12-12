@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kcmmousetheme\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2026-10-02 15:10+0200\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
@@ -227,7 +227,7 @@ msgstr "Poskakujući"
 msgctxt ""
 "@option:radio a spinning busy indicator graphic from the pointer theme"
 msgid "Busy spinner"
-msgstr ""
+msgstr "Vrteći"
 
 #: ui/LaunchFeedbackDialog.qml:109
 #, kde-format

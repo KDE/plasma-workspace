@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 20:38+0000\n"
-"PO-Revision-Date: 2026-10-02 15:10+0200\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
@@ -107,30 +107,28 @@ msgid "Preview the demo sound for the theme \"%1\""
 msgstr "Преслушај пробни звук теме „%1“"
 
 #: ui/main.qml:208
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Choose Sound Theme"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove sound theme"
-msgstr "Избор звучне теме"
+msgstr "Уклони звучну тему"
 
 #: ui/main.qml:210
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete the active sound theme"
-msgstr ""
+msgstr "Не могу да обришем активну звучну тему"
 
 #: ui/main.qml:212
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete system-installed sound themes"
-msgstr ""
+msgstr "Не могу да обришем системски инсталиране звучне теме"
 
 #: ui/main.qml:220
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Don’t delete this sound theme"
-msgstr ""
+msgstr "Не бриши ову звучну тему"
 
 #: ui/main.qml:254
 #, kde-format

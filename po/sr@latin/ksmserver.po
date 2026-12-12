@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2026-10-02 15:10+0200\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
@@ -35,19 +35,19 @@ msgstr "toptan@kde.org.yu,caslav.ilic@gmx.net,nemhirsl@gmail.com"
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Restart"
-msgstr ""
+msgstr "Ne mogu ponovo da pokrenem računar"
 
 #: ../startkde/plasma-shutdown/shutdown.cpp:120
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Shut Down"
-msgstr ""
+msgstr "Ne mogu da ugasim računar"
 
 #: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@info:status"
 msgid "An unknown application is currently preventing it."
-msgstr ""
+msgstr "Trenutno to sprečava nepoznat program."
 
 #: logout.cpp:260
 #, kde-format

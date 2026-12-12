@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_runner_bookmarksrunner\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-29 00:55+0000\n"
+"POT-Creation-Date: 2026-12-11 15:09+0000\n"
 "PO-Revision-Date: 2026-11-20 15:25+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -32,7 +32,7 @@ msgstr "xatçöplar"
 msgid "List all web browser bookmarks"
 msgstr "Barça veb-brauzer xatçöplarini röyxatlaş"
 
-#: bookmarksrunner.cpp:61
+#: bookmarksrunner.cpp:64
 #, kde-format
 msgctxt "list of all konqueror bookmarks"
 msgid "bookmarks"

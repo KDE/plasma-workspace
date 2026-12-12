@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: plasmashellprivateplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:10+0000\n"
-"PO-Revision-Date: 2026-11-14 16:15+0100\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
@@ -457,7 +457,7 @@ msgstr "Неуспех инсталирања"
 #, kde-format
 msgctxt "@info:credit"
 msgid "© OpenStreetMap contributors"
-msgstr ""
+msgstr "© доприносиоци Опенстритмапа"
 
 #: timezoneselector/TimeZoneMapView.qml:230
 #, kde-format
