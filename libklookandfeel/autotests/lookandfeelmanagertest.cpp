@@ -6,6 +6,7 @@
 */
 
 #include "klookandfeelmanager.h"
+#include "klookandfeelmanifest.h"
 // Qt
 #include <KJob>
 #include <KPackage/Package>
@@ -41,6 +42,9 @@ private Q_SLOTS:
     void testSave();
     void testPackageContents();
     void testRemoveWithoutColorSchemeName();
+    void testNoSplashScreen();
+    void testSnapshotSplashScreen_data();
+    void testSnapshotSplashScreen();
 
 private:
     QDir m_configDir;
@@ -282,6 +286,59 @@ void LookAndFeelManagerTest::testRemoveWithoutColorSchemeName()
 
     // Color schemes that don't belong to the theme are kept.
     QVERIFY(QFile::exists(m_dataDir.filePath(u"color-schemes/TestValue.colors"_s)));
+}
+
+void LookAndFeelManagerTest::testNoSplashScreen()
+{
+    m_lookAndFeel->setSplashScreen(QStringLiteral("None"));
+
+    KConfig configDefault(QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation) + u"/kdedefaults/ksplashrc", KConfig::SimpleConfig);
+    KConfigGroup cgd(&configDefault, u"KSplash"_s);
+    QCOMPARE(cgd.readEntry("Theme", QString()), QStringLiteral("None"));
+    QCOMPARE(cgd.readEntry("Engine", QString()), QStringLiteral("none"));
+}
+
+void LookAndFeelManagerTest::testSnapshotSplashScreen_data()
+{
+    QTest::addColumn<QString>("theme");
+    QTest::addColumn<QString>("engine");
+
+    QTest::addRow("custom") << QStringLiteral("customSplash") << QStringLiteral("KSplashQML");
+    QTest::addRow("none") << QStringLiteral("None") << QStringLiteral("none");
+}
+
+void LookAndFeelManagerTest::testSnapshotSplashScreen()
+{
+    QFETCH(QString, theme);
+    QFETCH(QString, engine);
+
+    {
+        KConfig config(QStringLiteral("ksplashrc"));
+        KConfigGroup cg(&config, u"KSplash"_s);
+        cg.writeEntry("Theme", theme);
+        cg.writeEntry("Engine", engine);
+    }
+
+    QTemporaryDir packageDir;
+    QVERIFY(packageDir.isValid());
+
+    KLookAndFeelManifest manifest = KLookAndFeelManifest::snapshot();
+    manifest.setId(QStringLiteral("org.kde.test.snapshot"));
+    manifest.setName(QStringLiteral("Snapshot"));
+    manifest.write(packageDir.path());
+
+    // Switch to another splash screen in the meantime.
+    m_lookAndFeel->setSplashScreen(QStringLiteral("otherSplash"));
+
+    KPackage::Package package = KPackage::PackageLoader::self()->loadPackage(QStringLiteral("Plasma/LookAndFeel"));
+    package.setPath(packageDir.path());
+    QVERIFY(package.isValid());
+    m_lookAndFeel->save(package, KLookAndFeelManager::SplashScreen);
+
+    KConfig configDefault(QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation) + u"/kdedefaults/ksplashrc", KConfig::SimpleConfig);
+    KConfigGroup cgd(&configDefault, u"KSplash"_s);
+    QCOMPARE(cgd.readEntry("Theme", QString()), theme);
+    QCOMPARE(cgd.readEntry("Engine", QString()), engine);
 }
 
 QTEST_MAIN(LookAndFeelManagerTest)

@@ -187,6 +187,16 @@ void KLookAndFeelManifest::setDecorationTheme(const QString &decorationTheme)
     m_decorationTheme = decorationTheme;
 }
 
+QString KLookAndFeelManifest::splashScreen() const
+{
+    return m_splashScreen;
+}
+
+void KLookAndFeelManifest::setSplashScreen(const QString &splashScreen)
+{
+    m_splashScreen = splashScreen;
+}
+
 QString KLookAndFeelManifest::desktopLayout() const
 {
     return m_desktopLayout;
@@ -233,6 +243,9 @@ KLookAndFeelManifest KLookAndFeelManifest::snapshot()
     systemCG = KConfigGroup(KSharedConfig::openConfig(QStringLiteral("kwinrc")), QStringLiteral("org.kde.kdecoration2"));
     manifest.setDecorationLibrary(systemCG.readEntry("library", QStringLiteral("org.kde.breeze")));
     manifest.setDecorationTheme(systemCG.readEntry("theme", QString()));
+
+    systemCG = KConfigGroup(KSharedConfig::openConfig(QStringLiteral("ksplashrc")), QStringLiteral("KSplash"));
+    manifest.setSplashScreen(systemCG.readEntry("Theme", QStringLiteral("org.kde.breeze.desktop")));
 
     const QDBusMessage message = QDBusMessage::createMethodCall(QStringLiteral("org.kde.plasmashell"),
                                                                 QStringLiteral("/PlasmaShell"),
@@ -328,6 +341,10 @@ void KLookAndFeelManifest::writeDefaults(const QDir &contentsDirectory)
     defaultsConfigGroup = KConfigGroup(&defaultsConfigGroup, QStringLiteral("org.kde.kdecoration2"));
     defaultsConfigGroup.writeEntry("library", decorationLibrary());
     defaultsConfigGroup.writeEntry("theme", decorationTheme());
+
+    defaultsConfigGroup = KConfigGroup(&defaultsConfig, QStringLiteral("ksplashrc"));
+    defaultsConfigGroup = KConfigGroup(&defaultsConfigGroup, QStringLiteral("KSplash"));
+    defaultsConfigGroup.writeEntry("Theme", splashScreen());
 }
 
 void KLookAndFeelManifest::writeLayout(const QDir &contentsDirectory)

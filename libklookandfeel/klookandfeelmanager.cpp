@@ -115,8 +115,9 @@ void KLookAndFeelManager::setSplashScreen(const QString &theme)
     KConfig configDefault(configDefaults(QStringLiteral("ksplashrc")));
     KConfigGroup defaultGroup(&configDefault, QStringLiteral("KSplash"));
     writeNewDefaults(group, defaultGroup, QStringLiteral("Theme"), theme);
-    // TODO: a way to set none as splash in the l&f
-    writeNewDefaults(group, defaultGroup, QStringLiteral("Engine"), QStringLiteral("KSplashQML"));
+    // The "None" theme means that there is no splash screen, same as in the Splash Screen KCM.
+    const QString engine = theme == QLatin1String("None") ? QStringLiteral("none") : QStringLiteral("KSplashQML");
+    writeNewDefaults(group, defaultGroup, QStringLiteral("Engine"), engine);
 }
 
 void KLookAndFeelManager::setWindowSwitcher(const QString &theme)

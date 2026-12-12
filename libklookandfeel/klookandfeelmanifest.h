@@ -69,6 +69,9 @@ public:
     QString decorationTheme() const;
     void setDecorationTheme(const QString &decorationTheme);
 
+    QString splashScreen() const;
+    void setSplashScreen(const QString &splashScreen);
+
     QString desktopLayout() const;
     void setDesktopLayout(const QString &desktopLayout);
 
@@ -78,7 +81,7 @@ public:
     /**
      * Loads the following current system settings: widget style, color scheme, icon theme,
      * plasma theme, cursor theme, window switcher, desktop switcher, decoration library and theme,
-     * desktop layout.
+     * splash screen, desktop layout.
      */
     static KLookAndFeelManifest snapshot();
 
@@ -109,6 +112,7 @@ private:
     QString m_desktopSwitcher;
     QString m_decorationLibrary;
     QString m_decorationTheme;
+    QString m_splashScreen;
     QString m_desktopLayout;
     QString m_preview;
 };
