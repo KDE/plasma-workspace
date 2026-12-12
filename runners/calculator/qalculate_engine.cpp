@@ -76,7 +76,7 @@ QalculateEngine::QalculateEngine(QObject *parent)
 QalculateEngine::~QalculateEngine()
 {
     QMutexLocker lock(&s_initMutex);
-    if (s_counter.deref()) {
+    if (s_counter.deref() == 0) {
         delete CALCULATOR;
         CALCULATOR = nullptr;
     }
