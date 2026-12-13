@@ -260,7 +260,7 @@ msgstr "Zobrazovať ikony v ponukách"
 #: stylesettings.kcfg:25
 #, kde-format
 msgid "Colorize Adwaita apps"
-msgstr ""
+msgstr "Zafarbiť aplikácie Adwaita"
 
 #. i18n: ectx: label, entry (toolButtonStyle), group (Toolbar style)
 #: stylesettings.kcfg:31
@@ -326,8 +326,7 @@ msgid "Secondary toolbar label:"
 msgstr "Popisok sekundárneho panelu:"
 
 #: ui/GtkStylePage.qml:19
-#, fuzzy, kde-format
-#| msgid "GNOME/GTK Application Style"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "GNOME/GTK Application Style"
 msgstr "GNOME/GTK Štýl aplikácií"
@@ -339,6 +338,8 @@ msgid ""
 "This theme does not support GTK %1. Applications built with those versions "
 "will fall back to GTK defaults."
 msgstr ""
+"Táto téma nepodporuje GTK %1. Aplikácie zostavené s týmito verziami použijú "
+"predvolené nastavenia GTK."
 
 #: ui/GtkStylePage.qml:51
 #, kde-format
@@ -353,8 +354,7 @@ msgid "Get New…"
 msgstr "Získať nové komiksy…"
 
 #: ui/GtkStylePage.qml:69
-#, fuzzy, kde-format
-#| msgid "GTK theme:"
+#, kde-format
 msgctxt "@label:listbox with trailing buttons"
 msgid "GTK theme:"
 msgstr "GTK téma:"
@@ -363,17 +363,16 @@ msgstr "GTK téma:"
 #, kde-format
 msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
 msgid "GTK %1"
-msgstr ""
+msgstr "GTK %1"
 
 #: ui/GtkStylePage.qml:111
 #, kde-format
 msgctxt "@action:button icon only remove theme"
 msgid "Remove Theme"
-msgstr ""
+msgstr "Odstrániť tému"
 
 #: ui/GtkStylePage.qml:126
-#, fuzzy, kde-format
-#| msgid "Preview…"
+#, kde-format
 msgctxt "@action:button opens gtk preview window"
 msgid "Preview…"
 msgstr "Náhľad..."
@@ -382,24 +381,22 @@ msgstr "Náhľad..."
 #, kde-format
 msgctxt "@info:tooltip for disabled preview button"
 msgid "Preview supports GTK4 themes only"
-msgstr ""
+msgstr "Náhľad podporuje len témy GTK4"
 
 #: ui/GtkStylePage.qml:140
 #, kde-format
 msgctxt "@option:check"
 msgid "Apply Plasma color scheme to Adwaita applications"
-msgstr ""
+msgstr "Použiť farebnú schému Plasmy na aplikácie Adwaita"
 
 #: ui/GtkStylePage.qml:157
-#, fuzzy, kde-format
-#| msgid "Select GTK Theme Archive"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Select GTK Theme Archive"
 msgstr "Vybrať archív s GTK témou"
 
 #: ui/GtkStylePage.qml:159
-#, fuzzy, kde-format
-#| msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
+#, kde-format
 msgctxt "@label file type filter, don't translate extensions"
 msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
 msgstr "Archív GTK témy (*.tar.xz *.tar.gz *.tar.bz2)"

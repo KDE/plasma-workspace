@@ -132,17 +132,13 @@ msgid "Display"
 msgstr "展示型"
 
 #: ui/main.qml:44
-#, fuzzy, kde-format
-#| msgid "Adjust Global Scale…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Adjust Global Scale…"
 msgstr "调整全局缩放…"
 
 #: ui/main.qml:59
-#, fuzzy, kde-format
-#| msgid ""
-#| "Very large fonts may produce odd-looking results. Instead of using a very "
-#| "large font size, consider adjusting the global screen scale."
+#, kde-format
 msgctxt "@info:usagetip InlineMessage"
 msgid ""
 "Very large fonts may produce odd-looking results. Instead of using a very "
@@ -182,106 +178,91 @@ msgstr ""
 "例。"
 
 #: ui/main.qml:134
-#, fuzzy, kde-format
-#| msgid "General:"
+#, kde-format
 msgctxt "@title:group General system font"
 msgid "General:"
 msgstr "常规："
 
 #: ui/main.qml:135
-#, fuzzy, kde-format
-#| msgid "Select general font"
+#, kde-format
 msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select general font"
 msgstr "选择常规字体"
 
 #: ui/main.qml:147
-#, fuzzy, kde-format
-#| msgid "Fixed width:"
+#, kde-format
 msgctxt "@title:group Fixed width font"
 msgid "Fixed width:"
 msgstr "等宽："
 
 #: ui/main.qml:148
-#, fuzzy, kde-format
-#| msgid "Select fixed width font"
+#, kde-format
 msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select fixed width font"
 msgstr "选择等宽字体"
 
 #: ui/main.qml:160
-#, fuzzy, kde-format
-#| msgid "Small:"
+#, kde-format
 msgctxt "@title:group Small font"
 msgid "Small:"
 msgstr "小号字："
 
 #: ui/main.qml:161
-#, fuzzy, kde-format
-#| msgid "Select small font"
+#, kde-format
 msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select small font"
 msgstr "选择小号字字体"
 
 #: ui/main.qml:173
-#, fuzzy, kde-format
-#| msgid "Toolbar:"
+#, kde-format
 msgctxt "@title:group Toolbar font"
 msgid "Toolbar:"
 msgstr "工具栏："
 
 #: ui/main.qml:174
-#, fuzzy, kde-format
-#| msgid "Select toolbar font"
+#, kde-format
 msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select toolbar font"
 msgstr "选择工具栏字体"
 
 #: ui/main.qml:186
-#, fuzzy, kde-format
-#| msgid "Menu:"
+#, kde-format
 msgctxt "@title:group Menu font"
 msgid "Menu:"
 msgstr "菜单："
 
 #: ui/main.qml:187
-#, fuzzy, kde-format
-#| msgid "Select menu font"
+#, kde-format
 msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select menu font"
 msgstr "选择菜单字体"
 
 #: ui/main.qml:198
-#, fuzzy, kde-format
-#| msgid "Window title:"
+#, kde-format
 msgctxt "@title:group Window title font"
 msgid "Window title:"
 msgstr "窗口标题："
 
 #: ui/main.qml:199
-#, fuzzy, kde-format
-#| msgid "Select window title font"
+#, kde-format
 msgctxt "@action:button opens dialog, tooltip/accessible only"
 msgid "Select window title font"
 msgstr "选择窗口标题字体"
 
 #: ui/main.qml:215
-#, fuzzy, kde-format
-#| msgid "&Adjust All Fonts…"
+#, kde-format
 msgctxt "@action:button opens dialog"
 msgid "&Adjust All Fonts…"
 msgstr "调整所有字体(&A)…"
 
 #: ui/main.qml:231
-#, fuzzy, kde-format
-#| msgid "Anti-Aliasing:"
+#, kde-format
 msgctxt "@title:group"
 msgid "Anti-Aliasing:"
 msgstr "抗锯齿处理："
 
 #: ui/main.qml:236
-#, fuzzy, kde-format
-#| msgid "Enable"
+#, kde-format
 msgctxt "@option:check completes Anti-Aliasing: …"
 msgid "Enable"
 msgstr "启用"
@@ -301,24 +282,21 @@ msgstr ""
 "用状态。"
 
 #: ui/main.qml:258
-#, fuzzy, kde-format
-#| msgid "Exclude range from anti-aliasing"
+#, kde-format
 msgctxt ""
 "@option:check followed by spinboxes; Exclude from x pt to y pt (from anti-"
 "aliasing)"
 msgid "Exclude range from"
-msgstr "不进行抗锯齿的大小范围"
+msgstr "排除范围："
 
 #: ui/main.qml:272 ui/main.qml:297
-#, fuzzy, kde-format
-#| msgid "%1 pt"
+#, kde-format
 msgctxt "@label:valuesuffix, font point size"
 msgid "%1 pt"
 msgstr "%1 pt"
 
 #: ui/main.qml:287
-#, fuzzy, kde-format
-#| msgid "to"
+#, kde-format
 msgctxt "@label:spinbox, part of Exclude from … to …"
 msgid "to"
 msgstr "至"

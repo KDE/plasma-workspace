@@ -36,20 +36,19 @@ msgstr "wizzardsk@gmail.com"
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Restart"
-msgstr ""
+msgstr "Nemožno reštartovať"
 
 #: ../startkde/plasma-shutdown/shutdown.cpp:120
-#, fuzzy, kde-format
-#| msgid "Shut Down"
+#, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Shut Down"
-msgstr "Vypnúť"
+msgstr "Nemožno vypnúť"
 
 #: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@info:status"
 msgid "An unknown application is currently preventing it."
-msgstr ""
+msgstr "Momentálne tomu bráni neznáma aplikácia."
 
 #: logout.cpp:260
 #, kde-format

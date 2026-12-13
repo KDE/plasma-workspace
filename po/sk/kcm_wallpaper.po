@@ -33,7 +33,7 @@ msgstr "Nastaviť pre všetky obrazovky"
 #, kde-format
 msgctxt "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
 msgid "Type: %1"
-msgstr ""
+msgstr "Type: %1"
 
 #: ui/main.qml:115
 #, kde-format

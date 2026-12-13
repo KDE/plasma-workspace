@@ -42,7 +42,3 @@ msgstr ""
 msgctxt "@action:button"
 msgid "Get New Plugins…"
 msgstr "Hent nye programtillegg …"
-
-#~ msgctxt "@label:listbox"
-#~ msgid "Wallpaper type:"
-#~ msgstr "Type bakgrunn:"

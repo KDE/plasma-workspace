@@ -310,8 +310,7 @@ msgid "Secondary toolbar label:"
 msgstr "副工具栏文本标签："
 
 #: ui/GtkStylePage.qml:19
-#, fuzzy, kde-format
-#| msgid "GNOME/GTK Application Style"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "GNOME/GTK Application Style"
 msgstr "GNOME/GTK 应用程序外观样式"
@@ -337,8 +336,7 @@ msgid "Get New…"
 msgstr "获取新样式主题文件…"
 
 #: ui/GtkStylePage.qml:69
-#, fuzzy, kde-format
-#| msgid "GTK theme:"
+#, kde-format
 msgctxt "@label:listbox with trailing buttons"
 msgid "GTK theme:"
 msgstr "GTK 应用程序外观样式："
@@ -353,39 +351,34 @@ msgstr "GTK %1"
 #, kde-format
 msgctxt "@action:button icon only remove theme"
 msgid "Remove Theme"
-msgstr ""
+msgstr "移除主题"
 
 #: ui/GtkStylePage.qml:126
-#, fuzzy, kde-format
-#| msgid "Preview…"
+#, kde-format
 msgctxt "@action:button opens gtk preview window"
 msgid "Preview…"
 msgstr "预览…"
 
 #: ui/GtkStylePage.qml:132
-#, fuzzy, kde-format
-#| msgid "Preview supports GTK4 themes only"
+#, kde-format
 msgctxt "@info:tooltip for disabled preview button"
 msgid "Preview supports GTK4 themes only"
 msgstr "预览仅支持 GTK4 主题"
 
 #: ui/GtkStylePage.qml:140
-#, fuzzy, kde-format
-#| msgid "Apply the Plasma color-scheme to Adwaita styled GTK 4 apps."
+#, kde-format
 msgctxt "@option:check"
 msgid "Apply Plasma color scheme to Adwaita applications"
-msgstr "将 Plasma 配色方案应用到 Adwaita 样式的 GTK 4 应用中。"
+msgstr "应用 Plasma 配色方案到 Adwaita 应用程序"
 
 #: ui/GtkStylePage.qml:157
-#, fuzzy, kde-format
-#| msgid "Select GTK Theme Archive"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Select GTK Theme Archive"
 msgstr "选择 GTK 应用程序外观样式包"
 
 #: ui/GtkStylePage.qml:159
-#, fuzzy, kde-format
-#| msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
+#, kde-format
 msgctxt "@label file type filter, don't translate extensions"
 msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
 msgstr "GTK 应用程序外观样式包 (*.tar.xz *.tar.gz *.tar.bz2)"

@@ -40,13 +40,13 @@ msgstr "Pridať novú udalosť"
 #, kde-format
 msgctxt "@action:button"
 msgid "Collapse"
-msgstr ""
+msgstr "Zbaliť"
 
 #: CalendarView.qml:421
 #, kde-format
 msgctxt "@action:button"
 msgid "Expand"
-msgstr ""
+msgstr "Rozbaliť"
 
 #: CalendarView.qml:442
 #, kde-format
@@ -429,13 +429,13 @@ msgstr "Vyberte časové pásmo"
 #, kde-format
 msgctxt "@info time in another time zone, where it is already the next day"
 msgid "%1 tomorrow"
-msgstr ""
+msgstr "%1 zajtra"
 
 #: main.qml:70
 #, kde-format
 msgctxt "@info time in another time zone, where it is still the previous day"
 msgid "%1 yesterday"
-msgstr ""
+msgstr "%1 včera"
 
 #: main.qml:91
 #, kde-format

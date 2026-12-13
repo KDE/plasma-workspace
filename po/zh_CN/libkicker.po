@@ -118,41 +118,40 @@ msgid "Favorites"
 msgstr "常用应用程序"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:20
-#, fuzzy, kde-format
-#| msgid "Applications"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Show applications as:"
-msgstr "应用程序"
+msgstr "应用程序显示方式："
 
 #: qml/FormEntries/AppNameFormatEntry.qml:25
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name only"
-msgstr ""
+msgstr "仅名称"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:26
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description only"
-msgstr ""
+msgstr "仅描述"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:27
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
-msgstr ""
+msgstr "名称 (描述)"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:28
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
-msgstr ""
+msgstr "描述 (名称)"
 
 #: qml/FormEntries/HighlightNewEntry.qml:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
-msgstr ""
+msgstr "突出显示新安装的应用程序"
 
 #: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
 #, kde-format
@@ -164,19 +163,19 @@ msgstr "图标："
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
-msgstr ""
+msgstr "文本标签："
 
 #: qml/FormEntries/MenuLabelEntry.qml:29
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
-msgstr ""
+msgstr "在此输入要添加的文本标签"
 
 #: qml/FormEntries/MenuLabelEntry.qml:36
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
-msgstr ""
+msgstr "重置菜单标签"
 
 #: qml/FormEntries/MenuLabelEntry.qml:45
 #, kde-format
@@ -185,18 +184,20 @@ msgid ""
 "You can use basic html markup, like <tt>&&lt;b&&gt;</tt> to make text "
 "<b>bold</b>. To use an actual &&lt; character, type <tt>&&amp;lt;</tt>"
 msgstr ""
+"您可以使用基础标记，如 <tt>&&lt;b&&gt;</tt> 来 <b>加粗</b> 文本。要使用实际"
+"的 &&lt; 字符，请键入 <tt>&&amp;lt;</tt>"
 
 #: qml/FormEntries/MenuLabelEntry.qml:48
 #, kde-format
 msgctxt "@info"
 msgid "A text label cannot be set when the Panel is vertical."
-msgstr ""
+msgstr "面板垂直时无法设置文本标签。"
 
 #: qml/FormEntries/SortEntry.qml:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
-msgstr ""
+msgstr "按字母顺序排列应用程序"
 
 #: qml/FormEntries/SortEntry.qml:27
 #, kde-format
@@ -204,7 +205,7 @@ msgctxt "@info:whatsthis"
 msgid ""
 "This doesn't affect how applications are sorted in either search results or "
 "the favorites page."
-msgstr ""
+msgstr "这不会影响应用程序在搜索结果或常用程序页面中的排序方式。"
 
 #: qml/IconButton.qml:41
 #, kde-format

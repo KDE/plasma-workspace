@@ -33,14 +33,10 @@ msgstr "设置到所有屏幕"
 #, kde-format
 msgctxt "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
 msgid "Type: %1"
-msgstr ""
+msgstr "类型：%1"
 
 #: ui/main.qml:115
 #, kde-format
 msgctxt "@action:button"
 msgid "Get New Plugins…"
 msgstr "获取新插件…"
-
-#~ msgctxt "@label:listbox"
-#~ msgid "Wallpaper type:"
-#~ msgstr "壁纸类型："

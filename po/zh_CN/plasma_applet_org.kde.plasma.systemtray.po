@@ -233,9 +233,7 @@ msgid "Entries"
 msgstr "项目"
 
 #: qml/ConfigGeneral.qml:378
-#, fuzzy, kde-format
-#| msgctxt "@option:check, This is referring to system tray entries"
-#| msgid "Always show all"
+#, kde-format
 msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
 msgstr "始终显示全部"
@@ -244,13 +242,13 @@ msgstr "始终显示全部"
 #, kde-format
 msgctxt "@action:button"
 msgid "Search"
-msgstr ""
+msgstr "搜索"
 
 #: qml/ConfigGeneral.qml:397
 #, kde-format
 msgctxt "@title:menu Submenu for choosing how System Tray icons are ordered"
 msgid "Icon order"
-msgstr ""
+msgstr "图标排序"
 
 #: qml/ConfigGeneral.qml:413
 #, kde-format
@@ -258,25 +256,25 @@ msgctxt ""
 "@item:inlistbox Icons are grouped by category and sorted alphabetically "
 "within each category"
 msgid "Alphabetical by category"
-msgstr ""
+msgstr "按类别和字母排序"
 
 #: qml/ConfigGeneral.qml:421
 #, kde-format
 msgctxt "@item:inlistbox Icons are freely reordered by the user"
 msgid "Custom order"
-msgstr ""
+msgstr "自定义排序"
 
 #: qml/ConfigGeneral.qml:428
 #, kde-format
 msgctxt "@action:button Clear the user-defined order of System Tray icons"
 msgid "Clear custom order"
-msgstr ""
+msgstr "清除自定义顺序"
 
 #: qml/ConfigGeneral.qml:552
 #, kde-format
 msgctxt "@info:whatsthis %1 is the name of the system tray entry"
 msgid "Reorder %1"
-msgstr ""
+msgstr "重新排序 %1"
 
 #: qml/ExpandedRepresentation.qml:60
 #, kde-format

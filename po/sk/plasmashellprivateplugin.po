@@ -453,7 +453,7 @@ msgstr "Zlyhanie inštalácie"
 #, kde-format
 msgctxt "@info:credit"
 msgid "© OpenStreetMap contributors"
-msgstr ""
+msgstr "© prispievatelia OpenStreetMap"
 
 #: timezoneselector/TimeZoneMapView.qml:230
 #, kde-format

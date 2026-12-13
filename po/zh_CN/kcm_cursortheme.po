@@ -217,7 +217,7 @@ msgstr "跳动"
 msgctxt ""
 "@option:radio a spinning busy indicator graphic from the pointer theme"
 msgid "Busy spinner"
-msgstr ""
+msgstr "忙碌转盘指示器"
 
 #: ui/LaunchFeedbackDialog.qml:109
 #, kde-format

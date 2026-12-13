@@ -31,19 +31,19 @@ msgstr "i@guoyunhe.me, tds00@qq.com"
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Restart"
-msgstr ""
+msgstr "无法重启"
 
 #: ../startkde/plasma-shutdown/shutdown.cpp:120
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Shut Down"
-msgstr ""
+msgstr "无法关机"
 
 #: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@info:status"
 msgid "An unknown application is currently preventing it."
-msgstr ""
+msgstr "一个未知应用程序正在阻止关机。"
 
 #: logout.cpp:260
 #, kde-format

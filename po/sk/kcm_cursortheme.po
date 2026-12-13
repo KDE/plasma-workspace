@@ -227,7 +227,7 @@ msgstr "Poskakujúci"
 msgctxt ""
 "@option:radio a spinning busy indicator graphic from the pointer theme"
 msgid "Busy spinner"
-msgstr ""
+msgstr "Otáčajúci sa indikátor zaneprázdnenia"
 
 #: ui/LaunchFeedbackDialog.qml:109
 #, kde-format

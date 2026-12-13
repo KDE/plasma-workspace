@@ -25,11 +25,7 @@ msgid "Donate to KDE"
 msgstr "捐款给 KDE"
 
 #: donationmessage.cpp:82
-#, fuzzy, kde-format
-#| msgctxt "@info body text of a system notification"
-#| msgid ""
-#| "KDE needs your help! Donations fund development and infrastructure "
-#| "important for KDE's continued existence."
+#, kde-format
 msgctxt "@info body text of a system notification"
 msgid ""
 "KDE needs your help! Donations fund development and infrastructure important "

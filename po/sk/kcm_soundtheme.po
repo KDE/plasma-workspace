@@ -103,30 +103,28 @@ msgid "Preview the demo sound for the theme \"%1\""
 msgstr "Náhľad demo zvuku pre tému \"%1“"
 
 #: ui/main.qml:208
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Choose Sound Theme"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove sound theme"
-msgstr "Choose Sound Theme"
+msgstr "Odstrániť zvukovú tému"
 
 #: ui/main.qml:210
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete the active sound theme"
-msgstr ""
+msgstr "Aktívnu zvukovú tému nemožno odstrániť"
 
 #: ui/main.qml:212
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete system-installed sound themes"
-msgstr ""
+msgstr "Zvukové témy nainštalované v systéme nemožno odstrániť"
 
 #: ui/main.qml:220
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Don’t delete this sound theme"
-msgstr ""
+msgstr "Neodstraňovať túto zvukovú tému"
 
 #: ui/main.qml:254
 #, kde-format

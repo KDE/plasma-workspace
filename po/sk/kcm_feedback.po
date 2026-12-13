@@ -30,25 +30,17 @@ msgid "Plasma"
 msgstr "Plasma"
 
 #: ui/main.qml:45
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "You can help KDE improve Plasma by contributing information on how you "
-#| "use it, so we can focus on things that matter to you.<nl/><nl/"
-#| ">Contributing this information is optional and entirely anonymous. We "
-#| "never collect your personal data, files you use, websites you visit, or "
-#| "information that could identify you.<nl/>"
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Help KDE improve Plasma by sending system and usage information. This is "
 "optional and entirely anonymous—we never collect your personal data, files "
 "you use, websites you visit, or information that could identify you."
 msgstr ""
-"Môžete KDE pomôcť vylepšiť Plasmu zdieľaním informácií o jej používaní. To "
-"nám umožňuje zamerať sa na veci, na ktorých vám záleží.<nl/><nl/"
-">Prispievanie týchto informácií je voliteľné a úplne anonymné. Nikdy "
-"nezhromažďujeme vaše osobné údaje, súbory, ktoré používate, webové stránky, "
-"ktoré navštevujete, ani informácie, ktoré by vás mohli identifikovať.<nl/>"
+"Pomôžte KDE vylepšiť Plasmu odosielaním informácií o systéme a používaní. Je "
+"to voliteľné a úplne anonymné — nikdy nezhromažďujeme vaše osobné údaje, "
+"súbory, ktoré používate, webové stránky, ktoré navštevujete, ani informácie, "
+"ktoré by vás mohli identifikovať."
 
 #: ui/main.qml:54
 #, kde-format

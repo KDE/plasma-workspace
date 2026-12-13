@@ -426,13 +426,13 @@ msgstr "Vaqt mintaqasini tanlaş"
 #, kde-format
 msgctxt "@info time in another time zone, where it is already the next day"
 msgid "%1 tomorrow"
-msgstr ""
+msgstr "%1 ertaga"
 
 #: main.qml:70
 #, kde-format
 msgctxt "@info time in another time zone, where it is still the previous day"
 msgid "%1 yesterday"
-msgstr ""
+msgstr "%1 keça"
 
 #: main.qml:91
 #, kde-format

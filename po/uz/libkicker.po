@@ -183,6 +183,9 @@ msgid ""
 "You can use basic html markup, like <tt>&&lt;b&&gt;</tt> to make text "
 "<b>bold</b>. To use an actual &&lt; character, type <tt>&&amp;lt;</tt>"
 msgstr ""
+"Matnni <b>qalin</b> qiliş uçun <tt>&&lt;b&&gt;</tt> kabi oddiy HTML "
+"belgilardan foydalanişingiz mumkin. Haqiqiy &&lt; belgisini işlatiş uçun "
+"<tt>&&amp;lt;</tt> deb yozing"
 
 #: qml/FormEntries/MenuLabelEntry.qml:48
 #, kde-format
