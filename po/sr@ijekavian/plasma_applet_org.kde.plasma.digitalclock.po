@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.digitalclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-10 21:15+0000\n"
-"PO-Revision-Date: 2026-11-19 09:26+0100\n"
+"PO-Revision-Date: 2026-12-13 15:12+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
@@ -40,13 +40,13 @@ msgstr "Додај нови догађај"
 #, kde-format
 msgctxt "@action:button"
 msgid "Collapse"
-msgstr ""
+msgstr "Сажми"
 
 #: CalendarView.qml:421
 #, kde-format
 msgctxt "@action:button"
 msgid "Expand"
-msgstr ""
+msgstr "Рашири"
 
 #: CalendarView.qml:442
 #, kde-format
@@ -437,13 +437,13 @@ msgstr "Избор временске зоне"
 #, kde-format
 msgctxt "@info time in another time zone, where it is already the next day"
 msgid "%1 tomorrow"
-msgstr ""
+msgstr "%1 сутра"
 
 #: main.qml:70
 #, kde-format
 msgctxt "@info time in another time zone, where it is still the previous day"
 msgid "%1 yesterday"
-msgstr ""
+msgstr "%1 јуче"
 
 #: main.qml:91
 #, kde-format

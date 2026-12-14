@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-10 21:15+0000\n"
-"PO-Revision-Date: 2026-11-19 03:40+0100\n"
+"PO-Revision-Date: 2026-12-13 22:59+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 "X-Language: cs_CZ\n"
 "X-Source-Language: en_US\n"
 
@@ -431,13 +431,13 @@ msgstr "Vyberte časové pásmo"
 #, kde-format
 msgctxt "@info time in another time zone, where it is already the next day"
 msgid "%1 tomorrow"
-msgstr ""
+msgstr "%1 zítra"
 
 #: main.qml:70
 #, kde-format
 msgctxt "@info time in another time zone, where it is still the previous day"
 msgid "%1 yesterday"
-msgstr ""
+msgstr "%1 včera"
 
 #: main.qml:91
 #, kde-format

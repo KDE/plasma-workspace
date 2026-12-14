@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: trunk-kf 5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-10 21:15+0000\n"
-"PO-Revision-Date: 2026-12-09 16:16+0200\n"
+"PO-Revision-Date: 2026-12-13 01:46+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -432,13 +432,13 @@ msgstr "Pasirinkti laiko juostą"
 #, kde-format
 msgctxt "@info time in another time zone, where it is already the next day"
 msgid "%1 tomorrow"
-msgstr ""
+msgstr "Rytdiena, %1"
 
 #: main.qml:70
 #, kde-format
 msgctxt "@info time in another time zone, where it is still the previous day"
 msgid "%1 yesterday"
-msgstr ""
+msgstr "Vakarykštė diena, %1"
 
 #: main.qml:91
 #, kde-format

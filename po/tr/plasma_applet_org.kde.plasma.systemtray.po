@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 12:13+0000\n"
-"PO-Revision-Date: 2026-12-04 17:39+0300\n"
+"PO-Revision-Date: 2026-12-13 16:21+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -76,7 +76,7 @@ msgstr "Sistem Hizmetleri"
 #, kde-format
 msgctxt "@title:group section title"
 msgid "Hardware Control"
-msgstr "Donanım Denetim"
+msgstr "Donanım Denetimi"
 
 #: qml/ConfigGeneral.qml:148
 #, kde-format

@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:08+0000\n"
-"PO-Revision-Date: 2026-11-23 18:04+0300\n"
+"PO-Revision-Date: 2026-12-13 16:17+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -152,12 +152,11 @@ msgid ""
 "shortcut> key shortcut or with a button for each matching entry in the "
 "history."
 msgstr ""
-"Bir eylem modeliyle eşleşen metin kopyalandığında, seçildiğinde veya pano "
-"geçmişinden seçildiğinde, ilgili eylemlerin bulunduğu açılır menü "
-"kendiliğinden gösterilir. Dosyalar için bu yalnızca kopyalandıklarında veya "
-"geçmişten seçildiğinde geçerlidir.<nl/><nl/>Menüye ayrıca <shortcut>%1</"
-"shortcut> düğme kısayolu kullanılarak veya geçmişteki eşleşen her giriş için "
-"bir düğme kullanılarak da ulaşılabilir."
+"Bir eylem kalıbıyla eşleşen metin seçildiğinde veya pano geçmişinden bir "
+"metin alındığında, ilgili eylemleri içeren açılır menü otomatik olarak "
+"görüntülenir. Eğer otomatik menü burada devre dışı bırakılmışsa ya da "
+"dışlanan bir pencere nedeniyle gösterilmiyorsa <shortcut>%1</shortcut> "
+"kısayolu kullanılarak menü açılabilir."
 
 #: configdialog.cpp:228
 #, kde-format
@@ -861,8 +860,7 @@ msgstr "Geçmiş boyutu:"
 #, kde-format
 msgid ""
 "The clipboard history will store up to this many items. Maximum is 2048."
-msgstr ""
-"Pano geçmişi bu sayıda ögeye kadar depolayacaktır. En büyük değer 2048’dir."
+msgstr "Pano geçmişi bu sayıda ögeye kadar depolayacaktır."
 
 #. i18n: ectx: label, entry (ActionList), group (General)
 #: klipper.kcfg:62
@@ -892,7 +890,7 @@ msgstr ""
 #: klipper.kcfg:74
 #, kde-format
 msgid "When an item is chosen from history"
-msgstr "Geçmişten bir öge seçildiğinde"
+msgstr "Geçmişten seçilen bir öge için"
 
 #. i18n: ectx: tooltip, entry (ReplayActionInHistory), group (Actions)
 #: klipper.kcfg:76
@@ -901,8 +899,8 @@ msgid ""
 "Show the popup menu of applicable actions if an entry is chosen from the "
 "clipboard history."
 msgstr ""
-"Pano geçmişinden bir öge seçildiğinde uygulanabilir eylemlerin olduğu açılır "
-"menüyü gösterin."
+"Pano geçmişinden bir girdi seçilirse uygulanabilir eylemlerin açılır "
+"menüsünü gösterin."
 
 #. i18n: ectx: label, entry (EnableMagicMimeActions), group (Actions)
 #: klipper.kcfg:79
