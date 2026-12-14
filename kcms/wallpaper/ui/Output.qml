@@ -42,56 +42,30 @@ Item {
         width: parent.width
         height: parent.height
         radius: Kirigami.Units.cornerRadius
+        color: Kirigami.Theme.alternateBackgroundColor
 
-        gradient: Gradient {
-            GradientStop {
-                position: 0.0
-                color: Kirigami.Theme.alternateBackgroundColor
-            }
-            GradientStop {
-                // Create a hard cut. Can't use the same number otherwise it gets confused.
-                position: outline.orientationPanelPosition - Number.EPSILON
-                color: Kirigami.Theme.alternateBackgroundColor
-            }
-            GradientStop {
-                position: outline.orientationPanelPosition
-                color: outline.border.color
-            }
-            GradientStop {
-                position: 1.0
-                color: outline.border.color
-            }
-        }
+        border {
+            color: isSelected ? Kirigami.Theme.highlightColor : Kirigami.Theme.disabledTextColor
+            width: 1
 
-        border.width: 1
-
-        StateGroup {
-            state: isSelected ? "selected" : "unselected"
-
-            states: [
-                State {
-                    name: "selected"
-                    PropertyChanges {
-                        target: outline
-                        border.color: Kirigami.Theme.highlightColor
-                    }
-                },
-                State {
-                    name: "unselected"
-                    PropertyChanges {
-                        target: outline
-                        border.color: Kirigami.Theme.disabledTextColor
-                    }
-                }
-            ]
-
-            transitions: Transition {
-                ColorAnimation {
-                    target: outline
-                    property: "border.color"
+            Behavior on color {
+                PropertyAnimation {
                     duration: Kirigami.Units.longDuration
                 }
             }
+        }
+
+        // Task bar at the bottom of the output to give a hint of the orientation.
+        Rectangle {
+            anchors {
+                left: parent.left
+                right: parent.right
+                bottom: parent.bottom
+            }
+            height: outline.orientationPanelWidth
+            color: outline.border.color
+            bottomLeftRadius: outline.radius
+            bottomRightRadius: outline.radius
         }
     }
 
