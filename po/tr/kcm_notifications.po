@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-06-06 00:45+0000\n"
-"PO-Revision-Date: 2026-11-30 21:43+0300\n"
+"PO-Revision-Date: 2026-12-13 16:08+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -29,30 +29,22 @@ msgid "Other Applications"
 msgstr "Başka Uygulamalar"
 
 #: ui/ApplicationConfiguration.qml:105
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show popups"
+#, kde-format
 msgid "Show popups"
 msgstr "Açılır pencereler göster"
 
 #: ui/ApplicationConfiguration.qml:119
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show in do not disturb mode"
+#, kde-format
 msgid "Show in do not disturb mode"
 msgstr "Rahatsız Etmeyin kipinde göster"
 
 #: ui/ApplicationConfiguration.qml:132 ui/main.qml:208
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show in history"
+#, kde-format
 msgid "Show in history"
 msgstr "Geçmişte göster"
 
 #: ui/ApplicationConfiguration.qml:143
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show notification badges"
+#, kde-format
 msgid "Show notification badges"
 msgstr "Bildirim rozetlerini göster"
 
@@ -63,11 +55,7 @@ msgid "Configure Events"
 msgstr "Olayları Yapılandır"
 
 #: ui/ApplicationConfiguration.qml:188
-#, fuzzy, kde-format
-#| msgctxt "@info PlaceholderMessage if no events are registered"
-#| msgid ""
-#| "This application does not support configuring notifications on a per-"
-#| "event basis"
+#, kde-format
 msgid ""
 "This application does not support configuring notifications on a per-event "
 "basis"
@@ -75,16 +63,12 @@ msgstr ""
 "Bu uygulama, bildirimlerin olay bazında yapılandırılmasını desteklemiyor."
 
 #: ui/ApplicationConfiguration.qml:282
-#, fuzzy, kde-format
-#| msgctxt "option:check"
-#| msgid "Show a message in a pop-up"
+#, kde-format
 msgid "Show a message in a pop-up"
 msgstr "İletiyi bir açılır pencerede göster"
 
 #: ui/ApplicationConfiguration.qml:291
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Play a sound"
+#, kde-format
 msgid "Play a sound"
 msgstr "Bir ses çal"
 
@@ -101,9 +85,7 @@ msgid "Reset"
 msgstr "Sıfırla"
 
 #: ui/ApplicationConfiguration.qml:340
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens file dialog"
-#| msgid "Choose sound file…"
+#, kde-format
 msgid "Choose sound file"
 msgstr "Ses Dosyası Seç…"
 
@@ -120,12 +102,7 @@ msgid "Configure for Applications…"
 msgstr "Uygulamalar için Yapılandır…"
 
 #: ui/main.qml:96
-#, fuzzy, kde-format
-#| msgctxt "@info:usagetip Inline message"
-#| msgid ""
-#| "Could not find a 'Notifications' widget, which is required for displaying "
-#| "notifications. Make sure that it is enabled either in your System Tray or "
-#| "as a standalone widget."
+#, kde-format
 msgid ""
 "Could not find a 'Notifications' widget, which is required for displaying "
 "notifications. Make sure that it is enabled either in your System Tray or as "
@@ -142,11 +119,7 @@ msgid "Notifications are currently provided by '%1 %2' instead of Plasma."
 msgstr "Bildirimler şu anda Plasma yerine “%1 %2” tarafından sağlanıyor."
 
 #: ui/main.qml:111
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@info:status InlineMessage another notification provider is running but "
-#| "we don't have info which one"
-#| msgid "Notifications are currently not provided by Plasma."
+#, kde-format
 msgid "Notifications are currently not provided by Plasma."
 msgstr "Bildirimler şu anda Plasma tarafından sağlanmıyor."
 
@@ -195,30 +168,22 @@ msgid "Visibility conditions"
 msgstr "Görünürlük Koşulları"
 
 #: ui/main.qml:182
-#, fuzzy, kde-format
-#| msgctxt "@option:check prefix, completes … Show in Do Not Disturb mode"
-#| msgid "Critical notifications:"
+#, kde-format
 msgid "Critical notifications:"
 msgstr "Kritik bildirimleri:"
 
 #: ui/main.qml:183
-#, fuzzy, kde-format
-#| msgctxt "@option:check for Critical notifications"
-#| msgid "Show in Do Not Disturb mode"
+#, kde-format
 msgid "Show in Do Not Disturb mode"
 msgstr "Rahatsız Etmeyin kipinde göster"
 
 #: ui/main.qml:195
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Low priority notifications:"
+#, kde-format
 msgid "Low priority notifications:"
 msgstr "Düşük öncelikli bildirimleri:"
 
 #: ui/main.qml:196
-#, fuzzy, kde-format
-#| msgctxt "option:check for low priority notifications"
-#| msgid "Show popup"
+#, kde-format
 msgid "Show popup"
 msgstr "Açılır pencere ile göster"
 
@@ -273,40 +238,29 @@ msgid "Additional feedback"
 msgstr "Ek Geri Bildirim"
 
 #: ui/main.qml:324
-#, fuzzy, kde-format
-#| msgctxt "@option:check Show application jobs in notification widget"
-#| msgid "Show in notifications"
+#, kde-format
 msgctxt "Show application jobs in notification widget"
 msgid "Show in notifications"
 msgstr "Bildirimlerde göster"
 
 #: ui/main.qml:325
-#, fuzzy, kde-format
-#| msgctxt "@title:group:"
-#| msgid "Application progress:"
+#, kde-format
 msgid "Application progress:"
 msgstr "Uygulama ilerlemesini:"
 
 #: ui/main.qml:339
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@option:check Keep application job popup open for entire duration of job"
-#| msgid "Keep popup open during progress"
+#, kde-format
 msgctxt "Keep application job popup open for entire duration of job"
 msgid "Keep popup open during progress"
 msgstr "İlerleme sırasında açılır pencereyi açık tut"
 
 #: ui/main.qml:352
-#, fuzzy, kde-format
-#| msgctxt "@option:check prefix, completes …Show in task manager"
-#| msgid "Notification badges:"
+#, kde-format
 msgid "Notification badges:"
 msgstr "Bildirim rozetlerini:"
 
 #: ui/main.qml:353
-#, fuzzy, kde-format
-#| msgctxt "@option:check completes Notification badges: …"
-#| msgid "Show in task manager"
+#, kde-format
 msgid "Show in task manager"
 msgstr "Görev yöneticisinde göster"
 

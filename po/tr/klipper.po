@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 03:08+0000\n"
-"PO-Revision-Date: 2026-11-23 18:04+0300\n"
+"PO-Revision-Date: 2026-12-13 16:17+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -129,15 +129,7 @@ msgid "Show action popup menu:"
 msgstr "Eylem açılır menüsünü göster:"
 
 #: configdialog.cpp:182
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "When text that matches an action pattern is copied, selected or chosen "
-#| "from the clipboard history, automatically show the popup menu with "
-#| "applicable actions. For files, this only applies when they are copied or "
-#| "chosen from history.<nl/><nl/>The menu can also be reached by using the "
-#| "<shortcut>%1</shortcut> key shortcut or with a button for each matching "
-#| "entry in the history."
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "When text that matches an action pattern is selected or is chosen from the "
@@ -146,12 +138,11 @@ msgid ""
 "excluded window, then it can be shown by using the <shortcut>%1</shortcut> "
 "key shortcut."
 msgstr ""
-"Bir eylem modeliyle eşleşen metin kopyalandığında, seçildiğinde veya pano "
-"geçmişinden seçildiğinde, ilgili eylemlerin bulunduğu açılır menü "
-"kendiliğinden gösterilir. Dosyalar için bu yalnızca kopyalandıklarında veya "
-"geçmişten seçildiğinde geçerlidir.<nl/><nl/>Menüye ayrıca <shortcut>%1</"
-"shortcut> düğme kısayolu kullanılarak veya geçmişteki eşleşen her giriş için "
-"bir düğme kullanılarak da ulaşılabilir."
+"Bir eylem kalıbıyla eşleşen metin seçildiğinde veya pano geçmişinden bir "
+"metin alındığında, ilgili eylemleri içeren açılır menü otomatik olarak "
+"görüntülenir. Eğer otomatik menü burada devre dışı bırakılmışsa ya da "
+"dışlanan bir pencere nedeniyle gösterilmiyorsa <shortcut>%1</shortcut> "
+"kısayolu kullanılarak menü açılabilir."
 
 #: configdialog.cpp:194
 #, kde-format
@@ -185,14 +176,12 @@ msgid "Description"
 msgstr "Açıklama"
 
 #: configdialog.cpp:235
-#, fuzzy, kde-format
-#| msgid "Add Action…"
+#, kde-format
 msgid "Add Action..."
 msgstr "Eylem Ekle…"
 
 #: configdialog.cpp:239
-#, fuzzy, kde-format
-#| msgid "Edit Action…"
+#, kde-format
 msgid "Edit Action..."
 msgstr "Eylemi Düzenle…"
 
@@ -339,11 +328,7 @@ msgid "Starred Only"
 msgstr "Yalnızca yıldızlılar"
 
 #: declarative/qml/ClipboardMenu.qml:372
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "The clipboard currently holds a sensitive piece of data that will not be "
-#| "stored in history."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "The clipboard currently holds a sensitive piece of data that will not be "
@@ -522,14 +507,12 @@ msgstr ""
 "shortcut> düğme kısayolu ile el ile etkinleştirilen menüde bulunurlar."
 
 #: editactiondialog.cpp:269
-#, fuzzy, kde-format
-#| msgid "Add Command…"
+#, kde-format
 msgid "Add Command..."
 msgstr "Komut Ekle…"
 
 #: editactiondialog.cpp:274
-#, fuzzy, kde-format
-#| msgid "Edit Command…"
+#, kde-format
 msgid "Edit Command..."
 msgstr "Komutu Düzenle…"
 
@@ -703,10 +686,9 @@ msgid "up"
 msgstr "üstteki"
 
 #: klipper.cpp:429
-#, fuzzy, kde-format
-#| msgid "Current: "
+#, kde-format
 msgid "current"
-msgstr "Şu anki: "
+msgstr "geçerli"
 
 #: klipper.cpp:436
 #, kde-format
@@ -804,15 +786,12 @@ msgstr "Seçimden hemen sonra"
 
 #. i18n: ectx: tooltip, entry (URLGrabberEnabled), group (General)
 #: klipper.kcfg:43
-#, fuzzy, kde-format
-#| msgid ""
-#| "Show the popup menu of applicable actions if an entry is chosen from the "
-#| "clipboard history."
+#, kde-format
 msgid ""
 "Show the popup menu of applicable actions as soon as a selection is made."
 msgstr ""
-"Pano geçmişinden bir öge seçildiğinde uygulanabilir eylemlerin olduğu açılır "
-"menüyü gösterin."
+"Pano geçmişinden bir girdi seçilirse uygulanabilir eylemlerin açılır "
+"menüsünü gösterin."
 
 #. i18n: ectx: label, entry (TimeoutForActionPopups), group (General)
 #: klipper.kcfg:47
@@ -834,12 +813,9 @@ msgstr "Geçmiş boyutu:"
 
 #. i18n: ectx: tooltip, entry (MaxClipItems), group (General)
 #: klipper.kcfg:58
-#, fuzzy, kde-format
-#| msgid ""
-#| "The clipboard history will store up to this many items. Maximum is 2048."
+#, kde-format
 msgid "The clipboard history will store up to this many items."
-msgstr ""
-"Pano geçmişi bu sayıda ögeye kadar depolayacaktır. En büyük değer 2048’dir."
+msgstr "Pano geçmişi bu sayıda ögeye kadar depolayacaktır."
 
 #. i18n: ectx: label, entry (ActionList), group (General)
 #: klipper.kcfg:61
@@ -867,10 +843,9 @@ msgstr ""
 
 #. i18n: ectx: label, entry (ReplayActionInHistory), group (Actions)
 #: klipper.kcfg:76
-#, fuzzy, kde-format
-#| msgid "When an item is chosen from history"
+#, kde-format
 msgid "For an item chosen from history"
-msgstr "Geçmişten bir öge seçildiğinde"
+msgstr "Geçmişten seçilen bir öge için"
 
 #. i18n: ectx: tooltip, entry (ReplayActionInHistory), group (Actions)
 #: klipper.kcfg:78

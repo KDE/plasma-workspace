@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-28 00:48+0000\n"
-"PO-Revision-Date: 2026-12-04 17:39+0300\n"
+"PO-Revision-Date: 2026-12-13 16:22+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -55,37 +55,27 @@ msgid "Never show (disabled)"
 msgstr "Hiçbir zaman gösterme (devre dışı)"
 
 #: qml/ConfigGeneral.qml:128
-#, fuzzy, kde-format
-#| msgctxt "@title:group section title"
-#| msgid "Application Status"
+#, kde-format
 msgid "Application Status"
 msgstr "Uygulama Durumu"
 
 #: qml/ConfigGeneral.qml:130
-#, fuzzy, kde-format
-#| msgctxt "@title:group section title"
-#| msgid "Communications"
+#, kde-format
 msgid "Communications"
 msgstr "İletişim"
 
 #: qml/ConfigGeneral.qml:132
-#, fuzzy, kde-format
-#| msgctxt "@title:group section title"
-#| msgid "System Services"
+#, kde-format
 msgid "System Services"
 msgstr "Sistem Hizmetleri"
 
 #: qml/ConfigGeneral.qml:134
-#, fuzzy, kde-format
-#| msgctxt "@title:group section title"
-#| msgid "Hardware Control"
+#, kde-format
 msgid "Hardware Control"
-msgstr "Donanım Denetim"
+msgstr "Donanım Denetimi"
 
 #: qml/ConfigGeneral.qml:137
-#, fuzzy, kde-format
-#| msgctxt "@title:group section title"
-#| msgid "Miscellaneous"
+#, kde-format
 msgid "Miscellaneous"
 msgstr "Çeşitli"
 
@@ -203,30 +193,22 @@ msgid "Direction:"
 msgstr "Yön:"
 
 #: qml/ConfigGeneral.qml:283
-#, fuzzy, kde-format
-#| msgctxt "@option:inlistbox tray orientation"
-#| msgid "Bottom-to-top"
+#, kde-format
 msgid "Bottom-to-top"
 msgstr "Aşağıdan yukarıya"
 
 #: qml/ConfigGeneral.qml:284
-#, fuzzy, kde-format
-#| msgctxt "@option:inlistbox tray orientation"
-#| msgid "Top-to-bottom"
+#, kde-format
 msgid "Top-to-bottom"
 msgstr "Yukarıdan aşağıya"
 
 #: qml/ConfigGeneral.qml:289 qml/ConfigGeneral.qml:296
-#, fuzzy, kde-format
-#| msgctxt "@option:inlistbox tray orientation"
-#| msgid "Left-to-right"
+#, kde-format
 msgid "Left-to-right"
 msgstr "Soldan sağa"
 
 #: qml/ConfigGeneral.qml:290 qml/ConfigGeneral.qml:295
-#, fuzzy, kde-format
-#| msgctxt "@option:inlistbox tray orientation"
-#| msgid "Right-to-left"
+#, kde-format
 msgid "Right-to-left"
 msgstr "Sağdan sola"
 
