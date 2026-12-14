@@ -51,7 +51,7 @@ with open(appletsrcPath, "r+") as appletsrc:
             if match:
                 outputPlugins.append(match.group(1))
             else:
-                outputPlugins += plugin
+                outputPlugins.append(plugin.strip())
 
         outputLines += "enabledCalendarPlugins=" + ",".join(outputPlugins) + "\n"
 
