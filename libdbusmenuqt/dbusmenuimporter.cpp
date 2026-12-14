@@ -504,7 +504,9 @@ void DBusMenuImporter::slotAboutToShowDBusCallFinished(QDBusPendingCallWatcher *
     bool needRefresh = reply.argumentAt<0>();
 
     if (needRefresh || menu->actions().isEmpty()) {
-        d->m_idsRefreshedByAboutToShow << id;
+        if (needRefresh) {
+            d->m_idsRefreshedByAboutToShow << id;
+        }
         d->refresh(id);
     } else if (menu) {
         Q_EMIT menuUpdated(menu);
