@@ -90,8 +90,7 @@ QQC2.StackView {
         doesSkipAnimation = view.currentItem == undefined || view.currentItem.sourceSize !== view.sourceSize || !!skipAnimation;
         const baseImage = createBackgroundComponent();
         const properties = {
-            // Use mediaProxy instead of view because colorSchemeChanged needs immediately update the wallpaper
-            "source": mediaProxy.modelImage,
+            "source": view.modelImage,
             "fillMode": view.fillMode,
             "sourceSize": view.sourceSize,
             "color": view.configColor,
@@ -175,7 +174,7 @@ QQC2.StackView {
         targetSize: view.sourceSize
 
         onActualSizeChanged: Qt.callLater(view.loadImageImmediately);
-        onColorSchemeChanged: view.loadImageImmediately();
+        onColorSchemeChanged: view.loadImage()
         onSourceFileUpdated: view.loadImageImmediately()
     }
 }

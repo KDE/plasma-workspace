@@ -97,8 +97,9 @@ Q_SIGNALS:
     void actualSizeChanged();
 
     /**
-     * Emitted when system color scheme changes. The frontend is required to
-     * reload the wallpaper even if the image path is not changed.
+     * Emitted when the system color scheme changes but the selected image URL
+     * does not. The frontend must reload the wallpaper because the image
+     * provider may still render it differently for the new color scheme.
      */
     void colorSchemeChanged();
 
