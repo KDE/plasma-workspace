@@ -187,8 +187,10 @@ PlasmoidItem {
     function togglePlaying(): void {
         if (mpris2Model.currentPlayer) {
             if (root.isPlaying) {
-                mpris2Model.currentPlayer.Pause();
-            } else {
+                if (root.canPause) {
+                    mpris2Model.currentPlayer.Pause();
+                }
+            } else if (root.canPlay) {
                 mpris2Model.currentPlayer.Play();
             }
         }
