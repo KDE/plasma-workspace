@@ -135,7 +135,7 @@ MouseArea {
     }
 
     function pointToPixel(pointSize: int): int {
-        const pixelsPerInch = Screen.pixelDensity * 25.4
+        const pixelsPerInch = Screen.logicalPixelDensity * 25.4
         return Math.round(pointSize / 72 * pixelsPerInch)
     }
 
