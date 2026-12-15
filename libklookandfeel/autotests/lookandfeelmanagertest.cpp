@@ -42,6 +42,7 @@ private Q_SLOTS:
     void testSave();
     void testPackageContents();
     void testRemoveWithoutColorSchemeName();
+    void testRemoveSavedTheme();
     void testNoSplashScreen();
     void testSnapshotSplashScreen_data();
     void testSnapshotSplashScreen();
@@ -272,7 +273,10 @@ void LookAndFeelManagerTest::testRemoveWithoutColorSchemeName()
     QVERIFY(tempDir.isValid());
     const QDir packageDir(tempDir.filePath(u"package"_s));
     QVERIFY(packageDir.mkpath(u"contents"_s));
-    QVERIFY(QFile::copy(QFINDTESTDATA("lookandfeel/metadata.json"), packageDir.filePath(u"metadata.json"_s)));
+    QFile metaData(packageDir.filePath(u"metadata.json"_s));
+    QVERIFY(metaData.open(QIODevice::WriteOnly));
+    metaData.write(R"({ "KPackageStructure": "Plasma/LookAndFeel", "X-KPackage-Dependencies": ["kns://colorschemes.knsrc/api.kde-look.org/1"] })");
+    metaData.close();
     QVERIFY(QFile(packageDir.filePath(u"contents/colors"_s)).open(QIODevice::WriteOnly));
     QVERIFY(QFile(packageDir.filePath(u"contents/defaults"_s)).open(QIODevice::WriteOnly));
 
@@ -286,6 +290,31 @@ void LookAndFeelManagerTest::testRemoveWithoutColorSchemeName()
 
     // Color schemes that don't belong to the theme are kept.
     QVERIFY(QFile::exists(m_dataDir.filePath(u"color-schemes/TestValue.colors"_s)));
+}
+
+void LookAndFeelManagerTest::testRemoveSavedTheme()
+{
+    // A theme saved by the user only refers to its color scheme, which must survive.
+    const QString colorSchemePath = m_dataDir.filePath(u"color-schemes/Saved.colors"_s);
+    QVERIFY(QFile(colorSchemePath).open(QIODevice::WriteOnly));
+
+    QTemporaryDir tempDir;
+    QVERIFY(tempDir.isValid());
+    const QDir packageDir(tempDir.filePath(u"package"_s));
+
+    KLookAndFeelManifest manifest;
+    manifest.setId(u"org.kde.test.saved"_s);
+    manifest.setName(u"Saved"_s);
+    manifest.setColorScheme(u"Saved"_s);
+    manifest.write(packageDir.path());
+
+    KPackage::Package package = KPackage::PackageLoader::self()->loadPackage(u"Plasma/LookAndFeel"_s);
+    package.setPath(packageDir.path());
+    QVERIFY(package.isValid());
+
+    QVERIFY(m_lookAndFeel->remove(package, KLookAndFeelManager::AllSettings));
+    QVERIFY(!packageDir.exists());
+    QVERIFY(QFile::exists(colorSchemePath));
 }
 
 void LookAndFeelManagerTest::testNoSplashScreen()

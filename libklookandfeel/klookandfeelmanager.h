@@ -66,6 +66,12 @@ public:
      * @p applyMask filters the package contents that will be applied.
      */
     void save(const KPackage::Package &package, Contents applyMask = AllSettings);
+    /**
+     * Deletes the theme represented by @p package from the disk.
+     * @p contentsMask filters the dependencies that will be deleted with it, e.g. its color scheme.
+     * If the theme doesn't declare any dependencies, as is the case for themes saved by the user,
+     * only the theme itself is deleted.
+     */
     bool remove(const KPackage::Package &package, Contents contentsMask = Empty);
 
     Contents packageContents(const KPackage::Package &package) const;

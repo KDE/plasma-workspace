@@ -568,7 +568,10 @@ bool KLookAndFeelManager::remove(const KPackage::Package &package, KLookAndFeelM
         return false;
     }
 
-    const Contents itemsToRemove = packageContents(package) & contentsMask;
+    // Only themes that declare dependencies were installed together with them. Other themes, such as the ones
+    // saved by the user, merely refer to parts that were there before and can be used elsewhere.
+    const bool hasDependencies = !package.metadata().value(u"X-KPackage-Dependencies", QStringList()).isEmpty();
+    const Contents itemsToRemove = hasDependencies ? packageContents(package) & contentsMask : Contents(Empty);
 
     // Remove package dependencies
     auto config = KSharedConfig::openConfig(package.filePath("defaults"), KConfig::NoGlobals);
