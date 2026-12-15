@@ -209,12 +209,17 @@ void MediaProxy::slotPlasmaThemeChanged()
         return;
     }
 
+    const QUrl oldModelImage = m_modelImage;
     if (m_providerType == Provider::Type::Package) {
         // In case light and dark variants have different formats
-        processSource(nullptr, true /* Immediately change the wallpaper */);
+        processSource();
     }
 
-    Q_EMIT colorSchemeChanged();
+    if (m_modelImage == oldModelImage) {
+        // The frontend still needs to reload when the selected image URL did
+        // not change, e.g. when a package's image provider uses the scheme.
+        Q_EMIT colorSchemeChanged();
+    }
 }
 
 void MediaProxy::slotSourceFileUpdated(const QString &path)
