@@ -87,14 +87,16 @@ private Q_SLOTS:
     void onUPowerDeviceAdded(const QDBusObjectPath &path);
     void onUPowerDeviceRemoved(const QDBusObjectPath &path);
     void onUPowerServiceUnregistered();
+    void onUPowerPropertiesChanged(const QString &interfaceName, const QVariantMap &changedProperties, const QStringList &invalidatedProperties);
     void onResumingFromSuspend();
     void loadDevices();
+    void loadOnBattery();
     void onBatteryLoadFinished(const QString &udi, bool isBattery);
 
     void batteryRemainingTimeChanged(qulonglong time);
     void smoothedBatteryRemainingTimeChanged(qulonglong time);
     void updateBatteryChargeStopThreshold(int threshold);
-    void updateAcPlugState(bool onBattery);
+    void updatePluggedIn(bool onBattery);
     void updateOverallBattery();
 
     void deviceAdded(const QString &udi);
@@ -115,7 +117,7 @@ private:
     Q_OBJECT_BINDABLE_PROPERTY_WITH_ARGS(BatteryControlModel, bool, m_hasCumulative, false, &BatteryControlModel::hasCumulativeChanged)
     Q_OBJECT_BINDABLE_PROPERTY_WITH_ARGS(BatteryControlModel, bool, m_hasBatteries, false, &BatteryControlModel::hasBatteriesChanged)
     Q_OBJECT_BINDABLE_PROPERTY_WITH_ARGS(BatteryControlModel, bool, m_hasInternalBatteries, false, &BatteryControlModel::hasInternalBatteriesChanged)
-    Q_OBJECT_BINDABLE_PROPERTY_WITH_ARGS(BatteryControlModel, bool, m_pluggedIn, false, &BatteryControlModel::pluggedInChanged)
+    Q_OBJECT_BINDABLE_PROPERTY_WITH_ARGS(BatteryControlModel, bool, m_pluggedIn, true, &BatteryControlModel::pluggedInChanged)
     Q_OBJECT_BINDABLE_PROPERTY(BatteryControlModel, ChargeStateEnum, m_state, &BatteryControlModel::stateChanged)
     Q_OBJECT_BINDABLE_PROPERTY_WITH_ARGS(BatteryControlModel, int, m_chargeStopThreshold, 0, &BatteryControlModel::chargeStopThresholdChanged)
     Q_OBJECT_BINDABLE_PROPERTY_WITH_ARGS(BatteryControlModel, qulonglong, m_remainingMsec, 0, &BatteryControlModel::remainingMsecChanged)
@@ -129,6 +131,7 @@ private:
     std::map<QString, std::unique_ptr<UPowerBattery>> m_batteries;
     std::map<QString, std::unique_ptr<UPowerBattery>> m_pendingBatteries;
     QDBusPendingCallWatcher *m_enumerationWatcher = nullptr;
+    QDBusPendingCallWatcher *m_onBatteryWatcher = nullptr;
 
     QList<QString> m_batterySources;
     QHash<QString, uint> m_batteryPositions;

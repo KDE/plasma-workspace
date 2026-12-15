@@ -30,6 +30,7 @@ namespace
 {
 constexpr QLatin1StringView UPOWER_SERVICE("org.freedesktop.UPower");
 constexpr QLatin1StringView UPOWER_PATH("/org/freedesktop/UPower");
+constexpr QLatin1StringView UPOWER_IFACE("org.freedesktop.UPower");
 constexpr QLatin1StringView UPOWER_DEVICE_IFACE("org.freedesktop.UPower.Device");
 constexpr QLatin1StringView PROPERTIES_IFACE("org.freedesktop.DBus.Properties");
 constexpr QLatin1StringView MOCK_CONNECTION("batterycontroltest-mock");
@@ -85,6 +86,11 @@ public:
                 bus.send(message.createReply(QVariant::fromValue(paths)));
                 return true;
             }
+            if (message.interface() == PROPERTIES_IFACE && message.member() == "Get"_L1
+                && message.arguments() == QVariantList{QString(UPOWER_IFACE), u"OnBattery"_s}) {
+                bus.send(message.createReply(QVariant::fromValue(QDBusVariant(m_onBattery))));
+                return true;
+            }
             return false;
         }
 
@@ -111,6 +117,15 @@ public:
             bus.send(propertiesChanged(message.path(), changes, {}));
         }
         return true;
+    }
+
+    void setOnBattery(bool onBattery)
+    {
+        {
+            const QMutexLocker locker(&m_mutex);
+            m_onBattery = onBattery;
+        }
+        QDBusConnection(MOCK_CONNECTION).send(propertiesChanged(UPOWER_PATH, {{u"OnBattery"_s, onBattery}}, {}, UPOWER_IFACE));
     }
 
     void addDevice(const QString &path, const QVariantMap &properties, bool notify)
@@ -222,10 +237,11 @@ public:
     }
 
 private:
-    static QDBusMessage propertiesChanged(const QString &path, const QVariantMap &changes, const QStringList &invalidated)
+    static QDBusMessage
+    propertiesChanged(const QString &path, const QVariantMap &changes, const QStringList &invalidated, const QString &interface = UPOWER_DEVICE_IFACE)
     {
         QDBusMessage signal = QDBusMessage::createSignal(path, PROPERTIES_IFACE, u"PropertiesChanged"_s);
-        signal.setArguments({QString(UPOWER_DEVICE_IFACE), QVariant::fromValue(changes), invalidated});
+        signal.setArguments({interface, QVariant::fromValue(changes), invalidated});
         return signal;
     }
 
@@ -242,6 +258,7 @@ private:
     QMap<QString, QVariantMap> m_changesAfterGetAll;
     QSet<QString> m_holdPaths;
     QList<std::pair<QString, QDBusMessage>> m_heldReplies;
+    bool m_onBattery = false;
     bool m_failGetAll = false;
     bool m_holdGetAll = false;
     int m_enumerations = 0;
@@ -280,6 +297,7 @@ private Q_SLOTS:
     void testFailedInitialReadIsRetried();
     void testFailedInitialReadIsRetriedOnResume();
     void testOverallBattery();
+    void testPluggedIn();
     void testServiceRestart();
     void testServiceRestartWhileLoading();
 
@@ -863,12 +881,39 @@ void BatteryControlTest::testOverallBattery()
     QSignalSpy stateChanged(&model, &BatteryControlModel::stateChanged);
     m_mock->changeProperties(devicePath(u"battery_BAT1"_s), {{u"Energy"_s, 20.0}, {u"Percentage"_s, 50.0}});
     QTRY_COMPARE(model.property("percent").toInt(), 38);
-    QCOMPARE(model.property("pluggedIn").toBool(), false);
     QCOMPARE(model.property("state").value<BatteryControlModel::ChargeStateEnum>(), BatteryControlModel::Discharging);
 
     m_mock->changeProperties(devicePath(u"battery_BAT1"_s), {{u"State"_s, UP_DEVICE_STATE_UNKNOWN}});
     QVERIFY(stateChanged.wait());
+}
+
+void BatteryControlTest::testPluggedIn()
+{
+    m_mock->setOnBattery(true);
+    m_mock->addDevice(devicePath(u"battery_BAT0"_s), battery(), false);
+
+    BatteryControlModel model;
+    QTRY_COMPARE(model.rowCount({}), 1);
+    QTRY_COMPARE(model.property("pluggedIn").toBool(), false);
+
+    m_mock->setOnBattery(false);
+    QTRY_COMPARE(model.property("pluggedIn").toBool(), true);
+
+    // A weak charger may not keep the battery from discharging, but it's still plugged in
+    m_mock->changeProperties(devicePath(u"battery_BAT0"_s), {{u"Percentage"_s, 49.0}});
+    QTRY_COMPARE(model.property("percent").toInt(), 49);
+    QCOMPARE(model.property("state").value<BatteryControlModel::ChargeStateEnum>(), BatteryControlModel::Discharging);
     QCOMPARE(model.property("pluggedIn").toBool(), true);
+
+    m_mock->setOnBattery(true);
+    QTRY_COMPARE(model.property("pluggedIn").toBool(), false);
+
+    QDBusConnection bus(MOCK_CONNECTION);
+    QVERIFY(bus.unregisterService(UPOWER_SERVICE));
+    QTRY_COMPARE(model.property("pluggedIn").toBool(), true);
+
+    QVERIFY(bus.registerService(UPOWER_SERVICE));
+    QTRY_COMPARE(model.property("pluggedIn").toBool(), false);
 }
 
 void BatteryControlTest::testServiceRestart()

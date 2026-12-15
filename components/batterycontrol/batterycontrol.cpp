@@ -33,6 +33,9 @@ static const QString UPOWER_SERVICE = QStringLiteral("org.freedesktop.UPower");
 static const QString UPOWER_PATH = QStringLiteral("/org/freedesktop/UPower");
 static const QString UPOWER_IFACE = QStringLiteral("org.freedesktop.UPower");
 
+static const QString PROPERTIES_IFACE = QStringLiteral("org.freedesktop.DBus.Properties");
+static const QString ON_BATTERY = QStringLiteral("OnBattery");
+
 namespace
 {
 using Change = UPowerBattery::Change;
@@ -82,6 +85,12 @@ BatteryControlModel::BatteryControlModel(QObject *parent)
 
     systemBus.connect(UPOWER_SERVICE, UPOWER_PATH, UPOWER_IFACE, QStringLiteral("DeviceAdded"), this, SLOT(onUPowerDeviceAdded(QDBusObjectPath)));
     systemBus.connect(UPOWER_SERVICE, UPOWER_PATH, UPOWER_IFACE, QStringLiteral("DeviceRemoved"), this, SLOT(onUPowerDeviceRemoved(QDBusObjectPath)));
+    systemBus.connect(UPOWER_SERVICE,
+                      UPOWER_PATH,
+                      PROPERTIES_IFACE,
+                      QStringLiteral("PropertiesChanged"),
+                      this,
+                      SLOT(onUPowerPropertiesChanged(QString, QVariantMap, QStringList)));
 
     auto sessionManagement = new SessionManagement(this);
     connect(sessionManagement, &SessionManagement::resumingFromSuspend, this, &BatteryControlModel::onResumingFromSuspend);
@@ -182,31 +191,6 @@ void BatteryControlModel::onServiceRegistered(const QString &serviceName)
                                                    SLOT(updateBatteryChargeStopThreshold(int)))) {
             qCDebug(COMPONENTS::BATTERYCONTROL) << "error connecting to charge stop threshold changes via dbus";
         }
-
-        QDBusMessage PowerSaveStatusMessage = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.PowerManagement"),
-                                                                             QStringLiteral("/org/freedesktop/PowerManagement"),
-                                                                             QStringLiteral("org.freedesktop.PowerManagement"),
-                                                                             QStringLiteral("GetPowerSaveStatus"));
-        QDBusPendingCall PowerSaveStatusCall = QDBusConnection::sessionBus().asyncCall(PowerSaveStatusMessage);
-        auto powerSaveStatusWatcher = new QDBusPendingCallWatcher(PowerSaveStatusCall, this);
-        connect(powerSaveStatusWatcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *watcher) {
-            QDBusReply<bool> reply = *watcher;
-            if (reply.isValid()) {
-                updateAcPlugState(reply.value());
-            } else {
-                qCDebug(COMPONENTS::BATTERYCONTROL) << "Fail to retrieve power save status";
-            }
-            watcher->deleteLater();
-        });
-
-        if (!QDBusConnection::sessionBus().connect(QStringLiteral("org.freedesktop.PowerManagement"),
-                                                   QStringLiteral("/org/freedesktop/PowerManagement"),
-                                                   QStringLiteral("org.freedesktop.PowerManagement"),
-                                                   QStringLiteral("PowerSaveStatusChanged"),
-                                                   this,
-                                                   SLOT(updateAcPlugState(bool)))) {
-            qCDebug(COMPONENTS::BATTERYCONTROL) << "error connecting to power save status changes via dbus";
-        }
     }
 }
 
@@ -231,12 +215,6 @@ void BatteryControlModel::onServiceUnregistered(const QString &serviceName)
                                                  QStringLiteral("chargeStopThresholdChanged"),
                                                  this,
                                                  SLOT(updateBatteryChargeStopThreshold(int)));
-        QDBusConnection::sessionBus().disconnect(QStringLiteral("org.freedesktop.PowerManagement"),
-                                                 QStringLiteral("/org/freedesktop/PowerManagement"),
-                                                 QStringLiteral("org.freedesktop.PowerManagement"),
-                                                 QStringLiteral("PowerSaveStatusChanged"),
-                                                 this,
-                                                 SLOT(updateAcPlugState(bool)));
     }
 }
 
@@ -441,8 +419,48 @@ void BatteryControlModel::onUPowerDeviceRemoved(const QDBusObjectPath &path)
     deviceRemoved(path.path());
 }
 
+void BatteryControlModel::onUPowerPropertiesChanged(const QString &interfaceName,
+                                                    const QVariantMap &changedProperties,
+                                                    const QStringList &invalidatedProperties)
+{
+    if (interfaceName != UPOWER_IFACE) {
+        return;
+    }
+
+    if (const auto it = changedProperties.constFind(ON_BATTERY); it != changedProperties.constEnd()) {
+        // This is newer than what a read in flight returns
+        delete std::exchange(m_onBatteryWatcher, nullptr);
+        updatePluggedIn(it->toBool());
+    } else if (invalidatedProperties.contains(ON_BATTERY)) {
+        loadOnBattery();
+    }
+}
+
+void BatteryControlModel::loadOnBattery()
+{
+    delete m_onBatteryWatcher;
+
+    QDBusMessage message = QDBusMessage::createMethodCall(UPOWER_SERVICE, UPOWER_PATH, PROPERTIES_IFACE, QStringLiteral("Get"));
+    message << UPOWER_IFACE << ON_BATTERY;
+    m_onBatteryWatcher = new QDBusPendingCallWatcher(QDBusConnection::systemBus().asyncCall(message), this);
+    connect(m_onBatteryWatcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *watcher) {
+        m_onBatteryWatcher = nullptr;
+        watcher->deleteLater();
+
+        const QDBusPendingReply<QDBusVariant> reply = *watcher;
+        if (reply.isError()) {
+            qCWarning(COMPONENTS::BATTERYCONTROL) << "error reading UPower's OnBattery:" << reply.error();
+            return;
+        }
+
+        updatePluggedIn(reply.value().variant().toBool());
+    });
+}
+
 void BatteryControlModel::loadDevices()
 {
+    loadOnBattery();
+
     // A newer enumeration supersedes the one in flight; deleting its watcher drops the outdated reply.
     delete m_enumerationWatcher;
 
@@ -468,6 +486,8 @@ void BatteryControlModel::loadDevices()
 void BatteryControlModel::onUPowerServiceUnregistered()
 {
     delete std::exchange(m_enumerationWatcher, nullptr);
+    delete std::exchange(m_onBatteryWatcher, nullptr);
+    m_pluggedIn = true;
     m_pendingBatteries.clear();
     m_batteryOrder.clear();
 
@@ -492,6 +512,8 @@ void BatteryControlModel::onUPowerServiceUnregistered()
 
 void BatteryControlModel::onResumingFromSuspend()
 {
+    loadOnBattery();
+
     for (const auto &[udi, battery] : m_batteries) {
         battery->load();
     }
@@ -527,9 +549,13 @@ void BatteryControlModel::updateBatteryChargeStopThreshold(int threshold)
     m_chargeStopThreshold = threshold;
 }
 
-void BatteryControlModel::updateAcPlugState(bool onBattery)
+void BatteryControlModel::updatePluggedIn(bool onBattery)
 {
+    // Don't infer this from the charge state, a battery can also discharge while plugged in
     m_pluggedIn = !onBattery;
+
+    // Whether a battery that isn't charging counts as fully charged depends on this
+    updateOverallBattery();
 }
 
 void BatteryControlModel::updateOverallBattery()
@@ -575,8 +601,6 @@ void BatteryControlModel::updateOverallBattery()
             m_percent = 0;
         }
 
-        m_pluggedIn = !discharging;
-
         if (allFullyCharged) {
             m_state = FullyCharged;
         } else if (charging) {
@@ -599,7 +623,6 @@ void BatteryControlModel::updateOverallBattery()
         }
     } else {
         m_percent = 0;
-        m_pluggedIn = true;
         m_state = NoCharge;
     }
 
