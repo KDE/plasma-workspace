@@ -2,12 +2,13 @@
 # This file is distributed under the same license as the plasma-workspace package.
 #
 # SPDX-FileCopyrightText: 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 21:10+0000\n"
-"PO-Revision-Date: 2026-12-09 18:08+0200\n"
+"PO-Revision-Date: 2026-12-13 10:39+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -34,7 +35,7 @@ msgstr "Iestatīt visiem ekrāniem"
 #, kde-format
 msgctxt "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
 msgid "Type: %1"
-msgstr ""
+msgstr "Tips: %1"
 
 #: ui/main.qml:115
 #, kde-format

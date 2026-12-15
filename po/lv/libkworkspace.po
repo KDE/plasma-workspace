@@ -5,12 +5,13 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2007, 2008.
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: libkworkspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 09:56+0000\n"
-"PO-Revision-Date: 2026-12-09 18:08+0200\n"
+"PO-Revision-Date: 2026-12-13 10:39+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -36,7 +37,7 @@ msgstr "Neizmantots"
 #: kdisplaymanager.cpp:773
 #, kde-format
 msgid "X login on remote host"
-msgstr "Ierakstījies, izmantojot X uz attālināta resursdatora"
+msgstr "X pieteikšanās attālajā resursdatorā"
 
 #: kdisplaymanager.cpp:773
 #, kde-format
