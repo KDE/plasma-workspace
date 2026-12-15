@@ -598,9 +598,12 @@ bool KLookAndFeelManager::remove(const KPackage::Package &package, KLookAndFeelM
     // Color scheme
     if (itemsToRemove.testFlag(Colors)) {
         const QString colorScheme = configValue(config, u"kdeglobals/General"_s, u"ColorScheme"_s);
-        QFile schemeFile(colorSchemeFile(colorScheme));
-        if (schemeFile.exists()) {
-            schemeFile.remove();
+        // The name is empty if the theme only comes with its own colors file.
+        if (!colorScheme.isEmpty()) {
+            QFile schemeFile(colorSchemeFile(colorScheme));
+            if (schemeFile.exists()) {
+                schemeFile.remove();
+            }
         }
     }
 

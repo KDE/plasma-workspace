@@ -13,6 +13,7 @@
 #include <KPackage/PackageLoader>
 #include <KSycoca>
 #include <QSignalSpy>
+#include <QTemporaryDir>
 #include <QTest>
 
 using namespace Qt::StringLiterals;
@@ -39,6 +40,7 @@ private Q_SLOTS:
     void testWindowSwitcher();
     void testSave();
     void testPackageContents();
+    void testRemoveWithoutColorSchemeName();
 
 private:
     QDir m_configDir;
@@ -257,6 +259,29 @@ void LookAndFeelManagerTest::testPackageContents()
     QVERIFY(contents.testFlag(KLookAndFeelManager::Icons));
     // Fonts are read from [kdeglobals][General]
     QVERIFY(contents.testFlag(KLookAndFeelManager::Fonts));
+}
+
+void LookAndFeelManagerTest::testRemoveWithoutColorSchemeName()
+{
+    // A global theme can come with its own colors file, without naming a color scheme.
+    QTemporaryDir tempDir;
+    QVERIFY(tempDir.isValid());
+    const QDir packageDir(tempDir.filePath(u"package"_s));
+    QVERIFY(packageDir.mkpath(u"contents"_s));
+    QVERIFY(QFile::copy(QFINDTESTDATA("lookandfeel/metadata.json"), packageDir.filePath(u"metadata.json"_s)));
+    QVERIFY(QFile(packageDir.filePath(u"contents/colors"_s)).open(QIODevice::WriteOnly));
+    QVERIFY(QFile(packageDir.filePath(u"contents/defaults"_s)).open(QIODevice::WriteOnly));
+
+    KPackage::Package package = KPackage::PackageLoader::self()->loadPackage(u"Plasma/LookAndFeel"_s);
+    package.setPath(packageDir.path());
+    QVERIFY(package.isValid());
+    QVERIFY(m_lookAndFeel->packageContents(package).testFlag(KLookAndFeelManager::Colors));
+
+    QVERIFY(m_lookAndFeel->remove(package, KLookAndFeelManager::Colors));
+    QVERIFY(!packageDir.exists());
+
+    // Color schemes that don't belong to the theme are kept.
+    QVERIFY(QFile::exists(m_dataDir.filePath(u"color-schemes/TestValue.colors"_s)));
 }
 
 QTEST_MAIN(LookAndFeelManagerTest)
