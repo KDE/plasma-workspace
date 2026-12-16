@@ -12,6 +12,8 @@
 #include <PlasmaQuick/ContainmentView>
 #include <QFuture>
 #include <QPointer>
+#include <QRect>
+#include <QRectF>
 #include <QUrl>
 
 #include "config-workspace.h"
@@ -35,6 +37,17 @@ class DesktopView : public PlasmaQuick::ContainmentView
      * This should be used only for computing the area for the desktop zoom out in edit mode
      */
     Q_PROPERTY(QRect strictAvailableScreenRect READ strictAvailableScreenRect NOTIFY strictAvailableScreenRectChanged)
+
+    /**
+     * The UUID of the desktop wallpaper so it can be streamed in through pipewire for edit mode
+     */
+    Q_PROPERTY(QString wallpaperWindowUuid READ wallpaperWindowUuid NOTIFY wallpaperWindowUuidChanged)
+
+    /**
+     * The area of the wallpaper window that is covered by this desktop view,
+     * normalized to the wallpaper window size.
+     */
+    Q_PROPERTY(QRectF wallpaperSourceRect READ wallpaperSourceRect NOTIFY wallpaperSourceRectChanged)
 
 #if PROJECT_VERSION_PATCH >= 80 || PROJECT_VERSION_MINOR >= 80
     Q_PROPERTY(bool showPreviewBanner READ showPreviewBanner NOTIFY showPreviewBannerChanged)
@@ -71,6 +84,8 @@ public:
 #endif
 
     QRect strictAvailableScreenRect() const;
+    QString wallpaperWindowUuid() const;
+    QRectF wallpaperSourceRect() const;
 
     QVariantMap candidateContainmentsGraphicItems() const;
 
@@ -89,6 +104,7 @@ protected Q_SLOTS:
 private Q_SLOTS:
     void slotContainmentChanged();
     void screenGeometryChanged();
+    void updateWallpaperWindowInfo();
 
 Q_SIGNALS:
     void stayBehindChanged();
@@ -99,6 +115,8 @@ Q_SIGNALS:
     void showPreviewBannerChanged();
 #endif
     void strictAvailableScreenRectChanged();
+    void wallpaperWindowUuidChanged();
+    void wallpaperSourceRectChanged();
 
 private:
     void coronaPackageChanged(const KPackage::Package &package);
@@ -110,6 +128,9 @@ private:
     LayerShellQt::Window *m_layerWindow = nullptr;
     QString m_krunnerText;
     QFuture<QString> m_krunnerFuture;
+    QString m_wallpaperWindowUuid;
+    QRect m_wallpaperWindowGeometry;
+    QRect m_availableGeometry;
 
     QPointer<Plasma::Containment> m_containment = nullptr;
 
