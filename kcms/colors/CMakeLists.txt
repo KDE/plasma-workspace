@@ -31,28 +31,13 @@ target_sources(kcm_colors PRIVATE
     colorsmodel.cpp
     filterproxymodel.cpp
 )
-
-
-qt_add_dbus_adaptor(plasma-accentcolor-service_DBUS_SRCS ${CMAKE_CURRENT_BINARY_DIR}/org.kde.plasmashell.accentColor.xml
-                     accentColorService/accentColorService.h AccentColorService
-                     accentcolor_service_adaptor AccentColorServiceAdaptor)
-
-
 add_executable(plasma-apply-colorscheme)
 kconfig_add_kcfg_files(plasma-apply-colorscheme colorssettings.kcfgc GENERATE_MOC)
-qt_generate_dbus_interface(
-    accentColorService/accentColorService.h
-    org.kde.plasmashell.accentColor.xml
-    OPTIONS -M
-)
-message(WARNING "${plasma-accentcolor-service_DBUS_SRCS}")
-target_sources(plasma-apply-colorscheme PRIVATE ${plasma-accentcolor-service_DBUS_SRCS})
 target_sources(plasma-apply-colorscheme PRIVATE 
     plasma-apply-colorscheme.cpp
     colorsapplicator.cpp
     colorsmodel.cpp
     ../kcms-common.cpp
-    accentColorService/accentColorService.cpp
 )
 target_link_libraries(plasma-apply-colorscheme
     Qt::Core
@@ -62,29 +47,6 @@ target_link_libraries(plasma-apply-colorscheme
     KF6::KCMUtils
     KF6::I18n
     KF6::WindowSystem
-    KF6::DBusAddons
-    KF6::ColorScheme
-    PW::KWorkspace
-)
-
-kcoreaddons_add_plugin(plasma_accentcolor_service INSTALL_NAMESPACE "kf6/kded")
-
-kconfig_add_kcfg_files(plasma_accentcolor_service colorssettings.kcfgc GENERATE_MOC)
-target_sources(plasma_accentcolor_service PRIVATE
-    accentColorService/accentColorService.cpp
-    colorsapplicator.cpp
-    ../kcms-common.cpp
-    ${CMAKE_CURRENT_BINARY_DIR}/org.kde.plasmashell.accentColor.xml
-    ${plasma-accentcolor-service_DBUS_SRCS}
-)
-target_link_libraries(plasma_accentcolor_service
-    Qt::Core
-    Qt::DBus
-    KF6::GuiAddons
-    KF6::KCMUtils
-    KF6::I18n
-    KF6::WindowSystem
-    KF6::ConfigCore
     KF6::DBusAddons
     KF6::ColorScheme
     PW::KWorkspace

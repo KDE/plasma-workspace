@@ -19,15 +19,19 @@
 #include <QDBusMetaType>
 #include <QDBusPendingCallWatcher>
 #include <QDBusReply>
+#include <QDBusServiceWatcher>
+#include <QDBusVariant>
 #include <QDebug>
 #include <QFile>
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QMenu>
+#include <QProcess>
 #include <QQmlContext>
 #include <QQuickItemGrabResult>
 #include <QScreen>
+#include <QStandardPaths>
 #include <QUrl>
 #include <QVariant>
 
@@ -160,6 +164,36 @@ void ShellCorona::init()
 
     QDBusConnection dbus = QDBusConnection::sessionBus();
     dbus.registerObject(QStringLiteral("/PlasmaShell"), this);
+
+    dbus.connect(u"org.kde.plasma.wallpaper"_s,
+                 u"/org/kde/plasma/wallpaper"_s,
+                 u"org.freedesktop.DBus.Properties"_s,
+                 u"PropertiesChanged"_s,
+                 this,
+                 SLOT(wallpaperPropertiesChanged(QString, QVariantMap, QStringList)));
+    m_wallpaperServiceWatcher = new QDBusServiceWatcher(u"org.kde.plasma.wallpaper"_s, dbus, QDBusServiceWatcher::WatchForOwnerChange, this);
+    connect(m_wallpaperServiceWatcher, &QDBusServiceWatcher::serviceOwnerChanged, this, [this](const QString &, const QString &, const QString &newOwner) {
+        if (newOwner.isEmpty()) {
+            m_wallpaperAccentColor.reset();
+            m_pendingWallpaperAccentColor.reset();
+        } else {
+            m_wallpaperAccentColor.reset();
+            if (accentColorFromWallpaperEnabled()) {
+                requestWallpaperAccentColor([this](QColor accentColor, bool success) {
+                    if (success) {
+                        applyWallpaperAccentColor(accentColor);
+                    }
+                });
+            }
+        }
+    });
+    if (accentColorFromWallpaperEnabled()) {
+        requestWallpaperAccentColor([this](QColor accentColor, bool success) {
+            if (success) {
+                applyWallpaperAccentColor(accentColor);
+            }
+        });
+    }
 
     // Look for theme config in plasmarc, if it isn't configured, take the theme from the
     // LookAndFeel package, if either is set, change the default theme
@@ -1809,17 +1843,22 @@ void ShellCorona::setupLookAndFeel()
     const QString packageName = cg.readEntry("LookAndFeelPackage", QString());
     m_lookAndFeelPackage = KPackage::PackageLoader::self()->loadPackage(QStringLiteral("Plasma/LookAndFeel"), packageName);
 
-    // Accent color setting
-    KConfigGroup accentColorConfigGroup(globalConfig, u"General"_s);
-    m_accentColorFromWallpaperEnabled = accentColorConfigGroup.readEntry("accentColorFromWallpaper", false);
-
     m_kdeGlobalsConfigWatcher = KConfigWatcher::create(globalConfig);
     connect(m_kdeGlobalsConfigWatcher.data(), &KConfigWatcher::configChanged, this, [this](const KConfigGroup &group, const QByteArrayList &names) {
-        if (names.contains(QByteArrayLiteral("accentColorFromWallpaper"))) {
-            const bool result = group.readEntry("accentColorFromWallpaper", false);
-            if (m_accentColorFromWallpaperEnabled != result) {
-                m_accentColorFromWallpaperEnabled = result;
-                Q_EMIT accentColorFromWallpaperEnabledChanged();
+        if (group.name() == u"General"_s && names.contains(QByteArrayLiteral("AccentColor"))) {
+            m_pendingWallpaperAccentColor.reset();
+        }
+        if (group.name() == u"General"_s && names.contains(QByteArrayLiteral("accentColorFromWallpaper"))) {
+            const bool enabled = group.readEntry("accentColorFromWallpaper", false);
+            if (!enabled) {
+                m_pendingWallpaperAccentColor.reset();
+                m_wallpaperAccentColor.reset();
+            } else {
+                requestWallpaperAccentColor([this](QColor accentColor, bool success) {
+                    if (success) {
+                        applyWallpaperAccentColor(accentColor);
+                    }
+                });
             }
         }
         if (names.contains(QByteArrayLiteral("LookAndFeelPackage"))) {
@@ -1833,58 +1872,107 @@ void ShellCorona::setupLookAndFeel()
     });
 }
 
-void ShellCorona::handleColorRequestedFromDBus(const QDBusMessage &msg)
+bool ShellCorona::accentColorFromWallpaperEnabled() const
 {
-    Q_ASSERT(!m_accentColorFromWallpaperEnabled);
-    Q_ASSERT(!m_fakeColorRequestConn);
-    msg.setDelayedReply(true);
-
-    m_fakeColorRequestConn = connect(this, &ShellCorona::colorChanged, this, [this, msg] {
-        disconnect(m_fakeColorRequestConn);
-        const DesktopView *desktopView = desktopForScreen(m_screenPool->primaryScreen());
-        if (!desktopView) {
-            return;
-        }
-        const QRgb color = desktopView->accentColor().rgba();
-
-        m_accentColorFromWallpaperEnabled = false;
-        Q_EMIT accentColorFromWallpaperEnabledChanged();
-
-        const QDBusMessage reply = msg.createReply(color);
-        QDBusConnection::sessionBus().send(reply);
-    });
-
-    m_accentColorFromWallpaperEnabled = true;
-    Q_EMIT accentColorFromWallpaperEnabledChanged();
+    return KConfigGroup(KSharedConfig::openConfig(), u"General"_s).readEntry("accentColorFromWallpaper", false);
 }
 
-QRgb ShellCorona::color() const
+QRgb ShellCorona::color()
 {
-    // Colors from wallpaper are not generated when they are turned off in the settings.
-    // To return a color we need to fake that the setting is on, and then take the color,
-    // turn off the setting again(or the color engine will keep running) and return the color.
+    Q_ASSERT(calledFromDBus());
 
-    // Note that whenever a color is generated, it is also set as accent color. When we fake the
-    // setting, we should not apply the generated color. The color applying kded module take care
-    // of that by checking for the original state of the setting, so it is important that the check
-    // may not be removed accidentally.
-
-    static QRgb defaultColor = QColor(Qt::transparent).rgba();
-    const DesktopView *primaryDesktopView = desktopForScreen(m_screenPool->primaryScreen());
-    if (!primaryDesktopView) {
-        return defaultColor;
+    if (!accentColorFromWallpaperEnabled()) {
+        return QColor(Qt::transparent).rgba();
     }
 
-    if (m_accentColorFromWallpaperEnabled) {
-        return primaryDesktopView->accentColor().rgba();
-    } else if (calledFromDBus()) {
-        if (m_fakeColorRequestConn) {
-            disconnect(m_fakeColorRequestConn);
+    if (m_wallpaperAccentColor) {
+        return m_wallpaperAccentColor->rgba();
+    }
+
+    setDelayedReply(true);
+
+    requestWallpaperAccentColor([msg = message()](QColor accentColor, bool success) {
+        if (success) {
+            QDBusConnection::sessionBus().send(msg.createReply(accentColor.rgba()));
+        } else {
+            // TODO forward actual error? ServiceUnknown will result in a confusing "org.kde.plasmashell is not available" error.
+            QDBusConnection::sessionBus().send(
+                msg.createErrorReply(QDBusError(QDBusError::InternalError, u"Failed to fetch accent color from plasma-wallpaper"_s)));
         }
-        const_cast<ShellCorona *>(this)->handleColorRequestedFromDBus(message());
+    });
+
+    return QColor(Qt::transparent).rgba();
+}
+
+void ShellCorona::requestWallpaperAccentColor(std::function<void(QColor, bool)> callback)
+{
+    auto message =
+        QDBusMessage::createMethodCall(u"org.kde.plasma.wallpaper"_s, u"/org/kde/plasma/wallpaper"_s, u"org.freedesktop.DBus.Properties"_s, u"Get"_s);
+    message << u"org.kde.plasma.wallpaper"_s << u"AccentColor"_s;
+
+    auto *watcher = new QDBusPendingCallWatcher(QDBusConnection::sessionBus().asyncCall(message), this);
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher, callback = std::move(callback)] {
+        const QDBusPendingReply<QDBusVariant> reply = *watcher;
+        watcher->deleteLater();
+        if (reply.isError()) {
+            qCWarning(PLASMASHELL) << "Failed to get accent color from plasma-wallpaper" << reply.error().name() << reply.error().message();
+            callback(QColor(), false);
+        } else {
+            const QColor accentColor = QColor::fromRgba(reply.value().variant().toUInt());
+            m_wallpaperAccentColor = accentColor;
+            callback(accentColor, true);
+        }
+    });
+}
+
+void ShellCorona::applyWallpaperAccentColor(const QColor &accentColor)
+{
+    if (!accentColor.isValid() || accentColor == Qt::transparent) {
+        return;
     }
 
-    return defaultColor;
+    KSharedConfigPtr globalConfig = KSharedConfig::openConfig();
+    globalConfig->reparseConfiguration();
+    KConfigGroup generalConfig(globalConfig, u"General"_s);
+    if (!generalConfig.readEntry("accentColorFromWallpaper", false)) {
+        return;
+    }
+
+    const QColor configuredAccentColor = generalConfig.readEntry("AccentColor", QColor(Qt::transparent));
+    if (configuredAccentColor == accentColor || m_pendingWallpaperAccentColor == accentColor) {
+        return;
+    }
+
+    const QString executable = QStandardPaths::findExecutable(u"plasma-apply-colorscheme"_s);
+    if (executable.isEmpty()) {
+        return;
+    }
+
+    const QStringList arguments{u"--accent-color"_s, accentColor.name(QColor::HexArgb), u"--transient"_s};
+    if (QProcess::startDetached(executable, arguments)) {
+        m_pendingWallpaperAccentColor = accentColor;
+    } else {
+        qCWarning(PLASMASHELL) << "Failed to start plasma-apply-colorscheme";
+    }
+}
+
+void ShellCorona::wallpaperPropertiesChanged(const QString &interfaceName, const QVariantMap &changedProperties, const QStringList &invalidatedProperties)
+{
+    if (interfaceName != "org.kde.plasma.wallpaper"_L1) {
+        return;
+    }
+
+    if (auto it = changedProperties.find(u"AccentColor"_s); it != changedProperties.end()) {
+        m_wallpaperAccentColor = QColor::fromRgba(it->toUInt());
+        applyWallpaperAccentColor(*m_wallpaperAccentColor);
+    } else if (invalidatedProperties.contains(u"AccentColor"_s)) {
+        m_wallpaperAccentColor.reset();
+        requestWallpaperAccentColor([this](QColor accentColor, bool success) {
+            if (success) {
+                applyWallpaperAccentColor(accentColor);
+            }
+        });
+    }
 }
 
 QVariantMap ShellCorona::wallpaper(uint screenNum)
@@ -2775,11 +2863,6 @@ QString ShellCorona::containmentPreviewPath(Plasma::Containment *containment) co
     } else {
         return {};
     }
-}
-
-bool ShellCorona::accentColorFromWallpaperEnabled() const
-{
-    return m_accentColorFromWallpaperEnabled;
 }
 
 void ShellCorona::nextActivity()
