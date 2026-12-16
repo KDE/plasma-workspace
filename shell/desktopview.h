@@ -22,22 +22,13 @@ namespace LayerShellQt
 class Window;
 }
 
+class DesktopBlurWindow;
+
 class DesktopView : public PlasmaQuick::ContainmentView
 {
     Q_OBJECT
 
     Q_PROPERTY(QVariantMap candidateContainments READ candidateContainmentsGraphicItems NOTIFY candidateContainmentsChanged)
-
-    /**
-     * Whether the desktop is used in accent color extraction
-     *
-     * @note When usedInAccentColor becomes @c true, \Kirigami.ImageColors
-     * will be loaded and update the accent color, and \setAccentColor will
-     * be called
-     */
-    Q_PROPERTY(bool usedInAccentColor READ usedInAccentColor NOTIFY usedInAccentColorChanged)
-
-    Q_PROPERTY(QColor accentColor READ accentColor WRITE setAccentColor RESET resetAccentColor NOTIFY accentColorChanged)
 
     /**
      * The available screen rect excluding every panel, including autohide ones.
@@ -69,12 +60,6 @@ public:
     void adaptToScreen();
     void showEvent(QShowEvent *) override;
     void updateGeometry();
-
-    bool usedInAccentColor() const;
-
-    QColor accentColor() const;
-    void setAccentColor(const QColor &);
-    void resetAccentColor();
 
     bool enteredEditMode() const;
 
@@ -109,8 +94,6 @@ Q_SIGNALS:
     void stayBehindChanged();
     void candidateContainmentsChanged();
     void geometryChanged();
-    void usedInAccentColorChanged();
-    void accentColorChanged(const QColor &accentColor);
     void screenToFollowChanged(QScreen *screen);
 #if PROJECT_VERSION_PATCH >= 80 || PROJECT_VERSION_MINOR >= 80
     void showPreviewBannerChanged();
@@ -119,10 +102,8 @@ Q_SIGNALS:
 
 private:
     void coronaPackageChanged(const KPackage::Package &package);
-    void setAccentColorFromWallpaper(const QColor &accentColor);
     bool handleKRunnerTextInput(QKeyEvent *e);
 
-    std::optional<QColor> m_accentColor;
     QPointer<PlasmaQuick::ConfigView> m_configView;
     QUrl m_pendingConfigPage;
     QPointer<QScreen> m_screenToFollow;

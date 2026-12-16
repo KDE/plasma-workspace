@@ -51,9 +51,5 @@
     <signal name="wallpaperChanged">
       <arg name="screenNum" type="u" direction="out"/>
     </signal>
-
-    <signal name="colorChanged">
-      <arg name="changedColor" type="s" direction="out"/>
-    </signal>
   </interface>
 </node>

@@ -11,7 +11,8 @@
 
 #include <QDBusConnection>
 #include <QDBusMessage>
-#include <QDBusPendingCall>
+#include <QDBusPendingCallWatcher>
+#include <QDBusPendingReply>
 #include <QGuiApplication>
 #include <QOpenGLShaderProgram>
 #include <QQmlContext>
@@ -36,7 +37,6 @@ using namespace Qt::StringLiterals;
 
 DesktopView::DesktopView(Plasma::Corona *corona, QScreen *targetScreen)
     : PlasmaQuick::ContainmentView(corona, nullptr)
-    , m_accentColor(Qt::transparent)
 {
     QObject::setParent(corona);
 
@@ -74,14 +74,6 @@ DesktopView::DesktopView(Plasma::Corona *corona, QScreen *targetScreen)
     QObject::connect(m_activityController, &KActivities::Controller::activityRemoved, this, &DesktopView::candidateContainmentsChanged);
 
     // KRunner settings: activation on typing is always enabled (no config flag)
-
-    // Accent color setting
-    connect(static_cast<ShellCorona *>(corona), &ShellCorona::accentColorFromWallpaperEnabledChanged, this, &DesktopView::usedInAccentColorChanged);
-    connect(this, &DesktopView::usedInAccentColorChanged, this, [this] {
-        if (!usedInAccentColor()) {
-            resetAccentColor();
-        }
-    });
 
 #if PROJECT_VERSION_PATCH >= 80 || PROJECT_VERSION_MINOR >= 80
     m_showPreviewBanner = KConfigGroup(KSharedConfig::openConfig(u"kdeglobals"_s), u"General"_s).readEntry("ShowDesktopPreviewBanner", true);
@@ -143,50 +135,6 @@ void DesktopView::adaptToScreen()
     }
 
     updateGeometry();
-}
-
-bool DesktopView::usedInAccentColor() const
-{
-    if (!m_containment) {
-        return false;
-    }
-
-    const bool notPrimaryDisplay = m_containment->screen() != 0;
-    if (notPrimaryDisplay) {
-        return false;
-    }
-
-    return static_cast<ShellCorona *>(corona())->accentColorFromWallpaperEnabled();
-}
-
-QColor DesktopView::accentColor() const
-{
-    return m_accentColor.value_or(QColor(Qt::transparent));
-}
-
-void DesktopView::setAccentColor(const QColor &accentColor)
-{
-    if (accentColor == m_accentColor) {
-        return;
-    }
-
-    m_accentColor = accentColor;
-    Q_EMIT accentColorChanged(accentColor);
-    if (usedInAccentColor()) {
-        Q_EMIT static_cast<ShellCorona *>(corona())->colorChanged(accentColor);
-    }
-
-    setAccentColorFromWallpaper(accentColor);
-}
-
-void DesktopView::resetAccentColor()
-{
-    if (!m_accentColor.has_value()) {
-        return;
-    }
-
-    m_accentColor.reset();
-    Q_EMIT accentColorChanged(Qt::transparent);
 }
 
 #if PROJECT_VERSION_PATCH >= 80 || PROJECT_VERSION_MINOR >= 80
@@ -514,21 +462,17 @@ void DesktopView::showConfigurationInterface(Plasma::Applet *applet)
 void DesktopView::slotContainmentChanged()
 {
     if (m_containment) {
-        disconnect(m_containment, &Plasma::Containment::screenChanged, this, &DesktopView::usedInAccentColorChanged);
         disconnect(m_containment, &Plasma::Containment::availableRelativeScreenRectChanged, this, &DesktopView::strictAvailableScreenRectChanged);
     }
 
     m_containment = containment();
 
     if (m_containment) {
-        connect(m_containment, &Plasma::Containment::screenChanged, this, &DesktopView::usedInAccentColorChanged);
-        Q_EMIT usedInAccentColorChanged();
         connect(m_containment, &Plasma::Containment::availableRelativeScreenRectChanged, this, &DesktopView::strictAvailableScreenRectChanged);
         connect(m_containment, &Plasma::Containment::screenChanged, this, [this]() {
             updateGeometry();
         });
         updateGeometry();
-
         auto *desktopEditMode = new QAction(QIcon::fromTheme(QStringLiteral("document-edit")), i18n("Enter Edit Mode"), m_containment);
         QAction *editMode = m_containment->corona()->action(QStringLiteral("edit mode"));
         m_containment->setInternalAction(QStringLiteral("desktop edit mode"), desktopEditMode);
@@ -617,16 +561,6 @@ void DesktopView::coronaPackageChanged(const KPackage::Package &package)
 {
     setContainment(nullptr);
     setSource(package.fileUrl("views", QStringLiteral("Desktop.qml")));
-}
-
-void DesktopView::setAccentColorFromWallpaper(const QColor &accentColor)
-{
-    if (!usedInAccentColor()) {
-        return;
-    }
-    QDBusMessage applyAccentColor = QDBusMessage::createMethodCall(u"org.kde.plasmashell.accentColor"_s, u"/AccentColor"_s, QString(), u"setAccentColor"_s);
-    applyAccentColor << accentColor.rgba();
-    QDBusConnection::sessionBus().send(applyAccentColor);
 }
 
 #include "moc_desktopview.cpp"

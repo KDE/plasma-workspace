@@ -11,12 +11,17 @@
 
 #include "plasma/corona.h"
 
+#include <QColor>
 #include <QDBusArgument>
 #include <QDBusContext>
 #include <QDBusVariant>
 #include <QPointer>
 #include <QSet>
 #include <QTimer>
+
+#include <functional>
+#include <memory>
+#include <optional>
 
 #include <KConfigWatcher>
 #include <KPackage/Package>
@@ -25,6 +30,7 @@ class DesktopView;
 class PanelView;
 class QMenu;
 class QScreen;
+class QDBusServiceWatcher;
 class ScreenPool;
 class StrutManager;
 class ShellContainmentConfig;
@@ -126,11 +132,6 @@ public:
     // If a containment preview has been grabbed, for this containment, return its path
     QString containmentPreviewPath(Plasma::Containment *containment) const;
 
-    /**
-     * Whether "accent color from wallpaper" option is enabled in global settings
-     */
-    bool accentColorFromWallpaperEnabled() const;
-
     Q_INVOKABLE QVariantMap wallpaper(uint screenNum = 0);
 
     Q_INVOKABLE void showAddPanelContextMenu(const QPoint pos);
@@ -145,8 +146,6 @@ Q_SIGNALS:
     void glInitializationFailed();
     // A preview for this containment has been rendered and saved to disk
     void containmentPreviewReady(Plasma::Containment *containment, const QString &path);
-    void accentColorFromWallpaperEnabledChanged();
-    void colorChanged(const QColor &color);
     // This API is used only by autotests, do we need something else?
     void screenOrderChanged(QList<QScreen *> screens);
 
@@ -192,8 +191,7 @@ public Q_SLOTS:
     QString evaluateScript(const QString &string);
     void setWallpaper(const QString &wallpaperPlugin, const QVariantMap &parameters, uint screenNum = 0);
     void activateLauncherMenu();
-    QRgb color() const;
-
+    QRgb color();
     QByteArray dumpCurrentLayoutJS() const;
 
     /**
@@ -260,6 +258,7 @@ private Q_SLOTS:
     void panelContainmentDestroyed(QObject *cont);
     void handleScreenRemoved(QScreen *screen);
     void handleScreenOrderChanged(QList<QScreen *> screens);
+    void wallpaperPropertiesChanged(const QString &interfaceName, const QVariantMap &changedProperties, const QStringList &invalidatedProperties);
 
 private:
     void sanitizeScreenLayout(const QString &configFileName);
@@ -272,18 +271,18 @@ private:
     void activateLauncherMenu(const QString &screenName);
 
     void setupLookAndFeel();
-    void handleColorRequestedFromDBus(const QDBusMessage &msg);
-
+    bool accentColorFromWallpaperEnabled() const;
+    void requestWallpaperAccentColor(std::function<void(QColor, bool)> callback);
+    void applyWallpaperAccentColor(const QColor &accentColor);
 #ifndef NDEBUG
     void screenInvariants() const;
 #endif
 
     KSharedConfig::Ptr m_config;
-
-    // Accent color setting
     KConfigWatcher::Ptr m_kdeGlobalsConfigWatcher;
-    bool m_accentColorFromWallpaperEnabled = false;
-    QMetaObject::Connection m_fakeColorRequestConn;
+    QDBusServiceWatcher *m_wallpaperServiceWatcher = nullptr;
+    std::optional<QColor> m_pendingWallpaperAccentColor;
+    std::optional<QColor> m_wallpaperAccentColor;
 
     ScreenPool *m_screenPool;
     QString m_shell;
