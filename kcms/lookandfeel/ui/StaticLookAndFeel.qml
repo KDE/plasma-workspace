@@ -123,6 +123,11 @@ KCM.GridView {
             globalThemeConfirmSheet.close()
             view.forceActiveFocus()
         }
+        onClosed: {
+            if (kcm.needsSave) { //Not applied, so go back to the saved settings
+                kcm.reloadConfig()
+            }
+        }
 
         QtControls.StackView {
             id: stackSwitcher
