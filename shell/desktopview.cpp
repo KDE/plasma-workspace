@@ -75,6 +75,10 @@ DesktopView::DesktopView(Plasma::Corona *corona, QScreen *targetScreen)
 
     // KRunner settings: activation on typing is always enabled (no config flag)
 
+    connect(corona, &Plasma::Corona::editModeChanged, this, [this] {
+        updateWallpaperWindowInfo();
+    });
+
 #if PROJECT_VERSION_PATCH >= 80 || PROJECT_VERSION_MINOR >= 80
     m_showPreviewBanner = KConfigGroup(KSharedConfig::openConfig(u"kdeglobals"_s), u"General"_s).readEntry("ShowDesktopPreviewBanner", true);
     Q_EMIT showPreviewBannerChanged();
@@ -120,6 +124,7 @@ void DesktopView::setScreenToFollow(QScreen *screen)
     setTitle(QStringLiteral("%1 @ %2").arg(corona()->kPackage().metadata().name()).arg(rectString));
     adaptToScreen();
     Q_EMIT screenToFollowChanged(screen);
+    updateWallpaperWindowInfo();
 }
 
 QScreen *DesktopView::screenToFollow() const
@@ -285,6 +290,63 @@ QRect DesktopView::strictAvailableScreenRect() const
     // to the full screen.
     rect.moveTo(mapFromGlobal(rect.topLeft()));
     return rect;
+}
+
+QString DesktopView::wallpaperWindowUuid() const
+{
+    return m_wallpaperWindowUuid;
+}
+
+QRectF DesktopView::wallpaperSourceRect() const
+{
+    if (m_wallpaperWindowGeometry.isEmpty()) {
+        return QRectF(0, 0, 1, 1);
+    }
+
+    const QRect viewGeometry = m_availableGeometry.isValid() ? m_availableGeometry : geometry();
+    const QRectF source(viewGeometry.x() - m_wallpaperWindowGeometry.x(),
+                        viewGeometry.y() - m_wallpaperWindowGeometry.y(),
+                        viewGeometry.width(),
+                        viewGeometry.height());
+
+    return QRectF(source.x() / m_wallpaperWindowGeometry.width(),
+                  source.y() / m_wallpaperWindowGeometry.height(),
+                  source.width() / m_wallpaperWindowGeometry.width(),
+                  source.height() / m_wallpaperWindowGeometry.height());
+}
+
+void DesktopView::updateWallpaperWindowInfo()
+{
+    if (!m_screenToFollow) {
+        return;
+    }
+
+    QDBusMessage getWallpaperWindowInfo = QDBusMessage::createMethodCall(u"org.kde.KWin"_s, u"/KWin"_s, u"org.kde.KWin"_s, u"getWallpaperWindowInfo"_s);
+    getWallpaperWindowInfo << m_screenToFollow->name();
+
+    auto *watcher = new QDBusPendingCallWatcher(QDBusConnection::sessionBus().asyncCall(getWallpaperWindowInfo), this);
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *watcher) {
+        watcher->deleteLater();
+
+        QString uuid;
+        QRect windowGeometry;
+
+        const QDBusPendingReply<QVariantMap> reply = *watcher;
+        if (!reply.isError()) {
+            const QVariantMap info = reply.value();
+            uuid = info.value(u"uuid"_s).toString();
+            windowGeometry = QRect(info.value(u"x"_s).toInt(), info.value(u"y"_s).toInt(), info.value(u"width"_s).toInt(), info.value(u"height"_s).toInt());
+        }
+
+        if (uuid != m_wallpaperWindowUuid) {
+            m_wallpaperWindowUuid = uuid;
+            Q_EMIT wallpaperWindowUuidChanged();
+        }
+        if (windowGeometry != m_wallpaperWindowGeometry) {
+            m_wallpaperWindowGeometry = windowGeometry;
+            Q_EMIT wallpaperSourceRectChanged();
+        }
+    });
 }
 
 QVariantMap DesktopView::candidateContainmentsGraphicItems() const
