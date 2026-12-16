@@ -266,7 +266,7 @@ MouseArea {
                 timeLabel.height: sizehelper.contentHeight
                 timeLabel.width: main.width
                 timeLabel.font.pixelSize: Math.min(timeLabel.height, fontHelper.font.pixelSize)
-                timeLabel.fontSizeMode: Text.Fit
+                timeLabel.fontSizeMode: Text.VerticalFit
 
                 timeZoneLabel.height: Math.max(0.7 * timeLabel.height, dateLabel.minimumPixelSize)
                 timeZoneLabel.width: main.width

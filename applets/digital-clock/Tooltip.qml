@@ -147,6 +147,8 @@ Item {
 
                     // Layout.fillWidth is buggy here
                     Layout.alignment: index % 2 === 0 ? Qt.AlignRight : Qt.AlignLeft
+                    // The implicit width grows when the last glyph overhangs, e.g. a 4, which shifts the centered grid
+                    Layout.preferredWidth: index % 2 === 1 ? timeMetrics.advanceWidth : -1
                     text: index % 2 === 0
                         ? i18nc("@label %1 is a city or time zone name", "%1:", tzLabel)
                         : formatTime(tzClock.dateTime, Plasmoid.configuration.showSeconds > 0) + formatOffset(tzClock.dateTime)
@@ -154,6 +156,11 @@ Item {
                         id: tzClock
                         timeZone: label.modelData
                         trackSeconds: Plasmoid.configuration.showSeconds
+                    }
+                    TextMetrics {
+                        id: timeMetrics
+                        font: label.font
+                        text: label.text
                     }
 
                     textFormat: Text.PlainText
