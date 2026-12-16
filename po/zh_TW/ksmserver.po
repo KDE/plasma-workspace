@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-12-09 00:09+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -41,19 +41,19 @@ msgstr ""
 "shyue@sonoma.com.tw, ycheng@slat.org, franklin@goodhorse.idv.tw, "
 "s8321414@gmail.com, pan93412@gmail.com, mail@kisaragi-hiu.com"
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Restart"
 msgstr "無法重新啟動"
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Shut Down"
 msgstr "無法關機"
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:121
+#: ../startkde/plasma-shutdown/shutdown.cpp:122
 #, kde-format
 msgctxt "@info:status"
 msgid "An unknown application is currently preventing it."
@@ -69,6 +69,19 @@ msgstr "登出已由 %1 取消"
 msgctxt "@info:status"
 msgid "Session is exiting"
 msgstr "工作階段結束中"
+
+#: logout.cpp:368
+#, fuzzy, kde-format
+#| msgid "Session Management"
+msgctxt "@title:notification"
+msgid "Session Saved"
+msgstr "工作階段管理"
+
+#: logout.cpp:369
+#, kde-format
+msgctxt "@info:status"
+msgid "The applications that are open now will be restored on the next login."
+msgstr ""
 
 #: main.cpp:69 main.cpp:77
 #, kde-format
@@ -187,9 +200,6 @@ msgstr ""
 
 #~ msgid "Plasma Workspace installation problem!"
 #~ msgstr "Plasma 工作空間安裝發生問題。"
-
-#~ msgid "Session Management"
-#~ msgstr "工作階段管理"
 
 #~ msgid "Log Out"
 #~ msgstr "登出"

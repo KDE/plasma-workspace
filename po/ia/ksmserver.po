@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2024-09-25 11:23+0200\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -28,20 +28,20 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "g.sora@tiscali.it"
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Restart"
 msgstr ""
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, fuzzy, kde-format
 #| msgid "Shut Down"
 msgctxt "@title:notification"
 msgid "Cannot Shut Down"
 msgstr "Arresto (shut down)"
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:121
+#: ../startkde/plasma-shutdown/shutdown.cpp:122
 #, kde-format
 msgctxt "@info:status"
 msgid "An unknown application is currently preventing it."
@@ -57,6 +57,19 @@ msgstr "Clausura de session cancellate per '%1'"
 msgctxt "@info:status"
 msgid "Session is exiting"
 msgstr "Session es exiente"
+
+#: logout.cpp:368
+#, fuzzy, kde-format
+#| msgid "Session Management"
+msgctxt "@title:notification"
+msgid "Session Saved"
+msgstr "Gestion de Session"
+
+#: logout.cpp:369
+#, kde-format
+msgctxt "@info:status"
+msgid "The applications that are open now will be restored on the next login."
+msgstr ""
 
 #: main.cpp:69 main.cpp:77
 #, kde-format
@@ -183,9 +196,6 @@ msgstr ""
 
 #~ msgid "Plasma Workspace installation problem!"
 #~ msgstr "Problema de installation de Spatio de Labor de Plasma!"
-
-#~ msgid "Session Management"
-#~ msgstr "Gestion de Session"
 
 #~ msgid "Log Out"
 #~ msgstr "Claude session"

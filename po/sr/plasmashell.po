@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasmashell\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 01:14+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-10-02 15:10+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -161,43 +161,43 @@ msgstr "Уђи у режим уређивања"
 msgid "Exit Edit Mode"
 msgstr "Изађи из режима уређивања"
 
-#: main.cpp:132
+#: main.cpp:126
 #, kde-format
 msgid "Plasma Shell"
 msgstr "Плазма шкољка"
 
-#: main.cpp:145
+#: main.cpp:139
 #, kde-format
 msgid "Enable QML Javascript debugger"
 msgstr "Активирај исправљач КуМЛ јаваскрипта"
 
 # literal-segment: plasma-shell
-#: main.cpp:148
+#: main.cpp:142
 #, kde-format
 msgid "Do not restart plasma-shell automatically after a crash"
 msgstr "Не покрећи plasma-shell аутоматски по паду"
 
-#: main.cpp:151
+#: main.cpp:145
 #, kde-format
 msgid "Force loading the given shell plugin"
 msgstr "Наметни учитавање датог прикључка шкољке"
 
-#: main.cpp:155
+#: main.cpp:149
 #, kde-format
 msgid "Replace an existing instance"
 msgstr "Замени постојећи примерак"
 
-#: main.cpp:158
+#: main.cpp:152
 #, kde-format
 msgid "Lists the available options for user feedback"
 msgstr "Наброји доступне опције повратних информација корисника"
 
-#: main.cpp:214
+#: main.cpp:208
 #, kde-format
 msgid "Plasma Failed To Start"
 msgstr "Плазма не може да се покрене"
 
-#: main.cpp:215
+#: main.cpp:209
 #, kde-format
 msgid ""
 "Plasma is unable to start as it could not correctly use OpenGL 2 or software "

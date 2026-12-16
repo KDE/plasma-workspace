@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 06:22+0000\n"
-"PO-Revision-Date: 2026-12-09 00:10+0900\n"
+"PO-Revision-Date: 2026-12-15 21:19+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -187,6 +187,8 @@ msgid ""
 "You can use basic html markup, like <tt>&&lt;b&&gt;</tt> to make text "
 "<b>bold</b>. To use an actual &&lt; character, type <tt>&&amp;lt;</tt>"
 msgstr ""
+"支援基本的 HTML 語法，像是利用 <tt>&&lt;b&&gt;</tt> 來利用<b>粗體</b>字型。如"
+"要使用 &&lt; 本身，請輸入 <tt>&&amp;lt;</tt>"
 
 #: qml/FormEntries/MenuLabelEntry.qml:48
 #, kde-format

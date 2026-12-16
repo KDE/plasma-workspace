@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2024-10-02 18:21+0700\n"
 "Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
 "Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
@@ -30,20 +30,20 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "wantoyek@gmail.com"
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Restart"
 msgstr ""
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, fuzzy, kde-format
 #| msgid "Shut Down"
 msgctxt "@title:notification"
 msgid "Cannot Shut Down"
 msgstr "Matikan"
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:121
+#: ../startkde/plasma-shutdown/shutdown.cpp:122
 #, kde-format
 msgctxt "@info:status"
 msgid "An unknown application is currently preventing it."
@@ -59,6 +59,19 @@ msgstr "Keluar log dibatalkan oleh '%1'"
 msgctxt "@info:status"
 msgid "Session is exiting"
 msgstr "Sesi telah keluar"
+
+#: logout.cpp:368
+#, fuzzy, kde-format
+#| msgid "Session Management"
+msgctxt "@title:notification"
+msgid "Session Saved"
+msgstr "Pengelolaan Sesi"
+
+#: logout.cpp:369
+#, kde-format
+msgctxt "@info:status"
+msgid "The applications that are open now will be restored on the next login."
+msgstr ""
 
 #: main.cpp:69 main.cpp:77
 #, kde-format
@@ -184,9 +197,6 @@ msgstr ""
 
 #~ msgid "Plasma Workspace installation problem!"
 #~ msgstr "Masalah penginstalan Workspace Plasma!"
-
-#~ msgid "Session Management"
-#~ msgstr "Pengelolaan Sesi"
 
 #~ msgid "Log Out"
 #~ msgstr "Keluar Log"

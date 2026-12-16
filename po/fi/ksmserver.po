@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2024-10-16 19:01+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -41,20 +41,20 @@ msgstr ""
 "kim.enkovaara@iki.fi,eleknader@phnet.fi,teemu.rytilahti@kde-fi.org,ilpo@iki."
 "fi,lliehu@kolumbus.fi"
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Restart"
 msgstr ""
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, fuzzy, kde-format
 #| msgid "Shut Down"
 msgctxt "@title:notification"
 msgid "Cannot Shut Down"
 msgstr "Sammuta"
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:121
+#: ../startkde/plasma-shutdown/shutdown.cpp:122
 #, kde-format
 msgctxt "@info:status"
 msgid "An unknown application is currently preventing it."
@@ -70,6 +70,19 @@ msgstr "”%1” perui uloskirjautumisen."
 msgctxt "@info:status"
 msgid "Session is exiting"
 msgstr "Istunto on päättymässä"
+
+#: logout.cpp:368
+#, fuzzy, kde-format
+#| msgid "Session Management"
+msgctxt "@title:notification"
+msgid "Session Saved"
+msgstr "Istunnonhallinta"
+
+#: logout.cpp:369
+#, kde-format
+msgctxt "@info:status"
+msgid "The applications that are open now will be restored on the next login."
+msgstr ""
 
 #: main.cpp:69 main.cpp:77
 #, kde-format
@@ -195,9 +208,6 @@ msgstr ""
 
 #~ msgid "Plasma Workspace installation problem!"
 #~ msgstr "Plasma-työtilan asennusongelma!"
-
-#~ msgid "Session Management"
-#~ msgstr "Istunnonhallinta"
 
 #~ msgid "Log Out"
 #~ msgstr "Kirjaudu ulos"

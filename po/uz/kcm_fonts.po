@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_fonts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-11-20 15:25+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -118,10 +118,10 @@ msgstr "Töliq"
 #: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
-"%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
-"10pt"
-msgid "%1 %2pt"
-msgstr "%1 %2pt"
+"%1 is the the size in points (pt), %2 is the name of a font type. Ex: 10pt "
+"Noto Sans"
+msgid "%1pt %2"
+msgstr ""
 
 #: ui/main.qml:39
 #, kde-format
@@ -356,3 +356,9 @@ msgstr ""
 "şriftga kiritilgan maslahatlardan foydalaniladigan usuldir. Kuçliroq xinting "
 "odatda aniqroq qirralarga olib keladi, lekin kiçik harflar katta ölçamdagi "
 "şakliga kamroq öxşaş böladi."
+
+#~ msgctxt ""
+#~ "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto "
+#~ "Sans 10pt"
+#~ msgid "%1 %2pt"
+#~ msgstr "%1 %2pt"

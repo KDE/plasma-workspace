@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_fonts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-12-03 09:10+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -124,10 +124,10 @@ msgstr "Повне"
 #: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
-"%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
-"10pt"
-msgid "%1 %2pt"
-msgstr "%1 %2пт"
+"%1 is the the size in points (pt), %2 is the name of a font type. Ex: 10pt "
+"Noto Sans"
+msgid "%1pt %2"
+msgstr ""
 
 #: ui/main.qml:39
 #, kde-format
@@ -364,6 +364,12 @@ msgstr ""
 "шрифту, для удосконалення якості показу символів, особливо для малих "
 "розмірів. Жорсткіший гінтинґ, зазвичай, призводить до різкіших країв, хоча "
 "малі літери при цьому стають менше схожими на свої більші аналоги."
+
+#~ msgctxt ""
+#~ "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto "
+#~ "Sans 10pt"
+#~ msgid "%1 %2pt"
+#~ msgstr "%1 %2пт"
 
 #~ msgid "Exclude range from anti-aliasing"
 #~ msgstr "Виключити діапазон зі згладжування"

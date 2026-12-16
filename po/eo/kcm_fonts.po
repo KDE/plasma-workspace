@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmfonts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2023-05-25 20:30+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: esperanto <kde-i18n-eo@kde.org>\n"
@@ -122,10 +122,10 @@ msgstr "Plene"
 #: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
-"%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
-"10pt"
-msgid "%1 %2pt"
-msgstr "%1 %2pt"
+"%1 is the the size in points (pt), %2 is the name of a font type. Ex: 10pt "
+"Noto Sans"
+msgid "%1pt %2"
+msgstr ""
 
 #: ui/main.qml:39
 #, kde-format
@@ -377,6 +377,12 @@ msgstr ""
 "plibonigi la bildigan kvaliton precipe ĉe malgrandaj grandecoj. Pli forta "
 "sugesto ĝenerale kondukas al pli akraj randoj sed la malgrandaj literoj "
 "malpli proksime similos sian formon ĉe grandaj grandecoj."
+
+#~ msgctxt ""
+#~ "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto "
+#~ "Sans 10pt"
+#~ msgid "%1 %2pt"
+#~ msgstr "%1 %2pt"
 
 #~ msgid "Force font DPI on X11"
 #~ msgstr "Devigi tiparan DPI sur X11"

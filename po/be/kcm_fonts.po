@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fc57ad16a28d02dea100ceb1c60de14e\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2024-06-11 20:16\n"
 "Last-Translator: Darafei Praliaskouski <komzpa@licei2.com>\n"
 "Language-Team: Belarusian\n"
@@ -125,10 +125,10 @@ msgstr "Поўны"
 #: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
-"%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
-"10pt"
-msgid "%1 %2pt"
-msgstr "%1 %2pt"
+"%1 is the the size in points (pt), %2 is the name of a font type. Ex: 10pt "
+"Noto Sans"
+msgid "%1pt %2"
+msgstr ""
 
 #: ui/main.qml:39
 #, kde-format
@@ -378,6 +378,12 @@ msgstr ""
 "выкарыстоўваюцца для павышэння якасці рэндэрынгу, асабліва пры малых памерах "
 "шрыфтоў. Чым большае значэнне, тым большая рэзкасць абрысаў літар, але "
 "маленькія літары будуць менш нагадваць сваю форму пры вялікіх памерах."
+
+#~ msgctxt ""
+#~ "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto "
+#~ "Sans 10pt"
+#~ msgid "%1 %2pt"
+#~ msgstr "%1 %2pt"
 
 #~ msgid "Exclude range from anti-aliasing"
 #~ msgstr "Выключыць дыяпазон са згладжвання"

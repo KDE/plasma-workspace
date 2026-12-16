@@ -40,7 +40,3 @@ msgstr "Вид: %1"
 msgctxt "@action:button"
 msgid "Get New Plugins…"
 msgstr "Изтегляне на нови приставки…"
-
-#~ msgctxt "@label:listbox"
-#~ msgid "Wallpaper type:"
-#~ msgstr "Вид тапет:"

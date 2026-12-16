@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmfonts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-09-24 20:27-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -119,10 +119,10 @@ msgstr "تامامەن"
 #: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
-"%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
-"10pt"
-msgid "%1 %2pt"
-msgstr "%1 %2pt"
+"%1 is the the size in points (pt), %2 is the name of a font type. Ex: 10pt "
+"Noto Sans"
+msgid "%1pt %2"
+msgstr ""
 
 #: ui/main.qml:39
 #, kde-format
@@ -377,6 +377,12 @@ msgstr ""
 "دەرىجىسى قانچە كۈچلۈك بولسا خەت نۇسخىسىنىڭ قىرى شۇنچە ئېنىق بولىدۇ ئەمما "
 "شەكلىنىڭ توغرىلىقى تۆۋەنلەيدۇ، كىچىك خەت نۇسخىسى بىلەن چوڭ خەت نۇسخىسىنىڭ "
 "شەكلىدە قارىماققا پەرق باردەك تۇيۇلىدۇ."
+
+#~ msgctxt ""
+#~ "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto "
+#~ "Sans 10pt"
+#~ msgid "%1 %2pt"
+#~ msgstr "%1 %2pt"
 
 #~ msgid "Exclude range from anti-aliasing"
 #~ msgstr "سىلىقلاش دائىرىسىنىڭ سىرتىدا"

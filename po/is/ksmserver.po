@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2024-12-13 21:20+0000\n"
 "Last-Translator: Gummi <gudmundure@gmail.com>\n"
 "Language-Team: Icelandic <kde-i18n-doc@kde.org>\n"
@@ -40,20 +40,20 @@ msgstr ""
 "bre@mmedia.is, ra@ra.is, pjetur@hugbun.is, leosson@freesurf.no, sveinki@nett."
 "is"
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Restart"
 msgstr ""
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, fuzzy, kde-format
 #| msgid "Shut Down"
 msgctxt "@title:notification"
 msgid "Cannot Shut Down"
 msgstr "Slökkva á tölvunni"
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:121
+#: ../startkde/plasma-shutdown/shutdown.cpp:122
 #, kde-format
 msgctxt "@info:status"
 msgid "An unknown application is currently preventing it."
@@ -69,6 +69,19 @@ msgstr "Hætt við útskráningu af '%1'"
 msgctxt "@info:status"
 msgid "Session is exiting"
 msgstr "Setan er að lokast"
+
+#: logout.cpp:368
+#, fuzzy, kde-format
+#| msgid "Session Management"
+msgctxt "@title:notification"
+msgid "Session Saved"
+msgstr "Setustýring"
+
+#: logout.cpp:369
+#, kde-format
+msgctxt "@info:status"
+msgid "The applications that are open now will be restored on the next login."
+msgstr ""
 
 #: main.cpp:69 main.cpp:77
 #, kde-format
@@ -195,9 +208,6 @@ msgstr ""
 
 #~ msgid "Plasma Workspace installation problem!"
 #~ msgstr "Vandamál við uppsetningu Plasma-vinnusvæðis!"
-
-#~ msgid "Session Management"
-#~ msgstr "Setustýring"
 
 #~ msgid "Log Out"
 #~ msgstr "Skrá út"

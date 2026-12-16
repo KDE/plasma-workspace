@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-12-03 05:34+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -119,10 +119,10 @@ msgstr "სრული"
 #: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
-"%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
-"10pt"
-msgid "%1 %2pt"
-msgstr "%1 %2წრტ"
+"%1 is the the size in points (pt), %2 is the name of a font type. Ex: 10pt "
+"Noto Sans"
+msgid "%1pt %2"
+msgstr ""
 
 #: ui/main.qml:39
 #, kde-format
@@ -355,6 +355,12 @@ msgstr ""
 "მისი რენდერის, განსაკუთრებით კი მცირე ზომების გამოყენებისას, ფონტშია "
 "ჩაშენებული. უფრო ძლიერი ჰინტინგი ძირითადად წამახულ წიბოებს გამოხატავს, "
 "მაგრამ პატარა ასოები მათ უფრო დიდ ვარიანტებს ნაკლებად წააგვანან."
+
+#~ msgctxt ""
+#~ "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto "
+#~ "Sans 10pt"
+#~ msgid "%1 %2pt"
+#~ msgstr "%1 %2წრტ"
 
 #~ msgid "Force font DPI on X11"
 #~ msgstr "X11-ზე ფონტის DPI-ის ძალით დაყენება"

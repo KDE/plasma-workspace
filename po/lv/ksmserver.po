@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-12-13 10:39+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -33,19 +33,19 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "andris.m@delfi.lv, locale@aleksejs.id.lv, toms.trasuns@posteo.net"
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Restart"
 msgstr "Nevar pārstartēt"
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Shut Down"
 msgstr "Nevar izslēgt"
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:121
+#: ../startkde/plasma-shutdown/shutdown.cpp:122
 #, kde-format
 msgctxt "@info:status"
 msgid "An unknown application is currently preventing it."
@@ -61,6 +61,19 @@ msgstr "Izrakstīšanos atcēla „%1“"
 msgctxt "@info:status"
 msgid "Session is exiting"
 msgstr "Sesija tiek beigta"
+
+#: logout.cpp:368
+#, fuzzy, kde-format
+#| msgid "The KDE Session Manager"
+msgctxt "@title:notification"
+msgid "Session Saved"
+msgstr "KDE sesiju pārvaldnieks"
+
+#: logout.cpp:369
+#, kde-format
+msgctxt "@info:status"
+msgid "The applications that are open now will be restored on the next login."
+msgstr ""
 
 #: main.cpp:69 main.cpp:77
 #, kde-format
@@ -186,11 +199,6 @@ msgstr ""
 
 #~ msgid "Plasma Workspace installation problem!"
 #~ msgstr "„Plasma“ darbvirsmas instalācijas problēma!"
-
-#, fuzzy
-#~| msgid "The KDE Session Manager"
-#~ msgid "Session Management"
-#~ msgstr "KDE sesiju pārvaldnieks"
 
 #~ msgid "Log Out"
 #~ msgstr "Atteikties"

@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-12-03 07:47+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
@@ -45,19 +45,19 @@ msgstr ""
 "d_ovechkin@hotmail.com,mokhin@bog.msu.ru,darkstar@altlinux.ru,leon@asplinux."
 "ru"
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Restart"
 msgstr "Не удаётся перезагрузить компьютер"
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Shut Down"
 msgstr "Не удаётся выключить компьютер"
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:121
+#: ../startkde/plasma-shutdown/shutdown.cpp:122
 #, kde-format
 msgctxt "@info:status"
 msgid "An unknown application is currently preventing it."
@@ -73,6 +73,19 @@ msgstr "Выход отменён программой «%1»"
 msgctxt "@info:status"
 msgid "Session is exiting"
 msgstr "Выполняется выход из сеанса"
+
+#: logout.cpp:368
+#, fuzzy, kde-format
+#| msgid "Session Management"
+msgctxt "@title:notification"
+msgid "Session Saved"
+msgstr "Управление сеансами"
+
+#: logout.cpp:369
+#, kde-format
+msgctxt "@info:status"
+msgid "The applications that are open now will be restored on the next login."
+msgstr ""
 
 #: main.cpp:69 main.cpp:77
 #, kde-format
@@ -200,9 +213,6 @@ msgstr ""
 # BUGME: please don't use exclamation marks --aspotashev
 #~ msgid "Plasma Workspace installation problem!"
 #~ msgstr "Не удалось запустить сеанс Plasma"
-
-#~ msgid "Session Management"
-#~ msgstr "Управление сеансами"
 
 # shutdown-method
 #~ msgid "Log Out"

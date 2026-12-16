@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmfonts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-12-04 14:46+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -127,10 +127,10 @@ msgstr "كامل"
 #: ui/FontWidget.qml:27
 #, kde-format
 msgctxt ""
-"%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto Sans "
-"10pt"
-msgid "%1 %2pt"
-msgstr "%1 %2نق"
+"%1 is the the size in points (pt), %2 is the name of a font type. Ex: 10pt "
+"Noto Sans"
+msgid "%1pt %2"
+msgstr ""
 
 #: ui/main.qml:39
 #, kde-format
@@ -358,6 +358,12 @@ msgstr ""
 "الصقل هو تقنية يستخدم فيها تلميحات مضمنة في الخط لتحسين جودة العرض خاصة في "
 "الأحجام الصغيرة. يؤدي الصقل الأقوى عمومًا إلى حواف أكثر حدة ولكن الأحرف "
 "الصغيرة ستكون أقل تشابهًا لشكلها في الأحجام الكبيرة."
+
+#~ msgctxt ""
+#~ "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto "
+#~ "Sans 10pt"
+#~ msgid "%1 %2pt"
+#~ msgstr "%1 %2نق"
 
 #~ msgid "Exclude range from anti-aliasing"
 #~ msgstr "استبعاد النطاق من الصقل"

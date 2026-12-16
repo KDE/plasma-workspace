@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2013-02-23 17:39+0530\n"
 "Last-Translator: Chetan Khona <chetan@kompkin.com>\n"
 "Language-Team: Marathi <kde-i18n-doc@kde.org>\n"
@@ -33,19 +33,19 @@ msgstr ""
 "sandeep.shedmake@gmail.com, \n"
 "chetan@kompkin.com"
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Restart"
 msgstr ""
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:120
+#: ../startkde/plasma-shutdown/shutdown.cpp:121
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Shut Down"
 msgstr ""
 
-#: ../startkde/plasma-shutdown/shutdown.cpp:121
+#: ../startkde/plasma-shutdown/shutdown.cpp:122
 #, kde-format
 msgctxt "@info:status"
 msgid "An unknown application is currently preventing it."
@@ -60,6 +60,19 @@ msgstr "'%1' द्वारे बाहेर पडणे रद्द झा
 #, kde-format
 msgctxt "@info:status"
 msgid "Session is exiting"
+msgstr ""
+
+#: logout.cpp:368
+#, fuzzy, kde-format
+#| msgid "The KDE Session Manager"
+msgctxt "@title:notification"
+msgid "Session Saved"
+msgstr "केडीई सत्र व्यवस्थापक"
+
+#: logout.cpp:369
+#, kde-format
+msgctxt "@info:status"
+msgid "The applications that are open now will be restored on the next login."
 msgstr ""
 
 #: main.cpp:69 main.cpp:77
@@ -135,11 +148,6 @@ msgstr ""
 
 #~ msgid "Starts the session in locked mode"
 #~ msgstr "कुलूपबंद सत्र सुरु करा"
-
-#, fuzzy
-#~| msgid "The KDE Session Manager"
-#~ msgid "Session Management"
-#~ msgstr "केडीई सत्र व्यवस्थापक"
 
 #~ msgid "Log Out"
 #~ msgstr "बाहेर पडा"
