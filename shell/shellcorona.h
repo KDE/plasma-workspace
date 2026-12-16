@@ -132,8 +132,6 @@ public:
     // If a containment preview has been grabbed, for this containment, return its path
     QString containmentPreviewPath(Plasma::Containment *containment) const;
 
-    Q_INVOKABLE QVariantMap wallpaper(uint screenNum = 0);
-
     Q_INVOKABLE void showAddPanelContextMenu(const QPoint pos);
 
     PanelView *panelBeingConfigured() const;
