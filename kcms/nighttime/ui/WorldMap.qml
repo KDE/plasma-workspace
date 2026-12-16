@@ -83,7 +83,7 @@ ColumnLayout {
         id: mapRect
         Layout.fillWidth: true
         Layout.alignment: Qt.AlignHCenter
-        implicitWidth: Kirigami.Units.gridUnit * 25
+        implicitWidth: implicitHeight * (mapImage.sourceSize.width / mapImage.sourceSize.height)
         Layout.maximumWidth: Kirigami.Units.gridUnit * 28
         implicitHeight: Kirigami.Units.gridUnit * 15
         Layout.maximumHeight: Kirigami.Units.gridUnit * 15

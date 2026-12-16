@@ -57,10 +57,10 @@ KCM.SimpleKCM {
             Kirigami.FormSeparator {}
 
             Kirigami.FormEntry {
+                title: i18nc("@label:listbox part of a sentence: 'Determine sunrise and sunset times [based on]'", "Determine sunrise and sunset times:")
                 contentItem: QQC2.ComboBox {
                     id: sourceComboBox
                     Layout.minimumWidth: Kirigami.Units.gridUnit * 17
-                    Kirigami.FormData.label: i18nc("@label:listbox part of a sentence: 'Determine sunrise and sunset times [based on]'", "Determine sunrise and sunset times:")
                     currentIndex: kcm.settings.source
                     textRole: "text"
                     valueRole: "value"
@@ -79,9 +79,9 @@ KCM.SimpleKCM {
 
             Kirigami.FormEntry {
                 visible: kcm.settings.source === Private.NightTimeSettings.Times
+                title: i18nc("@label", "Sunrise:")
                 contentItem: TimeField {
                     id: sunriseStartTimeField
-                    Kirigami.FormData.label: i18nc("@label", "Sunrise:")
                     value: kcm.settings.sunriseStart
                     onActivated: (value) => {
                         kcm.settings.sunriseStart = Private.DarkLightScheduleValidator.validate(value, kcm.settings.sunsetStart, kcm.settings.transitionDuration);
@@ -96,9 +96,9 @@ KCM.SimpleKCM {
 
             Kirigami.FormEntry {
                 visible: kcm.settings.source === Private.NightTimeSettings.Times
+                title: i18nc("@label", "Sunset:")
                 contentItem: TimeField {
                     id: sunsetStartTimeField
-                    Kirigami.FormData.label: i18nc("@label", "Sunset:")
                     value: kcm.settings.sunsetStart
                     onActivated: (value) => {
                         kcm.settings.sunsetStart = Private.DarkLightScheduleValidator.validate(value, kcm.settings.sunriseStart, kcm.settings.transitionDuration);
@@ -113,8 +113,8 @@ KCM.SimpleKCM {
 
             Kirigami.FormEntry {
                 visible: kcm.settings.source === Private.NightTimeSettings.Times
+                title: i18nc("@label:spinbox", "Transition duration:")
                 contentItem: QQC2.SpinBox {
-                    Kirigami.FormData.label: i18nc("@label:spinbox", "Transition duration:")
                     from: 60
                     to: 36000
                     stepSize: 300
@@ -163,6 +163,7 @@ KCM.SimpleKCM {
 
                     QQC2.RadioButton {
                         id: manualLocationButton
+                        Layout.fillHeight: true
                         QQC2.ButtonGroup.group: locationGroup
                         text: i18nc("@option:radio", "Use manual location:")
                         checked: !kcm.settings.automaticLocation

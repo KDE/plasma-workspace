@@ -37,6 +37,7 @@ RowLayout {
         from: 0
         to: 59
         wrap: true
+        textFromValue: (value) => value.toString().padStart(2, "0")
         onValueModified: notify();
     }
 
