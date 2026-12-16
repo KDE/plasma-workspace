@@ -45,6 +45,7 @@ ImageBackend::ImageBackend(QObject *parent)
     m_nextSlideAction->setObjectName(slideActionId);
     m_nextSlideAction->setProperty("componentName", QStringLiteral("plasmashell"));
     m_nextSlideAction->setProperty("componentDisplayName", QStringLiteral("plasmashell"));
+    m_nextSlideAction->setEnabled(m_mode == SlideShow);
     KGlobalAccel::self()->setGlobalShortcut(m_nextSlideAction, QKeySequence());
     m_nextSlideAction->setShortcut(KGlobalAccel::self()->globalShortcut(QStringLiteral("plasmashell"), slideActionId).value(0));
     connect(m_nextSlideAction, &QAction::triggered, this, &ImageBackend::nextSlide);
@@ -126,6 +127,7 @@ void ImageBackend::setRenderingMode(RenderingMode mode)
     }
 
     m_mode = mode;
+    m_nextSlideAction->setEnabled(m_mode == SlideShow);
     if (m_ready) {
         if (m_usedInConfig) {
             ensureWallpaperModel();
