@@ -53,6 +53,11 @@ int main(int argc, char **argv)
                                 "color codes are supported. Quote the hex code if there is possibility of shell expansion"),
                            u"accentColor"_s,
                            u"0"_s));
+    QCommandLineOption transientOption(u"transient"_s,
+                                       i18n("The accent color is applied but it is not considered the user changing the setting to a custom accent color"));
+    transientOption.setFlags(QCommandLineOption::HiddenFromHelp); // for use by plasmashell to apply accent color from plasma-wallpaper
+    parser->addOption(transientOption);
+
     parser->process(app);
 
     int exitCode{0};
@@ -144,9 +149,12 @@ int main(int argc, char **argv)
             // animation start event before we potentially trigger client side changes
             QDBusConnection::sessionBus().call(msg);
 
+            const bool transientSetting = parser->isSet(transientOption);
             settings->setAccentColor(QColor(accentColor));
-            settings->setLastUsedCustomAccentColor(QColor(accentColor));
-            settings->setAccentColorFromWallpaper(false);
+            if (!transientSetting) {
+                settings->setLastUsedCustomAccentColor(QColor(accentColor));
+                settings->setAccentColorFromWallpaper(false);
+            }
             applyScheme(path, settings->config(), KConfig::Notify, {accentColor});
             settings->save();
             notifyKcmChange(GlobalChangeType::PaletteChanged);
