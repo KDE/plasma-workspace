@@ -236,15 +236,13 @@ void ContainmentConfigView::onWallpaperChanged(uint /*screenIdx*/)
 
 void ContainmentConfigView::syncWallpaperObjects()
 {
-    auto *wallpaperGraphicsObject = m_containment->property("wallpaperGraphicsObject").value<QObject *>();
-
-    if (!wallpaperGraphicsObject) {
+    QObject *wallpaper = rootContext()->contextProperty(QStringLiteral("wallpaper")).value<QObject *>();
+    if (!wallpaper) {
         return;
     }
-    rootContext()->setContextProperty(QStringLiteral("wallpaper"), wallpaperGraphicsObject);
+    rootContext()->setContextProperty(QStringLiteral("wallpaper"), wallpaper);
 
-    // FIXME: why m_wallpaperGraphicsObject->property("configuration").value<ConfigPropertyMap *>() doesn't work?
-    m_currentWallpaperConfig = static_cast<QQmlPropertyMap *>(wallpaperGraphicsObject->property("configuration").value<QObject *>());
+    m_currentWallpaperConfig = static_cast<QQmlPropertyMap *>(wallpaper->property("configuration").value<QObject *>());
 }
 
 WallpaperConfigModel::WallpaperConfigModel(QObject *parent)
