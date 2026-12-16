@@ -1975,46 +1975,6 @@ void ShellCorona::wallpaperPropertiesChanged(const QString &interfaceName, const
     }
 }
 
-QVariantMap ShellCorona::wallpaper(uint screenNum)
-{
-    if (!m_desktopViewForScreen.contains(screenNum)) {
-        qCWarning(PLASMASHELL) << "wallpaper: unknown screen" << screenNum;
-        return {};
-    }
-
-    auto currentActivity = m_activityController->currentActivity();
-    currentActivity = QUuid::fromString(currentActivity).isNull() ? QString() : currentActivity;
-
-    Plasma::Containment *containment = containmentForScreen(screenNum, currentActivity, QString());
-    if (!containment) {
-        qCWarning(PLASMASHELL) << "wallpaper: containment not found for screen" << screenNum << currentActivity;
-        return {};
-    }
-
-    QVariantMap parameters;
-    // add wallpaperPlugin
-    parameters.insert(QStringLiteral("wallpaperPlugin"), containment->wallpaperPlugin());
-
-    auto *wallpaperGraphicsObject = containment->property("wallpaperGraphicsObject").value<QObject *>();
-    // If the wallpaper plugin is broken, there is no wallpaperGraphicsObject
-    if (!wallpaperGraphicsObject) {
-        return parameters;
-    }
-       auto config = wallpaperGraphicsObject->property("configuration").value<KConfigPropertyMap *>();
-    if (!config) {
-        return parameters;
-    }
-
-    for (const auto items = config->keys(); const QString &itemName : items) {
-        const QVariant value = config->value(itemName);
-        if (value.isValid() && !value.isNull()) {
-            parameters.insert(itemName, value);
-        }
-    }
-
-    return parameters;
-}
-
 void ShellCorona::setWallpaper(const QString &wallpaperPlugin, const QVariantMap &parameters, uint screenNum)
 {
     if (wallpaperPlugin.isEmpty()) {
