@@ -1992,21 +1992,20 @@ void ShellCorona::setWallpaper(const QString &wallpaperPlugin, const QVariantMap
     }
 
     KConfigPropertyMap *config = nullptr;
-    if (wallpaperPlugin != containment->wallpaperPlugin()) {
-        // we have to construct an independent ConfigPropertyMap when we want to configure wallpapers that are not the current one
-        KPackage::Package pkg = KPackage::PackageLoader::self()->loadPackage(QStringLiteral("Plasma/Generic"));
-        pkg.setDefaultPackageRoot(QStringLiteral(PLASMA_RELATIVE_DATA_INSTALL_DIR "/wallpapers"));
-        pkg.setPath(wallpaperPlugin);
-        QFile file(pkg.filePath("config", QStringLiteral("main.xml")));
-        KConfigGroup cfg = containment->config().group(u"Wallpaper"_s).group(wallpaperPlugin);
-        config = new KConfigPropertyMap(new KConfigLoader(cfg, &file, this), this);
-    } else {
-        // update current wallpaper to allow animations
-        auto *wallpaperGraphicsObject = containment->property("wallpaperGraphicsObject").value<QObject *>();
-        // If the wallpaper plugin is broken, there is no wallpaperGraphicsObject
-        if (wallpaperGraphicsObject) {
-            config = wallpaperGraphicsObject->property("configuration").value<KConfigPropertyMap *>();
-        }
+    std::unique_ptr<KConfigLoader> configLoader;
+    std::unique_ptr<KConfigPropertyMap> temporaryConfig;
+
+    // Without a live wallpaper item, load the config map directly from the
+    // containment config so edits are persisted by the wallpaper process.
+    KPackage::Package pkg = KPackage::PackageLoader::self()->loadPackage(QStringLiteral("Plasma/Generic"));
+    pkg.setDefaultPackageRoot(QStringLiteral(PLASMA_RELATIVE_DATA_INSTALL_DIR "/wallpapers"));
+    pkg.setPath(wallpaperPlugin);
+    QFile file(pkg.filePath("config", QStringLiteral("main.xml")));
+    KConfigGroup cfg = containment->config().group(u"Wallpaper"_s).group(wallpaperPlugin);
+    if (pkg.isValid()) {
+        configLoader = std::make_unique<KConfigLoader>(cfg, &file);
+        temporaryConfig = std::make_unique<KConfigPropertyMap>(configLoader.get());
+        config = temporaryConfig.get();
     }
 
     if (config) {
