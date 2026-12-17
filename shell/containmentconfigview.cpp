@@ -9,6 +9,7 @@
 #include "currentcontainmentactionsmodel.h"
 #include "shellcorona.h"
 
+#include <QCollator>
 #include <QDBusConnection>
 #include <QDBusMetaType>
 #include <QDebug>
@@ -26,6 +27,8 @@
 #include <Plasma/ContainmentActions>
 #include <Plasma/Corona>
 #include <Plasma/PluginLoader>
+
+#include <algorithm>
 
 using namespace Qt::StringLiterals;
 
@@ -253,13 +256,27 @@ WallpaperConfigModel::WallpaperConfigModel(QObject *parent)
 void WallpaperConfigModel::repopulate()
 {
     clear();
+
+    QList<KPackage::Package> packages;
     for (const KPluginMetaData &m : KPackage::PackageLoader::self()->listPackages(QStringLiteral("Plasma/Wallpaper"))) {
         KPackage::Package pkg = KPackage::PackageLoader::self()->loadPackage(QStringLiteral("Plasma/Wallpaper"), m.pluginId());
         if (!pkg.isValid()) {
             continue;
         }
-        appendCategory(pkg.metadata().iconName(), pkg.metadata().name(), pkg.fileUrl("ui", QStringLiteral("config.qml")).toString(), m.pluginId());
+        packages << pkg;
     }
+
+    QCollator collator;
+    collator.setCaseSensitivity(Qt::CaseInsensitive);
+    collator.setNumericMode(true);
+    std::sort(packages.begin(), packages.end(), [&collator](const auto &lhs, const auto &rhs) {
+        return collator.compare(lhs.metadata().name(), rhs.metadata().name()) < 0;
+    });
+
+    for (const auto &pkg : std::as_const(packages)) {
+        appendCategory(pkg.metadata().iconName(), pkg.metadata().name(), pkg.fileUrl("ui", QStringLiteral("config.qml")).toString(), pkg.metadata().pluginId());
+    }
+
     Q_EMIT wallpaperPluginsChanged();
 }
 
