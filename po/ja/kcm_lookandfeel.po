@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_lookandfeel\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-10 00:48+0000\n"
+"POT-Creation-Date: 2026-12-17 01:02+0000\n"
 "PO-Revision-Date: 2026-05-10 18:45+0900\n"
 "Last-Translator: Mint <5602mint@gmail.com>\n"
 "Language-Team: Japanese <kde-i18n-doc@kde.org>\n"
@@ -442,12 +442,12 @@ msgctxt ""
 msgid "Apply %1?"
 msgstr "%1 を適用しますか？"
 
-#: ui/StaticLookAndFeel.qml:143
+#: ui/StaticLookAndFeel.qml:148
 #, kde-format
 msgid "Choose what to apply…"
 msgstr "適用先を選択…"
 
-#: ui/StaticLookAndFeel.qml:143
+#: ui/StaticLookAndFeel.qml:148
 #, kde-format
 msgid "Show fewer options…"
 msgstr "表示するオプションを減らす..."

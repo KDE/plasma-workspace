@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmcolors\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 00:59+0000\n"
+"POT-Creation-Date: 2026-12-17 01:02+0000\n"
 "PO-Revision-Date: 2026-03-12 20:44+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -1237,22 +1237,22 @@ msgid ""
 "a color scheme."
 msgstr "%1 என்ற நீங்கள் குறிப்பிட்ட கோப்பு, நிறத்திட்டம் போல் தெரியவில்லை."
 
-#: plasma-apply-colorscheme.cpp:150
+#: plasma-apply-colorscheme.cpp:154
 #, kde-format
 msgid "Successfully applied the accent color %1"
 msgstr "%1 சிறப்பு நிறமாக அமைக்கப்பட்டுள்ளது"
 
-#: plasma-apply-colorscheme.cpp:152
+#: plasma-apply-colorscheme.cpp:156
 #, kde-format
 msgid "Invalid accent color "
 msgstr "செல்லுபடியாகாத சிறப்பு நிறம் "
 
-#: plasma-apply-colorscheme.cpp:157
+#: plasma-apply-colorscheme.cpp:161
 #, kde-format
 msgid "You have the following color schemes on your system:"
 msgstr "உங்கள் கணினியில் பின்வரும் நிறத்திட்டங்கள் உள்ளன:"
 
-#: plasma-apply-colorscheme.cpp:162
+#: plasma-apply-colorscheme.cpp:166
 #, kde-format
 msgid " * %1 (current color scheme)"
 msgstr " * %1 (தற்போதைய நிறத்திட்டம்)"

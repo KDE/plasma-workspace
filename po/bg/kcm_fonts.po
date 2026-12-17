@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kcmfonts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:06+0000\n"
-"PO-Revision-Date: 2026-12-06 14:24+0100\n"
+"PO-Revision-Date: 2026-12-16 21:19+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -123,7 +123,7 @@ msgctxt ""
 "%1 is the the size in points (pt), %2 is the name of a font type. Ex: 10pt "
 "Noto Sans"
 msgid "%1pt %2"
-msgstr ""
+msgstr "%1pt %2"
 
 #: ui/main.qml:39
 #, kde-format

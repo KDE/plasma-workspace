@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-sdk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-10 00:48+0000\n"
+"POT-Creation-Date: 2026-12-17 01:02+0000\n"
 "PO-Revision-Date: 2021-08-20 15:59+0000\n"
 "Last-Translator: Vivek K J <vivekkj2004@gmail.com>\n"
 "Language-Team: SMC <smc.org.in>\n"
@@ -438,12 +438,12 @@ msgctxt ""
 msgid "Apply %1?"
 msgstr ""
 
-#: ui/StaticLookAndFeel.qml:143
+#: ui/StaticLookAndFeel.qml:148
 #, kde-format
 msgid "Choose what to apply…"
 msgstr ""
 
-#: ui/StaticLookAndFeel.qml:143
+#: ui/StaticLookAndFeel.qml:148
 #, kde-format
 msgid "Show fewer options…"
 msgstr ""

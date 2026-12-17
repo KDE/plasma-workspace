@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: trunk-kf 5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 21:15+0000\n"
+"POT-Creation-Date: 2026-12-16 21:49+0000\n"
 "PO-Revision-Date: 2026-12-13 01:46+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -536,13 +536,13 @@ msgstr ""
 "Spustelėkite laikrodžio piktogramą, kad atvertumėte datos ir laiko "
 "nuostatas, ir nustatytumėte laiko juostą."
 
-#: Tooltip.qml:151
+#: Tooltip.qml:153
 #, kde-format
 msgctxt "@label %1 is a city or time zone name"
 msgid "%1:"
 msgstr "%1:"
 
-#: Tooltip.qml:178
+#: Tooltip.qml:185
 #, kde-format
 msgctxt "@info:tooltip %1 is the name of a calendar application"
 msgid "Middle-click to open %1"

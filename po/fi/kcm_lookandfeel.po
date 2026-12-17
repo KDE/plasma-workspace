@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-10 00:48+0000\n"
+"POT-Creation-Date: 2026-12-17 01:02+0000\n"
 "PO-Revision-Date: 2026-08-24 19:33+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -443,12 +443,12 @@ msgctxt ""
 msgid "Apply %1?"
 msgstr "Otetaanko %1 käyttöön?"
 
-#: ui/StaticLookAndFeel.qml:143
+#: ui/StaticLookAndFeel.qml:148
 #, kde-format
 msgid "Choose what to apply…"
 msgstr "Valitse, mitä otetaan käyttöön…"
 
-#: ui/StaticLookAndFeel.qml:143
+#: ui/StaticLookAndFeel.qml:148
 #, kde-format
 msgid "Show fewer options…"
 msgstr "Näytä vähemmän valintoja…"

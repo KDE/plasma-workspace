@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-10 00:48+0000\n"
+"POT-Creation-Date: 2026-12-17 01:02+0000\n"
 "PO-Revision-Date: 2024-12-24 20:39+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -441,12 +441,12 @@ msgctxt ""
 msgid "Apply %1?"
 msgstr "%1 प्रयोजयन्तु?"
 
-#: ui/StaticLookAndFeel.qml:143
+#: ui/StaticLookAndFeel.qml:148
 #, kde-format
 msgid "Choose what to apply…"
 msgstr "किं प्रयोक्तव्यम् इति चिनोतु..."
 
-#: ui/StaticLookAndFeel.qml:143
+#: ui/StaticLookAndFeel.qml:148
 #, kde-format
 msgid "Show fewer options…"
 msgstr "न्यूनानि विकल्पानि दर्शयतु..."

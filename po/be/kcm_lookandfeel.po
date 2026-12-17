@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fc57ad16a28d02dea100ceb1c60de14e\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-10 00:48+0000\n"
+"POT-Creation-Date: 2026-12-17 01:02+0000\n"
 "PO-Revision-Date: 2024-11-04 22:01\n"
 "Last-Translator: Zmicier <zmicerturok@gmail.com>\n"
 "Language-Team: Belarusian\n"
@@ -449,12 +449,12 @@ msgctxt ""
 msgid "Apply %1?"
 msgstr "Ужыць %1?"
 
-#: ui/StaticLookAndFeel.qml:143
+#: ui/StaticLookAndFeel.qml:148
 #, kde-format
 msgid "Choose what to apply…"
 msgstr "Абраць, што ўжываць…"
 
-#: ui/StaticLookAndFeel.qml:143
+#: ui/StaticLookAndFeel.qml:148
 #, kde-format
 msgid "Show fewer options…"
 msgstr "Паказаць менш параметраў…"

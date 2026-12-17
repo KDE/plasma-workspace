@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:06+0000\n"
-"PO-Revision-Date: 2026-12-03 09:04-0300\n"
+"PO-Revision-Date: 2026-12-16 07:38-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -26,7 +26,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -68,17 +68,18 @@ msgid "Session is exiting"
 msgstr "A sessão está sendo encerrada"
 
 #: logout.cpp:368
-#, fuzzy, kde-format
-#| msgid "Session Management"
+#, kde-format
 msgctxt "@title:notification"
 msgid "Session Saved"
-msgstr "Gerenciamento de sessão"
+msgstr "Sessão salva"
 
 #: logout.cpp:369
 #, kde-format
 msgctxt "@info:status"
 msgid "The applications that are open now will be restored on the next login."
 msgstr ""
+"Os aplicativos que estão abertos no momento serão restaurados no próximo "
+"login."
 
 #: main.cpp:69 main.cpp:77
 #, kde-format

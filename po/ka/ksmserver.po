@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:06+0000\n"
-"PO-Revision-Date: 2026-12-03 05:37+0100\n"
+"PO-Revision-Date: 2026-12-16 08:13+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -58,17 +58,16 @@ msgid "Session is exiting"
 msgstr "სესია სრულდება"
 
 #: logout.cpp:368
-#, fuzzy, kde-format
-#| msgid "Session Management"
+#, kde-format
 msgctxt "@title:notification"
 msgid "Session Saved"
-msgstr "სესიების მართვა"
+msgstr "სესია შენახულია"
 
 #: logout.cpp:369
 #, kde-format
 msgctxt "@info:status"
 msgid "The applications that are open now will be restored on the next login."
-msgstr ""
+msgstr "აპლიკაციები, რომლებიც ახლა ღიაა, აღდგება სისტემაში შემდეგი შესვლისას."
 
 #: main.cpp:69 main.cpp:77
 #, kde-format

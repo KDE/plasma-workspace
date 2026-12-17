@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:06+0000\n"
-"PO-Revision-Date: 2026-12-03 09:34+0200\n"
+"PO-Revision-Date: 2026-12-16 10:25+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -64,17 +64,18 @@ msgid "Session is exiting"
 msgstr "Сеанс завершується"
 
 #: logout.cpp:368
-#, fuzzy, kde-format
-#| msgid "Session Management"
+#, kde-format
 msgctxt "@title:notification"
 msgid "Session Saved"
-msgstr "Керування сеансами"
+msgstr "Сеанс збережено"
 
 #: logout.cpp:369
 #, kde-format
 msgctxt "@info:status"
 msgid "The applications that are open now will be restored on the next login."
 msgstr ""
+"Вікна програм, які зараз відкрито, буде відновлено після наступного входу до "
+"системи."
 
 #: main.cpp:69 main.cpp:77
 #, kde-format

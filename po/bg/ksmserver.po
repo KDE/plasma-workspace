@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:06+0000\n"
-"PO-Revision-Date: 2026-12-06 14:44+0100\n"
+"PO-Revision-Date: 2026-12-16 21:20+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -62,13 +62,14 @@ msgstr "Сесията се затваря"
 #, kde-format
 msgctxt "@title:notification"
 msgid "Session Saved"
-msgstr ""
+msgstr "Сесията е запазена"
 
 #: logout.cpp:369
 #, kde-format
 msgctxt "@info:status"
 msgid "The applications that are open now will be restored on the next login."
 msgstr ""
+"Отворените в момента приложения ще бъдат възстановени при следващото влизане."
 
 #: main.cpp:69 main.cpp:77
 #, kde-format
