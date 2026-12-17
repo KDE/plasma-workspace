@@ -12,6 +12,8 @@
 #include <QDBusPendingCall>
 #include <QDBusPendingReply>
 #include <QIcon>
+#include <QJsonArray>
+#include <QJsonDocument>
 #include <QList>
 #include <QMenu>
 #include <QScopedPointer>
@@ -72,15 +74,17 @@ QList<QAction *> WallpaperFileItemAction::actions(const KFileItemListProperties 
 
 void WallpaperFileItemAction::setAsDesktopBackground(const QString &file)
 {
-    auto script = QStringLiteral(
-                      "const allDesktops = desktopsForActivity(currentActivity());"
-                      " for (i=0; i<allDesktops.length; i++) {"
-                      "    d = allDesktops[i];"
-                      "    d.wallpaperPlugin = \"org.kde.image\";"
-                      "    d.currentConfigGroup = Array(\"Wallpaper\", \"org.kde.image\", \"General\");"
-                      "    d.writeConfig(\"Image\", \"%1\")"
-                      "}")
-                      .arg(file);
+    // JSON serialization escapes things properly, and it's JS so we decode from it
+    const QString pathBlob = QString::fromUtf8(QJsonDocument(QJsonArray{file}).toJson(QJsonDocument::Compact));
+    const auto script = QStringLiteral(
+                            "const allDesktops = desktopsForActivity(currentActivity());"
+                            " for (i=0; i<allDesktops.length; i++) {"
+                            "    d = allDesktops[i];"
+                            "    d.wallpaperPlugin = \"org.kde.image\";"
+                            "    d.currentConfigGroup = Array(\"Wallpaper\", \"org.kde.image\", \"General\");"
+                            "    d.writeConfig(\"Image\", %1[0])"
+                            "}")
+                            .arg(pathBlob);
 
     auto message = QDBusMessage::createMethodCall(u"org.kde.plasmashell"_s, u"/PlasmaShell"_s, u"org.kde.PlasmaShell"_s, u"evaluateScript"_s);
     message.setArguments(QVariantList() << QVariant(script));
