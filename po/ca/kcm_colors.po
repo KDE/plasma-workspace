@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 03:05+0000\n"
+"POT-Creation-Date: 2026-12-17 03:03+0000\n"
 "PO-Revision-Date: 2026-03-07 19:24+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -1241,22 +1241,22 @@ msgstr ""
 "El fitxer que esteu intentant definir com a esquema, %1, no s'ha pogut "
 "identificar com a esquema de color."
 
-#: plasma-apply-colorscheme.cpp:150
+#: plasma-apply-colorscheme.cpp:154
 #, kde-format
 msgid "Successfully applied the accent color %1"
 msgstr "S'ha aplicat correctament l'accent de color %1"
 
-#: plasma-apply-colorscheme.cpp:152
+#: plasma-apply-colorscheme.cpp:156
 #, kde-format
 msgid "Invalid accent color "
 msgstr "Color d'accent no vàlid"
 
-#: plasma-apply-colorscheme.cpp:157
+#: plasma-apply-colorscheme.cpp:161
 #, kde-format
 msgid "You have the following color schemes on your system:"
 msgstr "En el sistema hi ha els següents esquemes de color:"
 
-#: plasma-apply-colorscheme.cpp:162
+#: plasma-apply-colorscheme.cpp:166
 #, kde-format
 msgid " * %1 (current color scheme)"
 msgstr " * %1 (esquema de color actual)"

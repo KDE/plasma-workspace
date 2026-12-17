@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmcolors\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 03:05+0000\n"
+"POT-Creation-Date: 2026-12-17 03:03+0000\n"
 "PO-Revision-Date: 2026-10-02 15:10+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -1254,22 +1254,22 @@ msgstr ""
 "Fajl %1, koji ste pokušali da postavite kao šemu, ne mogu da prepoznam kao "
 "šemu boja."
 
-#: plasma-apply-colorscheme.cpp:150
+#: plasma-apply-colorscheme.cpp:154
 #, kde-format
 msgid "Successfully applied the accent color %1"
 msgstr "Akcentna boja %1 uspješno primijenjena"
 
-#: plasma-apply-colorscheme.cpp:152
+#: plasma-apply-colorscheme.cpp:156
 #, kde-format
 msgid "Invalid accent color "
 msgstr "Loša akcentna boja "
 
-#: plasma-apply-colorscheme.cpp:157
+#: plasma-apply-colorscheme.cpp:161
 #, kde-format
 msgid "You have the following color schemes on your system:"
 msgstr "Na sistemu imate sljedeće šeme boja:"
 
-#: plasma-apply-colorscheme.cpp:162
+#: plasma-apply-colorscheme.cpp:166
 #, kde-format
 msgid " * %1 (current color scheme)"
 msgstr " * %1 (tekuća šema boja)"

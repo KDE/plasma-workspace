@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 20:12+0000\n"
+"POT-Creation-Date: 2026-12-16 21:50+0000\n"
 "PO-Revision-Date: 2025-06-02 12:18+0400\n"
 "Last-Translator: linux <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -485,13 +485,13 @@ msgstr ""
 "Tarix və vaxt ayarlarını açmaq və saat qurşağını təyin etmək üçün saat "
 "nişanına vurun."
 
-#: Tooltip.qml:151
+#: Tooltip.qml:153
 #, kde-format
 msgctxt "@label %1 is a city or time zone name"
 msgid "%1:"
 msgstr "%1:"
 
-#: Tooltip.qml:178
+#: Tooltip.qml:185
 #, kde-format
 msgctxt "@info:tooltip %1 is the name of a calendar application"
 msgid "Middle-click to open %1"

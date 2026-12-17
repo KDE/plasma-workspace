@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KDE 4.1\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 03:05+0000\n"
+"POT-Creation-Date: 2026-12-17 03:03+0000\n"
 "PO-Revision-Date: 2026-06-04 22:19+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -1228,22 +1228,22 @@ msgid ""
 msgstr ""
 "A színsémaként használni kívánt fájl (%1) nem azonosítható színsémaként."
 
-#: plasma-apply-colorscheme.cpp:150
+#: plasma-apply-colorscheme.cpp:154
 #, kde-format
 msgid "Successfully applied the accent color %1"
 msgstr "%1 kiemelőszín sikeresen alkalmazva"
 
-#: plasma-apply-colorscheme.cpp:152
+#: plasma-apply-colorscheme.cpp:156
 #, kde-format
 msgid "Invalid accent color "
 msgstr "Érvénytelen kiemelőszín "
 
-#: plasma-apply-colorscheme.cpp:157
+#: plasma-apply-colorscheme.cpp:161
 #, kde-format
 msgid "You have the following color schemes on your system:"
 msgstr "Az alábbi színsémák találhatók meg a rendszeren:"
 
-#: plasma-apply-colorscheme.cpp:162
+#: plasma-apply-colorscheme.cpp:166
 #, kde-format
 msgid " * %1 (current color scheme)"
 msgstr " * %1 (jelenlegi színséma)"

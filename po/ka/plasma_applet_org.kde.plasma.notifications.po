@@ -188,7 +188,7 @@ msgstr "შეჩერება"
 #, kde-format
 msgctxt "Cancel running job"
 msgid "Cancel"
-msgstr "_გაუქმება"
+msgstr "გაუქმება"
 
 #: components/JobItem.qml:125 components/ThumbnailStrip.qml:154
 #, kde-format

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 20:12+0000\n"
+"POT-Creation-Date: 2026-12-16 21:50+0000\n"
 "PO-Revision-Date: 2026-04-14 09:34+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -489,13 +489,13 @@ msgstr ""
 "Feu clic aquí a la icona per a obrir la configuració de la data i hora i "
 "establir el fus horari."
 
-#: Tooltip.qml:151
+#: Tooltip.qml:153
 #, kde-format
 msgctxt "@label %1 is a city or time zone name"
 msgid "%1:"
 msgstr "%1:"
 
-#: Tooltip.qml:178
+#: Tooltip.qml:185
 #, kde-format
 msgctxt "@info:tooltip %1 is the name of a calendar application"
 msgid "Middle-click to open %1"

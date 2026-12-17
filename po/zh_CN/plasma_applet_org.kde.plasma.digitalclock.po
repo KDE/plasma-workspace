@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 20:12+0000\n"
+"POT-Creation-Date: 2026-12-16 21:50+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -476,13 +476,13 @@ msgctxt ""
 msgid "Click the clock icon to open Date & Time settings and set a time zone."
 msgstr "点击时钟图标打开日期和时间对话框并设置时区。"
 
-#: Tooltip.qml:151
+#: Tooltip.qml:153
 #, kde-format
 msgctxt "@label %1 is a city or time zone name"
 msgid "%1:"
 msgstr "%1："
 
-#: Tooltip.qml:178
+#: Tooltip.qml:185
 #, kde-format
 msgctxt "@info:tooltip %1 is the name of a calendar application"
 msgid "Middle-click to open %1"
