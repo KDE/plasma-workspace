@@ -47,6 +47,14 @@
       <label>Sets the font to italic.</label>
       <default>false</default>
     </entry>
+    <entry name="underlineText" type="Bool">
+      <label>Sets the font to underlined.</label>
+      <default>false</default>
+    </entry>
+    <entry name="strikeoutText" type="Bool">
+      <label>Sets the font to struck out.</label>
+      <default>false</default>
+    </entry>
     <entry name="fontWeight" type="Int">
       <label>Sets font weight.</label>
       <default>50</default>

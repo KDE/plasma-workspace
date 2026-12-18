@@ -30,6 +30,8 @@ KCMUtils.SimpleKCM {
     property alias cfg_fontFamily: fontDialog.fontChosen.family
     property alias cfg_boldText: fontDialog.fontChosen.bold
     property alias cfg_italicText: fontDialog.fontChosen.italic
+    property alias cfg_underlineText: fontDialog.fontChosen.underline
+    property alias cfg_strikeoutText: fontDialog.fontChosen.strikeout
     property alias cfg_fontWeight: fontDialog.fontChosen.weight
     property alias cfg_fontStyleName: fontDialog.fontChosen.styleName
     property alias cfg_fontSize: fontDialog.fontChosen.pointSize
