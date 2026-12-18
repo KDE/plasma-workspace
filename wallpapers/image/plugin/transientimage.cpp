@@ -335,13 +335,6 @@ void TransientImage::refresh()
     }
 }
 
-void TransientImage::forceRefresh()
-{
-    m_options.reset();
-
-    refresh();
-}
-
 TransientImageOptions TransientImage::requestedOptions() const
 {
     return TransientImageOptions{
@@ -404,6 +397,11 @@ void TransientImage::clear()
     update();
 }
 
+void TransientImage::invalidateOptions()
+{
+    m_options.reset();
+}
+
 void TransientImage::apply(const QImage &image, const TransientImageOptions &options)
 {
     m_image = image;
@@ -424,7 +422,8 @@ void TransientImage::follow(QQuickWindow *window)
 
     if (m_window) {
         m_window->removeEventFilter(this);
-        disconnect(m_window, &QQuickWindow::sceneGraphInitialized, this, &TransientImage::forceRefresh);
+        disconnect(m_window, &QQuickWindow::sceneGraphInitialized, this, &TransientImage::refresh);
+        disconnect(m_window, &QQuickWindow::sceneGraphInvalidated, this, &TransientImage::invalidateOptions);
     }
 
     m_window = window;
@@ -432,7 +431,8 @@ void TransientImage::follow(QQuickWindow *window)
 
     if (m_window) {
         m_window->installEventFilter(this);
-        connect(m_window, &QQuickWindow::sceneGraphInitialized, this, &TransientImage::forceRefresh);
+        connect(m_window, &QQuickWindow::sceneGraphInitialized, this, &TransientImage::refresh);
+        connect(m_window, &QQuickWindow::sceneGraphInitialized, this, &TransientImage::invalidateOptions);
     }
 }
 
