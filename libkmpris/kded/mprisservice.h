@@ -8,6 +8,7 @@
 
 #include <QBindable>
 
+#include <KConfigWatcher>
 #include <KDEDModule>
 
 class PlayerContainer;
@@ -41,8 +42,10 @@ private Q_SLOTS:
 
 private:
     void enableGlobalShortcuts();
+    double volumeStep() const;
 
     std::shared_ptr<Multiplexer> m_multiplexer;
     Q_OBJECT_BINDABLE_PROPERTY_WITH_ARGS(MprisService, PlayerContainer *, m_activePlayer, nullptr)
     KActionCollection *const m_actionCollection;
+    KConfigWatcher::Ptr m_audioConfigWatcher;
 };

@@ -8,6 +8,7 @@
 #include "mprisservice.h"
 
 #include <KActionCollection>
+#include <KConfigGroup>
 #include <KGlobalAccel>
 #include <KLocalizedString>
 #include <KPluginFactory>
@@ -21,6 +22,7 @@ MprisService::MprisService(QObject *parent, const QList<QVariant> &)
     : KDEDModule(parent)
     , m_multiplexer(Multiplexer::self())
     , m_actionCollection(new KActionCollection(this, QStringLiteral("mediacontrol")))
+    , m_audioConfigWatcher(KConfigWatcher::create(KSharedConfig::openConfig(QStringLiteral("plasmaparc"))))
 {
     m_activePlayer.setBinding([this] {
         return m_multiplexer->activePlayer().value();
@@ -112,17 +114,22 @@ void MprisService::onPlay()
     }
 }
 
+double MprisService::volumeStep() const
+{
+    return m_audioConfigWatcher->config()->group(QStringLiteral("General")).readEntry(QStringLiteral("VolumeStep"), 5) / 100.0;
+}
+
 void MprisService::onVolumeUp()
 {
     if (m_activePlayer && m_activePlayer->canControl()) {
-        m_activePlayer->changeVolume(0.05, true);
+        m_activePlayer->changeVolume(volumeStep(), true);
     }
 }
 
 void MprisService::onVolumeDown()
 {
     if (m_activePlayer && m_activePlayer->canControl()) {
-        m_activePlayer->changeVolume(-0.05, true);
+        m_activePlayer->changeVolume(-volumeStep(), true);
     }
 }
 
