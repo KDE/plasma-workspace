@@ -25,8 +25,6 @@ qt6_add_shaders(components LNFSHADERS
     PREFIX "/qt/qml/org/kde/breeze/components/shaders/"
     FILES
         components/UserDelegate.frag
-        components/WallpaperFader.frag
     OUTPUTS
         UserDelegate.frag.qsb
-        WallpaperFader.frag.qsb
 )
