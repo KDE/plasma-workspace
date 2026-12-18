@@ -7,13 +7,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmcolors\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:02+0000\n"
-"PO-Revision-Date: 2026-08-14 22:38+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -83,14 +84,14 @@ msgid ""
 "The last used custom accent color before user switched to wallpaper "
 "generated color or default color"
 msgstr ""
-"Pēdējā izmantotā akcenta krāsa pirms lietotājs pārslēdzās uz ekrāntapetes "
-"ģenerētu krāsu vai noklusējuma krāsu"
+"Pēdējā izmantotā pielāgotā akcenta krāsa, pirms lietotājs pārslēdzās uz no "
+"fona attēla ģenerētu krāsu vai noklusējuma krāsu"
 
 #. i18n: ectx: label, entry (accentColorFromWallpaper), group (General)
 #: colorssettings.kcfg:21
 #, kde-format
 msgid "Whether accent color from wallpaper should be applied"
-msgstr "Vai ir jāpielieto akcenta krāsa no darbvirsmas tapetes"
+msgstr "Vai jāpiemēro akcenta krāsa no fona attēla"
 
 #: editor/kcolorschemeeditor.cpp:23
 #, kde-format
@@ -200,7 +201,7 @@ msgstr "Iezīmētais teksts"
 #: editor/preview.ui:138
 #, kde-format
 msgid "Selection Link Text against Selection Normal Background"
-msgstr "Iezīmēts saites teksts uz iezīmēta normāla fona"
+msgstr "Iezīmēts saites teksts uz iezīmēta parasta fona"
 
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
@@ -216,7 +217,7 @@ msgstr "saite"
 #: editor/preview.ui:153
 #, kde-format
 msgid "Selection Visited Text against Selection Normal Background"
-msgstr "Iezīmēts apmeklēts teksts uz iezīmēta normāla fona"
+msgstr "Iezīmēts apmeklēts teksts uz iezīmēta parasta fona"
 
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
@@ -232,7 +233,7 @@ msgstr "apmeklēta"
 #: editor/preview.ui:163
 #, kde-format
 msgid "Selection Active Text against Selection Normal Background"
-msgstr "Iezīmēts aktīvs teksts uz iezīmēta normāla fona"
+msgstr "Iezīmēts aktīvs teksts uz iezīmēta parasta fona"
 
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
@@ -248,7 +249,7 @@ msgstr "a"
 #: editor/preview.ui:173
 #, kde-format
 msgid "Selection Inactive Text against Selection Normal Background"
-msgstr "Iezīmēts neaktīvs teksts uz iezīmēta normāla fona"
+msgstr "Iezīmēts neaktīvs teksts uz iezīmēta parasta fona"
 
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
@@ -264,7 +265,7 @@ msgstr "n"
 #: editor/preview.ui:183
 #, kde-format
 msgid "Selection Negative Text against Selection Normal Background"
-msgstr "Iezīmēts negatīvs teksts uz iezīmēta normāla fona"
+msgstr "Iezīmēts negatīvs teksts uz iezīmēta parasta fona"
 
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
@@ -280,7 +281,7 @@ msgstr "!"
 #: editor/preview.ui:193
 #, kde-format
 msgid "Selection Neutral Text against Selection Normal Background"
-msgstr "Iezīmēts neitrāls teksts uz iezīmēta normāla fona"
+msgstr "Iezīmēts neitrāls teksts uz iezīmēta parasta fona"
 
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
@@ -296,7 +297,7 @@ msgstr "="
 #: editor/preview.ui:203
 #, kde-format
 msgid "Selection Positive Text against Selection Normal Background"
-msgstr "Iezīmēts pozitīvs teksts uz iezīmēta normāla fona"
+msgstr "Iezīmēts pozitīvs teksts uz iezīmēta parasta fona"
 
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
@@ -312,7 +313,7 @@ msgstr "+"
 #: editor/preview.ui:247
 #, kde-format
 msgid "View Normal Text against View Normal Background"
-msgstr "Normāls teksts uz normāla fona"
+msgstr "Parasts teksts uz parasta fona"
 
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
 #. i18n: ectx: property (text), widget (QLabel, labelView0)
@@ -320,7 +321,7 @@ msgstr "Normāls teksts uz normāla fona"
 #, kde-format
 msgctxt "color-kcm-preview"
 msgid "Normal text"
-msgstr "Normāls teksts"
+msgstr "Parasts teksts"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, labelView3)
 #: editor/preview.ui:262
@@ -332,37 +333,37 @@ msgstr "Saites teksts uz parasta fona"
 #: editor/preview.ui:277
 #, kde-format
 msgid "View Visited Text against View Normal Background"
-msgstr "Apmeklēta saite uz normāla fona"
+msgstr "Apmeklēta saite uz parasta fona"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, labelView2)
 #: editor/preview.ui:287
 #, kde-format
 msgid "View Active Text against View Normal Background"
-msgstr "Aktīvs teksts uz normāla fona"
+msgstr "Aktīvs teksts uz parasta fona"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, labelView1)
 #: editor/preview.ui:297
 #, kde-format
 msgid "View Inactive Text against View Normal Background"
-msgstr "Neaktīvs teksts uz normāla fona"
+msgstr "Neaktīvs teksts uz parasta fona"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, labelView5)
 #: editor/preview.ui:307
 #, kde-format
 msgid "View Negative Text against View Normal Background"
-msgstr "Negatīvs teksts uz normāla fona"
+msgstr "Negatīvs teksts uz parasta fona"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, labelView6)
 #: editor/preview.ui:317
 #, kde-format
 msgid "View Neutral Text against View Normal Background"
-msgstr "Neitrāls teksts uz normāla fona"
+msgstr "Neitrāls teksts uz parasta fona"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, labelView7)
 #: editor/preview.ui:327
 #, kde-format
 msgid "View Positive Text against View Normal Background"
-msgstr "Pozitīvs teksts uz normāla fona"
+msgstr "Pozitīvs teksts uz parasta fona"
 
 #: editor/scmeditorcolors.cpp:64 editor/scmeditorcolors.cpp:85
 #, kde-format
@@ -382,7 +383,7 @@ msgstr "Alternatīvs fons"
 #: editor/scmeditorcolors.cpp:110
 #, kde-format
 msgid "Normal Text"
-msgstr "Normāls teksts"
+msgstr "Parasts teksts"
 
 #. i18n: ectx: property (text), item, widget (QTableWidget, commonColorTable)
 #: editor/scmeditorcolors.cpp:111 editor/scmeditorcolors.ui:303
@@ -849,7 +850,7 @@ msgstr "Kontrasta apjoms izslēgtiem elementiem"
 #: editor/scmeditoroptions.ui:17
 #, kde-format
 msgid "Apply &effects to inactive windows"
-msgstr "&Pielietot efektus neaktīviem logiem"
+msgstr "&Lietot efektus neaktīviem logiem"
 
 #. i18n: ectx: property (text), widget (QCheckBox, inactiveSelectionEffect)
 #: editor/scmeditoroptions.ui:24
@@ -920,7 +921,7 @@ msgstr "Kontrasts"
 #: editor/setpreview.ui:35 editor/setpreview.ui:189
 #, kde-format
 msgid "Normal Text on Normal Background"
-msgstr "Normāls teksts uz normāla fona"
+msgstr "Parasts teksts uz parasta fona"
 
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
@@ -930,13 +931,13 @@ msgstr "Normāls teksts uz normāla fona"
 #, kde-format
 msgctxt "color-kcm-set-preview"
 msgid "normal"
-msgstr "normāls"
+msgstr "parasts"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, labelFore3)
 #: editor/setpreview.ui:56
 #, kde-format
 msgid "Link Text on Normal Background"
-msgstr "Saites teksts uz normāla fona"
+msgstr "Saites teksts uz parasta fona"
 
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
@@ -952,7 +953,7 @@ msgstr "saite"
 #: editor/setpreview.ui:77
 #, kde-format
 msgid "Visited Text on Normal Background"
-msgstr "Apmeklēts teksts uz normāla fona"
+msgstr "Apmeklēts teksts uz parasta fona"
 
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
@@ -968,7 +969,7 @@ msgstr "apmeklēts"
 #: editor/setpreview.ui:90
 #, kde-format
 msgid "Active Text on Normal Background"
-msgstr "Aktīvs teksts uz normāla fona"
+msgstr "Aktīvs teksts uz parasta fona"
 
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
@@ -984,7 +985,7 @@ msgstr "aktīvs"
 #: editor/setpreview.ui:109
 #, kde-format
 msgid "Inactive Text on Normal Background"
-msgstr "Neaktīvs teksts uz normāla fona"
+msgstr "Neaktīvs teksts uz parasta fona"
 
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
 #. i18n: ectx: property (text), widget (QLabel, labelFore1)
@@ -998,7 +999,7 @@ msgstr "neaktīvs"
 #: editor/setpreview.ui:125
 #, kde-format
 msgid "Negative Text on Normal Background"
-msgstr "Negatīvs teksts uz normāla fona"
+msgstr "Negatīvs teksts uz parasta fona"
 
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
@@ -1014,7 +1015,7 @@ msgstr "negatīvs"
 #: editor/setpreview.ui:141
 #, kde-format
 msgid "Neutral Text on Normal Background"
-msgstr "Neitrāls teksts uz normāla fona"
+msgstr "Neitrāls teksts uz parasta fona"
 
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
@@ -1030,7 +1031,7 @@ msgstr "neitrāls"
 #: editor/setpreview.ui:157
 #, kde-format
 msgid "Positive Text on Normal Background"
-msgstr "Pozitīvs teksts uz normāla fona"
+msgstr "Pozitīvs teksts uz parasta fona"
 
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
@@ -1046,7 +1047,7 @@ msgstr "pozitīvs"
 #: editor/setpreview.ui:170
 #, kde-format
 msgid "Hover on Normal Background"
-msgstr "Teksts zem kursora uz normāla fona"
+msgstr "Teksts zem kursora uz parasta fona"
 
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
 #. i18n: ectx: property (text), widget (QLabel, labelFore8)
@@ -1146,7 +1147,7 @@ msgstr ""
 #: editor/setpreview.ui:333
 #, kde-format
 msgid "Focus on Normal Background"
-msgstr "Fokuss uz normāla fona"
+msgstr "Fokuss uz parasta fona"
 
 #. i18n: see kdebase/workspace/kcontrol/colors/README.i18n
 #. i18n: ectx: property (text), widget (QLabel, labelFore9)
@@ -1259,7 +1260,7 @@ msgstr "Akcenta krāsa no krāsu shēmas"
 #, kde-format
 msgctxt "@item:inlistbox Accent color from wallpaper"
 msgid "Accent color from wallpaper"
-msgstr "Akcenta krāsa no darbvirsmas tapetes"
+msgstr "Akcenta krāsa no fona attēla"
 
 #: ui/AccentColorUI.qml:29
 #, kde-format
@@ -1331,7 +1332,7 @@ msgstr "apmeklēta"
 #: ui/main.qml:274
 #, kde-format
 msgid "Normal text"
-msgstr "Normāls teksts"
+msgstr "Parasts teksts"
 
 #: ui/main.qml:288
 #, kde-format

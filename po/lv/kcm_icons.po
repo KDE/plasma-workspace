@@ -5,13 +5,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2007, 2008, 2013.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmicons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-06-13 00:46+0000\n"
-"PO-Revision-Date: 2026-08-14 23:01+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -59,12 +60,12 @@ msgstr "Motīvs ir veiksmīgi ieinstalēts."
 #: main.cpp:227
 #, kde-format
 msgid "Installing icon themes…"
-msgstr "Instalē ikonu motīvus..."
+msgstr "Instalē ikonu motīvus…"
 
 #: main.cpp:239
 #, kde-format
 msgid "Installing %1 theme…"
-msgstr "Instalē motīvu „%1“..."
+msgstr "Instalē motīvu „%1“…"
 
 #: ui/main.qml:67
 #, kde-format
@@ -74,7 +75,7 @@ msgstr "Instalēt no datnes…"
 #: ui/main.qml:72
 #, kde-format
 msgid "Get New…"
-msgstr "Iegūt jaunus..."
+msgstr "Iegūt jaunus…"
 
 #: ui/main.qml:189
 #, kde-format

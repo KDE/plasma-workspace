@@ -6,13 +6,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008, 2009.
 # Maris Nartiss <maris.kde@gmail.com>, 2009, 2024.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma_wallpaper_image\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:03+0000\n"
-"PO-Revision-Date: 2026-08-15 22:30+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -42,7 +43,7 @@ msgstr "Atvērt attēlu"
 #, kde-format
 msgctxt "@title:window"
 msgid "Directory with the wallpaper to show slides from"
-msgstr "Mape ar tapetēm slīdrādei"
+msgstr "Mape ar fona attēliem slīdrādei"
 
 #: imagepackage/contents/ui/config.qml:156
 #, kde-format
@@ -79,7 +80,7 @@ msgstr "Centrēts"
 msgctxt ""
 "@label:listbox part of a sentence: 'Switch dynamic wallpapers [based on]'"
 msgid "Switch dynamic wallpapers:"
-msgstr "Pārslēgt dinamiskās tapetes:"
+msgstr "Pārslēgt dinamiskos fona attēlus:"
 
 #: imagepackage/contents/ui/config.qml:207
 #, kde-format
@@ -134,7 +135,7 @@ msgstr "Izvēlieties fona krāsu"
 #: imagepackage/contents/ui/main.qml:37
 #, kde-format
 msgid "Open Wallpaper Image"
-msgstr "Atvērt tapetes attēlu"
+msgstr "Atvērt fona attēlu"
 
 #: imagepackage/contents/ui/ThumbnailsComponent.qml:88
 #, kde-format
@@ -151,7 +152,7 @@ msgstr "Pievienot…"
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Wallpaper Image…"
-msgstr "Pievienot tapetes attēlu…"
+msgstr "Pievienot fona attēlu…"
 
 #: imagepackage/contents/ui/ThumbnailsComponent.qml:99
 #, kde-format
@@ -163,7 +164,7 @@ msgstr "Iegūt jaunas…"
 #, kde-format
 msgctxt "@action:button"
 msgid "Get New Wallpaper Images…"
-msgstr "Iegūt jaunas tapetes…"
+msgstr "Iegūt jaunus fona attēlus…"
 
 #: imagepackage/contents/ui/ThumbnailsComponent.qml:107
 #, kde-format
@@ -197,18 +198,18 @@ msgstr "Atvērt saturošo mapi"
 #: imagepackage/contents/ui/WallpaperDelegate.qml:39
 #, kde-format
 msgid "Restore wallpaper"
-msgstr "Atjaunot tapeti"
+msgstr "Atjaunot fona attēlu"
 
 #: imagepackage/contents/ui/WallpaperDelegate.qml:44
 #, kde-format
 msgid "Remove Wallpaper"
-msgstr "Noņemt tapeti"
+msgstr "Noņemt fona attēlu"
 
 #: plasma-apply-wallpaperimage.cpp:28
 #, kde-format
 msgid ""
 "This tool allows you to set an image as the wallpaper for the Plasma session."
-msgstr "Šis rīks ļauj „Plasma“ sesijai kā tapeti iestatīt attēlu."
+msgstr "Šis rīks ļauj „Plasma“ sesijai kā fona attēlu iestatīt attēlu."
 
 #: plasma-apply-wallpaperimage.cpp:30
 #, kde-format
@@ -216,8 +217,8 @@ msgid ""
 "An image file or an installed wallpaper kpackage that you wish to set as the "
 "wallpaper for your Plasma session"
 msgstr ""
-"Attēla datne vai instalēta „kpackage“ tapete, ko vēlaties iestatīt kā šīs "
-"„Plasma“ sesijas tapeti."
+"Attēla datne vai instalēta „kpackage“ fona attēla pakotne, ko vēlaties "
+"iestatīt kā šīs „Plasma“ sesijas fona attēlu."
 
 #: plasma-apply-wallpaperimage.cpp:33
 #, kde-format
@@ -233,8 +234,8 @@ msgid ""
 "contact the author of the wallpaper to fix this, or rename the file "
 "yourself: %1"
 msgstr ""
-"Šīs tapetes nosaukumā ir viena taisna vienpēdiņa (') — sazinieties ar "
-"tapetes autoru, lai to novērstu, vai pārsauciet datni: %1"
+"Šī fona attēla datnes nosaukumā ir viena taisna vienpēdiņa (') — sazinieties "
+"ar fona attēla autoru, lai to novērstu, vai pārdēvējiet datni: %1"
 
 #: plasma-apply-wallpaperimage.cpp:96
 #, kde-format
@@ -244,18 +245,19 @@ msgstr "Norādīts nederīgs aizpildīšanas veids: %1"
 #: plasma-apply-wallpaperimage.cpp:112
 #, kde-format
 msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
-msgstr "Ir notikusi kļūda, mēģinot iestatīt „Plasma“ tapeti:\n"
+msgstr "Ir notikusi kļūda, mēģinot iestatīt „Plasma“ fona attēlu:\n"
 
 #: plasma-apply-wallpaperimage.cpp:116
 #, kde-format
 msgid ""
 "Successfully set the wallpaper for all desktops to the KPackage based %1"
-msgstr "Kā tapete visām darbvirsmām ir uzlikta „KPackage“ tapete „%1“"
+msgstr ""
+"Kā fona attēls visām darbvirsmām ir uzlikts „KPackage“ fona attēls „%1“"
 
 #: plasma-apply-wallpaperimage.cpp:118
 #, kde-format
 msgid "Successfully set the wallpaper for all desktops to the image %1"
-msgstr "Kā tapete visām darbvirsmām ir uzlikts attēls „%1“"
+msgstr "Kā fona attēls visām darbvirsmām ir uzlikts attēls „%1“"
 
 #: plasma-apply-wallpaperimage.cpp:125
 #, kde-format
@@ -263,8 +265,8 @@ msgid ""
 "The file passed to be set as wallpaper does not exist, or we cannot identify "
 "it as a wallpaper: %1"
 msgstr ""
-"Šī datne, kas ir norādīta kā tapete, nepastāv, vai arī to nevar identificēt "
-"kā tapeti: %1"
+"Datne, kas ir norādīta kā fona attēls, nepastāv, vai arī to nevar "
+"identificēt kā fona attēlu: %1"
 
 #: plugin/imagebackend.cpp:42
 #, kde-format
@@ -383,7 +385,7 @@ msgstr "Atvērt mapi…"
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:276
 #, kde-format
 msgid "There are no wallpaper locations configured"
-msgstr "Nav konfigurēta tapetes atrašanās vieta"
+msgstr "Nav konfigurēta neviena fona attēlu atrašanās vieta"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:47
 #, kde-format
@@ -413,7 +415,7 @@ msgstr "Abiem"
 #, kde-kuit-format
 msgctxt "@info %1 is the dbus error message"
 msgid "An error occurred while attempting to set the Plasma wallpaper:<nl/>%1"
-msgstr "Kļūda, mēģinot uzlikt „Plasma“ tapeti:<nl/>%1"
+msgstr "Kļūda, mēģinot uzlikt „Plasma“ fona attēlu:<nl/>%1"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:108
 #, kde-format

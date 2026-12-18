@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcminput\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-18 01:07+0000\n"
 "PO-Revision-Date: 2026-06-24 11:16+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
@@ -84,7 +84,7 @@ msgstr "Uppsetning á þema er lokið."
 
 #. i18n: ectx: label, entry (cursorTimeout), group (BusyCursorSettings)
 #. i18n: ectx: label, entry (taskbarTimeout), group (TaskbarButtonSettings)
-#: launchfeedbacksettings.kcfg:22 launchfeedbacksettings.kcfg:36
+#: launchfeedbacksettings.kcfg:19 launchfeedbacksettings.kcfg:33
 #, kde-format
 msgid "Timeout in seconds"
 msgstr "Tímamörk í sekúndum"
@@ -199,62 +199,56 @@ msgctxt "@info:usagetip"
 msgid "Configure the animations played while an application is launching."
 msgstr "Grunnstilla hreyfingar sem spilast þegar forrit er ræst."
 
-#: ui/LaunchFeedbackDialog.qml:50
+#: ui/LaunchFeedbackDialog.qml:49
 #, kde-format
 msgctxt "@label"
 msgid "Pointer feedback:"
 msgstr "Svörun bendils:"
 
-#: ui/LaunchFeedbackDialog.qml:51
+#: ui/LaunchFeedbackDialog.qml:50
 #, kde-format
 msgctxt "@option:radio No pointer feedback when launching apps"
 msgid "None"
 msgstr "Ekkert"
 
-#: ui/LaunchFeedbackDialog.qml:60
+#: ui/LaunchFeedbackDialog.qml:59
 #, kde-format
 msgctxt "@option:radio"
 msgid "Static"
 msgstr "Stöðugur"
 
-#: ui/LaunchFeedbackDialog.qml:69
-#, kde-format
-msgctxt "@option:radio"
-msgid "Blinking"
-msgstr "Blikkandi"
-
-#: ui/LaunchFeedbackDialog.qml:78
+#: ui/LaunchFeedbackDialog.qml:68
 #, kde-format
 msgctxt "@option:radio"
 msgid "Bouncing"
 msgstr "Hoppandi"
 
-#: ui/LaunchFeedbackDialog.qml:93
+#: ui/LaunchFeedbackDialog.qml:83
 #, kde-format
 msgctxt ""
 "@option:radio a spinning busy indicator graphic from the pointer theme"
 msgid "Busy spinner"
 msgstr ""
 
-#: ui/LaunchFeedbackDialog.qml:109
+#: ui/LaunchFeedbackDialog.qml:99
 #, kde-format
 msgctxt "@label"
 msgid "Task Manager feedback:"
 msgstr "Svörun verkefnastjóra:"
 
-#: ui/LaunchFeedbackDialog.qml:111
+#: ui/LaunchFeedbackDialog.qml:101
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable animation"
 msgstr "Virkja hreyfingu"
 
-#: ui/LaunchFeedbackDialog.qml:130
+#: ui/LaunchFeedbackDialog.qml:120
 #, kde-format
 msgctxt "@label"
 msgid "Stop animations after:"
 msgstr "Stöðva hreyfimyndir eftir:"
 
-#: ui/LaunchFeedbackDialog.qml:144 ui/LaunchFeedbackDialog.qml:156
+#: ui/LaunchFeedbackDialog.qml:134 ui/LaunchFeedbackDialog.qml:146
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"
@@ -299,6 +293,10 @@ msgctxt ""
 "'Available sizes: 24' or 'Available sizes: 24, 36, 48'"
 msgid "(Available sizes: %1)"
 msgstr "(Tiltækar stærðir: %1)"
+
+#~ msgctxt "@option:radio"
+#~ msgid "Blinking"
+#~ msgstr "Blikkandi"
 
 #~ msgid ""
 #~ "You have to restart the Plasma session for these changes to take effect."

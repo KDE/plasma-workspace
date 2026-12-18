@@ -19,17 +19,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmmousetheme\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2026-06-13 16:25+0300\n"
+"POT-Creation-Date: 2026-12-18 01:07+0000\n"
+"PO-Revision-Date: 2026-12-17 10:02+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
-"Language-Team: צוות התרגום של KDE ישראל\n"
+"Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #. i18n: ectx: label, entry (cursorTheme), group (Mouse)
 #: cursorthemesettings.kcfg:9
@@ -89,7 +89,7 @@ msgstr "הערכה הותקנה בהצלחה."
 
 #. i18n: ectx: label, entry (cursorTimeout), group (BusyCursorSettings)
 #. i18n: ectx: label, entry (taskbarTimeout), group (TaskbarButtonSettings)
-#: launchfeedbacksettings.kcfg:22 launchfeedbacksettings.kcfg:36
+#: launchfeedbacksettings.kcfg:19 launchfeedbacksettings.kcfg:33
 #, kde-format
 msgid "Timeout in seconds"
 msgstr "זמן קצוב בשניות"
@@ -200,62 +200,56 @@ msgctxt "@info:usagetip"
 msgid "Configure the animations played while an application is launching."
 msgstr "הגדרת ההנפשות שיוצגו כאשר יישום עולה."
 
-#: ui/LaunchFeedbackDialog.qml:50
+#: ui/LaunchFeedbackDialog.qml:49
 #, kde-format
 msgctxt "@label"
 msgid "Pointer feedback:"
 msgstr "משוב סמן:"
 
-#: ui/LaunchFeedbackDialog.qml:51
+#: ui/LaunchFeedbackDialog.qml:50
 #, kde-format
 msgctxt "@option:radio No pointer feedback when launching apps"
 msgid "None"
 msgstr "ללא"
 
-#: ui/LaunchFeedbackDialog.qml:60
+#: ui/LaunchFeedbackDialog.qml:59
 #, kde-format
 msgctxt "@option:radio"
 msgid "Static"
 msgstr "נייח"
 
-#: ui/LaunchFeedbackDialog.qml:69
-#, kde-format
-msgctxt "@option:radio"
-msgid "Blinking"
-msgstr "מהבהב"
-
-#: ui/LaunchFeedbackDialog.qml:78
+#: ui/LaunchFeedbackDialog.qml:68
 #, kde-format
 msgctxt "@option:radio"
 msgid "Bouncing"
 msgstr "קופץ"
 
-#: ui/LaunchFeedbackDialog.qml:93
+#: ui/LaunchFeedbackDialog.qml:83
 #, kde-format
 msgctxt ""
 "@option:radio a spinning busy indicator graphic from the pointer theme"
 msgid "Busy spinner"
-msgstr ""
+msgstr "שבשבת עסוקה"
 
-#: ui/LaunchFeedbackDialog.qml:109
+#: ui/LaunchFeedbackDialog.qml:99
 #, kde-format
 msgctxt "@label"
 msgid "Task Manager feedback:"
 msgstr "משוב מנהל משימות:"
 
-#: ui/LaunchFeedbackDialog.qml:111
+#: ui/LaunchFeedbackDialog.qml:101
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable animation"
 msgstr "הפעלת הנפשה"
 
-#: ui/LaunchFeedbackDialog.qml:130
+#: ui/LaunchFeedbackDialog.qml:120
 #, kde-format
 msgctxt "@label"
 msgid "Stop animations after:"
 msgstr "לעצור הנפשה לאחר:"
 
-#: ui/LaunchFeedbackDialog.qml:144 ui/LaunchFeedbackDialog.qml:156
+#: ui/LaunchFeedbackDialog.qml:134 ui/LaunchFeedbackDialog.qml:146
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"
@@ -302,6 +296,10 @@ msgctxt ""
 "'Available sizes: 24' or 'Available sizes: 24, 36, 48'"
 msgid "(Available sizes: %1)"
 msgstr "(גדלים זמינים: %1)"
+
+#~ msgctxt "@option:radio"
+#~ msgid "Blinking"
+#~ msgstr "מהבהב"
 
 #~ msgid ""
 #~ "You have to restart the Plasma session for these changes to take effect."

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:10+0000\n"
-"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -239,8 +239,8 @@ msgid ""
 "compatible with Plasma %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Šī logdaļa ir izveidota nezināmai vecākai „Plasma“ versijai un nav "
-"savietojama ar „Plasma“ %1. Sazinieties ar logdaļas autoru saistībā ar jaunu "
+"Šis logrīks ir izveidots nezināmai vecākai „Plasma“ versijai un nav "
+"savietojams ar „Plasma“ %1. Sazinieties ar logrīka autoru saistībā ar jaunu "
 "versiju."
 
 #: shellprivate/plasmaappletitemmodel.cpp:181
@@ -249,8 +249,8 @@ msgid ""
 "This widget was written for Plasma %1 and is not compatible with Plasma %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Šī logdaļa ir izveidota „Plasma“ %1 un nav savietojama ar „Plasma“ %2. "
-"Sazinieties ar logdaļas autoru saistībā ar jaunu versiju."
+"Šis logrīks ir izveidots „Plasma“ %1 un nav savietojams ar „Plasma“ %2. "
+"Sazinieties ar logrīka autoru saistībā ar jaunu versiju."
 
 #: shellprivate/plasmaappletitemmodel.cpp:185
 #, kde-format
@@ -258,7 +258,7 @@ msgid ""
 "This widget was written for Plasma %1 and is not compatible with Plasma %2. "
 "Please update Plasma in order to use the widget."
 msgstr ""
-"Šī logdaļa ir izveidota „Plasma“ %1 un nav savietojama ar „Plasma“ %2. Lai "
+"Šis logrīks ir izveidots „Plasma“ %1 un nav savietojams ar „Plasma“ %2. Lai "
 "to izmantotu, atjauniniet „Plasma“."
 
 #: shellprivate/plasmaappletitemmodel.cpp:190
@@ -268,7 +268,7 @@ msgid ""
 "version of Plasma installed on this system. Please update Plasma in order to "
 "use the widget."
 msgstr ""
-"Šī logdaļa ir izveidota „Plasma“ %1 un nav savietojama ar vecāku „Plasma“ "
+"Šis logrīks ir izveidots „Plasma“ %1 un nav savietojams ar vecāku „Plasma“ "
 "versiju, kāda ir instalēta šajā ierīcē. Lai to izmantotu, atjauniniet "
 "„Plasma“."
 
@@ -350,7 +350,7 @@ msgstr "Multivide"
 #: shellprivate/widgetexplorer.cpp:125
 msgctxt "applet category"
 msgid "Online Services"
-msgstr "Tiešsaistes servisi"
+msgstr "Tiešsaistes pakalpojumi"
 
 #: shellprivate/widgetexplorer.cpp:126
 msgctxt "applet category"
@@ -390,7 +390,7 @@ msgstr "Uzdevumi"
 #: shellprivate/widgetexplorer.cpp:148
 #, kde-format
 msgid "All Widgets"
-msgstr "Visas logdaļas"
+msgstr "Visi logrīki"
 
 #: shellprivate/widgetexplorer.cpp:152
 #, kde-format
@@ -422,18 +422,18 @@ msgstr "Kategorijas:"
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
 msgid "Download New Plasma Widgets"
-msgstr "Lejupielādēt jaunas „Plasma“ logdaļas"
+msgstr "Lejupielādēt jaunus „Plasma“ logrīkus"
 
 #: shellprivate/widgetexplorer.cpp:245
 #, kde-format
 msgid "Install Widget From Local File…"
-msgstr "Instalēt logdaļu no datnes ierīcē…"
+msgstr "Instalēt logrīku no datnes ierīcē…"
 
 #: shellprivate/widgetexplorer.cpp:500
 #, kde-format
 msgctxt "@title:window"
 msgid "Get New Widgets"
-msgstr "Iegūt jaunas logdaļas"
+msgstr "Iegūt jaunus logrīkus"
 
 #: shellprivate/widgetexplorer.cpp:519
 #, kde-format

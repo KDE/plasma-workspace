@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 21:49+0000\n"
-"PO-Revision-Date: 2026-12-03 11:24+0400\n"
+"PO-Revision-Date: 2026-12-17 11:05+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -427,13 +427,13 @@ msgstr "اختر المنطقة الزمنيّة"
 #, kde-format
 msgctxt "@info time in another time zone, where it is already the next day"
 msgid "%1 tomorrow"
-msgstr ""
+msgstr "%1 غدًا"
 
 #: main.qml:70
 #, kde-format
 msgctxt "@info time in another time zone, where it is still the previous day"
 msgid "%1 yesterday"
-msgstr ""
+msgstr "%1 بالأمس"
 
 #: main.qml:91
 #, kde-format

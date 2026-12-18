@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-workspace package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-04-18 00:47+0000\n"
-"PO-Revision-Date: 2024-11-06 19:47+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -44,8 +45,8 @@ msgid ""
 "Linux kernel because the system is low on memory. Consider closing unused "
 "applications or browser tabs."
 msgstr ""
-"Fona servisu „<command>%1</command>“ izbeidza „Linux“ kodols, jo sistēmai "
-"sāka trūkt atmiņas. Ieteicams aizvērt neizmantotās programmas vai "
+"Fona pakalpojumu „<command>%1</command>“ izbeidza „Linux“ kodols, jo "
+"sistēmai sāka trūkt atmiņas. Ieteicams aizvērt neizmantotās programmas vai "
 "pārlūkprogrammas cilnes."
 
 #: module.cpp:85

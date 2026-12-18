@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcminput-1.1\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-18 01:07+0000\n"
 "PO-Revision-Date: 2004-09-19 18:09+0200\n"
 "Last-Translator: Jañ-Mai Drapier <jdrapier@club-internet.fr>\n"
 "Language-Team: Brezhoneg <Suav.Icb@wanadoo.fr>\n"
@@ -77,7 +77,7 @@ msgstr ""
 
 #. i18n: ectx: label, entry (cursorTimeout), group (BusyCursorSettings)
 #. i18n: ectx: label, entry (taskbarTimeout), group (TaskbarButtonSettings)
-#: launchfeedbacksettings.kcfg:22 launchfeedbacksettings.kcfg:36
+#: launchfeedbacksettings.kcfg:19 launchfeedbacksettings.kcfg:33
 #, kde-format
 msgid "Timeout in seconds"
 msgstr ""
@@ -186,63 +186,57 @@ msgctxt "@info:usagetip"
 msgid "Configure the animations played while an application is launching."
 msgstr ""
 
-#: ui/LaunchFeedbackDialog.qml:50
+#: ui/LaunchFeedbackDialog.qml:49
 #, fuzzy, kde-format
 #| msgid "Pointer acceleration:"
 msgctxt "@label"
 msgid "Pointer feedback:"
 msgstr "Buanadur ar buker :"
 
-#: ui/LaunchFeedbackDialog.qml:51
+#: ui/LaunchFeedbackDialog.qml:50
 #, kde-format
 msgctxt "@option:radio No pointer feedback when launching apps"
 msgid "None"
 msgstr ""
 
-#: ui/LaunchFeedbackDialog.qml:60
+#: ui/LaunchFeedbackDialog.qml:59
 #, kde-format
 msgctxt "@option:radio"
 msgid "Static"
 msgstr ""
 
-#: ui/LaunchFeedbackDialog.qml:69
-#, kde-format
-msgctxt "@option:radio"
-msgid "Blinking"
-msgstr ""
-
-#: ui/LaunchFeedbackDialog.qml:78
+#: ui/LaunchFeedbackDialog.qml:68
 #, kde-format
 msgctxt "@option:radio"
 msgid "Bouncing"
 msgstr ""
 
-#: ui/LaunchFeedbackDialog.qml:93
+#: ui/LaunchFeedbackDialog.qml:83
 #, kde-format
 msgctxt ""
 "@option:radio a spinning busy indicator graphic from the pointer theme"
 msgid "Busy spinner"
 msgstr ""
 
-#: ui/LaunchFeedbackDialog.qml:109
+#: ui/LaunchFeedbackDialog.qml:99
 #, kde-format
 msgctxt "@label"
 msgid "Task Manager feedback:"
 msgstr ""
 
-#: ui/LaunchFeedbackDialog.qml:111
+#: ui/LaunchFeedbackDialog.qml:101
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable animation"
 msgstr ""
 
-#: ui/LaunchFeedbackDialog.qml:130
+#: ui/LaunchFeedbackDialog.qml:120
 #, kde-format
 msgctxt "@label"
 msgid "Stop animations after:"
 msgstr ""
 
-#: ui/LaunchFeedbackDialog.qml:144 ui/LaunchFeedbackDialog.qml:156
+#: ui/LaunchFeedbackDialog.qml:134 ui/LaunchFeedbackDialog.qml:146
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"

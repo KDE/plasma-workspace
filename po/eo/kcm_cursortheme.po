@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcminput\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-18 01:07+0000\n"
 "PO-Revision-Date: 2023-08-03 07:04+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-eo@kde.org>\n"
@@ -84,7 +84,7 @@ msgstr "Etoso instaliĝis sukcese."
 
 #. i18n: ectx: label, entry (cursorTimeout), group (BusyCursorSettings)
 #. i18n: ectx: label, entry (taskbarTimeout), group (TaskbarButtonSettings)
-#: launchfeedbacksettings.kcfg:22 launchfeedbacksettings.kcfg:36
+#: launchfeedbacksettings.kcfg:19 launchfeedbacksettings.kcfg:33
 #, kde-format
 msgid "Timeout in seconds"
 msgstr "Tempo en sekundoj"
@@ -223,7 +223,7 @@ msgctxt "@info:usagetip"
 msgid "Configure the animations played while an application is launching."
 msgstr "Agordi la animaciojn luditajn dum aplikaĵo lanĉas."
 
-#: ui/LaunchFeedbackDialog.qml:50
+#: ui/LaunchFeedbackDialog.qml:49
 #, fuzzy, kde-format
 #| msgctxt "@label"
 #| msgid "Cursor feedback:"
@@ -231,7 +231,7 @@ msgctxt "@label"
 msgid "Pointer feedback:"
 msgstr "Kursora komento:"
 
-#: ui/LaunchFeedbackDialog.qml:51
+#: ui/LaunchFeedbackDialog.qml:50
 #, fuzzy, kde-format
 #| msgctxt "@option:radio No cursor feedback when launching apps"
 #| msgid "None"
@@ -239,50 +239,44 @@ msgctxt "@option:radio No pointer feedback when launching apps"
 msgid "None"
 msgstr "Neniu"
 
-#: ui/LaunchFeedbackDialog.qml:60
+#: ui/LaunchFeedbackDialog.qml:59
 #, kde-format
 msgctxt "@option:radio"
 msgid "Static"
 msgstr "Senmova"
 
-#: ui/LaunchFeedbackDialog.qml:69
-#, kde-format
-msgctxt "@option:radio"
-msgid "Blinking"
-msgstr "Palpebrumante"
-
-#: ui/LaunchFeedbackDialog.qml:78
+#: ui/LaunchFeedbackDialog.qml:68
 #, kde-format
 msgctxt "@option:radio"
 msgid "Bouncing"
 msgstr "Resaltado"
 
-#: ui/LaunchFeedbackDialog.qml:93
+#: ui/LaunchFeedbackDialog.qml:83
 #, kde-format
 msgctxt ""
 "@option:radio a spinning busy indicator graphic from the pointer theme"
 msgid "Busy spinner"
 msgstr ""
 
-#: ui/LaunchFeedbackDialog.qml:109
+#: ui/LaunchFeedbackDialog.qml:99
 #, kde-format
 msgctxt "@label"
 msgid "Task Manager feedback:"
 msgstr "Reago pri Taskaj Administranto:"
 
-#: ui/LaunchFeedbackDialog.qml:111
+#: ui/LaunchFeedbackDialog.qml:101
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable animation"
 msgstr "Ebligi animacion"
 
-#: ui/LaunchFeedbackDialog.qml:130
+#: ui/LaunchFeedbackDialog.qml:120
 #, kde-format
 msgctxt "@label"
 msgid "Stop animations after:"
 msgstr "Ĉesigi animaciojn post:"
 
-#: ui/LaunchFeedbackDialog.qml:144 ui/LaunchFeedbackDialog.qml:156
+#: ui/LaunchFeedbackDialog.qml:134 ui/LaunchFeedbackDialog.qml:146
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"
@@ -328,6 +322,10 @@ msgctxt ""
 "'Available sizes: 24' or 'Available sizes: 24, 36, 48'"
 msgid "(Available sizes: %1)"
 msgstr "(Disponeblaj grandecoj: %1)"
+
+#~ msgctxt "@option:radio"
+#~ msgid "Blinking"
+#~ msgstr "Palpebrumante"
 
 #~ msgid ""
 #~ "You have to restart the Plasma session for these changes to take effect."

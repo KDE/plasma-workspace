@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:10+0000\n"
-"PO-Revision-Date: 2026-11-12 09:39+0100\n"
+"PO-Revision-Date: 2026-12-16 21:36+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
 "Language: fr\n"
@@ -461,7 +461,7 @@ msgstr "Échec de l'installation"
 #, kde-format
 msgctxt "@info:credit"
 msgid "© OpenStreetMap contributors"
-msgstr ""
+msgstr "© L'équipe de personnes contributrices de OpenStreetMap"
 
 #: timezoneselector/TimeZoneMapView.qml:230
 #, kde-format

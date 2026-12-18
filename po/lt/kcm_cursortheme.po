@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcminput\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-18 01:07+0000\n"
 "PO-Revision-Date: 2026-12-09 15:04+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -80,7 +80,7 @@ msgstr "Apipavidalinimas sėkmingai įdiegtas."
 
 #. i18n: ectx: label, entry (cursorTimeout), group (BusyCursorSettings)
 #. i18n: ectx: label, entry (taskbarTimeout), group (TaskbarButtonSettings)
-#: launchfeedbacksettings.kcfg:22 launchfeedbacksettings.kcfg:36
+#: launchfeedbacksettings.kcfg:19 launchfeedbacksettings.kcfg:33
 #, kde-format
 msgid "Timeout in seconds"
 msgstr "Laiko limitas, sekundėmis"
@@ -200,62 +200,56 @@ msgctxt "@info:usagetip"
 msgid "Configure the animations played while an application is launching."
 msgstr "Konfigūruoti programų paleidimo metu atvaizduojamas animacijas."
 
-#: ui/LaunchFeedbackDialog.qml:50
+#: ui/LaunchFeedbackDialog.qml:49
 #, kde-format
 msgctxt "@label"
 msgid "Pointer feedback:"
 msgstr "Rodyklės grįžtamasis ryšys:"
 
-#: ui/LaunchFeedbackDialog.qml:51
+#: ui/LaunchFeedbackDialog.qml:50
 #, kde-format
 msgctxt "@option:radio No pointer feedback when launching apps"
 msgid "None"
 msgstr "Nėra"
 
-#: ui/LaunchFeedbackDialog.qml:60
+#: ui/LaunchFeedbackDialog.qml:59
 #, kde-format
 msgctxt "@option:radio"
 msgid "Static"
 msgstr "Statinis"
 
-#: ui/LaunchFeedbackDialog.qml:69
-#, kde-format
-msgctxt "@option:radio"
-msgid "Blinking"
-msgstr "Mirkčiojantis"
-
-#: ui/LaunchFeedbackDialog.qml:78
+#: ui/LaunchFeedbackDialog.qml:68
 #, kde-format
 msgctxt "@option:radio"
 msgid "Bouncing"
 msgstr "Šokinėjantis"
 
-#: ui/LaunchFeedbackDialog.qml:93
+#: ui/LaunchFeedbackDialog.qml:83
 #, kde-format
 msgctxt ""
 "@option:radio a spinning busy indicator graphic from the pointer theme"
 msgid "Busy spinner"
 msgstr "Užimtas suktukas"
 
-#: ui/LaunchFeedbackDialog.qml:109
+#: ui/LaunchFeedbackDialog.qml:99
 #, kde-format
 msgctxt "@label"
 msgid "Task Manager feedback:"
 msgstr "Užduočių tvarkytuvės grįžtamasis ryšys:"
 
-#: ui/LaunchFeedbackDialog.qml:111
+#: ui/LaunchFeedbackDialog.qml:101
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable animation"
 msgstr "Įjungti animacijas"
 
-#: ui/LaunchFeedbackDialog.qml:130
+#: ui/LaunchFeedbackDialog.qml:120
 #, kde-format
 msgctxt "@label"
 msgid "Stop animations after:"
 msgstr "Stabdyti animacijas po:"
 
-#: ui/LaunchFeedbackDialog.qml:144 ui/LaunchFeedbackDialog.qml:156
+#: ui/LaunchFeedbackDialog.qml:134 ui/LaunchFeedbackDialog.qml:146
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"
@@ -302,6 +296,10 @@ msgctxt ""
 "'Available sizes: 24' or 'Available sizes: 24, 36, 48'"
 msgid "(Available sizes: %1)"
 msgstr "(Prieinami dydžiai: %1)"
+
+#~ msgctxt "@option:radio"
+#~ msgid "Blinking"
+#~ msgstr "Mirkčiojantis"
 
 #~ msgid ""
 #~ "You have to restart the Plasma session for these changes to take effect."

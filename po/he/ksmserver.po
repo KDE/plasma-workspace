@@ -14,22 +14,22 @@
 # Diego Iastrubni <elcuco@kde.org>, 2006, 2008, 2012.
 # elkana bardugo <ttv200@gmail.com>, 2016.
 # Elkana Bardugo <ttv200@gmail.com>, 2017. #zanata
-# SPDX-FileCopyrightText: 2023, 2024 Yaron Shahrabani <sh.yaron@gmail.com>
+# SPDX-FileCopyrightText: 2023-2024, 2026 Yaron Shahrabani <sh.yaron@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:06+0000\n"
-"PO-Revision-Date: 2024-09-27 07:46+0300\n"
+"PO-Revision-Date: 2026-12-17 10:04+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
-"Language-Team: צוות התרגום של KDE ישראל\n"
+"Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Lokalize 24.05.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -45,20 +45,19 @@ msgstr "kde-l10n-he@kde.org"
 #, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Restart"
-msgstr ""
+msgstr "לא ניתן להפעיל מחדש"
 
 #: ../startkde/plasma-shutdown/shutdown.cpp:121
-#, fuzzy, kde-format
-#| msgid "Shut Down"
+#, kde-format
 msgctxt "@title:notification"
 msgid "Cannot Shut Down"
-msgstr "כיבוי"
+msgstr "לא ניתן לכבות"
 
 #: ../startkde/plasma-shutdown/shutdown.cpp:122
 #, kde-format
 msgctxt "@info:status"
 msgid "An unknown application is currently preventing it."
-msgstr ""
+msgstr "יישום לא ידוע מונע את זה כרגע."
 
 #: logout.cpp:260
 #, kde-format
@@ -72,17 +71,16 @@ msgid "Session is exiting"
 msgstr "ההפעלה נסגרת"
 
 #: logout.cpp:368
-#, fuzzy, kde-format
-#| msgid "Session Management"
+#, kde-format
 msgctxt "@title:notification"
 msgid "Session Saved"
-msgstr "ניהול הפעלות"
+msgstr "ההפעלה נשמרה"
 
 #: logout.cpp:369
 #, kde-format
 msgctxt "@info:status"
 msgid "The applications that are open now will be restored on the next login."
-msgstr ""
+msgstr "היישומים שפתוחים כרגע ישוחזרו עם הכניסה הבאה למערכת."
 
 #: main.cpp:69 main.cpp:77
 #, kde-format

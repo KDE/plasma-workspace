@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-workspace package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:02+0000\n"
-"PO-Revision-Date: 2026-08-14 23:28+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -82,8 +83,8 @@ msgid ""
 "Command line tool to apply global theme packages for changing the look and "
 "feel."
 msgstr ""
-"Komandrindas rīks, lai pielietotu globālā motīva pakotnes izskata un "
-"uzvedības izmainīšanai."
+"Komandrindas rīks, lai lietotu globālā motīva pakotnes izskata un uzvedības "
+"izmainīšanai."
 
 #: tool/lnftool.cpp:36
 #, kde-format
@@ -112,9 +113,9 @@ msgid ""
 "path to an installed package, at which point this tool will ensure it is a "
 "global theme package and then attempt to apply it"
 msgstr ""
-"Pielietot globālā motīva pakotni. Tas var būt pakotnes nosaukums vai pilns "
-"ceļš uz instalētu pakotni. Norādot pilnu ceļu, šis rīks pārliecināsies, ka "
-"tā tiešām ir globālā motīva pakotne, un mēģinās to pielietot"
+"Lietot globālā motīva pakotni. Tas var būt pakotnes nosaukums vai pilns ceļš "
+"uz instalētu pakotni. Norādot pilnu ceļu, šis rīks pārliecināsies, ka tā "
+"tiešām ir globālā motīva pakotne, un mēģinās to lietot"
 
 #: tool/lnftool.cpp:51
 #, kde-format
@@ -444,12 +445,12 @@ msgctxt ""
 "Confirmation question about applying the Global Theme - %1 is the Global "
 "Theme's name"
 msgid "Apply %1?"
-msgstr "Vai pielietot „%1“?"
+msgstr "Vai lietot „%1“?"
 
 #: ui/StaticLookAndFeel.qml:148
 #, kde-format
 msgid "Choose what to apply…"
-msgstr "Izvēlieties, ko pielietot…"
+msgstr "Izvēlieties, ko lietot…"
 
 #: ui/StaticLookAndFeel.qml:148
 #, kde-format

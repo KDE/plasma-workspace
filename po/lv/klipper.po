@@ -7,13 +7,14 @@
 # Einars Sprugis <einars8@gmail.com>, 2010.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011.
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:08+0000\n"
-"PO-Revision-Date: 2026-11-17 15:31+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -226,12 +227,12 @@ msgstr "Apstiprināt darbības dzēšanu"
 #, kde-format
 msgctxt "General Config"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: configdialog.cpp:529
 #, kde-format
 msgid "General Configuration"
-msgstr "Pamata konfigurācija"
+msgstr "Vispārīgā konfigurācija"
 
 #: configdialog.cpp:530
 #, kde-format
@@ -442,7 +443,7 @@ msgstr "Ignorēt"
 #: editactiondialog.cpp:38
 #, kde-format
 msgid "Replace Clipboard"
-msgstr "Aizvietot starpliktuvi"
+msgstr "Aizstāt starpliktuvi"
 
 #: editactiondialog.cpp:40
 #, kde-format
@@ -874,7 +875,7 @@ msgstr ""
 #: klipper.kcfg:62
 #, kde-format
 msgid "Dummy entry for indicating changes in an action's tree widget"
-msgstr "Pārbaudes ieraksts, lai parādītu izmaiņas darbību koka logdaļā"
+msgstr "Pārbaudes ieraksts, lai parādītu izmaiņas darbību koka logrīkā"
 
 #. i18n: ectx: label, entry (StripWhiteSpace), group (Actions)
 #: klipper.kcfg:69

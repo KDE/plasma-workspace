@@ -60,13 +60,13 @@ msgstr "会话正在退出"
 #, kde-format
 msgctxt "@title:notification"
 msgid "Session Saved"
-msgstr ""
+msgstr "会话已保存"
 
 #: logout.cpp:369
 #, kde-format
 msgctxt "@info:status"
 msgid "The applications that are open now will be restored on the next login."
-msgstr ""
+msgstr "当前打开的应用将在下次登录时恢复。"
 
 #: main.cpp:69 main.cpp:77
 #, kde-format

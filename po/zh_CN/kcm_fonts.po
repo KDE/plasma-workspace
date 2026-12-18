@@ -121,7 +121,7 @@ msgctxt ""
 "%1 is the the size in points (pt), %2 is the name of a font type. Ex: 10pt "
 "Noto Sans"
 msgid "%1pt %2"
-msgstr ""
+msgstr "%1pt %2"
 
 #: ui/main.qml:39
 #, kde-format
@@ -344,9 +344,3 @@ msgstr ""
 "此功能会按照字体内嵌的微调信息将字体的笔画对齐屏幕的像素网格。微调程度越大，"
 "字体的轮廓就越清晰，但形状的准确性也会变差，导致小字体和大字体的视觉效果存在"
 "差异。"
-
-#~ msgctxt ""
-#~ "%1 is the name of a font type, %2 is the size in points (pt). Ex: Noto "
-#~ "Sans 10pt"
-#~ msgid "%1 %2pt"
-#~ msgstr "%1 %2pt"
