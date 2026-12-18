@@ -1,84 +1,41 @@
 /*
     SPDX-FileCopyrightText: 2014 Aleix Pol Gonzalez <aleixpol@blue-systems.com>
+    SPDX-FileCopyrightText: 2026 Kai Uwe Broulik <kde@broulik.de>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
 
 import QtQuick
-import Qt5Compat.GraphicalEffects
+import QtQuick.Window // for Screen
 
 import org.kde.kirigami as Kirigami
+import org.kde.plasma.workspace.components as WorkspaceC
 
 Item {
     id: wallpaperFader
     property Item clock
     property Item mainStack
     property Item footer
-    property alias source: wallpaperBlur.source
-    property real factor: 0
-    readonly property bool lightColorScheme: Math.max(Kirigami.Theme.backgroundColor.r, Kirigami.Theme.backgroundColor.g, Kirigami.Theme.backgroundColor.b) > 0.5
 
     property bool alwaysShowClock: false
 
     state: "on"
 
-    Behavior on factor {
-        NumberAnimation {
-            target: wallpaperFader
-            property: "factor"
-            duration: Kirigami.Units.veryLongDuration * 2
-            easing.type: Easing.InOutQuad
-        }
-    }
-    FastBlur {
-        id: wallpaperBlur
-        anchors.fill: parent
-        radius: 50 * wallpaperFader.factor
-    }
-    ShaderEffect {
-        id: wallpaperShader
-        anchors.fill: parent
-        supportsAtlasTextures: true
-        property var source: ShaderEffectSource {
-            sourceItem: wallpaperBlur
-            live: true
-            hideSource: true
-            textureMirroring: ShaderEffectSource.NoMirroring
-        }
-
-        readonly property real contrast: 0.8 * wallpaperFader.factor + (1 - wallpaperFader.factor)
-        readonly property real saturation: 1.5 * wallpaperFader.factor + (1 - wallpaperFader.factor)
-        readonly property real intensity: (wallpaperFader.lightColorScheme ? 1.6 : 0.7) * wallpaperFader.factor + (1 - wallpaperFader.factor)
-
-        readonly property real transl: (1.0 - contrast) / 2.0;
-        readonly property real rval: (1.0 - saturation) * 0.2126;
-        readonly property real gval: (1.0 - saturation) * 0.7152;
-        readonly property real bval: (1.0 - saturation) * 0.0722;
-
-        property var colorMatrix: Qt.matrix4x4(
-            contrast, 0,        0,        0.0,
-            0,        contrast, 0,        0.0,
-            0,        0,        contrast, 0.0,
-            transl,   transl,   transl,   1.0).times(Qt.matrix4x4(
-                rval + saturation, rval,     rval,     0.0,
-                gval,     gval + saturation, gval,     0.0,
-                bval,     bval,     bval + saturation, 0.0,
-                0,        0,        0,        1.0)).times(Qt.matrix4x4(
-                    intensity, 0,         0,         0,
-                    0,         intensity, 0,         0,
-                    0,         0,         intensity, 0,
-                    0,         0,         0,         1
-                ));
-
-        fragmentShader: "qrc:/qt/qml/org/kde/breeze/components/shaders/WallpaperFader.frag.qsb"
+    WorkspaceC.BackdropWindow {
+        id: backdropWindow
+        screenName: wallpaperFader.Screen.name
+        color: Qt.alpha(Kirigami.Theme.backgroundColor, 0.6)
+        layer: WorkspaceC.BackdropWindow.Layer.Top
+        blurEnabled: true
+        scope: "wallpaper-fader"
     }
 
     states: [
         State {
             name: "on"
             PropertyChanges {
+                backdropWindow.visible: true
                 mainStack.opacity: 1
-                wallpaperFader.factor: 1
                 clock.shadow.opacity: 0
                 clock.opacity: 1
             }
@@ -91,7 +48,7 @@ Item {
             name: "off"
             PropertyChanges {
                 mainStack.opacity: 0
-                wallpaperFader.factor: 0
+                backdropWindow.visible: false
                 clock.shadow.opacity: wallpaperFader.alwaysShowClock ? 1 : 0
                 clock.opacity: wallpaperFader.alwaysShowClock ? 1 : 0
             }
