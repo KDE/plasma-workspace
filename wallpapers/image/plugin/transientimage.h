@@ -153,10 +153,10 @@ protected:
 
 private:
     void refresh();
-    void forceRefresh();
     TransientImageOptions requestedOptions() const;
     void load();
     void clear();
+    void invalidateOptions();
     void apply(const QImage &image, const TransientImageOptions &options);
 
     void follow(QQuickWindow *window);
