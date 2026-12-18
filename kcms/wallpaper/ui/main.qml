@@ -54,59 +54,83 @@ Kirigami.ScrollablePage {
             }
         },
         Kirigami.Action {
-            displayComponent: QQC2.ComboBox {
-                id: wallpaperComboBox
-
-                function selectCurrentWallpaperPlugin() {
-                    currentIndex = indexOfValue(kcm.currentWallpaper)
-                    activated(currentIndex)
+            displayComponent: RowLayout {
+                QQC2.Label {
+                    id: typelabel
+                    Kirigami.MnemonicData.enabled: true
+                    Kirigami.MnemonicData.label: i18nc("@label:listbox Wallpaper plugin type, keep short", "Type:")
+                    Kirigami.MnemonicData.controlType: Kirigami.MnemonicData.ActionElement
+                    text: Kirigami.MnemonicData.richTextLabel
                 }
+                QQC2.ComboBox {
+                    id: wallpaperComboBox
 
-                model: kcm.wallpaperConfigModel
-                textRole: "name"
-                valueRole: "pluginName"
-                displayText: i18nc("@label:listbox Wallpaper plugin type, %1 is plugin name, keep short", "Type: %1", currentText)
-                flat: !wallpaperTypeHighlighter.highlight
-                // HACK: desktop-style does not give us implicitIndicatorWidth, so guess a gridUnit
-                // drop once we no longer care about desktop-style compatibility
-                implicitWidth: comboBoxTextMetrics.advanceWidth + Math.round (Math.max(implicitIndicatorWidth, Kirigami.Units.gridUnit * 1.5)) + spacing + leftPadding + rightPadding
-                onActivated: {
-                    kcm.currentWallpaper = currentValue
-                    // Assign sourceFile only to a useful value so StackView won't load emptyConfig on startup.
-                    // An empty source means the plugin has no config page and the previous one
-                    // must still go; index < 0 means the plugin isn't resolved yet and nothing
-                    // should load, so that StackView stays empty on startup.
-                    if (currentIndex >= 0 && kcm.configuration) {
-                        main.sourceFile = kcm.wallpaperPluginSource
+                    function selectCurrentWallpaperPlugin() {
+                        currentIndex = indexOfValue(kcm.currentWallpaper)
+                        activated(currentIndex)
+                    }
+
+                    Shortcut {
+                        sequence: typelabel.Kirigami.MnemonicData.sequence
+                        onActivated: wallpaperComboBox.forceActiveFocus(Qt.ShortcutFocusReason)
+                    }
+
+                    model: kcm.wallpaperConfigModel
+                    textRole: "name"
+                    valueRole: "pluginName"
+                    displayText: currentText
+                    flat: !wallpaperTypeHighlighter.highlight
+                    // HACK: desktop-style does not give us implicitIndicatorWidth, so guess a gridUnit
+                    // drop once we no longer care about desktop-style compatibility
+                    implicitWidth: comboBoxTextMetrics.advanceWidth + Math.round (Math.max(implicitIndicatorWidth, Kirigami.Units.gridUnit * 1.5)) + spacing + leftPadding + rightPadding
+                    onActivated: {
+                        kcm.currentWallpaper = currentValue
+                        // Assign sourceFile only to a useful value so StackView won't load emptyConfig on startup.
+                        // An empty source means the plugin has no config page and the previous one
+                        // must still go; index < 0 means the plugin isn't resolved yet and nothing
+                        // should load, so that StackView stays empty on startup.
+                        if (currentIndex >= 0 && kcm.configuration) {
+                            main.sourceFile = kcm.wallpaperPluginSource
+                        }
+                    }
+
+                    KCM.SettingHighlighter {
+                        id: wallpaperTypeHighlighter
+                        highlight: kcm.currentWallpaper !== "org.kde.image" && kcm.defaultsIndicatorsVisible
+                    }
+
+                    Component.onCompleted: {
+                        selectCurrentWallpaperPlugin();
+                    }
+
+                    Connections {
+                        enabled: true
+                        target: kcm.wallpaperConfigModel
+                        function onWallpaperPluginsChanged() {
+                            wallpaperComboBox.selectCurrentWallpaperPlugin();
+                        }
+                    }
+
+                    Connections {
+                        target: kcm
+                        function onSelectedScreenChanged () { wallpaperComboBox.selectCurrentWallpaperPlugin() }
+                        function onCurrentWallpaperChanged () { wallpaperComboBox.selectCurrentWallpaperPlugin() }
+                    }
+
+                    TextMetrics {
+                        id: comboBoxTextMetrics
+                        text: wallpaperComboBox.displayText
                     }
                 }
 
-                KCM.SettingHighlighter {
-                    id: wallpaperTypeHighlighter
-                    highlight: kcm.currentWallpaper !== "org.kde.image"
-                }
-
-                Component.onCompleted: {
-                    selectCurrentWallpaperPlugin();
-                }
-
-                Connections {
-                    enabled: true
-                    target: kcm.wallpaperConfigModel
-                    function onWallpaperPluginsChanged() {
-                        wallpaperComboBox.selectCurrentWallpaperPlugin();
+                TapHandler {
+                    onPressedChanged: if (pressed) {
+                        if (wallpaperComboBox.popup.opened) {
+                            wallpaperComboBox.popup.close()
+                        } else {
+                            wallpaperComboBox.popup.open()
+                        }
                     }
-                }
-
-                Connections {
-                    target: kcm
-                    function onSelectedScreenChanged () { wallpaperComboBox.selectCurrentWallpaperPlugin() }
-                    function onCurrentWallpaperChanged () { wallpaperComboBox.selectCurrentWallpaperPlugin() }
-                }
-
-                TextMetrics {
-                    id: comboBoxTextMetrics
-                    text: wallpaperComboBox.displayText
                 }
             }
         },
