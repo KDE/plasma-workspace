@@ -380,7 +380,7 @@ QVariantList AppEntry::actions() const
         const QVariantList &addLauncherActions = Kicker::createAddLauncherActionList(appletInterface, m_service);
         if (!systemImmutable && !addLauncherActions.isEmpty()) {
             actionList << addLauncherActions;
-            haveAddLauncherActions = false;
+            haveAddLauncherActions = true;
         }
     }
 
