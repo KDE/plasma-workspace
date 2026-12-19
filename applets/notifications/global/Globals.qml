@@ -179,6 +179,10 @@ QtObject {
     }
     onObstructingDialogChanged: repositionTimer.start()
 
+    // Number of popups the user is currently swiping.
+    property int draggedPopupCount: 0
+    readonly property bool popupDragged: draggedPopupCount > 0
+
     // The minimum width of the popup's content item, the Dialog itself adds some margins
     // Make it wider when on the top or the bottom center, since there's more horizontal
     // space available without looking weird
@@ -697,6 +701,14 @@ QtObject {
             }
             // popup width is fixed
             onHeightChanged: globals.positionPopups()
+
+            onDraggedChanged: globals.draggedPopupCount += dragged ? 1 : -1
+            // The popup can go away mid-drag, e.g. when the app closes the notification
+            Component.onDestruction: {
+                if (dragged) {
+                    globals.draggedPopupCount -= 1;
+                }
+            }
 
             Component.onCompleted: {
                 if (globals.inhibited) {
