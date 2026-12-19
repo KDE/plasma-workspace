@@ -12,6 +12,7 @@ import org.kde.kirigami as Kirigami
 
 import plasma.applet.org.kde.plasma.notifications as NotificationsApplet
 
+import "components" as Components
 import "delegates" as Delegates
 
 NotificationsApplet.NotificationWindow {
@@ -161,31 +162,23 @@ NotificationsApplet.NotificationWindow {
             LayoutMirroring.enabled: Application.layoutDirection === Qt.RightToLeft
             LayoutMirroring.childrenInherit: true
 
-            Timer {
+            Components.PausableTimer {
                 id: timer
-                interval: notificationPopup.effectiveTimeout
-                running: {
-                    if (!notificationPopup.visible) {
-                        return false;
-                    }
-                    if (focusListener.containsMouse) {
-                        return false;
-                    }
-                    if (notificationPopup.dragged) {
-                        return false;
-                    }
-                    if (interval <= 0) {
-                        return false;
-                    }
-                    if (notificationItem.dragging || notificationItem.menuOpen || activateDefaultActionDropArea.containsAcceptableDrag) {
-                        return false;
-                    }
-                    if (notificationItem.modelInterface.replying
-                            && (notificationPopup.active || notificationItem.modelInterface.hasPendingReply)) {
-                        return false;
-                    }
-                    return true;
-                }
+                duration: notificationPopup.effectiveTimeout
+                state: !notificationPopup.visible
+                        || focusListener.containsMouse
+                        || notificationPopup.dragged
+                        || duration <= 0
+                        || notificationItem.dragging
+                        || notificationItem.menuOpen
+                        || activateDefaultActionDropArea.containsAcceptableDrag
+                        || (notificationItem.modelInterface.replying
+                            && (notificationPopup.active || notificationItem.modelInterface.hasPendingReply))
+                        ? Components.PausableTimer.TimerState.Stopped
+                        : NotificationsApplet.Globals.popupDragged
+                            ? Components.PausableTimer.TimerState.Paused
+                            : Components.PausableTimer.TimerState.Running
+
                 onTriggered: {
                     if (notificationPopup.dismissTimeout) {
                         notificationPopup.modelInterface.dismissClicked();
@@ -219,12 +212,8 @@ NotificationsApplet.NotificationWindow {
                     popupBottomPadding: notificationPopup.bottomPadding
 
                     // When notification is updated, restart hide timer
-                    onTimeChanged: {
-                        if (timer.running) {
-                            timer.restart();
-                        }
-                    }
-                    timeout: timer.running ? timer.interval : 0
+                    onTimeChanged: timer.reset()
+                    timeout: timer.active ? timer.duration : 0
 
                     closable: true
 

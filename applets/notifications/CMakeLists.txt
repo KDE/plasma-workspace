@@ -37,6 +37,7 @@ ecm_target_qml_sources(org.kde.plasma.notifications SOURCES
     components/ModelInterface.qml
     components/NotificationHeader.qml
     components/NotificationReplyField.qml
+    components/PausableTimer.qml
     components/SpeedChart.qml
     components/Summary.qml
     components/ThumbnailStrip.qml
