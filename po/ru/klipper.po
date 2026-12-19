@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:08+0000\n"
+"POT-Creation-Date: 2026-12-19 01:02+0000\n"
 "PO-Revision-Date: 2026-11-03 07:44+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -954,7 +954,7 @@ msgstr ""
 msgid "Clipboard Popup"
 msgstr "Всплывающее окно буфера обмена"
 
-#: urlgrabber.cpp:216
+#: urlgrabber.cpp:217
 #, kde-format
 msgid "&Cancel"
 msgstr "О&тмена"

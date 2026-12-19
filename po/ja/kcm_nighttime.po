@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-14 14:49+0000\n"
+"POT-Creation-Date: 2026-12-18 10:44+0000\n"
 "PO-Revision-Date: 2026-05-10 18:02+0900\n"
 "Last-Translator: Mint <5602mint@gmail.com>\n"
 "Language-Team: Japanese <kde-i18n-doc@kde.org>\n"
@@ -26,7 +26,7 @@ msgstr ""
 "Night Light やダイナミック壁紙などの時間ベースの機能は、昼夜サイクルと同期さ"
 "せることができます。お好みのサイクルを設定してください。"
 
-#: ui/main.qml:63
+#: ui/main.qml:60
 #, kde-format
 msgctxt ""
 "@label:listbox part of a sentence: 'Determine sunrise and sunset times "
@@ -48,19 +48,19 @@ msgctxt ""
 msgid "Using custom times"
 msgstr "カスタム設定"
 
-#: ui/main.qml:84
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@label"
 msgid "Sunrise:"
 msgstr "日の出:"
 
-#: ui/main.qml:101
+#: ui/main.qml:99
 #, kde-format
 msgctxt "@label"
 msgid "Sunset:"
 msgstr "日の入り:"
 
-#: ui/main.qml:117
+#: ui/main.qml:116
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Transition duration:"
@@ -107,19 +107,19 @@ msgctxt "@option:radio"
 msgid "Automatically detect location"
 msgstr "自動で地域を識別"
 
-#: ui/main.qml:167
+#: ui/main.qml:168
 #, kde-format
 msgctxt "@option:radio"
 msgid "Use manual location:"
 msgstr "手動で設定:"
 
-#: ui/main.qml:179
+#: ui/main.qml:180
 #, kde-format
 msgctxt "@label"
 msgid "Latitude:"
 msgstr "緯度:"
 
-#: ui/main.qml:199
+#: ui/main.qml:200
 #, kde-format
 msgctxt "@label"
 msgid "Longitude:"

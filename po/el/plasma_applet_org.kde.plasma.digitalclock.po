@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 21:49+0000\n"
+"POT-Creation-Date: 2026-12-18 15:23+0000\n"
 "PO-Revision-Date: 2026-11-29 15:00+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -83,144 +83,144 @@ msgstr "Εμφάνιση"
 msgid "Calendar"
 msgstr "Ημερολόγιο"
 
-#: configAppearance.qml:59
+#: configAppearance.qml:61
 #, kde-format
 msgctxt "@option:check also @label:listbox"
 msgid "Show date:"
 msgstr "Εμφάνιση ημερομηνίας:"
 
-#: configAppearance.qml:64
+#: configAppearance.qml:66
 #, kde-format
 msgctxt "@option:check completes Show date …"
 msgid "Below time"
 msgstr "Κάτω από την ώρα"
 
-#: configAppearance.qml:73
+#: configAppearance.qml:75
 #, kde-format
 msgctxt "@item:inlistbox for Show date"
 msgid "Adaptive location"
 msgstr "Αυτόματη θέση"
 
-#: configAppearance.qml:74
+#: configAppearance.qml:76
 #, kde-format
 msgctxt "@item:inlistbox for Show date"
 msgid "Always beside time"
 msgstr "Πάντα δίπλα στην ώρα"
 
-#: configAppearance.qml:75
+#: configAppearance.qml:77
 #, kde-format
 msgctxt "@item:inlistbox for Show date"
 msgid "Always below time"
 msgstr "Πάντα κάτω από την ώρα"
 
-#: configAppearance.qml:85
+#: configAppearance.qml:87
 #, kde-format
 msgid "Show seconds:"
 msgstr "Εμφάνιση δευτερολέπτων:"
 
-#: configAppearance.qml:87
+#: configAppearance.qml:89
 #, kde-format
 msgctxt "@item:inlistbox Show Seconds"
 msgid "Never"
 msgstr "Ποτέ"
 
-#: configAppearance.qml:88
+#: configAppearance.qml:90
 #, kde-format
 msgctxt "@item:inlistbox Show Seconds"
 msgid "Only in the tooltip"
 msgstr "Μόνο στη συμβουλή εργαλείου"
 
-#: configAppearance.qml:89
+#: configAppearance.qml:91
 #, kde-format
 msgctxt "@item:inlistbox Show Seconds"
 msgid "Always"
 msgstr "Πάντα"
 
-#: configAppearance.qml:96
+#: configAppearance.qml:98
 #, kde-format
 msgctxt "@title:group prefix for group of radio buttons, e.g. Always"
 msgid "Show time zone:"
 msgstr "Εμφάνιση ζώνης ώρας:"
 
-#: configAppearance.qml:100
+#: configAppearance.qml:102
 #, kde-format
 msgctxt "@option:radio Show time zone"
 msgid "Only when different from local time zone"
 msgstr "Μόνο όταν διαφέρει από την τοπική ζώνη ώρας"
 
-#: configAppearance.qml:108
+#: configAppearance.qml:110
 #, kde-format
 msgctxt "@option:radio Show time zone"
 msgid "Always"
 msgstr "Πάντα"
 
-#: configAppearance.qml:115
+#: configAppearance.qml:117
 #, kde-format
 msgctxt "@label:listbox e.g. City"
 msgid "Display time zone as:"
 msgstr "Εμφάνιση της ζώνης ώρας ως:"
 
-#: configAppearance.qml:121
+#: configAppearance.qml:123
 #, kde-format
 msgctxt "@item:inlistbox Display time zone as"
 msgid "Code"
 msgstr "Κωδικός"
 
-#: configAppearance.qml:122
+#: configAppearance.qml:124
 #, kde-format
 msgctxt "@item:inlistbox Display time zone as"
 msgid "City"
 msgstr "Πόλη"
 
-#: configAppearance.qml:123
+#: configAppearance.qml:125
 #, kde-format
 msgctxt "@item:inlistbox Display time zone as"
 msgid "Offset from UTC time"
 msgstr "Διαφορά ώρας από UTC"
 
-#: configAppearance.qml:132
+#: configAppearance.qml:134
 #, kde-format
 msgctxt "@action:button opens kcm"
 msgid "Switch Time Zone…"
 msgstr "Εναλλαγή ζώνης ώρας…"
 
-#: configAppearance.qml:140
+#: configAppearance.qml:142
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Time display:"
 msgstr "Ένδειξη ώρας:"
 
-#: configAppearance.qml:145
+#: configAppearance.qml:147
 #, kde-format
 msgctxt "@item:inlistbox time display option"
 msgid "12-Hour"
 msgstr "12-ωρη"
 
-#: configAppearance.qml:146
+#: configAppearance.qml:148
 #, kde-format
 msgctxt "@item:inlistbox time display option"
 msgid "Use region defaults"
 msgstr "Χρήση προεπιλεγμένης περιοχής"
 
-#: configAppearance.qml:147
+#: configAppearance.qml:149
 #, kde-format
 msgctxt "@item:inlistbox time display option"
 msgid "24-Hour"
 msgstr "24-ωρη"
 
-#: configAppearance.qml:156
+#: configAppearance.qml:158
 #, kde-format
 msgctxt "@action:button opens kcm"
 msgid "Change Regional Settings…"
 msgstr "Αλλαγή περιφερειακών ρυθμίσεων…"
 
-#: configAppearance.qml:164
+#: configAppearance.qml:166
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Date format:"
 msgstr "Μορφή ημερομηνίας:"
 
-#: configAppearance.qml:172
+#: configAppearance.qml:174
 #, kde-format
 msgctxt ""
 "@item:inlistbox date display option, includes e.g. day of week and month as "
@@ -228,25 +228,25 @@ msgctxt ""
 msgid "Long date"
 msgstr "Μεγάλη ημερομηνία"
 
-#: configAppearance.qml:179
+#: configAppearance.qml:181
 #, kde-format
 msgctxt "@item:inlistbox date display option, e.g. all numeric"
 msgid "Short date"
 msgstr "Σύντομη ημερομηνία"
 
-#: configAppearance.qml:186
+#: configAppearance.qml:188
 #, kde-format
 msgctxt "@item:inlistbox date display option, yyyy-mm-dd"
 msgid "ISO date"
 msgstr "Ημερομηνία ISO"
 
-#: configAppearance.qml:193
+#: configAppearance.qml:195
 #, kde-format
 msgctxt "@item:inlistbox custom date format"
 msgid "Custom"
 msgstr "Προσαρμοσμένη"
 
-#: configAppearance.qml:234
+#: configAppearance.qml:236
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -256,19 +256,19 @@ msgstr ""
 "<a href=\"https://doc.qt.io/qt-6/qml-qtqml-qt.html#formatDateTime-method"
 "\">Τεκμηρίωση μορφής ώρας</a>"
 
-#: configAppearance.qml:244
+#: configAppearance.qml:246
 #, kde-format
 msgctxt "@label:group"
 msgid "Text display:"
 msgstr "Εμφάνιση κειμένου:"
 
-#: configAppearance.qml:247
+#: configAppearance.qml:249
 #, kde-format
 msgctxt "@option:radio"
 msgid "Automatic"
 msgstr "Αυτόματα"
 
-#: configAppearance.qml:249
+#: configAppearance.qml:251
 #, kde-format
 msgctxt "@label"
 msgid ""
@@ -277,32 +277,32 @@ msgstr ""
 "Το κείμενο θα ακολουθεί τη γραμματοσειρά του συστήματος και θα επεκτείνεται "
 "για να γεμίσει τον διαθέσιμο χώρο."
 
-#: configAppearance.qml:255
+#: configAppearance.qml:257
 #, kde-format
 msgctxt "@option:radio setting for manually configuring the font settings"
 msgid "Manual"
 msgstr "Χειροκίνητο"
 
-#: configAppearance.qml:265
+#: configAppearance.qml:267
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose Style…"
 msgstr "Επιλογή στυλ…"
 
-#: configAppearance.qml:274
+#: configAppearance.qml:276
 #, kde-format
 msgctxt "@info"
 msgid "Note: size may be reduced if the panel is not thick enough."
 msgstr ""
 "Σημείωση: το μέγεθος μπορεί να μειωθεί αν ο πίνακας δεν έχει αρκετό πάχος."
 
-#: configAppearance.qml:280
+#: configAppearance.qml:282
 #, kde-format
 msgctxt "@info %1 is the font size, %2 is the font family"
 msgid "%1pt %2"
 msgstr "%1pt %2"
 
-#: configAppearance.qml:295
+#: configAppearance.qml:297
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose a Font"

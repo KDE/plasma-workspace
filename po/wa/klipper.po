@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:08+0000\n"
+"POT-Creation-Date: 2026-12-19 01:02+0000\n"
 "PO-Revision-Date: 2012-11-14 22:26+0100\n"
 "Last-Translator: Jean Cayron <jean.cayron@base.be>\n"
 "Language-Team: Walloon <linux-wa@walon.org>\n"
@@ -917,7 +917,7 @@ msgstr ""
 msgid "Clipboard Popup"
 msgstr "Istwere do presse-papî"
 
-#: urlgrabber.cpp:216
+#: urlgrabber.cpp:217
 #, kde-format
 msgid "&Cancel"
 msgstr "&Rinoncî"

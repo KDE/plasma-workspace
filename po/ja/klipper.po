@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:08+0000\n"
+"POT-Creation-Date: 2026-12-19 01:02+0000\n"
 "PO-Revision-Date: 2026-03-31 19:23+0900\n"
 "Last-Translator: Mint <5602mint@gmail.com>\n"
 "Language-Team: Japanese <kde-i18n-doc@kde.org>\n"
@@ -957,7 +957,7 @@ msgstr ""
 msgid "Clipboard Popup"
 msgstr "クリップボードのポップアップ"
 
-#: urlgrabber.cpp:216
+#: urlgrabber.cpp:217
 #, kde-format
 msgid "&Cancel"
 msgstr "キャンセル(&C)"

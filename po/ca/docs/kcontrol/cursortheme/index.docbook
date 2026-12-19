@@ -52,8 +52,6 @@
 <keyword
 >botant</keyword>
 <keyword
->parpellejant</keyword>
-<keyword
 >animació</keyword>
 <keyword
 >llança</keyword>
@@ -189,7 +187,7 @@
 >Hi ha diverses variacions disponibles del cursor ocupat, incloent-hi una icona de cursor <guilabel
 >Sense reacció</guilabel
 >, <guilabel
->Parpellejant</guilabel
+>Indicador rotatiu d'ocupat</guilabel
 >, <guilabel
 >Botant</guilabel
 > o <guilabel

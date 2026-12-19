@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-14 14:49+0000\n"
+"POT-Creation-Date: 2026-12-18 10:44+0000\n"
 "PO-Revision-Date: 2026-10-02 16:27+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -27,7 +27,7 @@ msgstr ""
 "Mogućnosti zasnovane na vremenu, poput noćnog svetla i dinamičkih tapeta, "
 "mogu se uskladiti sa smenom dana i noći. Ovde izaberite željenu smenu."
 
-#: ui/main.qml:63
+#: ui/main.qml:60
 #, kde-format
 msgctxt ""
 "@label:listbox part of a sentence: 'Determine sunrise and sunset times "
@@ -49,19 +49,19 @@ msgctxt ""
 msgid "Using custom times"
 msgstr "prema posebno zadatim vremenima"
 
-#: ui/main.qml:84
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@label"
 msgid "Sunrise:"
 msgstr "Izlazak sunca:"
 
-#: ui/main.qml:101
+#: ui/main.qml:99
 #, kde-format
 msgctxt "@label"
 msgid "Sunset:"
 msgstr "Zalazak sunca:"
 
-#: ui/main.qml:117
+#: ui/main.qml:116
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Transition duration:"
@@ -111,19 +111,19 @@ msgctxt "@option:radio"
 msgid "Automatically detect location"
 msgstr "Automatski otkrij lokaciju"
 
-#: ui/main.qml:167
+#: ui/main.qml:168
 #, kde-format
 msgctxt "@option:radio"
 msgid "Use manual location:"
 msgstr "Koristi ručno zadatu lokaciju:"
 
-#: ui/main.qml:179
+#: ui/main.qml:180
 #, kde-format
 msgctxt "@label"
 msgid "Latitude:"
 msgstr "Geografska širina:"
 
-#: ui/main.qml:199
+#: ui/main.qml:200
 #, kde-format
 msgctxt "@label"
 msgid "Longitude:"

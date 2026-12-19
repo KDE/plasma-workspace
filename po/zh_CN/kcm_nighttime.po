@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-14 14:49+0000\n"
+"POT-Creation-Date: 2026-12-18 10:44+0000\n"
 "PO-Revision-Date: 2026-12-12 14:01\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -27,7 +27,7 @@ msgstr ""
 "基于时间的功能，例如夜间模式和动态壁纸等，可以根据日夜周期同步切换。请在此选"
 "择想要使用的周期。"
 
-#: ui/main.qml:63
+#: ui/main.qml:60
 #, kde-format
 msgctxt ""
 "@label:listbox part of a sentence: 'Determine sunrise and sunset times "
@@ -49,19 +49,19 @@ msgctxt ""
 msgid "Using custom times"
 msgstr "使用自定义时间"
 
-#: ui/main.qml:84
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@label"
 msgid "Sunrise:"
 msgstr "日出："
 
-#: ui/main.qml:101
+#: ui/main.qml:99
 #, kde-format
 msgctxt "@label"
 msgid "Sunset:"
 msgstr "日落："
 
-#: ui/main.qml:117
+#: ui/main.qml:116
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Transition duration:"
@@ -107,19 +107,19 @@ msgctxt "@option:radio"
 msgid "Automatically detect location"
 msgstr "自动检测位置"
 
-#: ui/main.qml:167
+#: ui/main.qml:168
 #, kde-format
 msgctxt "@option:radio"
 msgid "Use manual location:"
 msgstr "手动指定位置："
 
-#: ui/main.qml:179
+#: ui/main.qml:180
 #, kde-format
 msgctxt "@label"
 msgid "Latitude:"
 msgstr "纬度："
 
-#: ui/main.qml:199
+#: ui/main.qml:200
 #, kde-format
 msgctxt "@label"
 msgid "Longitude:"

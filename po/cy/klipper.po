@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:08+0000\n"
+"POT-Creation-Date: 2026-12-19 01:02+0000\n"
 "PO-Revision-Date: 2003-12-27 14:52+0000\n"
 "Last-Translator: KD at KGyfieithu <kyfieithu@dotmon.com>\n"
 "Language-Team: Cymraeg <cy@li.org>\n"
@@ -920,7 +920,7 @@ msgstr ""
 msgid "Clipboard Popup"
 msgstr "Maint hanes y c&lipfwrdd"
 
-#: urlgrabber.cpp:216
+#: urlgrabber.cpp:217
 #, kde-format
 msgid "&Cancel"
 msgstr ""

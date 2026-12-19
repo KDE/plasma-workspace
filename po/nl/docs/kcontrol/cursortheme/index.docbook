@@ -52,8 +52,6 @@
 <keyword
 >stuiteren</keyword>
 <keyword
->knipperen</keyword>
-<keyword
 >animatie</keyword>
 <keyword
 >opstarten</keyword>
@@ -189,7 +187,7 @@
 >Er zijn diverse variaties mogelijk voor een cursor voor bezig, waaronder een <guilabel
 >Geen notificatie</guilabel
 >, een <guilabel
->Knipperend</guilabel
+>Laadindicator</guilabel
 >, een <guilabel
 >Stuiterend</guilabel
 > of een <guilabel

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:08+0000\n"
+"POT-Creation-Date: 2026-12-19 01:02+0000\n"
 "PO-Revision-Date: 2007-09-02 15:24+0330\n"
 "Last-Translator: Nazanin Kazemi <kazemi@itland.ir>\n"
 "Language-Team: Persian <kde-i18n-fa@kde.org>\n"
@@ -922,7 +922,7 @@ msgstr ""
 msgid "Clipboard Popup"
 msgstr "اندازه تاریخچه &تخته یادداشت:‌"
 
-#: urlgrabber.cpp:216
+#: urlgrabber.cpp:217
 #, kde-format
 msgid "&Cancel"
 msgstr "&لغو‌"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-24 00:52+0000\n"
+"POT-Creation-Date: 2026-12-18 15:21+0000\n"
 "PO-Revision-Date: 2026-10-16 21:15+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Min Nan Chinese <zh-l10n@lists.slat.org>\n"
@@ -17,79 +17,79 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Lokalize 26.11.70\n"
 
-#: kded/mprisservice.cpp:131
+#: kded/mprisservice.cpp:138
 #, kde-format
 msgctxt "@title Name for global shortcuts category"
 msgid "Media Controller"
 msgstr "媒體控制"
 
-#: kded/mprisservice.cpp:142
+#: kded/mprisservice.cpp:149
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Play/Pause media playback"
 msgstr ""
 
-#: kded/mprisservice.cpp:144
+#: kded/mprisservice.cpp:151
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback next"
 msgstr ""
 
-#: kded/mprisservice.cpp:145
+#: kded/mprisservice.cpp:152
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback previous"
 msgstr ""
 
-#: kded/mprisservice.cpp:147
+#: kded/mprisservice.cpp:154
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback seek forward 5s"
 msgstr ""
 
-#: kded/mprisservice.cpp:151
+#: kded/mprisservice.cpp:158
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback seek backward 5s"
 msgstr ""
 
-#: kded/mprisservice.cpp:155
+#: kded/mprisservice.cpp:162
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback seek forward 30s"
 msgstr ""
 
-#: kded/mprisservice.cpp:159
+#: kded/mprisservice.cpp:166
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback seek backward 30s"
 msgstr ""
 
-#: kded/mprisservice.cpp:162
+#: kded/mprisservice.cpp:169
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Stop media playback"
 msgstr ""
 
-#: kded/mprisservice.cpp:163
+#: kded/mprisservice.cpp:170
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Pause media playback"
 msgstr ""
 
-#: kded/mprisservice.cpp:164
+#: kded/mprisservice.cpp:171
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Play media playback"
 msgstr ""
 
-#: kded/mprisservice.cpp:165
+#: kded/mprisservice.cpp:172
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media volume up"
 msgstr ""
 
-#: kded/mprisservice.cpp:166
+#: kded/mprisservice.cpp:173
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media volume down"

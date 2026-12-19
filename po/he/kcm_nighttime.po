@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-14 14:49+0000\n"
+"POT-Creation-Date: 2026-12-18 10:44+0000\n"
 "PO-Revision-Date: 2025-11-01 15:54+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -28,7 +28,7 @@ msgstr ""
 "יכולות מבוססות זמן כגון תאורת לילה ותמונות רקע דינמיות אפשר לסנכרן עם מחזור "
 "יום-לילה. נא לבחור כאן את המחזור המועדף עליך."
 
-#: ui/main.qml:63
+#: ui/main.qml:60
 #, kde-format
 msgctxt ""
 "@label:listbox part of a sentence: 'Determine sunrise and sunset times "
@@ -50,19 +50,19 @@ msgctxt ""
 msgid "Using custom times"
 msgstr "זמנים שהוגדרו ידנית"
 
-#: ui/main.qml:84
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@label"
 msgid "Sunrise:"
 msgstr "זריחה:"
 
-#: ui/main.qml:101
+#: ui/main.qml:99
 #, kde-format
 msgctxt "@label"
 msgid "Sunset:"
 msgstr "שקיעה:"
 
-#: ui/main.qml:117
+#: ui/main.qml:116
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Transition duration:"
@@ -110,19 +110,19 @@ msgctxt "@option:radio"
 msgid "Automatically detect location"
 msgstr "זיהוי המקום אוטומטית"
 
-#: ui/main.qml:167
+#: ui/main.qml:168
 #, kde-format
 msgctxt "@option:radio"
 msgid "Use manual location:"
 msgstr "לפי מקום ידני:"
 
-#: ui/main.qml:179
+#: ui/main.qml:180
 #, kde-format
 msgctxt "@label"
 msgid "Latitude:"
 msgstr "קו רוחב:"
 
-#: ui/main.qml:199
+#: ui/main.qml:200
 #, kde-format
 msgctxt "@label"
 msgid "Longitude:"

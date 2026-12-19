@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-14 14:49+0000\n"
+"POT-Creation-Date: 2026-12-18 10:44+0000\n"
 "PO-Revision-Date: 2026-05-07 10:16+0200\n"
 "Last-Translator: Rasmus Rosendahl-Kaa <rasmus@rosendahl-kaa.name>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -27,7 +27,7 @@ msgstr ""
 "Tidsbaserede funktioner såsom Natlys og dynamiske baggrunde kan blive "
 "synkroniseret med døgnrytmen. Vælg din foretrukne cyklus her."
 
-#: ui/main.qml:63
+#: ui/main.qml:60
 #, kde-format
 msgctxt ""
 "@label:listbox part of a sentence: 'Determine sunrise and sunset times "
@@ -49,19 +49,19 @@ msgctxt ""
 msgid "Using custom times"
 msgstr "Brug tilpassede tider"
 
-#: ui/main.qml:84
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@label"
 msgid "Sunrise:"
 msgstr "Solopgang:"
 
-#: ui/main.qml:101
+#: ui/main.qml:99
 #, kde-format
 msgctxt "@label"
 msgid "Sunset:"
 msgstr "Solnedgang:"
 
-#: ui/main.qml:117
+#: ui/main.qml:116
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Transition duration:"
@@ -109,19 +109,19 @@ msgctxt "@option:radio"
 msgid "Automatically detect location"
 msgstr "Find lokation automatisk"
 
-#: ui/main.qml:167
+#: ui/main.qml:168
 #, kde-format
 msgctxt "@option:radio"
 msgid "Use manual location:"
 msgstr "Brug manuel lokation"
 
-#: ui/main.qml:179
+#: ui/main.qml:180
 #, kde-format
 msgctxt "@label"
 msgid "Latitude:"
 msgstr "Breddegrad:"
 
-#: ui/main.qml:199
+#: ui/main.qml:200
 #, kde-format
 msgctxt "@label"
 msgid "Longitude:"

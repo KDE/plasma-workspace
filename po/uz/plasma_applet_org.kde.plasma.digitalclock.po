@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.digitalclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 21:49+0000\n"
+"POT-Creation-Date: 2026-12-18 15:23+0000\n"
 "PO-Revision-Date: 2026-11-20 15:25+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -80,144 +80,144 @@ msgstr "Taşqi köriniş"
 msgid "Calendar"
 msgstr "Taqvim"
 
-#: configAppearance.qml:59
+#: configAppearance.qml:61
 #, kde-format
 msgctxt "@option:check also @label:listbox"
 msgid "Show date:"
 msgstr "Sanani körsatiş:"
 
-#: configAppearance.qml:64
+#: configAppearance.qml:66
 #, kde-format
 msgctxt "@option:check completes Show date …"
 msgid "Below time"
 msgstr "Vaqtdan pastda"
 
-#: configAppearance.qml:73
+#: configAppearance.qml:75
 #, kde-format
 msgctxt "@item:inlistbox for Show date"
 msgid "Adaptive location"
 msgstr "Moslaşuvçan joylaşuv"
 
-#: configAppearance.qml:74
+#: configAppearance.qml:76
 #, kde-format
 msgctxt "@item:inlistbox for Show date"
 msgid "Always beside time"
 msgstr "Doim vaqt yonida"
 
-#: configAppearance.qml:75
+#: configAppearance.qml:77
 #, kde-format
 msgctxt "@item:inlistbox for Show date"
 msgid "Always below time"
 msgstr "Doim vaqtdan pastda"
 
-#: configAppearance.qml:85
+#: configAppearance.qml:87
 #, kde-format
 msgid "Show seconds:"
 msgstr "Soniyalarni körsatiş:"
 
-#: configAppearance.qml:87
+#: configAppearance.qml:89
 #, kde-format
 msgctxt "@item:inlistbox Show Seconds"
 msgid "Never"
 msgstr "Heç qaçon"
 
-#: configAppearance.qml:88
+#: configAppearance.qml:90
 #, kde-format
 msgctxt "@item:inlistbox Show Seconds"
 msgid "Only in the tooltip"
 msgstr "Faqat maslahatda"
 
-#: configAppearance.qml:89
+#: configAppearance.qml:91
 #, kde-format
 msgctxt "@item:inlistbox Show Seconds"
 msgid "Always"
 msgstr "Doim"
 
-#: configAppearance.qml:96
+#: configAppearance.qml:98
 #, kde-format
 msgctxt "@title:group prefix for group of radio buttons, e.g. Always"
 msgid "Show time zone:"
 msgstr "Vaqt mintaqasini körsatiş:"
 
-#: configAppearance.qml:100
+#: configAppearance.qml:102
 #, kde-format
 msgctxt "@option:radio Show time zone"
 msgid "Only when different from local time zone"
 msgstr "Faqat mahalliy vaqt mintaqasidan farqli bölganda"
 
-#: configAppearance.qml:108
+#: configAppearance.qml:110
 #, kde-format
 msgctxt "@option:radio Show time zone"
 msgid "Always"
 msgstr "Doim"
 
-#: configAppearance.qml:115
+#: configAppearance.qml:117
 #, kde-format
 msgctxt "@label:listbox e.g. City"
 msgid "Display time zone as:"
 msgstr "Vaqt mintaqasini quyidagiça körsatiş:"
 
-#: configAppearance.qml:121
+#: configAppearance.qml:123
 #, kde-format
 msgctxt "@item:inlistbox Display time zone as"
 msgid "Code"
 msgstr "Kod"
 
-#: configAppearance.qml:122
+#: configAppearance.qml:124
 #, kde-format
 msgctxt "@item:inlistbox Display time zone as"
 msgid "City"
 msgstr "Şahar"
 
-#: configAppearance.qml:123
+#: configAppearance.qml:125
 #, kde-format
 msgctxt "@item:inlistbox Display time zone as"
 msgid "Offset from UTC time"
 msgstr "UTC vaqtidan siljiş"
 
-#: configAppearance.qml:132
+#: configAppearance.qml:134
 #, kde-format
 msgctxt "@action:button opens kcm"
 msgid "Switch Time Zone…"
 msgstr "Vaqt mintaqasini almaştiriş…"
 
-#: configAppearance.qml:140
+#: configAppearance.qml:142
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Time display:"
 msgstr "Vaqt körinişi:"
 
-#: configAppearance.qml:145
+#: configAppearance.qml:147
 #, kde-format
 msgctxt "@item:inlistbox time display option"
 msgid "12-Hour"
 msgstr "12 soatlik"
 
-#: configAppearance.qml:146
+#: configAppearance.qml:148
 #, kde-format
 msgctxt "@item:inlistbox time display option"
 msgid "Use region defaults"
 msgstr "Hududiy birlamçi sozlamalardan foydalaniş"
 
-#: configAppearance.qml:147
+#: configAppearance.qml:149
 #, kde-format
 msgctxt "@item:inlistbox time display option"
 msgid "24-Hour"
 msgstr "24 soatlik"
 
-#: configAppearance.qml:156
+#: configAppearance.qml:158
 #, kde-format
 msgctxt "@action:button opens kcm"
 msgid "Change Regional Settings…"
 msgstr "Hududiy sozlamalarni özgartiriş…"
 
-#: configAppearance.qml:164
+#: configAppearance.qml:166
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Date format:"
 msgstr "Sana formati:"
 
-#: configAppearance.qml:172
+#: configAppearance.qml:174
 #, kde-format
 msgctxt ""
 "@item:inlistbox date display option, includes e.g. day of week and month as "
@@ -225,25 +225,25 @@ msgctxt ""
 msgid "Long date"
 msgstr "Töliq sana"
 
-#: configAppearance.qml:179
+#: configAppearance.qml:181
 #, kde-format
 msgctxt "@item:inlistbox date display option, e.g. all numeric"
 msgid "Short date"
 msgstr "Qisqa sana"
 
-#: configAppearance.qml:186
+#: configAppearance.qml:188
 #, kde-format
 msgctxt "@item:inlistbox date display option, yyyy-mm-dd"
 msgid "ISO date"
 msgstr "ISO sana"
 
-#: configAppearance.qml:193
+#: configAppearance.qml:195
 #, kde-format
 msgctxt "@item:inlistbox custom date format"
 msgid "Custom"
 msgstr "Moslaştirilgan"
 
-#: configAppearance.qml:234
+#: configAppearance.qml:236
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -253,50 +253,50 @@ msgstr ""
 "<a href=\"https://doc.qt.io/qt-6/qml-qtqml-qt.html#formatDateTime-method"
 "\">Vaqt formati hujjatlari</a>"
 
-#: configAppearance.qml:244
+#: configAppearance.qml:246
 #, kde-format
 msgctxt "@label:group"
 msgid "Text display:"
 msgstr "Matn körinişi:"
 
-#: configAppearance.qml:247
+#: configAppearance.qml:249
 #, kde-format
 msgctxt "@option:radio"
 msgid "Automatic"
 msgstr "Avtomatik"
 
-#: configAppearance.qml:249
+#: configAppearance.qml:251
 #, kde-format
 msgctxt "@label"
 msgid ""
 "Text will follow the system font and expand to fill the available space."
 msgstr "Matn tizim şriftiga moslaşadi va böş joyni töldiriş uçun kengayadi."
 
-#: configAppearance.qml:255
+#: configAppearance.qml:257
 #, kde-format
 msgctxt "@option:radio setting for manually configuring the font settings"
 msgid "Manual"
 msgstr "Qölda"
 
-#: configAppearance.qml:265
+#: configAppearance.qml:267
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose Style…"
 msgstr "Uslubni tanlaş…"
 
-#: configAppearance.qml:274
+#: configAppearance.qml:276
 #, kde-format
 msgctxt "@info"
 msgid "Note: size may be reduced if the panel is not thick enough."
 msgstr "Eslatma: agar panel yetarliça qalin bölmasa, hajm qisqarişi mumkin."
 
-#: configAppearance.qml:280
+#: configAppearance.qml:282
 #, kde-format
 msgctxt "@info %1 is the font size, %2 is the font family"
 msgid "%1pt %2"
 msgstr "%1pt %2"
 
-#: configAppearance.qml:295
+#: configAppearance.qml:297
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose a Font"

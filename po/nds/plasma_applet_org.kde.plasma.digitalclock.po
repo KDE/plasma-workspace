@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 21:49+0000\n"
+"POT-Creation-Date: 2026-12-18 15:23+0000\n"
 "PO-Revision-Date: 2014-08-15 14:43+0200\n"
 "Last-Translator: Sönke Dibbern <s_dibbern@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -82,151 +82,151 @@ msgstr "Utsehn"
 msgid "Calendar"
 msgstr ""
 
-#: configAppearance.qml:59
+#: configAppearance.qml:61
 #, fuzzy, kde-format
 #| msgid "Show date"
 msgctxt "@option:check also @label:listbox"
 msgid "Show date:"
 msgstr "Datum wiesen"
 
-#: configAppearance.qml:64
+#: configAppearance.qml:66
 #, kde-format
 msgctxt "@option:check completes Show date …"
 msgid "Below time"
 msgstr ""
 
-#: configAppearance.qml:73
+#: configAppearance.qml:75
 #, kde-format
 msgctxt "@item:inlistbox for Show date"
 msgid "Adaptive location"
 msgstr ""
 
-#: configAppearance.qml:74
+#: configAppearance.qml:76
 #, kde-format
 msgctxt "@item:inlistbox for Show date"
 msgid "Always beside time"
 msgstr ""
 
-#: configAppearance.qml:75
+#: configAppearance.qml:77
 #, kde-format
 msgctxt "@item:inlistbox for Show date"
 msgid "Always below time"
 msgstr ""
 
-#: configAppearance.qml:85
+#: configAppearance.qml:87
 #, fuzzy, kde-format
 #| msgid "Show seconds"
 msgid "Show seconds:"
 msgstr "Sekunnen wiesen"
 
-#: configAppearance.qml:87
+#: configAppearance.qml:89
 #, kde-format
 msgctxt "@item:inlistbox Show Seconds"
 msgid "Never"
 msgstr ""
 
-#: configAppearance.qml:88
+#: configAppearance.qml:90
 #, kde-format
 msgctxt "@item:inlistbox Show Seconds"
 msgid "Only in the tooltip"
 msgstr ""
 
-#: configAppearance.qml:89
+#: configAppearance.qml:91
 #, kde-format
 msgctxt "@item:inlistbox Show Seconds"
 msgid "Always"
 msgstr ""
 
-#: configAppearance.qml:96
+#: configAppearance.qml:98
 #, fuzzy, kde-format
 #| msgid "Show time zone"
 msgctxt "@title:group prefix for group of radio buttons, e.g. Always"
 msgid "Show time zone:"
 msgstr "Tietrebeet wiesen"
 
-#: configAppearance.qml:100
+#: configAppearance.qml:102
 #, fuzzy, kde-format
 #| msgid "Show time zone"
 msgctxt "@option:radio Show time zone"
 msgid "Only when different from local time zone"
 msgstr "Tietrebeet wiesen"
 
-#: configAppearance.qml:108
+#: configAppearance.qml:110
 #, kde-format
 msgctxt "@option:radio Show time zone"
 msgid "Always"
 msgstr ""
 
-#: configAppearance.qml:115
+#: configAppearance.qml:117
 #, fuzzy, kde-format
 #| msgid "Show time zone"
 msgctxt "@label:listbox e.g. City"
 msgid "Display time zone as:"
 msgstr "Tietrebeet wiesen"
 
-#: configAppearance.qml:121
+#: configAppearance.qml:123
 #, kde-format
 msgctxt "@item:inlistbox Display time zone as"
 msgid "Code"
 msgstr ""
 
-#: configAppearance.qml:122
+#: configAppearance.qml:124
 #, kde-format
 msgctxt "@item:inlistbox Display time zone as"
 msgid "City"
 msgstr ""
 
-#: configAppearance.qml:123
+#: configAppearance.qml:125
 #, kde-format
 msgctxt "@item:inlistbox Display time zone as"
 msgid "Offset from UTC time"
 msgstr ""
 
-#: configAppearance.qml:132
+#: configAppearance.qml:134
 #, fuzzy, kde-format
 #| msgid "Show time zone"
 msgctxt "@action:button opens kcm"
 msgid "Switch Time Zone…"
 msgstr "Tietrebeet wiesen"
 
-#: configAppearance.qml:140
+#: configAppearance.qml:142
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Time display:"
 msgstr ""
 
-#: configAppearance.qml:145
+#: configAppearance.qml:147
 #, kde-format
 msgctxt "@item:inlistbox time display option"
 msgid "12-Hour"
 msgstr ""
 
-#: configAppearance.qml:146
+#: configAppearance.qml:148
 #, kde-format
 msgctxt "@item:inlistbox time display option"
 msgid "Use region defaults"
 msgstr ""
 
-#: configAppearance.qml:147
+#: configAppearance.qml:149
 #, kde-format
 msgctxt "@item:inlistbox time display option"
 msgid "24-Hour"
 msgstr ""
 
-#: configAppearance.qml:156
+#: configAppearance.qml:158
 #, kde-format
 msgctxt "@action:button opens kcm"
 msgid "Change Regional Settings…"
 msgstr ""
 
-#: configAppearance.qml:164
+#: configAppearance.qml:166
 #, fuzzy, kde-format
 #| msgid "Date format"
 msgctxt "@label:listbox"
 msgid "Date format:"
 msgstr "Formaat vun't Datum"
 
-#: configAppearance.qml:172
+#: configAppearance.qml:174
 #, fuzzy, kde-format
 #| msgid "Long date"
 msgctxt ""
@@ -235,27 +235,27 @@ msgctxt ""
 msgid "Long date"
 msgstr "Lang Datum"
 
-#: configAppearance.qml:179
+#: configAppearance.qml:181
 #, fuzzy, kde-format
 #| msgid "Short date"
 msgctxt "@item:inlistbox date display option, e.g. all numeric"
 msgid "Short date"
 msgstr "Kort Datum"
 
-#: configAppearance.qml:186
+#: configAppearance.qml:188
 #, fuzzy, kde-format
 #| msgid "Short date"
 msgctxt "@item:inlistbox date display option, yyyy-mm-dd"
 msgid "ISO date"
 msgstr "Kort Datum"
 
-#: configAppearance.qml:193
+#: configAppearance.qml:195
 #, kde-format
 msgctxt "@item:inlistbox custom date format"
 msgid "Custom"
 msgstr ""
 
-#: configAppearance.qml:234
+#: configAppearance.qml:236
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -263,50 +263,50 @@ msgid ""
 "\">Time Format Documentation</a>"
 msgstr ""
 
-#: configAppearance.qml:244
+#: configAppearance.qml:246
 #, kde-format
 msgctxt "@label:group"
 msgid "Text display:"
 msgstr ""
 
-#: configAppearance.qml:247
+#: configAppearance.qml:249
 #, kde-format
 msgctxt "@option:radio"
 msgid "Automatic"
 msgstr ""
 
-#: configAppearance.qml:249
+#: configAppearance.qml:251
 #, kde-format
 msgctxt "@label"
 msgid ""
 "Text will follow the system font and expand to fill the available space."
 msgstr ""
 
-#: configAppearance.qml:255
+#: configAppearance.qml:257
 #, kde-format
 msgctxt "@option:radio setting for manually configuring the font settings"
 msgid "Manual"
 msgstr ""
 
-#: configAppearance.qml:265
+#: configAppearance.qml:267
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose Style…"
 msgstr ""
 
-#: configAppearance.qml:274
+#: configAppearance.qml:276
 #, kde-format
 msgctxt "@info"
 msgid "Note: size may be reduced if the panel is not thick enough."
 msgstr ""
 
-#: configAppearance.qml:280
+#: configAppearance.qml:282
 #, kde-format
 msgctxt "@info %1 is the font size, %2 is the font family"
 msgid "%1pt %2"
 msgstr ""
 
-#: configAppearance.qml:295
+#: configAppearance.qml:297
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose a Font"

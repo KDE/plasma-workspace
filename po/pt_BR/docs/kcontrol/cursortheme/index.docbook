@@ -80,8 +80,6 @@
 <keyword
 >saltitante</keyword>
 <keyword
->piscante</keyword>
-<keyword
 >animação</keyword>
 <keyword
 >iniciar</keyword>
@@ -217,9 +215,9 @@
 >Existem diversas variações de cursor ocupado disponíveis, incluindo um <guilabel
 >Sem feedback</guilabel
 >, um <guilabel
->Piscando</guilabel
+>Indicador giratório</guilabel
 >, um <guilabel
->Saltando</guilabel
+>Saltitante</guilabel
 > ou um ícone de cursor <guilabel
 >Estático</guilabel
 > sem animação.</para>

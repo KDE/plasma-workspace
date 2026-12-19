@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-24 00:52+0000\n"
+"POT-Creation-Date: 2026-12-18 15:21+0000\n"
 "PO-Revision-Date: 2024-06-11 16:50+0400\n"
 "Last-Translator: Kheyyam Godjayev <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -17,31 +17,31 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 24.07.70\n"
 
-#: kded/mprisservice.cpp:131
+#: kded/mprisservice.cpp:138
 #, kde-format
 msgctxt "@title Name for global shortcuts category"
 msgid "Media Controller"
 msgstr "Media oynadıcı idarəetməsi"
 
-#: kded/mprisservice.cpp:142
+#: kded/mprisservice.cpp:149
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Play/Pause media playback"
 msgstr "Başlatmaq və ya fasilə etmək"
 
-#: kded/mprisservice.cpp:144
+#: kded/mprisservice.cpp:151
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback next"
 msgstr "Sonrakı cığıra keçmək"
 
-#: kded/mprisservice.cpp:145
+#: kded/mprisservice.cpp:152
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback previous"
 msgstr "Əvvəlki cığıra keçmək"
 
-#: kded/mprisservice.cpp:147
+#: kded/mprisservice.cpp:154
 #, fuzzy, kde-format
 #| msgctxt "@title shortcut"
 #| msgid "Media playback previous"
@@ -49,7 +49,7 @@ msgctxt "@title shortcut"
 msgid "Media playback seek forward 5s"
 msgstr "Əvvəlki cığıra keçmək"
 
-#: kded/mprisservice.cpp:151
+#: kded/mprisservice.cpp:158
 #, fuzzy, kde-format
 #| msgctxt "@title shortcut"
 #| msgid "Media playback next"
@@ -57,7 +57,7 @@ msgctxt "@title shortcut"
 msgid "Media playback seek backward 5s"
 msgstr "Sonrakı cığıra keçmək"
 
-#: kded/mprisservice.cpp:155
+#: kded/mprisservice.cpp:162
 #, fuzzy, kde-format
 #| msgctxt "@title shortcut"
 #| msgid "Media playback previous"
@@ -65,7 +65,7 @@ msgctxt "@title shortcut"
 msgid "Media playback seek forward 30s"
 msgstr "Əvvəlki cığıra keçmək"
 
-#: kded/mprisservice.cpp:159
+#: kded/mprisservice.cpp:166
 #, fuzzy, kde-format
 #| msgctxt "@title shortcut"
 #| msgid "Media playback next"
@@ -73,31 +73,31 @@ msgctxt "@title shortcut"
 msgid "Media playback seek backward 30s"
 msgstr "Sonrakı cığıra keçmək"
 
-#: kded/mprisservice.cpp:162
+#: kded/mprisservice.cpp:169
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Stop media playback"
 msgstr "Dayandırmaq"
 
-#: kded/mprisservice.cpp:163
+#: kded/mprisservice.cpp:170
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Pause media playback"
 msgstr "Fasilə vermək"
 
-#: kded/mprisservice.cpp:164
+#: kded/mprisservice.cpp:171
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Play media playback"
 msgstr "Başlatmaq"
 
-#: kded/mprisservice.cpp:165
+#: kded/mprisservice.cpp:172
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media volume up"
 msgstr "Səsi ucaltmaq"
 
-#: kded/mprisservice.cpp:166
+#: kded/mprisservice.cpp:173
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media volume down"
