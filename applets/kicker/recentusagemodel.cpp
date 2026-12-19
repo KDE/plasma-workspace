@@ -215,7 +215,7 @@ QVariant RecentUsageModel::appData(const QString &resource, int role) const
     } else if (role == Kicker::GroupRole) {
         return i18n("Applications");
     } else if (role == Kicker::FavoriteIdRole) {
-        return service->storageId();
+        return resource;
     } else if (role == Kicker::UrlRole) {
         return QUrl::fromLocalFile(service->entryPath());
     } else if (role == Kicker::HasChildrenRole) {
