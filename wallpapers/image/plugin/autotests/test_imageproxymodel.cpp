@@ -50,6 +50,9 @@ private:
 
 void ImageProxyModelTest::initTestCase()
 {
+    // First, as cleanupTestCase() deletes the wallpapers folder even if something here fails
+    QStandardPaths::setTestModeEnabled(true);
+
     m_dataDir = QDir(QFINDTESTDATA("testdata/default"));
     m_alternateDir = QDir(QFINDTESTDATA("testdata/alternate"));
     QVERIFY(!m_dataDir.isEmpty());
@@ -69,8 +72,6 @@ void ImageProxyModelTest::initTestCase()
 
     m_modelNum = 2;
     m_targetSize = QSize(1920, 1080);
-
-    QStandardPaths::setTestModeEnabled(true);
 }
 
 void ImageProxyModelTest::init()
