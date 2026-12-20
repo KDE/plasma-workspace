@@ -203,7 +203,7 @@ void MessageInfo::onStateChanged()
                 return i18nc("Remove is less technical for unmount", "Could not remove this device.");
             }
             case StateInfo::RepairDone:
-                return i18n("Could not repair this device: %1").arg(operationInfo.toString());
+                return i18n("Could not repair this device: %1", operationInfo.toString());
             default:
                 return i18n("Unknown error type");
             }
