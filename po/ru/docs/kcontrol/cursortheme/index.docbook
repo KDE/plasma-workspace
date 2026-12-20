@@ -88,8 +88,6 @@
 <keyword
 >подпрыгивание</keyword>
 <keyword
->мигание</keyword>
-<keyword
 >анимация</keyword>
 <keyword
 >запуск</keyword>
@@ -225,7 +223,7 @@
 >Среди вариантов внешнего вида курсора, обозначающего занятость: <guilabel
 >Не использовать</guilabel
 >, <guilabel
->Мигание</guilabel
+>Вращение</guilabel
 >, <guilabel
 >Подпрыгивание</guilabel
 >, а также <guilabel

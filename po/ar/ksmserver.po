@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:06+0000\n"
-"PO-Revision-Date: 2026-12-04 16:13+0400\n"
+"PO-Revision-Date: 2026-12-19 07:28+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -65,17 +65,16 @@ msgid "Session is exiting"
 msgstr "الجلسة تخرج"
 
 #: logout.cpp:368
-#, fuzzy, kde-format
-#| msgid "Session Management"
+#, kde-format
 msgctxt "@title:notification"
 msgid "Session Saved"
-msgstr "إدارة الجلسة"
+msgstr "حُفظت الجلسة"
 
 #: logout.cpp:369
 #, kde-format
 msgctxt "@info:status"
 msgid "The applications that are open now will be restored on the next login."
-msgstr ""
+msgstr "ستُستعاد التطبيقات المفتوحة حاليًا عند الولوج القادم."
 
 #: main.cpp:69 main.cpp:77
 #, kde-format
