@@ -334,6 +334,7 @@ void RunnerModel::initializeModels()
                 Q_EMIT queryFinished();
             }
         });
+        connect(model, &RunnerMatchesModel::requestUpdateQueryString, this, &RunnerModel::requestUpdateQuery);
     }
     endResetModel();
     Q_EMIT countChanged();

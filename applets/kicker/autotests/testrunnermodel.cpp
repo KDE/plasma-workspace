@@ -29,6 +29,7 @@ private Q_SLOTS:
 
     void testQuery();
     void testMergeResults();
+    void testRequestUpdateQuery();
 };
 
 void TestRunnerModel::initTestCase()
@@ -120,5 +121,26 @@ void TestRunnerModel::testMergeResults()
     QCOMPARE(model->modelForRow(0)->count(), 0);
 }
 
+void TestRunnerModel::testRequestUpdateQuery()
+{
+    std::unique_ptr<RunnerModel> model = std::make_unique<RunnerModel>();
+    model->setRunners({QStringLiteral("calculator")});
+    QSignalSpy queryFinishedSpy(model.get(), &RunnerModel::queryFinished);
+    QSignalSpy requestUpdateQuerySpy(model.get(), &RunnerModel::requestUpdateQuery);
+
+    model->setQuery(QStringLiteral("5+5"));
+    QVERIFY(queryFinishedSpy.wait());
+    QCOMPARE(model->count(), 1);
+
+    auto rowModel = qobject_cast<RunnerMatchesModel *>(model->modelForRow(0));
+    QVERIFY(rowModel != nullptr);
+    QVERIFY(rowModel->rowCount() > 0);
+
+    // Simulate pressing on first result (10)
+    QCOMPARE(rowModel->trigger(0, QString(), {}), false);
+
+    QCOMPARE(requestUpdateQuerySpy.count(), 1);
+    QCOMPARE(requestUpdateQuerySpy.at(0).at(0).toString(), QStringLiteral("10"));
+}
 QTEST_MAIN(TestRunnerModel)
 #include "testrunnermodel.moc"
