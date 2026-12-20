@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.digitalclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 21:50+0000\n"
+"POT-Creation-Date: 2026-12-18 15:24+0000\n"
 "PO-Revision-Date: 2026-07-04 12:23+0900\n"
 "Last-Translator: Ryuichi Yamada <ryuichi_ya220@outlook.jp>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -70,126 +70,126 @@ msgstr "外観"
 msgid "Calendar"
 msgstr "カレンダー"
 
-#: configAppearance.qml:58
+#: configAppearance.qml:60
 #, kde-format
 msgid "Information:"
 msgstr "情報:"
 
-#: configAppearance.qml:63
+#: configAppearance.qml:65
 #, kde-format
 msgid "Show date"
 msgstr "日付を表示"
 
-#: configAppearance.qml:72
+#: configAppearance.qml:74
 #, kde-format
 msgid "Adaptive location"
 msgstr "自動配置"
 
-#: configAppearance.qml:73
+#: configAppearance.qml:75
 #, kde-format
 msgid "Always beside time"
 msgstr "時間と横並び"
 
-#: configAppearance.qml:74
+#: configAppearance.qml:76
 #, kde-format
 msgid "Always below time"
 msgstr "時間の下"
 
-#: configAppearance.qml:87
+#: configAppearance.qml:89
 #, kde-format
 msgid "Show seconds:"
 msgstr "秒を表示:"
 
-#: configAppearance.qml:89
+#: configAppearance.qml:91
 #, kde-format
 msgctxt "@option:check"
 msgid "Never"
 msgstr "しない"
 
-#: configAppearance.qml:90
+#: configAppearance.qml:92
 #, kde-format
 msgctxt "@option:check"
 msgid "Only in the tooltip"
 msgstr "ツールチップのみ"
 
-#: configAppearance.qml:91 configAppearance.qml:112
+#: configAppearance.qml:93 configAppearance.qml:114
 #, kde-format
 msgid "Always"
 msgstr "常に表示"
 
-#: configAppearance.qml:101
+#: configAppearance.qml:103
 #, kde-format
 msgid "Show time zone:"
 msgstr "タイムゾーンを表示:"
 
-#: configAppearance.qml:107
+#: configAppearance.qml:109
 #, kde-format
 msgid "Only when different from local time zone"
 msgstr "ローカルタイムゾーンと異なる場合のみ"
 
-#: configAppearance.qml:121
+#: configAppearance.qml:123
 #, kde-format
 msgid "Display time zone as:"
 msgstr "タイムゾーンの表示:"
 
-#: configAppearance.qml:131
+#: configAppearance.qml:133
 #, kde-format
 msgid "Code"
 msgstr "コード"
 
-#: configAppearance.qml:132
+#: configAppearance.qml:134
 #, kde-format
 msgid "City"
 msgstr "都市"
 
-#: configAppearance.qml:133
+#: configAppearance.qml:135
 #, kde-format
 msgid "Offset from UTC time"
 msgstr "UTC 時刻からのオフセット"
 
-#: configAppearance.qml:141
+#: configAppearance.qml:143
 #, kde-format
 msgctxt "@action:button opens kcm"
 msgid "Switch Time Zone…"
 msgstr "タイムゾーンを切り替え…"
 
-#: configAppearance.qml:153
+#: configAppearance.qml:155
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Time display:"
 msgstr "時刻表示:"
 
-#: configAppearance.qml:160
+#: configAppearance.qml:162
 #, kde-format
 msgctxt "@item:inlistbox time display option"
 msgid "12-Hour"
 msgstr "12時間"
 
-#: configAppearance.qml:161
+#: configAppearance.qml:163
 #, kde-format
 msgctxt "@item:inlistbox time display option"
 msgid "Use region defaults"
 msgstr "地域の標準を使用"
 
-#: configAppearance.qml:162
+#: configAppearance.qml:164
 #, kde-format
 msgctxt "@item:inlistbox time display option"
 msgid "24-Hour"
 msgstr "24時間"
 
-#: configAppearance.qml:171
+#: configAppearance.qml:173
 #, kde-format
 msgctxt "@action:button opens kcm"
 msgid "Change Regional Settings…"
 msgstr "地域設定を変更..."
 
-#: configAppearance.qml:182
+#: configAppearance.qml:184
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Date format:"
 msgstr "日付書式:"
 
-#: configAppearance.qml:192
+#: configAppearance.qml:194
 #, kde-format
 msgctxt ""
 "@item:inlistbox date display option, includes e.g. day of week and month as "
@@ -197,25 +197,25 @@ msgctxt ""
 msgid "Long date"
 msgstr "長い日付"
 
-#: configAppearance.qml:199
+#: configAppearance.qml:201
 #, kde-format
 msgctxt "@item:inlistbox date display option, e.g. all numeric"
 msgid "Short date"
 msgstr "短い日付"
 
-#: configAppearance.qml:206
+#: configAppearance.qml:208
 #, kde-format
 msgctxt "@item:inlistbox date display option, yyyy-mm-dd"
 msgid "ISO date"
 msgstr "ISO 日付"
 
-#: configAppearance.qml:213
+#: configAppearance.qml:215
 #, kde-format
 msgctxt "@item:inlistbox custom date format"
 msgid "Custom"
 msgstr "カスタム"
 
-#: configAppearance.qml:253
+#: configAppearance.qml:255
 #, kde-format
 msgid ""
 "<a href=\"https://doc.qt.io/qt-6/qml-qtqml-qt.html#formatDateTime-method"
@@ -224,50 +224,50 @@ msgstr ""
 "<a href=\"https://doc.qt.io/qt-6/qml-qtqml-qt.html#formatDateTime-method\">時"
 "間形式のドキュメント</a>"
 
-#: configAppearance.qml:279
+#: configAppearance.qml:281
 #, kde-format
 msgctxt "@label:group"
 msgid "Text display:"
 msgstr "テキストの表示:"
 
-#: configAppearance.qml:284
+#: configAppearance.qml:286
 #, kde-format
 msgctxt "@option:radio"
 msgid "Automatic"
 msgstr "自動"
 
-#: configAppearance.qml:288
+#: configAppearance.qml:290
 #, kde-format
 msgctxt "@label"
 msgid ""
 "Text will follow the system font and expand to fill the available space."
 msgstr "テキストはシステムフォントを使用し、利用可能なスペースを埋めます。"
 
-#: configAppearance.qml:302
+#: configAppearance.qml:304
 #, kde-format
 msgctxt "@option:radio setting for manually configuring the font settings"
 msgid "Manual"
 msgstr "手動"
 
-#: configAppearance.qml:312
+#: configAppearance.qml:314
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose Style…"
 msgstr "スタイルを選択…"
 
-#: configAppearance.qml:329
+#: configAppearance.qml:331
 #, kde-format
 msgctxt "@info %1 is the font size, %2 is the font family"
 msgid "%1pt %2"
 msgstr "%1pt %2"
 
-#: configAppearance.qml:336
+#: configAppearance.qml:338
 #, kde-format
 msgctxt "@info"
 msgid "Note: size may be reduced if the panel is not thick enough."
 msgstr "注意: パネルが十分に厚くない場合、サイズが小さくなる可能性があります。"
 
-#: configAppearance.qml:350
+#: configAppearance.qml:352
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose a Font"

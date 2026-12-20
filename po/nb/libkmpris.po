@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-24 02:55+0000\n"
+"POT-Creation-Date: 2026-12-18 15:21+0000\n"
 "PO-Revision-Date: 2026-01-18 20:19+0100\n"
 "Last-Translator: Martin Hansen <mh306602@gmail.com>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -19,79 +19,79 @@ msgstr ""
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
 
-#: kded/mprisservice.cpp:131
+#: kded/mprisservice.cpp:138
 #, kde-format
 msgctxt "@title Name for global shortcuts category"
 msgid "Media Controller"
 msgstr "Mediestyring"
 
-#: kded/mprisservice.cpp:142
+#: kded/mprisservice.cpp:149
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Play/Pause media playback"
 msgstr "Spill av / pause medieavspilling"
 
-#: kded/mprisservice.cpp:144
+#: kded/mprisservice.cpp:151
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback next"
 msgstr "Media avspilling neste"
 
-#: kded/mprisservice.cpp:145
+#: kded/mprisservice.cpp:152
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback previous"
 msgstr "Media avspilling forrige"
 
-#: kded/mprisservice.cpp:147
+#: kded/mprisservice.cpp:154
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback seek forward 5s"
 msgstr "Media avspilling spol 5 sekunder frem"
 
-#: kded/mprisservice.cpp:151
+#: kded/mprisservice.cpp:158
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback seek backward 5s"
 msgstr "Media avspilling spol 5 sekunder bak"
 
-#: kded/mprisservice.cpp:155
+#: kded/mprisservice.cpp:162
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback seek forward 30s"
 msgstr "Media avspilling spol 30 sekunder frem"
 
-#: kded/mprisservice.cpp:159
+#: kded/mprisservice.cpp:166
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback seek backward 30s"
 msgstr "Media avspilling spol 30 sekunder bak"
 
-#: kded/mprisservice.cpp:162
+#: kded/mprisservice.cpp:169
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Stop media playback"
 msgstr "Stopp medieavspilling"
 
-#: kded/mprisservice.cpp:163
+#: kded/mprisservice.cpp:170
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Pause media playback"
 msgstr "Pause medieavspilling"
 
-#: kded/mprisservice.cpp:164
+#: kded/mprisservice.cpp:171
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Play media playback"
 msgstr "Spill av medieavspilling"
 
-#: kded/mprisservice.cpp:165
+#: kded/mprisservice.cpp:172
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media volume up"
 msgstr "Media høyere lyd"
 
-#: kded/mprisservice.cpp:166
+#: kded/mprisservice.cpp:173
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media volume down"

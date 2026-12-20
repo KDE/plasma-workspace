@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkmpris\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-24 02:55+0000\n"
+"POT-Creation-Date: 2026-12-18 15:21+0000\n"
 "PO-Revision-Date: 2023-12-09 09:39+0100\n"
 "Last-Translator: Roman Paholik <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -15,79 +15,79 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Lokalize 23.08.3\n"
 
-#: kded/mprisservice.cpp:131
+#: kded/mprisservice.cpp:138
 #, kde-format
 msgctxt "@title Name for global shortcuts category"
 msgid "Media Controller"
 msgstr "Ovládač médií"
 
-#: kded/mprisservice.cpp:142
+#: kded/mprisservice.cpp:149
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Play/Pause media playback"
 msgstr "Spustiť/pozastaviť prehrávanie média"
 
-#: kded/mprisservice.cpp:144
+#: kded/mprisservice.cpp:151
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback next"
 msgstr "Prehrávanie média ďalšie"
 
-#: kded/mprisservice.cpp:145
+#: kded/mprisservice.cpp:152
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback previous"
 msgstr "Prehrávanie média predošlé"
 
-#: kded/mprisservice.cpp:147
+#: kded/mprisservice.cpp:154
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback seek forward 5s"
 msgstr "Prehrávanie médií, posun vpred o 5 sekúnd"
 
-#: kded/mprisservice.cpp:151
+#: kded/mprisservice.cpp:158
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback seek backward 5s"
 msgstr "Prehrávanie médií, posun vzad o 5 sekúnd"
 
-#: kded/mprisservice.cpp:155
+#: kded/mprisservice.cpp:162
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback seek forward 30s"
 msgstr "Prehrávanie médií, posun vpred o 30 sekúnd"
 
-#: kded/mprisservice.cpp:159
+#: kded/mprisservice.cpp:166
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media playback seek backward 30s"
 msgstr "Prehrávanie médií, posun vzad o 30 sekúnd"
 
-#: kded/mprisservice.cpp:162
+#: kded/mprisservice.cpp:169
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Stop media playback"
 msgstr "Zastaviť prehrávanie média"
 
-#: kded/mprisservice.cpp:163
+#: kded/mprisservice.cpp:170
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Pause media playback"
 msgstr "Pozastaviť prehrávanie média"
 
-#: kded/mprisservice.cpp:164
+#: kded/mprisservice.cpp:171
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Play media playback"
 msgstr "Spustiť prehrávanie média"
 
-#: kded/mprisservice.cpp:165
+#: kded/mprisservice.cpp:172
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media volume up"
 msgstr "Zvýšiť hlasitosť médií"
 
-#: kded/mprisservice.cpp:166
+#: kded/mprisservice.cpp:173
 #, kde-format
 msgctxt "@title shortcut"
 msgid "Media volume down"
