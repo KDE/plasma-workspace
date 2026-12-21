@@ -1,0 +1,49 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_org.kde.plasma.systemmonitor\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"PO-Revision-Date: 2026-11-20 15:25+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: package/contents/config/config.qml:9
+#, kde-format
+msgid "Appearance"
+msgstr "Taşqi köriniş"
+
+#: package/contents/config/config.qml:14
+#, kde-format
+msgid "%1 Details"
+msgstr "%1 tafsilotlari"
+
+#: package/contents/config/config.qml:20
+#, kde-format
+msgid "Sensors Details"
+msgstr "Datçiklar tafsilotlari"
+
+#: package/contents/ui/main.qml:62
+#, kde-format
+msgid "System Monitor"
+msgstr "Tizim monitori"
+
+#: package/contents/ui/main.qml:63
+#, kde-format
+msgctxt "Sensor name: value"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: package/contents/ui/main.qml:91
+#, kde-format
+msgctxt "@action"
+msgid "Open System Monitor…"
+msgstr "Tizim monitorini oçiş…"

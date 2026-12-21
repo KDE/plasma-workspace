@@ -1,0 +1,42 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_org.kde.plasma.icon\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-12-05 00:44+0000\n"
+"PO-Revision-Date: 2026-11-20 15:25+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: iconapplet.cpp:98
+#, kde-format
+msgid "Failed to create icon widgets folder '%1'"
+msgstr "'%1' belgi vidjetlari jildini yaratib bölmadi"
+
+#: iconapplet.cpp:144
+#, kde-format
+msgid "Failed to copy icon widget desktop file from '%1' to '%2'"
+msgstr "Belgi vidjeti desktop faylini '%1' dan '%2' ga nusxalab bölmadi"
+
+#: iconapplet.cpp:355
+#, kde-format
+msgid "Open Containing Folder"
+msgstr "Öz içiga olgan jildni oçiş"
+
+#: iconapplet.cpp:578
+#, kde-format
+msgid "Properties for %1"
+msgstr "%1 uçun xossalar"
+
+#: qml/main.qml:40
+#, kde-format
+msgid "Properties"
+msgstr "Xossalar"

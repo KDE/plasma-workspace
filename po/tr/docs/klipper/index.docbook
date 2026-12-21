@@ -170,11 +170,11 @@
 
 <note
 ><para
->İki ayrı pano arabelleği bulunur: <quote
+>İki ayrı pano ara belleği bulunur: <quote
 >Seçim</quote
 > ve <quote
 >pano</quote
->. Metin, seçildiğinde seçim arabelleğine yerleştirilir ve orta fare düğmesiyle yapıştırılabilir. Pano arabelleğine metin yerleştirmek için onu seçin ve <keycombo
+>. Metin, seçildiğinde seçim ara belleğine yerleştirilir ve orta fare düğmesiyle yapıştırılabilir. Pano ara belleğine metin yerleştirmek için onu seçin ve <keycombo
 >&Ctrl;<keycap
 >X</keycap
 > </keycombo
@@ -182,7 +182,7 @@
 >&Ctrl;<keycap
 >C</keycap
 > </keycombo
-> kısayollarını kullanın. Pano arabelleğindeki metin <keycombo
+> kısayollarını kullanın. Pano ara belleğindeki metin <keycombo
 >&Ctrl;<keycap
 >V</keycap
 > </keycombo
