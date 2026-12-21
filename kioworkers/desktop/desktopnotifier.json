@@ -52,6 +52,7 @@
         "Description[tr]": "Dizinleri değişiklikler için izler",
         "Description[ug]": "مۇندەرىجە ئۆزگىرىشىنى كۆزىتىدۇ",
         "Description[uk]": "Веде спостереження за змінами у каталогах",
+        "Description[uz]": "Kataloglardagi özgarişlarni kuzatadi",
         "Description[vi]": "Giám sát thay đổi ở các thư mục",
         "Description[zh_CN]": "监视目录的更改",
         "Description[zh_TW]": "監控目錄的變更",
@@ -111,6 +112,7 @@
         "Name[tr]": "Dizin İzleyici",
         "Name[ug]": "مۇندەرىجە كۆزەتكۈچ",
         "Name[uk]": "Спостереження за каталогами",
+        "Name[uz]": "Katalog kuzatuvçisi",
         "Name[vi]": "Trình theo dõi thư mục",
         "Name[zh_CN]": "目录监视器",
         "Name[zh_TW]": "目錄監控器"
