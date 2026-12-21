@@ -317,7 +317,7 @@ void TasksModelTest::test_activeTransientBecomesIndependent()
     const QPersistentModelIndex firstIndex = findWindow(first);
     const QPersistentModelIndex parentIndex = findWindow(parent);
     const QPersistentModelIndex childIndex = findWindow(child);
-    QTRY_VERIFY(child.isActive());
+    QTRY_COMPARE(qGuiApp->focusWindow(), &child);
     QTRY_VERIFY(firstIndex.data(AbstractTasksModel::IsActive).toBool());
     QTRY_COMPARE(tasks.activeTask().data().toString(), first.title());
     const auto lastActivated = firstIndex.data(AbstractTasksModel::LastActivated).toDateTime();
