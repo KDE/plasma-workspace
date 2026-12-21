@@ -12,15 +12,11 @@ WallpaperItem {
     id: root
 
     accentColor: root.configuration.Color
+    backgroundColor: root.configuration.Color
 
-    Rectangle {
-        anchors.fill: parent
-        color: root.configuration.Color
-
-        Behavior on color {
-            ColorAnimation {
-                duration: Kirigami.Units.longDuration
-            }
+    Behavior on backgroundColor {
+        ColorAnimation {
+            duration: Kirigami.Units.longDuration
         }
     }
 }
