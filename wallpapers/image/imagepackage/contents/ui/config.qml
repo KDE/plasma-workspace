@@ -78,11 +78,10 @@ ColumnLayout {
     }
 
     function saveConfig() {
-        if (configDialog.currentWallpaper === "org.kde.image") {
+        if (root.configDialog.currentWallpaper === "org.kde.image") {
             imageWallpaper.wallpaperModel.commitAddition();
             imageWallpaper.wallpaperModel.commitDeletion();
         }
-        wallpaperConfiguration.PreviewImage = "null"; // internal, no need to save to file
     }
 
     function openChooserDialog() {
@@ -93,7 +92,6 @@ ColumnLayout {
 
     function selectWallpaper(wallpaper: string, selectors: list<string>): void {
         cfg_Image = imageWallpaper.makeWallpaperUrl(wallpaper, selectors);
-        wallpaperConfiguration.PreviewImage = cfg_Image;
     }
 
     function selectDynamicMode(mode: /*PlasmaWallpaper.DynamicMode*/ int): void {
@@ -479,8 +477,4 @@ ColumnLayout {
 
     }
 
-    Component.onDestruction: {
-        if (wallpaperConfiguration)
-            wallpaperConfiguration.PreviewImage = "null";
-    }
 }

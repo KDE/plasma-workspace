@@ -49,8 +49,6 @@ WallpaperItem {
     }
 
     Component.onCompleted: {
-        // In case plasmashell crashes when the config dialog is opened
-        root.configuration.PreviewImage = "null";
         root.loading = true; // delays ksplash until the wallpaper has been loaded
     }
 
@@ -67,9 +65,6 @@ WallpaperItem {
             if (root.pluginName === "org.kde.slideshow") {
                 // Keep showing the last slide until the slideshow has found its images
                 return imageWallpaper.image || root.configuration.Image;
-            }
-            if (root.configuration.PreviewImage !== "null") {
-                return root.configuration.PreviewImage;
             }
             return root.configuration.Image;
         }

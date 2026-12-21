@@ -7,6 +7,7 @@
 #include <QDBusReply>
 #include <outputorderwatcher.h>
 #include <wallpaperconfigmodel.h>
+#include <wallpaperpreview.h>
 
 #include <KPackage/Package>
 #include <KPackage/PackageLoader>
@@ -21,7 +22,6 @@
 
 #include <QAbstractItemModel>
 #include <QApplication>
-#include <QCollator>
 #include <QDBusArgument>
 #include <QDBusConnection>
 #include <QDBusMetaType>
@@ -30,9 +30,8 @@
 #include <QQuickItem>
 #include <QQuickWindow>
 #include <QScreen>
+#include <QStandardPaths>
 #include <QWindow>
-
-#include <algorithm>
 
 K_PLUGIN_CLASS_WITH_JSON(WallpaperModule, "kcm_wallpaper.json")
 
@@ -60,6 +59,7 @@ const QDBusArgument &operator>>(const QDBusArgument &argument, QColor &color)
 
 WallpaperModule::~WallpaperModule()
 {
+    stopPreview();
     disconnect(m_wallpaperConfiguration.get(), &QQmlPropertyMap::valueChanged, this, nullptr);
 }
 
@@ -68,6 +68,7 @@ WallpaperModule::WallpaperModule(QObject *parent, const KPluginMetaData &data)
     , m_config(KSharedConfig::openConfig(QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation) + u"/plasma-org.kde.plasma.desktop-appletsrc",
                                          KConfig::OpenFlag::SimpleConfig))
     , m_activityConsumer(new KActivities::Consumer(this))
+    , m_wallpaperPreview(new WallpaperPreview(this))
 {
     qDBusRegisterMetaType<QColor>();
 
@@ -151,6 +152,8 @@ void WallpaperModule::onScreenChanged()
     if (outputOrder.isEmpty()) {
         return;
     }
+    const bool previewActive = m_wallpaperPreview->isActive();
+
     int screenId = screenIdFromName(m_selectedScreen->name());
     Q_ASSERT(screenId != -1);
 
@@ -188,6 +191,9 @@ void WallpaperModule::onScreenChanged()
     } else {
         Q_EMIT wallpaperConfigurationChanged();
     }
+    if (previewActive) {
+        schedulePreview();
+    }
 }
 
 int WallpaperModule::screenIdFromName(const QString &screenName) const
@@ -211,18 +217,24 @@ void WallpaperModule::setWallpaperPluginConfiguration(const QString &wallpaperpl
     // avoid recursive updating state
     disconnectFromPlasmaShell();
 
-    auto wallpaperConfig = m_config->group(QStringLiteral("Containments")).group(m_containmentIdx).group(QStringLiteral("Wallpaper")).group(wallpaperplugin);
-    m_wallpaperConfigGeneral = wallpaperConfig.group(QStringLiteral("General"));
+    m_wallpaperConfig = m_config->group(QStringLiteral("Containments")).group(m_containmentIdx).group(QStringLiteral("Wallpaper")).group(wallpaperplugin);
+    KConfigGroup generalConfig = m_wallpaperConfig.group(QStringLiteral("General"));
+    // Older versions stored the live image preview in this plugin config.
+    if (generalConfig.hasKey(QStringLiteral("PreviewImage"))) {
+        generalConfig.deleteEntry(QStringLiteral("PreviewImage"));
+        m_config->sync();
+    }
 
     KPackage::Package pkg = KPackage::PackageLoader::self()->loadPackage(QStringLiteral("Plasma/Wallpaper"));
     pkg.setDefaultPackageRoot(QStringLiteral(PLASMA_RELATIVE_DATA_INSTALL_DIR "/wallpapers"));
     pkg.setPath(wallpaperplugin);
     QFile file(pkg.filePath("config", QStringLiteral("main.xml")));
 
-    m_configLoader = new KConfigLoader(wallpaperConfig, &file, this);
+    m_configLoader = new KConfigLoader(m_wallpaperConfig, &file, this);
     if (loadDefaults) {
         m_configLoader->setDefaults();
     }
+    // Remove leftover from previous preview infrastructure.
     m_configLoader->removeItem(QStringLiteral("PreviewImage"));
     m_wallpaperConfiguration.reset(new KConfigPropertyMap(m_configLoader, this));
 
@@ -238,6 +250,7 @@ void WallpaperModule::setWallpaperPluginConfiguration(const QString &wallpaperpl
     connect(m_wallpaperConfiguration.get(), &QQmlPropertyMap::valueChanged, this, [this](const QString & /* key */, const QVariant & /* value */) {
         setRepresentsDefaults(isDefault());
         setNeedsSave(m_configLoader->isSaveNeeded() || m_loadedWallpaperplugin != m_currentWallpaperPlugin);
+        schedulePreview();
     });
 
     connectToPlasmaShell();
@@ -305,8 +318,14 @@ void WallpaperModule::defaults()
 
 void WallpaperModule::load()
 {
+    stopPreview();
+    m_suppressPreview = true;
     KQuickConfigModule::load();
+    // The wallpaper process persists the current slideshow image independently
+    // of the KCM, so refresh the config before reading the selected containment.
+    m_config->reparseConfiguration();
     onScreenChanged();
+    m_suppressPreview = false;
 }
 
 void WallpaperModule::save()
@@ -355,6 +374,30 @@ void WallpaperModule::save()
 
     setRepresentsDefaults(isDefault());
     Q_EMIT settingsSaved();
+    stopPreview();
+}
+
+void WallpaperModule::schedulePreview()
+{
+    if (m_suppressPreview || !m_selectedScreen || !m_wallpaperConfiguration || !m_wallpaperPreview) {
+        return;
+    }
+
+    QVariantMap settings;
+    const auto keys = m_wallpaperConfiguration->keys();
+    for (const QString &key : keys) {
+        const QVariant value = m_wallpaperConfiguration->value(key);
+        if (value.isValid()) {
+            settings.insert(key, value);
+        }
+    }
+
+    m_wallpaperPreview->setPreview(m_containmentIdx, m_currentWallpaperPlugin, m_selectedScreen->name(), m_wallpaperConfig, settings);
+}
+
+void WallpaperModule::stopPreview()
+{
+    m_wallpaperPreview->stop();
 }
 
 QQmlPropertyMap *WallpaperModule::wallpaperConfiguration() const
@@ -433,6 +476,7 @@ void WallpaperModule::setCurrentWallpaperPlugin(const QString &wallpaperPlugin)
     setWallpaperPluginConfiguration(m_currentWallpaperPlugin);
 
     setNeedsSave(needsSave() || m_loadedWallpaperplugin != m_currentWallpaperPlugin);
+    schedulePreview();
 
     Q_EMIT currentWallpaperPluginChanged();
 }

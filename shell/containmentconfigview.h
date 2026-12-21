@@ -10,6 +10,7 @@
 #include <PlasmaQuick/ConfigView>
 #include <QQmlPropertyMap>
 #include <QUrl>
+#include <QVariantMap>
 
 namespace Plasma
 {
@@ -18,6 +19,7 @@ class Containment;
 
 class QAbstractItemModel;
 class CurrentContainmentActionsModel;
+class WallpaperPreview;
 
 // TODO: out of the library?
 class ContainmentConfigView : public PlasmaQuick::ConfigView
@@ -51,6 +53,7 @@ public:
     void setCurrentPage(const QUrl &page);
 
     Q_INVOKABLE void applyWallpaper();
+    Q_INVOKABLE void previewWallpaper(const QVariantMap &settings);
 
 public Q_SLOTS:
     void onWallpaperChanged(uint screenIdx);
@@ -74,4 +77,5 @@ private:
     QUrl m_currentPage;
     QQmlPropertyMap *m_currentWallpaperConfig = nullptr;
     QQmlPropertyMap *m_ownWallpaperConfig = nullptr;
+    WallpaperPreview *m_wallpaperPreview = nullptr;
 };
