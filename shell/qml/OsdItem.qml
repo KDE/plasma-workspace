@@ -26,9 +26,38 @@ RowLayout {
     property string osdAdditionalText: ""
     // Icon name to display
     property string icon
+    // additional information for screen readers
+    property string announcement: ""
     // Set to true if the value is meant for progress bar,
     // false for displaying the value as normal text
     property bool showingProgress: false
+
+    // we want a full announcement including category when opening, or when switching
+    // type in an open osd, not on other changes
+    property bool __fullAnnouncement: false
+
+    onAnnouncementChanged: if (Window.window.visible) {
+        __fullAnnouncement = true
+    }
+    Connections {
+        target: root.Window.window
+        function onVisibleChanged() {
+            root.__fullAnnouncement = root.Window.window.visible
+        }
+    }
+
+    function announce() {
+        if (__fullAnnouncement && announcement.length > 0) {
+            Accessible.announce(i18nc("@info accessible announcement on opening osd",
+                                      "%1: %2",
+                                      announcement,
+                                      showingProgress ? formatPercent(osdValue) : osdValue),
+                                Accessible.AnnouncementPoliteness.Assertive);
+        } else {
+            Accessible.announce(showingProgress ? formatPercent(osdValue) : osdValue);
+        }
+        __fullAnnouncement = false;
+    }
 
     function formatPercent(number) {
         return i18nc("Percentage value", "%1%", number);

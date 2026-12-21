@@ -53,7 +53,12 @@ Q_SIGNALS:
 private:
     bool init();
 
-    void showProgress(const QString &icon, const int percent, const int maximumPercent, const QString &additionalText = QString(), bool showOnMobile = true);
+    void showProgress(const QString &icon,
+                      const int percent,
+                      const int maximumPercent,
+                      const QString &additionalText = QString(),
+                      bool showOnMobile = true,
+                      const QString &announcement = QString());
     void showOsd();
 
     ShellCorona *const m_corona;

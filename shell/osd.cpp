@@ -54,9 +54,9 @@ void Osd::screenBrightnessChanged(int percent, const QString &displayId, const Q
                                   });
 
     if (m_corona->numScreens() == 1 && m_screenBrightnessInfo.size() == 1 && m_corona->screenPool()->primaryScreen()->name() == displayId) {
-        showProgress(u"video-display-brightness"_s, percent, 100);
+        showProgress(u"video-display-brightness"_s, percent, 100, {}, true, i18nc("@label accessible announcement", "Brightness"));
     } else if (m_screenBrightnessInfo.size() == 1) {
-        showProgress(u"video-display-brightness"_s, percent, 100, displayLabel);
+        showProgress(u"video-display-brightness"_s, percent, 100, displayLabel, true, i18nc("@label accessible announcement", "Brightness"));
     } else {
         // TODO: show one progress OSD on each corresponding screen
         QList<ScreenBrightnessInfo> sortedByPriority = m_screenBrightnessInfo.values();
@@ -74,12 +74,13 @@ void Osd::screenBrightnessChanged(int percent, const QString &displayId, const Q
 
 void Osd::brightnessChanged(int percent)
 {
-    showProgress(u"video-display-brightness"_s, percent, 100);
+    // Only emit event, don't show OSD on Plasma Mobile
+    showProgress(u"video-display-brightness"_s, percent, 100, {}, true, i18nc("@label accessible announcement", "Brightness"));
 }
 
 void Osd::keyboardBrightnessChanged(int percent)
 {
-    showProgress(u"input-keyboard-brightness"_s, percent, 100);
+    showProgress(u"input-keyboard-brightness"_s, percent, 100, {}, true, i18nc("@label accessible announcement", "Keyboard brightness"));
 }
 
 void Osd::volumeChanged(int percent)
@@ -107,7 +108,7 @@ void Osd::volumeChanged(int percent, int maximumPercent)
     }
 
     // Plasma Mobile supplies its own OSD, so just emit the signal but don't show it here.
-    showProgress(icon, percent, maximumPercent, {}, false);
+    showProgress(icon, percent, maximumPercent, {}, false, i18nc("@label for screen reader", "Volume"));
 }
 
 void Osd::microphoneVolumeChanged(int percent)
@@ -125,7 +126,7 @@ void Osd::microphoneVolumeChanged(int percent)
         icon = u"microphone-sensitivity-high"_s;
     }
 
-    showProgress(icon, percent, 100);
+    showProgress(icon, percent, 100, {}, true, i18nc("@label accessible announcement", "Microphone"));
 }
 
 void Osd::mediaPlayerVolumeChanged(int percent, const QString &playerName, const QString &playerIconName)
@@ -133,7 +134,7 @@ void Osd::mediaPlayerVolumeChanged(int percent, const QString &playerName, const
     if (percent == 0) {
         showText(playerIconName, i18nc("OSD informing that some media app is muted, eg. Amarok Muted", "%1 Muted", playerName));
     } else {
-        showProgress(playerIconName, percent, 100, playerName);
+        showProgress(playerIconName, percent, 100, playerName, true, playerName);
     }
 }
 
@@ -262,7 +263,12 @@ bool Osd::init()
     return true;
 }
 
-void Osd::showProgress(const QString &icon, const int percent, const int maximumPercent, const QString &additionalText, bool showOnMobile)
+void Osd::showProgress(const QString &icon,
+                       const int percent,
+                       const int maximumPercent,
+                       const QString &additionalText,
+                       bool showOnMobile,
+                       const QString &announcement)
 {
     if (!init()) {
         return;
@@ -275,6 +281,7 @@ void Osd::showProgress(const QString &icon, const int percent, const int maximum
         return;
     }
 
+    m_osdObject->setProperty("announcement", announcement);
     // Update max value first to prevent value from being clamped
     m_osdObject->setProperty("osdMaxValue", maximumPercent);
     m_osdObject->setProperty("osdValue", value);
@@ -292,6 +299,7 @@ void Osd::showText(const QString &icon, const QString &text)
         return;
     }
 
+    m_osdObject->setProperty("announcement", QString());
     m_osdObject->setProperty("showingProgress", false);
     m_osdObject->setProperty("osdValue", text);
     m_osdObject->setProperty("icon", icon);
@@ -319,6 +327,7 @@ void Osd::showOsd()
     } else {
         m_osdObject->setProperty("visible", true);
     }
+    QMetaObject::invokeMethod(m_osdObject.get(), "announce");
 
     m_osdTimer->start(m_timeout);
 }
@@ -337,6 +346,9 @@ void Osd::hide()
 
     // this is needed to prevent fading from "old" values when the OSD shows up
     m_osdObject->setProperty("osdValue", 0);
+
+    // clear announcement so we get a new one if it reopens
+    m_osdObject->setProperty("announcement", QString());
 
     m_screenBrightnessInfo.clear();
 }
