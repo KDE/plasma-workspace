@@ -30,6 +30,7 @@ target_link_libraries(kcm_wallpaper PRIVATE
     KF6::Package
     Plasma::Plasma
     Plasma::PlasmaQuick
+    plasma_wallpaperprivate
     Plasma::Activities
     PW::KWorkspace
     plasma_defaultwallpaper

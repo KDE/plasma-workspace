@@ -132,6 +132,7 @@ target_link_libraries(plasmashell PRIVATE
  Plasma::KWaylandClient
  Plasma::Plasma
  Plasma::PlasmaQuick
+ plasma_wallpaperprivate
  PW::KWorkspace
  Qt::GuiPrivate # qpa/qplatformwindow_p.h
  Qt::Quick
