@@ -13,6 +13,7 @@ import org.kde.plasma.plasmoid
 
 WallpaperItem {
     id: root
+    backgroundColor: root.configuration.Color
 
     // used by WallpaperInterface for drag and drop
     onOpenUrlRequested: (url) => {
@@ -51,12 +52,6 @@ WallpaperItem {
         // In case plasmashell crashes when the config dialog is opened
         root.configuration.PreviewImage = "null";
         root.loading = true; // delays ksplash until the wallpaper has been loaded
-    }
-
-    Rectangle {
-        anchors.fill: parent
-        color: root.configuration.Color
-        visible: imageView.empty && !root.loading
     }
 
     ImageStackView {

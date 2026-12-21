@@ -11,6 +11,6 @@ import Qt5Compat.GraphicalEffects
  * TODO Qt 6
  */
 FastBlur {
-    source: backgroundColor.blurSource
+    source: root.blurSource
     radius: 32
 }
