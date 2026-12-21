@@ -3,6 +3,8 @@
     SPDX-License-Identifier: LGPL-2.0-or-later
 */
 
+#pragma once
+
 #include "notificationmanager_export.h"
 
 #include <QStringList>
