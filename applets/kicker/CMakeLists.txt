@@ -44,11 +44,15 @@ ecm_qt_declare_logging_category(kickerplugin_SRCS
 qt_add_dbus_interface(kickerplugin_SRCS ${CMAKE_SOURCE_DIR}/krunner/dbus/org.kde.krunner.App.xml krunner_interface)
 qt_add_dbus_interface(kickerplugin_SRCS ${CMAKE_SOURCE_DIR}/ksmserver/org.kde.KSMServerInterface.xml ksmserver_interface)
 
+set_source_files_properties(qml/ActionMenu.qml
+    PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
+
 ecm_add_qml_module(kickerplugin
     URI "org.kde.plasma.private.kicker"
     VERSION 0.1
     SOURCES ${kickerplugin_SRCS}
     QML_FILES
+        qml/ActionMenu.qml
         qml/CompactRepresentation.qml
         qml/IconButton.qml
         qml/code/Tools.js
