@@ -374,9 +374,8 @@ void ImageBackend::backgroundsFound()
     }
 
     // start slideshow
-    m_currentSlide = m_configMap.isNull() || m_slideshowMode == SortingMode::Random
-        ? -1
-        : m_slideFilterModel->indexOf(m_configMap->value(QStringLiteral("Image")).toString()) - 1;
+    // Random mode randomizes the ordering, but still resumes the saved current image.
+    m_currentSlide = m_configMap.isNull() ? -1 : m_slideFilterModel->indexOf(m_configMap->value(QStringLiteral("Image")).toString()) - 1;
     nextSlide();
 }
 
