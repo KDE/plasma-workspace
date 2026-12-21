@@ -204,7 +204,10 @@ ColumnLayout {
 
                     width: eventsList.width
 
-                    Keys.forwardTo: expandButton
+                    text: model?.display ?? ""
+
+                    Keys.onSpacePressed: expandButton.clicked()
+                    KeyNavigation.tab: expanded ? popupCheckBox : expandButton
                     down: false
                     Kirigami.Theme.useAlternateBackgroundColor: true
 
@@ -222,8 +225,9 @@ ColumnLayout {
                             }
 
                             QQC2.Label {
+                                id: eventLabel
                                 Layout.fillWidth: true
-                                text: model?.display ?? ""
+                                text: eventDelegate.text
                                 textFormat: Text.PlainText
                                 elide: Text.ElideRight
                             }
@@ -282,8 +286,20 @@ ColumnLayout {
                             QQC2.ToolButton {
                                 id: expandButton
                                 Layout.alignment: Qt.AlignRight
+                                display: QQC2.AbstractButton.IconOnly
+                                text: eventDelegate.expanded
+                                    ? i18nc("@action:button unexpands delegate", "Hide options")
+                                    : i18nc("@action:button expands delegate", "Show options")
                                 icon.name: eventDelegate.expanded ? "arrow-down" : "arrow-right"
                                 onClicked: eventDelegate.expanded = !eventDelegate.expanded
+                                QQC2.ToolTip.text: text
+                                QQC2.ToolTip.visible: hovered || visualFocus
+                                QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
+                                Accessible.description: eventDelegate.expanded
+                                    ? i18nc("@action:button unexpands delegate accesssible %1 is event name",
+                                            "Hide options for %1", eventLabel.text)
+                                    : i18nc("@action:button expands delegate accesssible %1 is event name",
+                                            "Show options for %1", eventLabel.text)
                             }
                         }
 
@@ -306,6 +322,7 @@ ColumnLayout {
                             }
 
                             ActionCheckBox {
+                                id: popupCheckBox
                                 actionName: "Popup"
                                 text: i18nc("option:check", "Show a message in a pop-up")
                             }
