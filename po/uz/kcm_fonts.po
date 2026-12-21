@@ -121,7 +121,7 @@ msgctxt ""
 "%1 is the the size in points (pt), %2 is the name of a font type. Ex: 10pt "
 "Noto Sans"
 msgid "%1pt %2"
-msgstr ""
+msgstr "%1pt %2"
 
 #: ui/main.qml:39
 #, kde-format

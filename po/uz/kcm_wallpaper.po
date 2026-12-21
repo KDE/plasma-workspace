@@ -29,13 +29,10 @@ msgid "Set for all screens"
 msgstr "Barça ekranlar uçun örnatiş"
 
 #: ui/main.qml:61
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
-#| msgid "Type: %1"
+#, kde-format
 msgctxt "@label:listbox Wallpaper plugin type, keep short"
 msgid "Type:"
-msgstr "Turi: %1"
+msgstr "Turi:"
 
 #: ui/main.qml:139
 #, kde-format

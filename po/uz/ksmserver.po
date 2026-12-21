@@ -61,13 +61,13 @@ msgstr "Seans yakunlanmoqda"
 #, kde-format
 msgctxt "@title:notification"
 msgid "Session Saved"
-msgstr ""
+msgstr "Seans saqlandi"
 
 #: logout.cpp:369
 #, kde-format
 msgctxt "@info:status"
 msgid "The applications that are open now will be restored on the next login."
-msgstr ""
+msgstr "Hozir oçiq bölgan ilovalar keyingi kirganingizda qayta tiklanadi."
 
 #: main.cpp:69 main.cpp:77
 #, kde-format
