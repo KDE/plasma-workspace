@@ -16,3 +16,5 @@ OsdWindow::OsdWindow()
     setFlag(Qt::WindowDoesNotAcceptFocus, true);
     setFlag(Qt::WindowTransparentForInput, true);
 }
+
+#include "moc_osdwindow.cpp"

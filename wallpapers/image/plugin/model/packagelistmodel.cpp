@@ -223,3 +223,5 @@ QStringList PackageListModel::removeBackground(const QUrl &url)
 
     return results;
 }
+
+#include "moc_packagelistmodel.cpp"

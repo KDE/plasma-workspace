@@ -491,3 +491,5 @@ void CursorThemeConfig::removeThemes()
 }
 
 #include "kcmcursortheme.moc"
+
+#include "moc_kcmcursortheme.cpp"

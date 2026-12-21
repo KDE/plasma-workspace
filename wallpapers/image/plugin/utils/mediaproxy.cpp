@@ -462,3 +462,5 @@ void MediaProxy::updateModelImageWithoutSignal(KPackage::Package *package)
 {
     updateModelImage(package, true);
 }
+
+#include "moc_mediaproxy.cpp"

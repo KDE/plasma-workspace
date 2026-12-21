@@ -88,3 +88,5 @@ void AlignedTimer::initTimer()
         return;
     }
 }
+
+#include "moc_alignedtimer.cpp"

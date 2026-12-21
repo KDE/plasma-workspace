@@ -22,3 +22,5 @@ SystemdAskPasswordModule::SystemdAskPasswordModule(QObject *parent, const QList<
 }
 
 #include "module.moc"
+
+#include "moc_module.cpp"

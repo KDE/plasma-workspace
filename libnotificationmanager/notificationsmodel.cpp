@@ -134,3 +134,5 @@ void NotificationsModel::configure(uint notificationId)
 
     qCWarning(NOTIFICATIONMANAGER) << "Trying to configure notification" << notificationId << "which isn't configurable";
 }
+
+#include "moc_notificationsmodel.cpp"

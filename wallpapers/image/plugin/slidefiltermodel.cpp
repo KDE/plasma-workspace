@@ -278,3 +278,5 @@ void SlideFilterModel::buildRandomOrder()
         std::shuffle(m_randomOrder.begin(), m_randomOrder.end(), m_random);
     }
 }
+
+#include "moc_slidefiltermodel.cpp"

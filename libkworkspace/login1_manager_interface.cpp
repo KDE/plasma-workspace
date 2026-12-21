@@ -48,3 +48,5 @@ OrgFreedesktopLogin1ManagerInterface::OrgFreedesktopLogin1ManagerInterface(const
 }
 
 OrgFreedesktopLogin1ManagerInterface::~OrgFreedesktopLogin1ManagerInterface() = default;
+
+#include "moc_login1_manager_interface.cpp"

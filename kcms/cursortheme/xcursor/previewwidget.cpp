@@ -376,3 +376,5 @@ void PreviewWidget::geometryChange(const QRectF &newGeometry, const QRectF &oldG
         needLayout = true;
     }
 }
+
+#include "moc_previewwidget.cpp"

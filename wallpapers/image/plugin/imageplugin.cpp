@@ -22,3 +22,5 @@ void ImagePlugin::registerTypes(const char */*uri*/)
     qRegisterMetaType<KFileItem>(); // For image preview
     qRegisterMetaType<MediaMetadata>(); // For image preview
 }
+
+#include "moc_imageplugin.cpp"

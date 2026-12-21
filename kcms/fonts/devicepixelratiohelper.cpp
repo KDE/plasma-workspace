@@ -62,3 +62,5 @@ void DevicePixelRatioHelper::updateDevicePixelRatio()
         Q_EMIT devicePixelRatioChanged();
     }
 }
+
+#include "moc_devicepixelratiohelper.cpp"

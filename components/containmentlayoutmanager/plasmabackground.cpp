@@ -25,3 +25,5 @@ qreal PlasmaBackground::backgroundSaturation() const
 {
     return m_theme.backgroundSaturation();
 }
+
+#include "moc_plasmabackground.cpp"

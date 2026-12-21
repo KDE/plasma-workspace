@@ -116,3 +116,5 @@ void WallpaperFileItemAction::setAsLockscreenBackground(const QString &file)
 }
 
 #include "wallpaperfileitemaction.moc"
+
+#include "moc_wallpaperfileitemaction.cpp"

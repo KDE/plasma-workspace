@@ -43,3 +43,5 @@ bool MaximizedWindowMonitor::filterAcceptsRow(int sourceRow, const QModelIndex &
 
     return false;
 }
+
+#include "moc_maximizedwindowmonitor.cpp"

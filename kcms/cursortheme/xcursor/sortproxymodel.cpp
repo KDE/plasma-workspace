@@ -40,3 +40,5 @@ bool SortProxyModel::lessThan(const QModelIndex &left, const QModelIndex &right)
     else
         return compare(left, right, CursorTheme::DisplayDetailRole) < 0;
 }
+
+#include "moc_sortproxymodel.cpp"

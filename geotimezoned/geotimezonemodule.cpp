@@ -288,3 +288,5 @@ void KdedGeoTimeZonePlugin::refresh()
 }
 
 #include "geotimezonemodule.moc"
+
+#include "moc_geotimezonemodule.cpp"

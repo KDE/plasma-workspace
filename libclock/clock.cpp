@@ -192,3 +192,5 @@ bool Clock::timezoneMetadataValid()
 }
 
 #include "clock.moc"
+
+#include "moc_clock.cpp"

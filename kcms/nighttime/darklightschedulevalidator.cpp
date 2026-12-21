@@ -33,3 +33,5 @@ QTime DarkLightScheduleValidator::validate(const QTime &inputTime, const QTime &
 
     return otherTime.addSecs((inputTime < otherTime ? -1 : 1) * transitionDuration);
 }
+
+#include "moc_darklightschedulevalidator.cpp"

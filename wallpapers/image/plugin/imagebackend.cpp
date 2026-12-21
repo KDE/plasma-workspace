@@ -656,3 +656,5 @@ QAction *ImageBackend::nextSlideAction() const
 {
     return m_nextSlideAction;
 }
+
+#include "moc_imagebackend.cpp"

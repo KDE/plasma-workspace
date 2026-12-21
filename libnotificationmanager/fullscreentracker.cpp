@@ -59,3 +59,5 @@ void FullscreenTracker::checkFullscreenFocused()
 
     setFullscreenFocused(isFullscreen);
 }
+
+#include "moc_fullscreentracker_p.cpp"

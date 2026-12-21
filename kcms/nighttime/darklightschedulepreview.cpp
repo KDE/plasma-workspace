@@ -205,3 +205,5 @@ void DarkLightSchedulePreview::apply(const KDarkLightTransition &transition)
         break;
     }
 }
+
+#include "moc_darklightschedulepreview.cpp"

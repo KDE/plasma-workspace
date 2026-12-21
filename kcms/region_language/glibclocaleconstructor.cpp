@@ -191,3 +191,5 @@ bool GlibcLocaleConstructor::enabled() const
 {
     return m_enabled;
 }
+
+#include "moc_glibclocaleconstructor.cpp"

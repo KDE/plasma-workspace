@@ -94,3 +94,5 @@ void UnionStylesModel::refresh()
 
     endResetModel();
 }
+
+#include "moc_unionstylesmodel.cpp"

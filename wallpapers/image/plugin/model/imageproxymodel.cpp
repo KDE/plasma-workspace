@@ -300,3 +300,5 @@ void ImageProxyModel::setupDirWatch()
     connect(&m_dirWatch, &KDirWatch::dirty, this, &ImageProxyModel::slotDirWatchDirty);
     connect(&m_dirWatch, &KDirWatch::deleted, this, &ImageProxyModel::slotDirWatchDeleted);
 }
+
+#include "moc_imageproxymodel.cpp"

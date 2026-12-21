@@ -95,3 +95,5 @@ void AbstractImageListModel::asyncGetMediaMetadata(const QString &path, const QP
     Q_UNUSED(index)
 #endif
 }
+
+#include "moc_abstractimagelistmodel.cpp"

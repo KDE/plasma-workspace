@@ -254,3 +254,5 @@ void DayNightWallpaper::update()
 
     setSnapshot(DayNightSnapshot(now, bottom, top, blendFactor, disjoint));
 }
+
+#include "moc_daynightwallpaper.cpp"

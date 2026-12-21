@@ -213,3 +213,5 @@ void FdoSelectionManager::setSystemTrayVisual()
 }
 
 #include "fdoselectionmanager.moc"
+
+#include "moc_fdoselectionmanager.cpp"

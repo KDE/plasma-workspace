@@ -187,3 +187,5 @@ void SlideModel::slotSourceModelLoadingChanged()
         Q_EMIT done();
     }
 }
+
+#include "moc_slidemodel.cpp"

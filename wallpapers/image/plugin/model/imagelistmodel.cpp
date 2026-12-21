@@ -200,3 +200,5 @@ QStringList ImageListModel::removeBackground(const QUrl &url)
 
     return results;
 }
+
+#include "moc_imagelistmodel.cpp"

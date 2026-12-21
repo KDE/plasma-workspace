@@ -180,3 +180,5 @@ void SunPathChart::relayout()
     const qreal maxSpan = width() / 2;
     setDaylightSpan(std::lerp(minSpan, maxSpan, qreal(daylightDuration) / secondsInDay));
 }
+
+#include "moc_sunpathchart.cpp"

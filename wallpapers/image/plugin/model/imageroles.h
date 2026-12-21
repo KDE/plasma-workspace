@@ -6,6 +6,8 @@
 
 #pragma once
 
+#include <QObject>
+
 class ImageRoles
 {
     Q_GADGET

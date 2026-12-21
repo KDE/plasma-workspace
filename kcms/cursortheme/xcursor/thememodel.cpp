@@ -318,3 +318,5 @@ void CursorThemeModel::removeTheme(const QModelIndex &index)
     delete list.takeAt(index.row());
     endRemoveRows();
 }
+
+#include "moc_thememodel.cpp"

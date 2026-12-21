@@ -560,3 +560,5 @@ void TransientImage::releaseResources()
         window()->scheduleRenderJob(new TransientImageCleanupJob(std::move(m_texture), std::move(m_provider)), QQuickWindow::NoStage);
     }
 }
+
+#include "moc_transientimage.cpp"

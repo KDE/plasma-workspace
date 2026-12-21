@@ -146,3 +146,5 @@ void PortalNotificationsModel::configure(uint notificationId)
 }
 
 } // namespace NotificationManager
+
+#include "moc_portalnotificationsmodel.cpp"
