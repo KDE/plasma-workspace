@@ -21,6 +21,8 @@ OsdWindow {
     property alias osdAdditionalText: osd.osdAdditionalText
     property alias icon: osd.icon
     property alias showingProgress: osd.showingProgress
+    property alias announcement: osd.announcement
+
 
     width: Math.max(Math.min(Screen.desktopAvailableWidth / 2, mainItem.implicitWidth), Kirigami.Units.gridUnit * 15) +  leftPadding + rightPadding
     height: mainItem.implicitHeight + topPadding + bottomPadding

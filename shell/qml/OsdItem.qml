@@ -26,12 +26,57 @@ RowLayout {
     property string osdAdditionalText: ""
     // Icon name to display
     property string icon
+    // additional information for screen readers
+    property string announcement: ""
     // Set to true if the value is meant for progress bar,
     // false for displaying the value as normal text
     property bool showingProgress: false
 
+    // we need to speak the announcement after changing osd types while it's open,
+    // but after the value is updated.
+    property bool __announcing: false
+    on__AnnouncingChanged: console.log("announcing", __announcing)
+
     function formatPercent(number) {
         return i18nc("Percentage value", "%1%", number);
+    }
+
+    function speakAnnouncement() {
+        if (announcement.length > 0) {
+            Qt.callLater(() =>Accessible.announce(i18nc("@info accessible announcement on opening osd", "%1: %2",
+                                                        announcement,
+                                                        showingProgress ? formatPercent(osdValue) : osdValue),
+                                                  Accessible.AnnouncementPoliteness.Assertive));
+        } else {
+            __announcing = false;
+            speakValue();
+        }
+    }
+
+    function speakValue() {
+        if (__announcing) {
+            __announcing = false;
+            return;
+        }
+        Accessible.announce(showingProgress ? formatPercent(osdValue) : osdValue);
+    }
+
+    onOsdValueChanged: if (Window.window.visible) {
+        // don't repeat the announcement if only the value changes
+        speakValue();
+    }
+    onAnnouncementChanged: if (Window.window.visible) {
+        // switching an open OSD to a different one, full reannounce and blocking the value change announcement
+        __announcing = true
+        speakAnnouncement();
+    }
+    Connections {
+        target: root.Window.window
+        function onVisibleChanged() {
+            if (root.Window.window.visible) {
+                root.speakAnnouncement();
+            }
+        }
     }
 
     spacing: Kirigami.Units.largeSpacing
