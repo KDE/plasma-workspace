@@ -6,6 +6,7 @@
 #include <QDBusInterface>
 #include <QDBusReply>
 #include <outputorderwatcher.h>
+#include <wallpaperconfigmodel.h>
 
 #include <KPackage/Package>
 #include <KPackage/PackageLoader>
@@ -242,18 +243,6 @@ void WallpaperModule::setWallpaperPluginConfiguration(const QString &wallpaperpl
     connectToPlasmaShell();
 }
 
-class WallpaperConfigModel : public PlasmaQuick::ConfigModel
-{
-    Q_OBJECT
-
-public:
-    WallpaperConfigModel(QObject *parent);
-public Q_SLOTS:
-    void repopulate();
-Q_SIGNALS:
-    void wallpaperPluginsChanged();
-};
-
 void WallpaperModule::onWallpaperChanged(uint screenIdx)
 {
     m_config->markAsClean();
@@ -452,59 +441,8 @@ PlasmaQuick::ConfigModel *WallpaperModule::wallpaperConfigModel()
 {
     if (!m_wallpaperConfigModel) {
         m_wallpaperConfigModel = new WallpaperConfigModel(this);
-        QDBusConnection::sessionBus().connect(QString(),
-                                              QStringLiteral("/KPackage/Plasma/Wallpaper"),
-                                              QStringLiteral("org.kde.plasma.kpackage"),
-                                              QStringLiteral("packageInstalled"),
-                                              m_wallpaperConfigModel,
-                                              SLOT(repopulate()));
-        QDBusConnection::sessionBus().connect(QString(),
-                                              QStringLiteral("/KPackage/Plasma/Wallpaper"),
-                                              QStringLiteral("org.kde.plasma.kpackage"),
-                                              QStringLiteral("packageUpdated"),
-                                              m_wallpaperConfigModel,
-                                              SLOT(repopulate()));
-        QDBusConnection::sessionBus().connect(QString(),
-                                              QStringLiteral("/KPackage/Plasma/Wallpaper"),
-                                              QStringLiteral("org.kde.plasma.kpackage"),
-                                              QStringLiteral("packageUninstalled"),
-                                              m_wallpaperConfigModel,
-                                              SLOT(repopulate()));
     }
     return m_wallpaperConfigModel;
-}
-
-WallpaperConfigModel::WallpaperConfigModel(QObject *parent)
-    : PlasmaQuick::ConfigModel(parent)
-{
-    repopulate();
-}
-
-void WallpaperConfigModel::repopulate()
-{
-    clear();
-
-    QList<KPackage::Package> packages;
-    for (const KPluginMetaData &m : KPackage::PackageLoader::self()->listPackages(QStringLiteral("Plasma/Wallpaper"))) {
-        KPackage::Package pkg = KPackage::PackageLoader::self()->loadPackage(QStringLiteral("Plasma/Wallpaper"), m.pluginId());
-        if (!pkg.isValid()) {
-            continue;
-        }
-        packages << pkg;
-    }
-
-    QCollator collator;
-    collator.setCaseSensitivity(Qt::CaseInsensitive);
-    collator.setNumericMode(true);
-    std::sort(packages.begin(), packages.end(), [&collator](const auto &lhs, const auto &rhs) {
-        return collator.compare(lhs.metadata().name(), rhs.metadata().name()) < 0;
-    });
-
-    for (const auto &pkg : std::as_const(packages)) {
-        appendCategory(pkg.metadata().iconName(), pkg.metadata().name(), pkg.fileUrl("ui", QStringLiteral("config.qml")).toString(), pkg.metadata().pluginId());
-    }
-
-    Q_EMIT wallpaperPluginsChanged();
 }
 
 #include "wallpapermodule.moc"
