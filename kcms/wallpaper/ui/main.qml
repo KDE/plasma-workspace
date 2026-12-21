@@ -236,7 +236,7 @@ Kirigami.ScrollablePage {
 
             function onScreenChanged() {
                 if (!main.currentItem) {
-                    return ;
+                    return
                 }
                 main.currentItem.screen = kcm.selectedScreen;
             }

@@ -7,11 +7,14 @@
 #include <KSharedConfig>
 #include <PlasmaQuick/ConfigModel>
 
+#include <QPointer>
 #include <QQmlPropertyMap>
 #include <QScreen>
-#include <QPointer>
+
+#include <memory>
 
 class KConfigLoader;
+class WallpaperPreview;
 class WallpaperConfigModel;
 class OutputOrderWatcher;
 
@@ -74,6 +77,8 @@ private:
     void setWallpaperPluginConfiguration(const QString &wallpaperplugin, bool loadDefaults = false);
     void loadConfiguration();
     bool isDefault() const;
+    void schedulePreview();
+    void stopPreview();
 
     void connectToPlasmaShell();
     void disconnectFromPlasmaShell();
@@ -87,10 +92,12 @@ private:
     QString m_loadedWallpaperplugin;
     QString m_currentWallpaperPlugin;
     QPointer<QScreen> m_selectedScreen = nullptr;
-    KConfigGroup m_wallpaperConfigGeneral;
     QString m_activityId;
     QString m_containmentIdx;
     QString m_defaultWallpaper;
+    KConfigGroup m_wallpaperConfig;
+    WallpaperPreview *m_wallpaperPreview = nullptr;
+    bool m_suppressPreview = false;
     bool m_allScreens = false;
 };
 

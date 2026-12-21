@@ -7,16 +7,19 @@
 #include "containmentconfigview.h"
 #include "config-workspace.h"
 #include "currentcontainmentactionsmodel.h"
+#include "screenpool.h"
 #include "shellcorona.h"
 #include <wallpaperconfigmodel.h>
+#include <wallpaperpreview.h>
 
 #include <QDBusConnection>
 #include <QDBusMetaType>
 #include <QDebug>
-#include <QDir>
+#include <QFile>
 #include <QQmlComponent>
 #include <QQmlContext>
 #include <QQmlEngine>
+#include <QScreen>
 #include <QStandardPaths>
 
 #include <KConfigLoader>
@@ -36,6 +39,7 @@ ContainmentConfigView::ContainmentConfigView(Plasma::Containment *cont, QWindow 
     , m_containment(cont)
 {
     qmlRegisterAnonymousType<QAbstractItemModel>("QAbstractItemModel", 1);
+    m_wallpaperPreview = new WallpaperPreview(this);
     setCurrentWallpaper(cont->containment()->wallpaperPlugin());
 
     KPackage::Package pkg = KPackage::PackageLoader::self()->loadPackage(QStringLiteral("Plasma/Wallpaper"));
@@ -94,6 +98,7 @@ void ContainmentConfigView::setContainmentPlugin(const QString &plugin)
         return;
     }
 
+    m_wallpaperPreview->stop();
     m_containment = static_cast<ShellCorona *>(m_containment->corona())->setContainmentTypeForScreen(m_containment->screen(), plugin);
     Q_EMIT containmentPluginChanged();
 }
@@ -173,10 +178,14 @@ void ContainmentConfigView::setCurrentWallpaper(const QString &wallpaperPlugin)
     m_currentWallpaperPlugin = wallpaperPlugin;
     Q_EMIT currentWallpaperChanged();
     Q_EMIT wallpaperConfigurationChanged();
+
+    previewWallpaper({});
 }
 
 void ContainmentConfigView::applyWallpaper()
 {
+    m_wallpaperPreview->stop();
+
     QVariantMap params;
     for (const auto &key : m_currentWallpaperConfig->keys()) {
         if (key.endsWith(QLatin1String("Default"))) {
@@ -195,6 +204,19 @@ void ContainmentConfigView::applyWallpaper()
 
     auto shell = static_cast<ShellCorona *>(m_containment->corona());
     shell->setWallpaper(m_currentWallpaperPlugin, params, m_containment->screen());
+}
+
+void ContainmentConfigView::previewWallpaper(const QVariantMap &settings)
+{
+    auto shell = static_cast<ShellCorona *>(m_containment->corona());
+    QScreen *screen = shell->screenPool()->screenForId(m_containment->screen());
+    if (!screen) {
+        m_wallpaperPreview->stop();
+        return;
+    }
+
+    const KConfigGroup wallpaperConfig = m_containment->config().group(u"Wallpaper"_s).group(m_currentWallpaperPlugin);
+    m_wallpaperPreview->setPreview(QString::number(m_containment->id()), m_currentWallpaperPlugin, screen->name(), wallpaperConfig, settings);
 }
 
 void ContainmentConfigView::onWallpaperChanged(uint /*screenIdx*/)

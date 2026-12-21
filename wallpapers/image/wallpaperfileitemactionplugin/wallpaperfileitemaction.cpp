@@ -111,7 +111,7 @@ void WallpaperFileItemAction::setAsLockscreenBackground(const QString &file)
         return;
     }
     cfgGroup.writeEntry("Image", file);
-    cfgGroup.writeEntry("PreviewImage", file);
+    cfgGroup.deleteEntry("PreviewImage");
     screenLockerConfig->sync();
 }
 

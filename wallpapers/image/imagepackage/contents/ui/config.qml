@@ -68,7 +68,6 @@ ColumnLayout {
             imageWallpaper.wallpaperModel.commitAddition();
             imageWallpaper.wallpaperModel.commitDeletion();
         }
-        wallpaperConfiguration.PreviewImage = "null"; // internal, no need to save to file
     }
 
     function openChooserDialog() {
@@ -79,7 +78,6 @@ ColumnLayout {
 
     function selectWallpaper(wallpaper: string, selectors: list<string>): void {
         cfg_Image = imageWallpaper.makeWallpaperUrl(wallpaper, selectors);
-        wallpaperConfiguration.PreviewImage = cfg_Image;
     }
 
     function selectDynamicMode(mode: /*PlasmaWallpaper.DynamicMode*/ int): void {
@@ -134,7 +132,7 @@ ColumnLayout {
         // in the desktop dialog, the config property is updated as Images change;
         // in the kcm, it's fixed. Bind it to make sure it's not marking the config
         // as dirty if the only change is the currently selected wallpaper.
-        when: root.configDialog.currentWallpaper === "org.kde.slideshow"
+        when: configDialog.currentWallpaper === "org.kde.slideshow"
         value: root.wallpaperConfiguration.Image
     }
 
@@ -322,8 +320,4 @@ ColumnLayout {
 
     }
 
-    Component.onDestruction: {
-        if (wallpaperConfiguration)
-            wallpaperConfiguration.PreviewImage = "null";
-    }
 }

@@ -4,6 +4,8 @@
 add_library(plasma_wallpaperprivate STATIC
     wallpaperconfigmodel.cpp
     wallpaperconfigmodel.h
+    wallpaperpreview.cpp
+    wallpaperpreview.h
 )
 
 target_include_directories(plasma_wallpaperprivate PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
