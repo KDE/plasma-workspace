@@ -3,13 +3,14 @@
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 10:07+0000\n"
-"PO-Revision-Date: 2024-01-19 18:46+0200\n"
-"Last-Translator: Māris Nartišs <maris.kde@gmail.com>\n"
+"PO-Revision-Date: 2026-12-20 12:22+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: \n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -27,4 +28,4 @@ msgstr "Meklē neinstalētas komponentes saskaņā ar :q:"
 #: appstreamrunner.cpp:123
 #, kde-format
 msgid "Get %1…"
-msgstr "Iegūt %1..."
+msgstr "Iegūt %1…"

@@ -1,13 +1,13 @@
 # Copyright (C) 2025 This file is copyright:
 # This file is distributed under the same license as the plasma-workspace package.
-# SPDX-FileCopyrightText: 2025 Paolo Zamponi <feus73@gmail.com>
+# SPDX-FileCopyrightText: 2025-2026 Paolo Zamponi <feus73@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-19 10:34+0000\n"
-"PO-Revision-Date: 2025-10-11 15:01+0200\n"
+"PO-Revision-Date: 2026-12-20 18:47+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -15,13 +15,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.08.1\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: ui/main.qml:27
 #, kde-format
 msgctxt "@title:window"
 msgid "Wallpaper"
-msgstr "Sfondo"
+msgstr "Immagine di sfondo"
 
 #: ui/main.qml:44
 #, kde-format
@@ -33,7 +33,7 @@ msgstr "Imposta per tutti gli schermi"
 #, kde-format
 msgctxt "@label:listbox Wallpaper plugin type, keep short"
 msgid "Type:"
-msgstr ""
+msgstr "Tipo:"
 
 #: ui/main.qml:139
 #, kde-format

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-19 10:34+0000\n"
-"PO-Revision-Date: 2026-12-11 00:57+0200\n"
+"PO-Revision-Date: 2026-12-22 00:53+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
 "Language: lt\n"
@@ -32,13 +32,10 @@ msgid "Set for all screens"
 msgstr "Nustatyti visiems ekranams"
 
 #: ui/main.qml:61
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
-#| msgid "Type: %1"
+#, kde-format
 msgctxt "@label:listbox Wallpaper plugin type, keep short"
 msgid "Type:"
-msgstr "Tipas: %1"
+msgstr "Tipas:"
 
 #: ui/main.qml:139
 #, kde-format
