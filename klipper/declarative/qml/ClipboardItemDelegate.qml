@@ -55,6 +55,7 @@ PlasmaComponents.ItemDelegate {
     signal remove()
     signal edit()
     signal barcode()
+    signal sendToDevice(Item button)
     signal triggerAction()
 
     // the 1.6 comes from ToolButton's default height
@@ -77,6 +78,7 @@ PlasmaComponents.ItemDelegate {
     onRemove: (menuItem.ListView.view.parent as ClipboardMenu).remove(uuid)
     onEdit: (menuItem.ListView.view.parent as ClipboardMenu).edit(model)
     onBarcode: (menuItem.ListView.view.parent as ClipboardMenu).barcode(model.display)
+    onSendToDevice: button => (menuItem.ListView.view.parent as ClipboardMenu).sendToDevice(uuid, type, button)
     onTriggerAction: (menuItem.ListView.view.parent as ClipboardMenu).triggerAction(uuid)
 
     Accessible.onPressAction: menuItem.itemSelected()

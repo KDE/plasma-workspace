@@ -84,6 +84,14 @@ PlasmaComponents3.ScrollView {
         model.invokeAction(uuid);
     }
 
+    function sendToDevice(uuid: string, type: int, button: Item): void {
+        deviceMenu.uuid = uuid;
+        deviceMenu.showsSharingDevices = type !== 2; // HistoryItemType::Text
+        deviceMenuModel.invalidateFilter();
+        const position = button.mapToItem(clipboardMenu, 0, button.height);
+        deviceMenu.popup(position.x, position.y);
+    }
+
     onExpandedChanged: {
         hoverBlock.reset();
         if (expanded) {
@@ -400,6 +408,50 @@ PlasmaComponents3.ScrollView {
                     }
                 ]
             }
+        }
+    }
+
+    // Stays open when the pointer leaves the item, whose tool buttons unload then.
+    PlasmaComponents3.Menu {
+        id: deviceMenu
+
+        property string uuid
+        // The devices that share their clipboard automatically are listed, disabled, for files and images.
+        property bool showsSharingDevices: false
+
+        parent: clipboardMenu
+
+        Instantiator {
+            model: KItemModels.KSortFilterProxyModel {
+                id: deviceMenuModel
+                sourceModel: Private.KdeConnectDevices
+                filterRowCallback: (sourceRow, sourceParent) => deviceMenu.showsSharingDevices
+                    || !sourceModel.data(sourceModel.index(sourceRow, 0, sourceParent), Private.KdeConnectDevices.SharesClipboardRole)
+            }
+            delegate: PlasmaComponents3.MenuItem {
+                required property string name
+                required property string deviceId
+                required property bool paired
+                required property bool reachable
+                required property bool sharesClipboard
+
+                text: {
+                    if (sharesClipboard) {
+                        return i18ndc("klipper", "@action:inmenu %1 is a device name, whose clipboard follows this one", "%1 (automatically shared)", name);
+                    }
+                    if (!paired) {
+                        return i18ndc("klipper", "@action:inmenu %1 is a device name", "%1 (asks to pair)", name);
+                    }
+                    if (!reachable) {
+                        return i18ndc("klipper", "@action:inmenu %1 is a device name", "%1 (not reachable)", name);
+                    }
+                    return name;
+                }
+                enabled: reachable && !sharesClipboard
+                onTriggered: Private.KdeConnectDevices.sendItem(deviceId, deviceMenu.uuid)
+            }
+            onObjectAdded: (index, object) => deviceMenu.insertItem(index, object as PlasmaComponents3.MenuItem)
+            onObjectRemoved: (index, object) => deviceMenu.removeItem(object as PlasmaComponents3.MenuItem)
         }
     }
 

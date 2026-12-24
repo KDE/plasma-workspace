@@ -25,9 +25,11 @@ target_sources(klipperplugin
         previewimageprovider.cpp previewimageprovider.h
         declarativehistorymodel.cpp declarativehistorymodel.h
         klipperinterface.cpp klipperinterface.h
+        kdeconnectdevices.cpp kdeconnectdevices.h
 )
 target_link_libraries(klipperplugin
     PRIVATE
+        Qt::DBus
         Qt::Qml
         klipper
 )

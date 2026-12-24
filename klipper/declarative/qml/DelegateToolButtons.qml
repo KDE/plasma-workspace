@@ -20,6 +20,7 @@ GridLayout {
         ToggleStar,
         InvokeAction,
         ShowQRCode,
+        SendToDevice,
         Edit,
         Remove
     }
@@ -42,6 +43,12 @@ GridLayout {
             icon: "view-barcode-qr",
             text: i18nd("klipper", "Show QR code"),
             visible: menuItem.type === toolButtonsLayout.textItemType
+        },
+        {
+            role: DelegateToolButtons.ButtonRole.SendToDevice,
+            icon: "kdeconnect",
+            text: i18nd("klipper", "Send to device"),
+            visible: KdeConnectDevices.available
         },
         {
             role: DelegateToolButtons.ButtonRole.Edit,
@@ -96,6 +103,15 @@ GridLayout {
             break;
         case DelegateToolButtons.ButtonRole.ShowQRCode:
             menuItem.barcode();
+            break;
+        case DelegateToolButtons.ButtonRole.SendToDevice:
+            for (let i = 0; i < repeater.count; i++) {
+                const button = repeater.itemAt(i) as PlasmaComponents3.ToolButton;
+                if (button?.visible && repeater.model[i].role === actionRole) {
+                    menuItem.sendToDevice(button);
+                    break;
+                }
+            }
             break;
         case DelegateToolButtons.ButtonRole.Edit:
             menuItem.edit();
