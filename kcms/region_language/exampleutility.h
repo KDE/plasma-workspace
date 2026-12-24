@@ -11,7 +11,7 @@
 #include <KMacroExpander>
 #include <QDateTime>
 #include <QDir>
-#include <QDirIterator>
+#include <QDirListing>
 #include <QFile>
 #include <QLocale>
 #include <QRegularExpression>

@@ -279,21 +279,10 @@ QString Utility::replaceASCIIUnicodeSymbol(const QString &string)
 
 QFileInfo Utility::findLocaleInFolder(const QString &localeName, const QString &localeDirectory)
 {
-    QDirIterator dirIterator(localeDirectory);
-    // Iterate through files in the locale directory
-    while (dirIterator.hasNext()) {
-        QString fileName = dirIterator.next();
-        QFileInfo fileInfo(fileName);
-
-        // Ignore directories
-        if (fileInfo.isDir()) {
-            continue;
-        }
-
-        // If file is found, break the loop
-        if (fileInfo.fileName().startsWith(localeName)) {
-            return fileInfo;
-            break;
+    using F = QDirListing::IteratorFlag;
+    for (const auto &entry : QDirListing(localeDirectory, F::FilesOnly | F::ResolveSymlinks)) {
+        if (entry.fileName().startsWith(localeName)) {
+            return entry.fileInfo();
         }
     }
     return {};

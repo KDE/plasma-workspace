@@ -5,6 +5,9 @@
     SPDX-License-Identifier: GPL-2.0-or-later
 */
 
+#include <QDir>
+#include <QFile>
+#include <QTemporaryDir>
 #include <QTest>
 #include <exampleutility.h>
 
@@ -13,6 +16,8 @@ class ExampleUtilityTest : public QObject
     Q_OBJECT
 private Q_SLOTS:
     void testUnicodeSymbolReplacing();
+    void testFindLocaleInFolder_data();
+    void testFindLocaleInFolder();
 };
 
 void ExampleUtilityTest::testUnicodeSymbolReplacing()
@@ -53,5 +58,42 @@ void ExampleUtilityTest::testUnicodeSymbolReplacing()
     QCOMPARE(Utility::replaceASCIIUnicodeSymbol(QLatin1String("")), QLatin1String(""));
 #endif
 }
+
+void ExampleUtilityTest::testFindLocaleInFolder_data()
+{
+    QTest::addColumn<QString>("entry");
+    QTest::addColumn<bool>("isFolder");
+    QTest::addColumn<bool>("found");
+
+    QTest::addRow("file") << "tr_TR" << false << true;
+    QTest::addRow("file with a modifier") << "tr_TR@latin" << false << true;
+    QTest::addRow("other locale") << "tt_RU" << false << false;
+    QTest::addRow("folder") << "tr_TR" << true << false;
+    QTest::addRow("hidden file") << ".tr_TR" << false << false;
+}
+
+void ExampleUtilityTest::testFindLocaleInFolder()
+{
+    QFETCH(QString, entry);
+    QFETCH(bool, isFolder);
+    QFETCH(bool, found);
+
+    QTemporaryDir folder;
+    QVERIFY(folder.isValid());
+    const QString path = folder.filePath(entry);
+    if (isFolder) {
+        QVERIFY(QDir().mkdir(path));
+    } else {
+        QFile file(path);
+        QVERIFY(file.open(QIODevice::WriteOnly));
+    }
+
+    const QFileInfo result = Utility::findLocaleInFolder(QStringLiteral("tr_TR"), folder.path());
+    QCOMPARE(result.exists(), found);
+    if (found) {
+        QCOMPARE(result.fileName(), entry);
+    }
+}
+
 QTEST_MAIN(ExampleUtilityTest)
 #include "regionandlangexampletest.moc"
