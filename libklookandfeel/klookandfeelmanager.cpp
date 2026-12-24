@@ -55,6 +55,19 @@ bool configProvides(KSharedConfigPtr config, const QString &groupPath, const QSt
     return !configValue(config, groupPath, entry).isEmpty();
 }
 
+// Whether the name is the name of a single file or folder, and not a path that can lead somewhere else.
+bool isPlainName(const QString &name)
+{
+    return !name.isEmpty() && !name.contains(u'/') && name != u"." && name != u"..";
+}
+
+// Whether the path is directly in the given folder of the user's own data folder, and not in a data folder shared with others.
+bool isInUserFolder(const QString &path, const QString &folder)
+{
+    const QString userFolder = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + u'/' + folder;
+    return QDir::cleanPath(QFileInfo(path).absolutePath()) == QDir::cleanPath(userFolder);
+}
+
 } // Anonymous namespace
 
 KLookAndFeelManager::KLookAndFeelManager(QObject *parent)
@@ -603,9 +616,9 @@ bool KLookAndFeelManager::remove(const KPackage::Package &package, KLookAndFeelM
         const QString colorScheme = configValue(config, u"kdeglobals/General"_s, u"ColorScheme"_s);
         // The name is empty if the theme only comes with its own colors file.
         if (!colorScheme.isEmpty()) {
-            QFile schemeFile(colorSchemeFile(colorScheme));
-            if (schemeFile.exists()) {
-                schemeFile.remove();
+            const QString schemeFile = colorSchemeFile(colorScheme);
+            if (isInUserFolder(schemeFile, u"color-schemes"_s)) {
+                QFile::remove(schemeFile);
             }
         }
     }
@@ -616,8 +629,13 @@ bool KLookAndFeelManager::remove(const KPackage::Package &package, KLookAndFeelM
         const QString themeName = configValue(config, u"plasmarc/Theme"_s, u"name"_s);
         QDir themeDir(QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + QDir::separator() + u"plasma" + QDir::separator()
                       + u"desktoptheme" + QDir::separator() + themeName);
-        if (themeDir.exists()) {
-            themeDir.removeRecursively();
+        if (isPlainName(themeName)) {
+            if (QFileInfo(themeDir.path()).isSymLink()) {
+                // Only remove the link, not the folder it points to
+                QFile::remove(themeDir.path());
+            } else if (themeDir.exists()) {
+                themeDir.removeRecursively();
+            }
         }
     }
 
@@ -625,10 +643,10 @@ bool KLookAndFeelManager::remove(const KPackage::Package &package, KLookAndFeelM
     if (itemsToRemove.testFlag(Wallpaper)) {
         const QString image = configValue(config, u"Wallpaper"_s, u"Image"_s);
         const QDir wallpaperDir(QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + QDir::separator() + QStringLiteral("wallpapers"));
-        if (wallpaperDir.exists()) {
+        if (isPlainName(image) && wallpaperDir.exists()) {
             QFileInfo wallpaperFile(wallpaperDir.absoluteFilePath(image));
-            if (wallpaperFile.isFile()) {
-                // Single file, use QFile to remove
+            if (wallpaperFile.isSymLink() || wallpaperFile.isFile()) {
+                // Single file or a link, use QFile to remove. Only the link is removed, not what it points to.
                 QFile(wallpaperFile.absoluteFilePath()).remove();
             } else if (wallpaperFile.isDir()) {
                 // A package, use QDir to remove the folder
@@ -644,7 +662,16 @@ bool KLookAndFeelManager::remove(const KPackage::Package &package, KLookAndFeelM
                 return meta.pluginId() == layoutName;
             });
         for (const auto &meta : windowSwitcherPackages) {
-            QFileInfo(meta.fileName()).absoluteDir().removeRecursively();
+            const QFileInfo packageDir(QFileInfo(meta.fileName()).absolutePath());
+            if (!isInUserFolder(packageDir.absoluteFilePath(), u"kwin/tabbox"_s)) {
+                continue;
+            }
+            if (packageDir.isSymLink()) {
+                // Only remove the link, not the folder it points to
+                QFile::remove(packageDir.absoluteFilePath());
+            } else {
+                QDir(packageDir.absoluteFilePath()).removeRecursively();
+            }
         }
     }
 

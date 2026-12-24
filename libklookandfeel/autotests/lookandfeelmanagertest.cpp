@@ -46,6 +46,7 @@ private Q_SLOTS:
     void testNoSplashScreen();
     void testSnapshotSplashScreen_data();
     void testSnapshotSplashScreen();
+    void testRemoveStaysInsideFolders();
 
 private:
     QDir m_configDir;
@@ -368,6 +369,36 @@ void LookAndFeelManagerTest::testSnapshotSplashScreen()
     KConfigGroup cgd(&configDefault, u"KSplash"_s);
     QCOMPARE(cgd.readEntry("Theme", QString()), theme);
     QCOMPARE(cgd.readEntry("Engine", QString()), engine);
+}
+
+void LookAndFeelManagerTest::testRemoveStaysInsideFolders()
+{
+    // A wallpaper named ".." must not take everything else in the data folder with it.
+    QVERIFY(m_dataDir.mkpath(u"wallpapers"_s));
+    QVERIFY(m_dataDir.mkpath(u"LnfTestOther"_s));
+    const QString otherFile = m_dataDir.filePath(u"LnfTestOther/file"_s);
+    QVERIFY(QFile(otherFile).open(QIODevice::WriteOnly));
+
+    QTemporaryDir tempDir;
+    QVERIFY(tempDir.isValid());
+    const QDir packageDir(tempDir.filePath(u"package"_s));
+    QVERIFY(packageDir.mkpath(u"contents"_s));
+    QFile metaData(packageDir.filePath(u"metadata.json"_s));
+    QVERIFY(metaData.open(QIODevice::WriteOnly));
+    metaData.write(R"({ "KPackageStructure": "Plasma/LookAndFeel", "X-KPackage-Dependencies": ["kns://wallpaper.knsrc/api.kde-look.org/1"] })");
+    metaData.close();
+    {
+        KConfig defaults(packageDir.filePath(u"contents/defaults"_s), KConfig::SimpleConfig);
+        defaults.group(u"Wallpaper"_s).writeEntry("Image", "..");
+    }
+
+    KPackage::Package package = KPackage::PackageLoader::self()->loadPackage(u"Plasma/LookAndFeel"_s);
+    package.setPath(packageDir.path());
+    QVERIFY(package.isValid());
+
+    QVERIFY(m_lookAndFeel->remove(package, KLookAndFeelManager::AllSettings));
+    QVERIFY(!packageDir.exists());
+    QVERIFY(QFile::exists(otherFile));
 }
 
 QTEST_MAIN(LookAndFeelManagerTest)

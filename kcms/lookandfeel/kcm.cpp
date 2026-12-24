@@ -27,6 +27,7 @@
 #include <QDBusPendingCall>
 #include <QDBusPendingReply>
 #include <QDebug>
+#include <QDir>
 #include <QFileInfo>
 #include <QStandardPaths>
 #include <algorithm>
@@ -459,8 +460,8 @@ void KCMLookandFeel::addKPackageToModel(const KPackage::Package &pkg)
     row->setData(QVariant::fromValue(m_lnf->packageContents(pkg)), ContentsRole);
 
     row->setData(pkg.path(), PackagePathRole);
-    const QString writableLocation = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation);
-    row->setData(pkg.path().startsWith(writableLocation), UninstallableRole);
+    const QString writableLocation = QDir::cleanPath(QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation));
+    row->setData(QDir::cleanPath(pkg.path()).startsWith(writableLocation + u'/'), UninstallableRole);
 
     row->setData(QVariant::fromValue(KLookAndFeel::colorSchemeVariant(pkg)), VariantRole);
 
