@@ -13,6 +13,7 @@
 
 #include <QCoreApplication>
 #include <QDir>
+#include <QDirListing>
 #include <QFile>
 #include <QStandardPaths>
 #include <QStorageInfo>
@@ -63,8 +64,11 @@ void DesktopProtocol::checkLocalInstall()
     if (!desktopDir.exists()) {
         ::mkdir(QFile::encodeName(desktopPath).constData(), S_IRWXU);
         desktopIsEmpty = true;
-    } else
-        desktopIsEmpty = desktopDir.entryList(QDir::AllEntries | QDir::Hidden | QDir::NoDotAndDotDot).isEmpty();
+    } else {
+        using F = QDirListing::IteratorFlag;
+        const QDirListing listing(desktopPath, F::IncludeHidden | F::ExcludeOther | F::ResolveSymlinks);
+        desktopIsEmpty = listing.cbegin() == listing.cend();
+    }
 
     if (desktopIsEmpty) {
         // Copy the .directory file
