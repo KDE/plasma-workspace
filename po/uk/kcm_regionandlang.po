@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"POT-Creation-Date: 2026-12-24 01:01+0000\n"
 "PO-Revision-Date: 2026-09-30 17:19+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -308,27 +308,22 @@ msgctxt "%1 is a list of package names, %2 is the error explanation"
 msgid "Failed to install language packages (%1): %2"
 msgstr "Не вдалося встановити мовні пакунки (%1): %2"
 
-#: localegenhelper/localegenhelper.cpp:45
-#, kde-format
-msgid "Another process is already running, please retry later"
-msgstr "Уже запущено інший процес. Будь ласка, повторіть спробу пізніше"
-
-#: localegenhelper/localegenhelper.cpp:65
+#: localegenhelper/localegenhelper.cpp:51
 #, kde-format
 msgid "Unauthorized to edit locale configuration file"
 msgstr "Вас не уповноважено на редагування файла налаштувань локалі"
 
-#: localegenhelper/localegenhelper.cpp:115
+#: localegenhelper/localegenhelper.cpp:112
 #, kde-format
 msgid "Can't open file `/etc/locale.gen`"
 msgstr "Не вдалося відкрити файл «/etc/locale.gen»"
 
-#: localegenhelper/localegenhelper.cpp:148
+#: localegenhelper/localegenhelper.cpp:142
 #, kde-format
 msgid "Can't locate executable `locale-gen`"
 msgstr "Не вдалося знайти виконуваний файл «locale-gen»"
 
-#: localegenhelper/localegenhelper.cpp:161
+#: localegenhelper/localegenhelper.cpp:155
 #, kde-format
 msgid "Unknown"
 msgstr "Невідомо"
@@ -660,6 +655,9 @@ msgstr "У цій системі немає параметрів для «%1»"
 msgctxt "@info:usagetip"
 msgid "Try searching for a nearby region."
 msgstr "Спробуйте пошукати у сусідньому регіоні."
+
+#~ msgid "Another process is already running, please retry later"
+#~ msgstr "Уже запущено інший процес. Будь ласка, повторіть спробу пізніше"
 
 #~ msgid ""
 #~ "You can configure the formats used for time, dates, money and other "

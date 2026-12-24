@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:06+0000\n"
-"PO-Revision-Date: 2026-12-11 18:18+0100\n"
+"PO-Revision-Date: 2026-12-23 11:35+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
@@ -64,13 +64,14 @@ msgstr "Sesija se napušta"
 #, kde-format
 msgctxt "@title:notification"
 msgid "Session Saved"
-msgstr ""
+msgstr "Sesija sačuvana"
 
 #: logout.cpp:369
 #, kde-format
 msgctxt "@info:status"
 msgid "The applications that are open now will be restored on the next login."
 msgstr ""
+"Programi koji su sada otvoreni biće obnovljeni pri sledećem prijavljivanju."
 
 #: main.cpp:69 main.cpp:77
 #, kde-format

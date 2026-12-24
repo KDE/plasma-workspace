@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"POT-Creation-Date: 2026-12-24 01:01+0000\n"
 "PO-Revision-Date: 2024-12-20 12:26+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -320,27 +320,22 @@ msgctxt "%1 is a list of package names, %2 is the error explanation"
 msgid "Failed to install language packages (%1): %2"
 msgstr "%1 संकुलं संस्थापनं कर्तुं असफलम्"
 
-#: localegenhelper/localegenhelper.cpp:45
-#, kde-format
-msgid "Another process is already running, please retry later"
-msgstr "अन्यत् प्रक्रिया पूर्वमेव प्रचलति, कृपया पश्चात् पुनः प्रयासं कुर्वन्तु"
-
-#: localegenhelper/localegenhelper.cpp:65
+#: localegenhelper/localegenhelper.cpp:51
 #, kde-format
 msgid "Unauthorized to edit locale configuration file"
 msgstr "स्थानीयविन्याससञ्चिकां सम्पादयितुं अनधिकृतम्"
 
-#: localegenhelper/localegenhelper.cpp:115
+#: localegenhelper/localegenhelper.cpp:112
 #, kde-format
 msgid "Can't open file `/etc/locale.gen`"
 msgstr "`/etc/locale.gen` सञ्चिकां उद्घाटयितुं न शक्यते"
 
-#: localegenhelper/localegenhelper.cpp:148
+#: localegenhelper/localegenhelper.cpp:142
 #, kde-format
 msgid "Can't locate executable `locale-gen`"
 msgstr "कार्यान्वयनीय `locale-gen` इति स्थानं ज्ञातुं न शक्नोति"
 
-#: localegenhelper/localegenhelper.cpp:161
+#: localegenhelper/localegenhelper.cpp:155
 #, kde-format
 msgid "Unknown"
 msgstr "अज्ञात"
@@ -665,3 +660,6 @@ msgstr ""
 msgctxt "@info:usagetip"
 msgid "Try searching for a nearby region."
 msgstr ""
+
+#~ msgid "Another process is already running, please retry later"
+#~ msgstr "अन्यत् प्रक्रिया पूर्वमेव प्रचलति, कृपया पश्चात् पुनः प्रयासं कुर्वन्तु"

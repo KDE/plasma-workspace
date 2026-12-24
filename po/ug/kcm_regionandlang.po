@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"POT-Creation-Date: 2026-12-24 01:01+0000\n"
 "PO-Revision-Date: 2026-10-03 19:55-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -308,27 +308,22 @@ msgctxt "%1 is a list of package names, %2 is the error explanation"
 msgid "Failed to install language packages (%1): %2"
 msgstr "تىل بوغچىسىنى ئورنىتالمىدى (%1): %2"
 
-#: localegenhelper/localegenhelper.cpp:45
-#, kde-format
-msgid "Another process is already running, please retry later"
-msgstr "باشقا جەريان ئىجرا قىلىنىۋاتىدۇ، كېيىن قايتا سىناڭ"
-
-#: localegenhelper/localegenhelper.cpp:65
+#: localegenhelper/localegenhelper.cpp:51
 #, kde-format
 msgid "Unauthorized to edit locale configuration file"
 msgstr "يەرلىك سەپلىمە ھۆججەتنى كىملىك دەلىللىمەي تەھرىرلىگىلى بولمايدۇ"
 
-#: localegenhelper/localegenhelper.cpp:115
+#: localegenhelper/localegenhelper.cpp:112
 #, kde-format
 msgid "Can't open file `/etc/locale.gen`"
 msgstr "«/etc/locale.gen» ھۆججەتنى ئاچقىلى بولمايدۇ"
 
-#: localegenhelper/localegenhelper.cpp:148
+#: localegenhelper/localegenhelper.cpp:142
 #, kde-format
 msgid "Can't locate executable `locale-gen`"
 msgstr "ئىجراچان پىروگرامما «locale-gen» نىڭ ئورنىنى تاپالمىدى"
 
-#: localegenhelper/localegenhelper.cpp:161
+#: localegenhelper/localegenhelper.cpp:155
 #, kde-format
 msgid "Unknown"
 msgstr "يوچۇن"
@@ -657,3 +652,6 @@ msgstr "بۇ سىستېمىدا «%1» نىڭ تەڭشىكى يوق"
 msgctxt "@info:usagetip"
 msgid "Try searching for a nearby region."
 msgstr "يېقىن ئەتراپتىكى رايوننى ئىزدەڭ."
+
+#~ msgid "Another process is already running, please retry later"
+#~ msgstr "باشقا جەريان ئىجرا قىلىنىۋاتىدۇ، كېيىن قايتا سىناڭ"

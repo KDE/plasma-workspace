@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"POT-Creation-Date: 2026-12-24 01:01+0000\n"
 "PO-Revision-Date: 2024-09-30 21:30+0700\n"
 "Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
 "Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
@@ -315,27 +315,22 @@ msgctxt "%1 is a list of package names, %2 is the error explanation"
 msgid "Failed to install language packages (%1): %2"
 msgstr "Gagal memasang paket %1"
 
-#: localegenhelper/localegenhelper.cpp:45
-#, kde-format
-msgid "Another process is already running, please retry later"
-msgstr "Proses lain sedang berjalan, silakan coba lagi nanti"
-
-#: localegenhelper/localegenhelper.cpp:65
+#: localegenhelper/localegenhelper.cpp:51
 #, kde-format
 msgid "Unauthorized to edit locale configuration file"
 msgstr "Tidak diizinkan untuk mengedit file konfigurasi lokal"
 
-#: localegenhelper/localegenhelper.cpp:115
+#: localegenhelper/localegenhelper.cpp:112
 #, kde-format
 msgid "Can't open file `/etc/locale.gen`"
 msgstr "Tidak bisa membuka file `/etc/locale.gen`"
 
-#: localegenhelper/localegenhelper.cpp:148
+#: localegenhelper/localegenhelper.cpp:142
 #, kde-format
 msgid "Can't locate executable `locale-gen`"
 msgstr "Tidak bisa menemukan `locale-gen` yang dapat dieksekusi"
 
-#: localegenhelper/localegenhelper.cpp:161
+#: localegenhelper/localegenhelper.cpp:155
 #, kde-format
 msgid "Unknown"
 msgstr "Tak diketahui"
@@ -662,3 +657,6 @@ msgstr ""
 msgctxt "@info:usagetip"
 msgid "Try searching for a nearby region."
 msgstr ""
+
+#~ msgid "Another process is already running, please retry later"
+#~ msgstr "Proses lain sedang berjalan, silakan coba lagi nanti"

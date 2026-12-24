@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"POT-Creation-Date: 2026-12-24 01:01+0000\n"
 "PO-Revision-Date: 2026-11-23 17:59+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -307,28 +307,22 @@ msgctxt "%1 is a list of package names, %2 is the error explanation"
 msgid "Failed to install language packages (%1): %2"
 msgstr "Dil paketleri kurulamadı (%1): %2"
 
-#: localegenhelper/localegenhelper.cpp:45
-#, kde-format
-msgid "Another process is already running, please retry later"
-msgstr ""
-"Başka bir süreç hâlihazırda çalışıyor, lütfen daha sonra yeniden deneyin"
-
-#: localegenhelper/localegenhelper.cpp:65
+#: localegenhelper/localegenhelper.cpp:51
 #, kde-format
 msgid "Unauthorized to edit locale configuration file"
 msgstr "Yerel ayar yapılandırma dosyasını düzenleme izni yok"
 
-#: localegenhelper/localegenhelper.cpp:115
+#: localegenhelper/localegenhelper.cpp:112
 #, kde-format
 msgid "Can't open file `/etc/locale.gen`"
 msgstr "`/etc/locale.gen` dosyası açılamıyor"
 
-#: localegenhelper/localegenhelper.cpp:148
+#: localegenhelper/localegenhelper.cpp:142
 #, kde-format
 msgid "Can't locate executable `locale-gen`"
 msgstr "`locale-gen` yürütülebiliri bulunamıyor"
 
-#: localegenhelper/localegenhelper.cpp:161
+#: localegenhelper/localegenhelper.cpp:155
 #, kde-format
 msgid "Unknown"
 msgstr "Bilinmeyen"
@@ -657,3 +651,7 @@ msgstr "Bu sistem, “%1” için olan ayarları içermiyor"
 msgctxt "@info:usagetip"
 msgid "Try searching for a nearby region."
 msgstr "Yakınlardaki bir bölgeyi aramayı deneyin."
+
+#~ msgid "Another process is already running, please retry later"
+#~ msgstr ""
+#~ "Başka bir süreç hâlihazırda çalışıyor, lütfen daha sonra yeniden deneyin"

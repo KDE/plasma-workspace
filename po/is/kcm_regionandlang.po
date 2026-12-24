@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"POT-Creation-Date: 2026-12-24 01:01+0000\n"
 "PO-Revision-Date: 2026-04-13 18:23+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
@@ -308,27 +308,22 @@ msgctxt "%1 is a list of package names, %2 is the error explanation"
 msgid "Failed to install language packages (%1): %2"
 msgstr "Mistókst að setja inn tungumálapakkana (%1): %2"
 
-#: localegenhelper/localegenhelper.cpp:45
-#, kde-format
-msgid "Another process is already running, please retry later"
-msgstr "Annað ferli er þegar í keyrslu, prófaðu aftur síðar"
-
-#: localegenhelper/localegenhelper.cpp:65
+#: localegenhelper/localegenhelper.cpp:51
 #, kde-format
 msgid "Unauthorized to edit locale configuration file"
 msgstr "Ekki heimilt að breyta grunnstillingaskrá landsstaðals"
 
-#: localegenhelper/localegenhelper.cpp:115
+#: localegenhelper/localegenhelper.cpp:112
 #, kde-format
 msgid "Can't open file `/etc/locale.gen`"
 msgstr "Get ekki opnað skrána `/etc/locale.gen`"
 
-#: localegenhelper/localegenhelper.cpp:148
+#: localegenhelper/localegenhelper.cpp:142
 #, kde-format
 msgid "Can't locate executable `locale-gen`"
 msgstr "Finn ekki keyrsluskrána `locale-gen`"
 
-#: localegenhelper/localegenhelper.cpp:161
+#: localegenhelper/localegenhelper.cpp:155
 #, kde-format
 msgid "Unknown"
 msgstr "Óþekkt"
@@ -659,6 +654,9 @@ msgstr "Þetta kerfi er ekki með stillingar fyrir “%1”"
 msgctxt "@info:usagetip"
 msgid "Try searching for a nearby region."
 msgstr "Prófaðu að leita að nálægu svæði."
+
+#~ msgid "Another process is already running, please retry later"
+#~ msgstr "Annað ferli er þegar í keyrslu, prófaðu aftur síðar"
 
 #~ msgid ""
 #~ "You can configure the formats used for time, dates, money and other "

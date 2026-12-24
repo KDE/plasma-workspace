@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-19 10:34+0000\n"
-"PO-Revision-Date: 2026-12-13 15:12+0100\n"
+"PO-Revision-Date: 2026-12-23 11:35+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
@@ -30,13 +30,10 @@ msgid "Set for all screens"
 msgstr "Постави за све екране"
 
 #: ui/main.qml:61
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
-#| msgid "Type: %1"
+#, kde-format
 msgctxt "@label:listbox Wallpaper plugin type, keep short"
 msgid "Type:"
-msgstr "Тип: %1"
+msgstr "Тип:"
 
 #: ui/main.qml:139
 #, kde-format

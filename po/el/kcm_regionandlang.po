@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"POT-Creation-Date: 2026-12-24 01:01+0000\n"
 "PO-Revision-Date: 2026-10-12 17:54+0300\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -309,29 +309,24 @@ msgctxt "%1 is a list of package names, %2 is the error explanation"
 msgid "Failed to install language packages (%1): %2"
 msgstr "Αποτυχία εγκατάστασης των πακέτων γλώσσας (%1): %2"
 
-#: localegenhelper/localegenhelper.cpp:45
-#, kde-format
-msgid "Another process is already running, please retry later"
-msgstr "Μια άλλη διεργασία εκτελείται ήδη, επαναλάβετε αργότερα"
-
-#: localegenhelper/localegenhelper.cpp:65
+#: localegenhelper/localegenhelper.cpp:51
 #, kde-format
 msgid "Unauthorized to edit locale configuration file"
 msgstr ""
 "Δεν έχετε εξουσιοδότηση για επεξεργασία του αρχείου ρυθμίσεων τοπικής "
 "διαμόρφωσης"
 
-#: localegenhelper/localegenhelper.cpp:115
+#: localegenhelper/localegenhelper.cpp:112
 #, kde-format
 msgid "Can't open file `/etc/locale.gen`"
 msgstr "Αδυναμία πρόσβασης του αρχείου `/etc/locale.gen`"
 
-#: localegenhelper/localegenhelper.cpp:148
+#: localegenhelper/localegenhelper.cpp:142
 #, kde-format
 msgid "Can't locate executable `locale-gen`"
 msgstr "Αδυναμία εντοπισμού του εκτελέσιμου αρχείου `locale-gen`"
 
-#: localegenhelper/localegenhelper.cpp:161
+#: localegenhelper/localegenhelper.cpp:155
 #, kde-format
 msgid "Unknown"
 msgstr "Άγνωστο"
@@ -663,3 +658,6 @@ msgstr "Το σύστημα δεν περιλαμβάνει ρυθμίσεις �
 msgctxt "@info:usagetip"
 msgid "Try searching for a nearby region."
 msgstr "Δοκιμάστε να αναζητήσετε μια κοντινή περιοχή."
+
+#~ msgid "Another process is already running, please retry later"
+#~ msgstr "Μια άλλη διεργασία εκτελείται ήδη, επαναλάβετε αργότερα"

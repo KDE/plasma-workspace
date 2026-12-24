@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"POT-Creation-Date: 2026-12-24 01:01+0000\n"
 "PO-Revision-Date: 2026-10-11 23:23+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -320,27 +320,22 @@ msgctxt "%1 is a list of package names, %2 is the error explanation"
 msgid "Failed to install language packages (%1): %2"
 msgstr "Hizkuntza-paketeak instalatzean huts egin du (%1): %2"
 
-#: localegenhelper/localegenhelper.cpp:45
-#, kde-format
-msgid "Another process is already running, please retry later"
-msgstr "Beste prozesu bat abian da; geroago berriro saiatu"
-
-#: localegenhelper/localegenhelper.cpp:65
+#: localegenhelper/localegenhelper.cpp:51
 #, kde-format
 msgid "Unauthorized to edit locale configuration file"
 msgstr "Ez dago tokiko ezarpenen konfigurazio-fitxategia editatzeko baimenik"
 
-#: localegenhelper/localegenhelper.cpp:115
+#: localegenhelper/localegenhelper.cpp:112
 #, kde-format
 msgid "Can't open file `/etc/locale.gen`"
 msgstr "`/etc/locale.gen` fitxategia ezin da ireki"
 
-#: localegenhelper/localegenhelper.cpp:148
+#: localegenhelper/localegenhelper.cpp:142
 #, kde-format
 msgid "Can't locate executable `locale-gen`"
 msgstr "`locale-gen` exekutagarria ezin da aurkitu"
 
-#: localegenhelper/localegenhelper.cpp:161
+#: localegenhelper/localegenhelper.cpp:155
 #, kde-format
 msgid "Unknown"
 msgstr "Ezezaguna"
@@ -670,6 +665,9 @@ msgstr "Sistema honek ez du «%1» eskualdeko ezarpenik"
 msgctxt "@info:usagetip"
 msgid "Try searching for a nearby region."
 msgstr "Gertuko eskualde bat bilatzen saiatu."
+
+#~ msgid "Another process is already running, please retry later"
+#~ msgstr "Beste prozesu bat abian da; geroago berriro saiatu"
 
 #~ msgid ""
 #~ "You can configure the formats used for time, dates, money and other "
