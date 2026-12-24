@@ -49,6 +49,9 @@ private:
 
 void SlideModelTest::initTestCase()
 {
+    // First, as cleanupTestCase() deletes the wallpapers folder even if something here fails
+    QStandardPaths::setTestModeEnabled(true);
+
     m_dataDir = QDir(QFINDTESTDATA("testdata/default"));
     m_alternateDir = QDir(QFINDTESTDATA("testdata/alternate"));
     QVERIFY(!m_dataDir.isEmpty());
@@ -67,8 +70,6 @@ void SlideModelTest::initTestCase()
     m_dummyPackagePath = m_alternateDir.absoluteFilePath(QStringLiteral("dummy"));
 
     m_targetSize = QSize(1920, 1080);
-
-    QStandardPaths::setTestModeEnabled(true);
 }
 
 void SlideModelTest::init()

@@ -47,6 +47,9 @@ private:
 
 void ImageListModelTest::initTestCase()
 {
+    // First, as cleanupTestCase() deletes the wallpapers folder even if something here fails
+    QStandardPaths::setTestModeEnabled(true);
+
     qRegisterMetaType<MediaMetadata>();
 
     m_dataDir = QDir(QFINDTESTDATA("testdata/default"));
@@ -63,8 +66,6 @@ void ImageListModelTest::initTestCase()
     m_dummyWallpaperPath = QUrl::fromLocalFile(m_alternateDir.absoluteFilePath(ImageBackendTestData::alternateImageFileName1));
 
     m_targetSize = QSize(1920, 1080);
-
-    QStandardPaths::setTestModeEnabled(true);
 }
 
 void ImageListModelTest::init()

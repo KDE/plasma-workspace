@@ -47,6 +47,9 @@ private:
 
 void PackageListModelTest::initTestCase()
 {
+    // First, as cleanupTestCase() deletes the wallpapers folder even if something here fails
+    QStandardPaths::setTestModeEnabled(true);
+
     qRegisterMetaType<MediaMetadata>();
 
     m_dataDir = QDir(QFINDTESTDATA("testdata/default"));
@@ -59,8 +62,6 @@ void PackageListModelTest::initTestCase()
     m_dummyPackagePath = QUrl::fromLocalFile(m_alternateDir.absoluteFilePath(ImageBackendTestData::alternatePackageFolderName1) + u'/');
 
     m_targetSize = QSize(1920, 1080);
-
-    QStandardPaths::setTestModeEnabled(true);
 }
 
 void PackageListModelTest::init()
