@@ -9,6 +9,7 @@
 #include <KLocalizedString>
 
 #include <QDir>
+#include <QDirListing>
 #include <QLoggingCategory>
 #include <QRegularExpression>
 
@@ -194,7 +195,8 @@ bool CursorThemeModel::handleDefault(const QDir &themeDir)
     }
 
     // If there's no cursors subdir, or if it's empty
-    if (!themeDir.exists(QStringLiteral("cursors")) || QDir(themeDir.path() + "/cursors"_L1).entryList(QDir::Files | QDir::NoDotAndDotDot).isEmpty()) {
+    const QDirListing cursors(themeDir.path() + "/cursors"_L1, QDirListing::IteratorFlag::FilesOnly | QDirListing::IteratorFlag::ResolveSymlinks);
+    if (!themeDir.exists(QStringLiteral("cursors")) || cursors.cbegin() == cursors.cend()) {
         if (themeDir.exists(QStringLiteral("index.theme"))) {
             XCursorTheme theme(themeDir);
             if (!theme.inherits().isEmpty())
