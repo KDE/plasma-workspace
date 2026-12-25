@@ -92,7 +92,10 @@ struct TransactionGuard {
 // Only has effect once when users upgrade and then does nothing
 void migrateSettings()
 {
-    KConfigGroup general = KlipperSettings::self()->sharedConfig()->group(u"General"_s);
+    KSharedConfig::Ptr plasmashellConfig = KSharedConfig::openConfig(u"plasmashellrc"_s);
+    KConfigGroup plasmashellGeneral = plasmashellConfig->group(u"General"_s);
+    KSharedConfig::Ptr klipperConfig = KlipperSettings::self()->sharedConfig();
+    KConfigGroup general = klipperConfig->group(u"General"_s);
     // Klipper's shortcuts used to be registered as part of plasmashell
     KConfigGroup plasmashellShortcuts = KSharedConfig::openConfig(u"kglobalshortcutsrc"_s)->group(u"plasmashell"_s);
     const QStringList shortcutNames{u"clipboard_action"_s,
@@ -114,7 +117,8 @@ void migrateSettings()
         || hasPlasmashellShortcuts //
         || general.hasKey("URLGrabberEnabled") //
         || general.hasKey("ActionOnSelection") //
-        || general.hasKey("TimeoutForActionPopups");
+        || general.hasKey("TimeoutForActionPopups") //
+        || plasmashellGeneral.hasKey("Number of Actions");
     if (!needsMigration) {
         return;
     }
@@ -170,6 +174,58 @@ void migrateSettings()
         action.setProperty("componentName", u"org.kde.klipper"_s);
         KGlobalAccel::self()->setShortcut(&action, keys, KGlobalAccel::NoAutoloading);
     }
+
+    // Moving actions and commands from plasmashellrc to klipperrc
+    if (!plasmashellGeneral.hasKey("Number of Actions")) {
+        return;
+    }
+
+    KConfigGroup actions = klipperConfig->group(u"Actions"_s);
+    // We use this because the old code used it and left unused groups behind,
+    // so we cannot just loop over the groups, as it would bring deleted actions back
+    const int actionCount = plasmashellGeneral.readEntry("Number of Actions", 0);
+    // Moving actions
+    for (int i = 0, newIndex = 0; i < actionCount; ++i) {
+        const QString action = u"Action_%1"_s.arg(i);
+        const KConfigGroup oldAction = plasmashellConfig->group(action);
+        // In the unlikely case an action was deleted from config by hand, skip it
+        if (!oldAction.exists()) {
+            continue;
+        }
+        KConfigGroup newAction = actions.group(u"Action_%1"_s.arg(newIndex++));
+        oldAction.copyTo(&newAction);
+        // It was used to loop over the commands, but now we will loop over them directly
+        newAction.deleteEntry("Number of commands");
+        // Rename Regexp to Searchexp in anticipation of making regular expressions optional
+        newAction.writeEntry("Searchexp", oldAction.readEntry("Regexp"));
+        newAction.deleteEntry("Regexp");
+
+        // Moving commands associated with an action
+        const int commandCount = oldAction.readEntry("Number of commands", 0);
+        for (int j = 0, newCommandIndex = 0; j < commandCount; ++j) {
+            const KConfigGroup oldCommand = plasmashellConfig->group(action + u"/Command_%1"_s.arg(j));
+            // In the unlikely case a command was deleted from config by hand, skip it
+            if (!oldCommand.exists()) {
+                continue;
+            }
+            KConfigGroup newCommand = newAction.group(u"Command_%1"_s.arg(newCommandIndex++));
+            oldCommand.copyTo(&newCommand);
+        }
+    }
+    // If for some arcane reason we could not save the new action config, do not delete the old yet
+    if (!klipperConfig->sync()) {
+        return;
+    }
+
+    const QStringList oldGroups = plasmashellConfig->groupList();
+    for (const QString &group : oldGroups) {
+        if (group.startsWith(u"Action_")) {
+            plasmashellConfig->deleteGroup(group);
+        }
+    }
+    // It was used to loop over the actions, but now we will loop over them directly
+    plasmashellGeneral.deleteEntry("Number of Actions");
+    plasmashellConfig->sync();
 }
 
 QString computeUuid(const QMimeData *data)

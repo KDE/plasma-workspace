@@ -16,6 +16,7 @@
 
 #include <kiconbutton.h>
 #include <klocalizedstring.h>
+#include <ksharedconfig.h>
 #include <kstandardguiitem.h>
 #include <kwindowconfig.h>
 

@@ -285,26 +285,25 @@ void URLGrabber::loadSettings()
     qDeleteAll(m_myActions);
     m_myActions.clear();
 
-    const KSharedConfig::Ptr config = KSharedConfig::openConfig();
-    const KConfigGroup cg(config, QStringLiteral("General"));
-    int num = cg.readEntry("Number of Actions", 0);
-    for (int i = 0; i < num; i++) {
-        const QString group = QStringLiteral("Action_%1").arg(i);
-        m_myActions.append(new ClipAction(config, group));
+    const KConfigGroup actions = KSharedConfig::openConfig(QStringLiteral("klipperrc"))->group(QStringLiteral("Actions"));
+    for (int i = 0; actions.hasGroup(QStringLiteral("Action_%1").arg(i)); ++i) {
+        const KConfigGroup action = actions.group(QStringLiteral("Action_%1").arg(i));
+        m_myActions.append(new ClipAction(action));
     }
 }
 
 void URLGrabber::saveSettings() const
 {
-    KSharedConfig::Ptr config = KSharedConfig::openConfig();
-    KConfigGroup cg(config, QStringLiteral("General"));
-    cg.writeEntry("Number of Actions", m_myActions.count());
+    KConfigGroup actions = KSharedConfig::openConfig(QStringLiteral("klipperrc"))->group(QStringLiteral("Actions"));
 
     int i = 0;
     for (ClipAction *action : std::as_const(m_myActions)) {
-        const QString group = QStringLiteral("Action_%1").arg(i);
-        action->save(config, group);
+        action->save(actions.group(QStringLiteral("Action_%1").arg(i)));
         ++i;
+    }
+    // Reusing i from the previous loop, this deletes removed actions
+    for (; actions.hasGroup(QStringLiteral("Action_%1").arg(i)); ++i) {
+        actions.deleteGroup(QStringLiteral("Action_%1").arg(i));
     }
 }
 
@@ -358,25 +357,19 @@ ClipAction::ClipAction(const QString &regExp, const QString &description, bool a
 {
 }
 
-ClipAction::ClipAction(KSharedConfigPtr kc, const QString &group)
-    : m_regexPattern(kc->group(group).readEntry("Regexp"))
-    , m_myDescription(kc->group(group).readEntry("Description"))
-    , m_automatic(kc->group(group).readEntry("Automatic", QVariant(true)).toBool())
+ClipAction::ClipAction(const KConfigGroup &group)
+    : m_regexPattern(group.readEntry("Searchexp"))
+    , m_myDescription(group.readEntry("Description"))
+    , m_automatic(group.readEntry("Automatic", QVariant(true)).toBool())
 {
-    KConfigGroup cg(kc, group);
+    for (int i = 0; group.hasGroup(QStringLiteral("Command_%1").arg(i)); ++i) {
+        const KConfigGroup commandGroup = group.group(QStringLiteral("Command_%1").arg(i));
 
-    int num = cg.readEntry("Number of commands", 0);
-
-    // read the commands
-    for (int i = 0; i < num; i++) {
-        QString _group = group + QStringLiteral("/Command_%1");
-        KConfigGroup _cg(kc, _group.arg(i));
-
-        addCommand(ClipCommand(_cg.readPathEntry("Commandline", QString()),
-                               _cg.readEntry("Description"), // i18n'ed
-                               _cg.readEntry("Enabled", false),
-                               _cg.readEntry("Icon"),
-                               static_cast<ClipCommand::Output>(_cg.readEntry("Output", QVariant(ClipCommand::IGNORE)).toInt())));
+        addCommand(ClipCommand(commandGroup.readPathEntry("Commandline", QString()),
+                               commandGroup.readEntry("Description"), // i18n'ed
+                               commandGroup.readEntry("Enabled", false),
+                               commandGroup.readEntry("Icon"),
+                               static_cast<ClipCommand::Output>(commandGroup.readEntry("Output", QVariant(ClipCommand::IGNORE)).toInt())));
     }
 }
 
@@ -413,28 +406,28 @@ void ClipAction::replaceCommand(int idx, const ClipCommand &cmd)
     m_myCommands.replace(idx, cmd);
 }
 
-// precondition: we're in the correct action's group of the KConfig object
-void ClipAction::save(KSharedConfigPtr kc, const QString &group) const
+void ClipAction::save(KConfigGroup configGroup) const
 {
-    KConfigGroup cg(kc, group);
-    cg.writeEntry("Description", description());
-    cg.writeEntry("Regexp", actionRegexPattern());
-    cg.writeEntry("Number of commands", m_myCommands.count());
-    cg.writeEntry("Automatic", automatic());
+    configGroup.writeEntry("Description", description());
+    configGroup.writeEntry("Searchexp", actionRegexPattern());
+    configGroup.writeEntry("Automatic", automatic());
 
     int i = 0;
     // now iterate over all commands of this action
     for (const ClipCommand &cmd : std::as_const(m_myCommands)) {
-        QString _group = group + QStringLiteral("/Command_%1");
-        KConfigGroup cg(kc, _group.arg(i));
+        KConfigGroup commandGroup = configGroup.group(QStringLiteral("Command_%1").arg(i));
 
-        cg.writePathEntry("Commandline", cmd.command);
-        cg.writeEntry("Description", cmd.description);
-        cg.writeEntry("Enabled", cmd.isEnabled);
-        cg.writeEntry("Icon", cmd.icon);
-        cg.writeEntry("Output", static_cast<int>(cmd.output));
+        commandGroup.writePathEntry("Commandline", cmd.command);
+        commandGroup.writeEntry("Description", cmd.description);
+        commandGroup.writeEntry("Enabled", cmd.isEnabled);
+        commandGroup.writeEntry("Icon", cmd.icon);
+        commandGroup.writeEntry("Output", static_cast<int>(cmd.output));
 
         ++i;
+    }
+    // Reusing i from the previous loop, this deletes removed commands
+    for (; configGroup.hasGroup(QStringLiteral("Command_%1").arg(i)); ++i) {
+        configGroup.deleteGroup(QStringLiteral("Command_%1").arg(i));
     }
 }
 
