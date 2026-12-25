@@ -111,11 +111,26 @@ void migrateSettings()
         || general.hasKey("SelectionTextOnly") //
         || general.hasKey("ActionsInfoMessageShown") //
         || general.hasKey("Synchronize") //
-        || hasPlasmashellShortcuts; //
+        || hasPlasmashellShortcuts //
+        || general.hasKey("URLGrabberEnabled") //
+        || general.hasKey("ActionOnSelection") //
+        || general.hasKey("TimeoutForActionPopups");
     if (!needsMigration) {
         return;
     }
 
+    if (general.hasKey("URLGrabberEnabled")) {
+        KlipperSettings::setURLGrabberEnabled(general.readEntry("URLGrabberEnabled", false));
+        general.deleteEntry("URLGrabberEnabled");
+    }
+    if (general.hasKey("ActionOnSelection")) {
+        KlipperSettings::setActionOnSelection(general.readEntry("ActionOnSelection", false));
+        general.deleteEntry("ActionOnSelection");
+    }
+    if (general.hasKey("TimeoutForActionPopups")) {
+        KlipperSettings::setTimeoutForActionPopups(general.readEntry("TimeoutForActionPopups", 8));
+        general.deleteEntry("TimeoutForActionPopups");
+    }
     if (general.hasKey("IgnoreSelection")) {
         KlipperSettings::setSaveSelection(!general.readEntry("IgnoreSelection", true));
         // Actions used to run on a selection only when selection was saved in the history
