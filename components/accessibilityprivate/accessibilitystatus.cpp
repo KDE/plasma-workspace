@@ -42,5 +42,3 @@ bool AccessibilityStatus::checkSlowKeyStatus(const KConfigGroup &group) const
 }
 
 #include "moc_accessibilitystatus.cpp"
-
-#include "accessibilitystatus.moc"
