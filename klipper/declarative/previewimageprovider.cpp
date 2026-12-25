@@ -33,7 +33,7 @@ protected:
 AsyncPreviewImageResponse::AsyncPreviewImageResponse(const QString &path, const QSize &requestedSize)
 {
     auto saveIcon = [this, requestedSize](const KFileItem &item) {
-        saveImage(QIcon::fromTheme(item.currentMimeType().iconName()).pixmap(requestedSize.isValid() ? requestedSize : QSize(128, 128)).toImage());
+        saveImage(QIcon::fromTheme(item.currentMimeType().iconName()).pixmap(requestedSize.isValid() ? requestedSize : QSize(128, 128), 1.0).toImage());
     };
 
     const QUrl url = QUrl::fromUserInput(path);

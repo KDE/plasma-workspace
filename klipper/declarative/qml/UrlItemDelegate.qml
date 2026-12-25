@@ -57,7 +57,7 @@ ClipboardItemDelegate {
                     id: previewPixmap
                     anchors.centerIn: parent
                     asynchronous: true
-                    sourceSize: Qt.size(previewList.itemWidth * 2, previewList.itemHeight * 2)
+                    sourceSize: Qt.size(previewList.itemWidth, previewList.itemHeight)
                     source: `image://klipperpreview/${previewItemDelegate.modelData}`
                 }
                 Rectangle {
