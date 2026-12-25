@@ -10,7 +10,7 @@
 #include <QHash>
 #include <QStringList>
 
-#include <KSharedConfig>
+#include <KConfigGroup>
 
 #include "klipper_export.h"
 
@@ -146,7 +146,7 @@ class ClipAction
 public:
     explicit ClipAction(const QString &regExp = QString(), const QString &description = QString(), bool automagic = true);
 
-    ClipAction(KSharedConfigPtr kc, const QString &);
+    explicit ClipAction(const KConfigGroup &group);
     ~ClipAction();
 
     QString actionRegexPattern() const
@@ -220,10 +220,7 @@ public:
 
     bool hasEnabledCommand() const;
 
-    /**
-     * Saves this action to a a given KConfig object
-     */
-    void save(KSharedConfigPtr, const QString &) const;
+    void save(KConfigGroup configGroup) const;
 
 private:
     QString m_regexPattern;

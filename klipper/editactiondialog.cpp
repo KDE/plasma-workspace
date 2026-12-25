@@ -20,6 +20,7 @@
 
 #include <klocalizedstring.h>
 #include <kmessagebox.h>
+#include <ksharedconfig.h>
 #include <kwindowconfig.h>
 
 #include "klipper_debug.h"
