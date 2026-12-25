@@ -172,6 +172,7 @@ Loader {
                     || (compactRepresentation.layoutForm === CompactRepresentation.LayoutType.VerticalPanel && compactRepresentation.parent.width >= Kirigami.Units.gridUnit * 5)
 
                 spacing: 0
+                clip: width === 0 // QTBUG-154033
 
                 // Song Title
                 PC3.Label {
