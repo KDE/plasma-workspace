@@ -34,6 +34,16 @@
       <default>false</default>
       <whatsthis>Store images in the clipboard history.</whatsthis>
     </entry>
+    <entry name="MaxClipItems" type="Int">
+        <label>History size:</label>
+        <default>20</default>
+        <min>1</min>
+        <max>2048</max>
+	<tooltip>The clipboard history will store up to this many items. Maximum is 2048.</tooltip>
+    </entry>
+  </group>
+
+  <group name="Actions">
     <entry name="URLGrabberEnabled" type="Bool">
         <label>When text or a file is copied</label>
 	<tooltip>Show the popup menu as soon as text or file is copied.</tooltip>
@@ -51,16 +61,6 @@
         <max>200</max>
         <tooltip>Display the automatic action popup menu for this time.</tooltip>
     </entry>
-    <entry name="MaxClipItems" type="Int">
-        <label>History size:</label>
-        <default>20</default>
-        <min>1</min>
-        <max>2048</max>
-	<tooltip>The clipboard history will store up to this many items. Maximum is 2048.</tooltip>
-    </entry>
-  </group>
-
-  <group name="Actions">
     <entry name="StripWhiteSpace" type="Bool">
       <label>Trim whitespace</label>
       <default>true</default>
