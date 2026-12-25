@@ -9,16 +9,16 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.kicker\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 06:22+0000\n"
-"PO-Revision-Date: 2026-04-23 08:26+0300\n"
+"PO-Revision-Date: 2026-12-24 09:56+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
-"Language-Team: צוות התרגום של KDE ישראל\n"
+"Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: actionlist.cpp:93
 #, kde-format
@@ -121,53 +121,46 @@ msgid "Favorites"
 msgstr "מועדפים"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:20
-#, fuzzy, kde-format
-#| msgid "Show applications as:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Show applications as:"
-msgstr "הראה יישומים כ:"
+msgstr "הצגת יישומים:"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:25
-#, fuzzy, kde-format
-#| msgid "Name only"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name only"
-msgstr "שם בלבד"
+msgstr "כשם בלבד"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:26
-#, fuzzy, kde-format
-#| msgid "Description only"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description only"
-msgstr "תיאור בלבד"
+msgstr "כתיאור בלבד"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:27
-#, fuzzy, kde-format
-#| msgid "Name (Description)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
-msgstr "שם (תיאור)"
+msgstr "כשם (תיאור)"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:28
-#, fuzzy, kde-format
-#| msgid "Description (Name)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
-msgstr "תיאור (שם)"
+msgstr "כתיאור (שם)"
 
 #: qml/FormEntries/HighlightNewEntry.qml:22
-#, fuzzy, kde-format
-#| msgid "Often Used Applications"
+#, kde-format
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
-msgstr "יישומים בשימוש נפוץ"
+msgstr "הדגשת יישומים חדשים שהותקנו"
 
 #: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
-#, fuzzy, kde-format
-#| msgid "Icon"
+#, kde-format
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
-msgstr "סמל"
+msgstr "סמל:"
 
 #: qml/FormEntries/MenuLabelEntry.qml:24
 #, kde-format
@@ -199,14 +192,13 @@ msgstr ""
 #, kde-format
 msgctxt "@info"
 msgid "A text label cannot be set when the Panel is vertical."
-msgstr ""
+msgstr "אי אפשר להגדיר תווית טקסט כשהלוח הוא אנכי."
 
 #: qml/FormEntries/SortEntry.qml:22
-#, fuzzy, kde-format
-#| msgid "Sort alphabetically"
+#, kde-format
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
-msgstr "סדר לפי שם"
+msgstr "סידור יישומים לפי אלפבית"
 
 #: qml/FormEntries/SortEntry.qml:27
 #, kde-format
@@ -220,7 +212,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button %1 is widget name"
 msgid "Change %1's icon"
-msgstr ""
+msgstr "החלפת הסמל של %1"
 
 #: qml/IconButton.qml:42
 #, kde-format
@@ -229,37 +221,38 @@ msgid ""
 "Current icon is %1. Click to open menu to change the current icon or reset "
 "to the default icon."
 msgstr ""
+"הסמל הנוכחי הוא %1. לחיצה תפתח את התפריט לשינוי הסמל הנוכחי או איפוס לסמל "
+"ברירת המחדל."
 
 #: qml/IconButton.qml:46
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Icon name is \"%1\""
-msgstr ""
+msgstr "שם הסמל הוא „%1”"
 
 #: qml/IconButton.qml:113
 #, kde-format
 msgctxt "@item:inmenu Open icon chooser dialog"
 msgid "Choose…"
-msgstr ""
+msgstr "בחירה…"
 
 #: qml/IconButton.qml:115
-#, fuzzy, kde-format
-#| msgid "Choose an image"
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose an icon for %1"
-msgstr "במר תמונה"
+msgstr "בחירת סמל עבור %1"
 
 #: qml/IconButton.qml:119
 #, kde-format
 msgctxt "@item:inmenu Reset icon to default"
 msgid "Reset to default icon"
-msgstr ""
+msgstr "איפוס לסמל ברירת המחדל"
 
 #: qml/IconButton.qml:125
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove icon"
-msgstr ""
+msgstr "הסרת סמל"
 
 #: recentusagemodel.cpp:143
 #, kde-format

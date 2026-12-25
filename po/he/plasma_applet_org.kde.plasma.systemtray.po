@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 22:15+0000\n"
-"PO-Revision-Date: 2026-11-19 10:01+0200\n"
+"PO-Revision-Date: 2026-12-24 09:40+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: qml/BackgroundAppItem.qml:84
 #, kde-format
@@ -236,9 +236,7 @@ msgid "Entries"
 msgstr "רשומות"
 
 #: qml/ConfigGeneral.qml:378
-#, fuzzy, kde-format
-#| msgctxt "@option:check, This is referring to system tray entries"
-#| msgid "Always show all"
+#, kde-format
 msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
 msgstr "תמיד להציג הכול"
@@ -247,13 +245,13 @@ msgstr "תמיד להציג הכול"
 #, kde-format
 msgctxt "@action:button"
 msgid "Search"
-msgstr ""
+msgstr "חיפוש"
 
 #: qml/ConfigGeneral.qml:402
 #, kde-format
 msgctxt "@title:menu Submenu for choosing how System Tray icons are ordered"
 msgid "Icon order"
-msgstr ""
+msgstr "סדר סמלים"
 
 #: qml/ConfigGeneral.qml:418
 #, kde-format
@@ -261,25 +259,25 @@ msgctxt ""
 "@item:inlistbox Icons are grouped by category and sorted alphabetically "
 "within each category"
 msgid "Alphabetical by category"
-msgstr ""
+msgstr "אלפבתית לפי קטגוריה"
 
 #: qml/ConfigGeneral.qml:426
 #, kde-format
 msgctxt "@item:inlistbox Icons are freely reordered by the user"
 msgid "Custom order"
-msgstr ""
+msgstr "סדר מותאם אישית"
 
 #: qml/ConfigGeneral.qml:433
 #, kde-format
 msgctxt "@action:button Clear the user-defined order of System Tray icons"
 msgid "Clear custom order"
-msgstr ""
+msgstr "פינוי סדר מותאם אישית"
 
 #: qml/ConfigGeneral.qml:557
 #, kde-format
 msgctxt "@info:whatsthis %1 is the name of the system tray entry"
 msgid "Reorder %1"
-msgstr ""
+msgstr "סידור של %1 מחדש"
 
 #: qml/ExpandedRepresentation.qml:60
 #, kde-format
