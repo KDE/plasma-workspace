@@ -208,7 +208,7 @@ ColumnLayout {
                     }
                 ]
                 onActivated: root.selectDynamicMode(currentValue)
-                Component.onCompleted: currentIndex = indexOfValue(root.cfg_DynamicMode)
+                currentValue: root.cfg_DynamicMode
 
                 KCM.SettingHighlighter {
                     highlight: root.cfg_DynamicModeDefault !== root.cfg_DynamicMode
