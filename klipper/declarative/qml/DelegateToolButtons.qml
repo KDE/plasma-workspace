@@ -88,8 +88,8 @@ GridLayout {
         case DelegateToolButtons.ButtonRole.ToggleStar:
             if (item.model) {
                 // Make sure highlight does not jump where pointer is when using a keyboard
-                (delegateItem.ListView.view.parent as ClipboardMenu).hoverBlock.reset();
-                (delegateItem.ListView.view.parent as ClipboardMenu).keyboardActivated = true;
+                item.clipboardMenu.hoverBlock.reset();
+                item.clipboardMenu.keyboardActivated = true;
                 item.model.starred = !(item.model?.starred ?? false);
             }
             break;

@@ -188,8 +188,8 @@ PlasmaComponents.ItemDelegate {
         anchors.rightMargin: expandButtonLoader.implicitWidth + expandButtonLoader.anchors.rightMargin
         anchors.verticalCenter: parent.verticalCenter
         anchors.topMargin: expandButtonLoader.anchors.topMargin
-        width: (menuItem.ListView.view.parent as ClipboardMenu).starMetricsImplicitWidth
-        height: (menuItem.ListView.view.parent as ClipboardMenu).starMetricsImplicitHeight
+        width: menuItem.clipboardMenu.starMetricsImplicitWidth
+        height: menuItem.clipboardMenu.starMetricsImplicitHeight
         visible: (menuItem.model?.starred ?? false) && !toolButtonsLoader.active
 
         Kirigami.Icon {
@@ -225,7 +225,7 @@ PlasmaComponents.ItemDelegate {
             PlasmaComponents.ToolTip.visible: pressed
 
             Connections {
-                target: (menuItem.ListView.view.parent as ClipboardMenu)
+                target: menuItem.clipboardMenu
                 function onExpandedChanged() {
                     expandButton.checked = false;
                 }
