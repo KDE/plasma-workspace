@@ -29,6 +29,7 @@
 #pragma once
 
 #include <QtTest/QtTest>
+#include <atomic>
 
 #include <wayland-server-core.h>
 
@@ -203,7 +204,7 @@ protected:
     };
     QByteArray m_socketName;
     wl_event_loop *m_eventLoop = nullptr;
-    bool m_running = true;
+    std::atomic<bool> m_running = true;
     QList<Global *> m_globals;
     QElapsedTimer m_timer;
 
