@@ -53,12 +53,10 @@ void Osd::screenBrightnessChanged(int percent, const QString &displayId, const Q
                                       .percent = percent,
                                   });
 
-    // Don't show screen brightness OSD on mobile, only emit event (specified in showProgress parameters)
-
     if (m_corona->numScreens() == 1 && m_screenBrightnessInfo.size() == 1 && m_corona->screenPool()->primaryScreen()->name() == displayId) {
-        showProgress(u"video-display-brightness"_s, percent, 100, {}, false);
+        showProgress(u"video-display-brightness"_s, percent, 100);
     } else if (m_screenBrightnessInfo.size() == 1) {
-        showProgress(u"video-display-brightness"_s, percent, 100, displayLabel, false);
+        showProgress(u"video-display-brightness"_s, percent, 100, displayLabel);
     } else {
         // TODO: show one progress OSD on each corresponding screen
         QList<ScreenBrightnessInfo> sortedByPriority = m_screenBrightnessInfo.values();
@@ -76,8 +74,7 @@ void Osd::screenBrightnessChanged(int percent, const QString &displayId, const Q
 
 void Osd::brightnessChanged(int percent)
 {
-    // Only emit event, don't show OSD on Plasma Mobile
-    showProgress(u"video-display-brightness"_s, percent, 100, {}, false);
+    showProgress(u"video-display-brightness"_s, percent, 100);
 }
 
 void Osd::keyboardBrightnessChanged(int percent)
