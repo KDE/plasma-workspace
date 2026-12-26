@@ -241,11 +241,11 @@ ColumnLayout {
                     }
                 ]
             }
-            QtControls2.ButtonGroup { id: backgroundGroup }
->>>>>>> 9fa382baab (wallpapers/image: port to Kirigami.Forms)
 
             Kirigami.FormSeparator { visible: root.cfg_FillMode === Image.PreserveAspectFit || root.cfg_FillMode === Image.Pad
             }
+
+            QtControls2.ButtonGroup { id: backgroundGroup }
 
             Kirigami.FormEntry {
                 visible: root.cfg_FillMode === Image.PreserveAspectFit || root.cfg_FillMode === Image.Pad
