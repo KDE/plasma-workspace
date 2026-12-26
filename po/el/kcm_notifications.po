@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 10:57+0000\n"
+"POT-Creation-Date: 2026-12-25 11:41+0000\n"
 "PO-Revision-Date: 2026-10-12 17:48+0300\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -73,57 +73,82 @@ msgid ""
 "basis"
 msgstr "Αυτή η εφαρμογή δεν υποστηρίζει τη διαμόρφωση ειδοποιήσεων ανά συμβάν."
 
-#: ui/ApplicationConfiguration.qml:254
+#: ui/ApplicationConfiguration.qml:258
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will be shown as a popup"
 msgstr "Αυτή η ειδοποίηση θα εμφανίζεται ως αναδυόμενο παράθυρο"
 
-#: ui/ApplicationConfiguration.qml:254
+#: ui/ApplicationConfiguration.qml:258
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will not be shown as a popup"
 msgstr "Αυτή η ειδοποίηση δεν θα εμφανίζεται ως αναδυόμενο παράθυρο"
 
-#: ui/ApplicationConfiguration.qml:274
+#: ui/ApplicationConfiguration.qml:278
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will play a sound"
 msgstr "Αυτή η ειδοποίηση θα συνοδεύεται από ήχο"
 
-#: ui/ApplicationConfiguration.qml:274
+#: ui/ApplicationConfiguration.qml:278
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will not play a sound"
 msgstr "Αυτή η ειδοποίηση δεν θα συνοδεύεται από ήχο"
 
-#: ui/ApplicationConfiguration.qml:310
+#: ui/ApplicationConfiguration.qml:291
+#, kde-format
+msgctxt "@action:button unexpands delegate"
+msgid "Hide options"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:292
+#, fuzzy, kde-format
+#| msgid "Show popups"
+msgctxt "@action:button expands delegate"
+msgid "Show options"
+msgstr "Εμφάνιση αναδυόμενων παραθύρων"
+
+#: ui/ApplicationConfiguration.qml:300
+#, kde-format
+msgctxt "@action:button unexpands delegate accesssible %1 is event name"
+msgid "Hide options for %1"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:302
+#, kde-format
+msgctxt "@action:button expands delegate accesssible %1 is event name"
+msgid "Show options for %1"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:327
 #, fuzzy, kde-format
 #| msgid "Show a message in a pop-up"
 msgctxt "option:check"
 msgid "Show a message in a pop-up"
 msgstr "Εμφάνιση ενός μηνύματος σε αναδυόμενο παράθυρο"
 
-#: ui/ApplicationConfiguration.qml:319
+#: ui/ApplicationConfiguration.qml:336
 #, fuzzy, kde-format
 #| msgid "Play a sound"
 msgctxt "@option:check"
 msgid "Play a sound"
 msgstr "Αναπαραγωγή ήχου"
 
-#: ui/ApplicationConfiguration.qml:330
+#: ui/ApplicationConfiguration.qml:347
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound"
 msgstr "Προεπισκόπηση ήχου"
 
-#: ui/ApplicationConfiguration.qml:356
+#: ui/ApplicationConfiguration.qml:373
 #, kde-format
 msgctxt "Reset the notification sound to a default one"
 msgid "Reset"
 msgstr "Επαναφορά"
 
-#: ui/ApplicationConfiguration.qml:368
+#: ui/ApplicationConfiguration.qml:385
 #, fuzzy, kde-format
 #| msgid "Choose sound file"
 msgctxt "@action:button opens file dialog"

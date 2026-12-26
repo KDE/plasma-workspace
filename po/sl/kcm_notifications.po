@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 10:57+0000\n"
+"POT-Creation-Date: 2026-12-25 11:41+0000\n"
 "PO-Revision-Date: 2026-11-30 09:46+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -66,55 +66,81 @@ msgid ""
 "basis"
 msgstr "Ta aplikacija ne podpira nastavitev obvestil na osnovi dogodka"
 
-#: ui/ApplicationConfiguration.qml:254
+#: ui/ApplicationConfiguration.qml:258
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will be shown as a popup"
 msgstr "To obvestilo bo prikazano kot pojavno okno"
 
-#: ui/ApplicationConfiguration.qml:254
+#: ui/ApplicationConfiguration.qml:258
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will not be shown as a popup"
 msgstr "To obvestilo ne bo prikazano kot pojavno okno"
 
-#: ui/ApplicationConfiguration.qml:274
+#: ui/ApplicationConfiguration.qml:278
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will play a sound"
 msgstr "To obvestilo bo predvajalo zvok"
 
-#: ui/ApplicationConfiguration.qml:274
+#: ui/ApplicationConfiguration.qml:278
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will not play a sound"
 msgstr "To obvestilo ne bo predvajalo zvoka"
 
-#: ui/ApplicationConfiguration.qml:310
+#: ui/ApplicationConfiguration.qml:291
+#, kde-format
+msgctxt "@action:button unexpands delegate"
+msgid "Hide options"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:292
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Show popups"
+msgctxt "@action:button expands delegate"
+msgid "Show options"
+msgstr "Kaži pojavna okna"
+
+#: ui/ApplicationConfiguration.qml:300
+#, kde-format
+msgctxt "@action:button unexpands delegate accesssible %1 is event name"
+msgid "Hide options for %1"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:302
+#, kde-format
+msgctxt "@action:button expands delegate accesssible %1 is event name"
+msgid "Show options for %1"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:327
 #, kde-format
 msgctxt "option:check"
 msgid "Show a message in a pop-up"
 msgstr "Pokaži sporočilo v pojavnem oknu"
 
-#: ui/ApplicationConfiguration.qml:319
+#: ui/ApplicationConfiguration.qml:336
 #, kde-format
 msgctxt "@option:check"
 msgid "Play a sound"
 msgstr "Predvajaj zvok"
 
-#: ui/ApplicationConfiguration.qml:330
+#: ui/ApplicationConfiguration.qml:347
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound"
 msgstr "Predogled zvoka"
 
-#: ui/ApplicationConfiguration.qml:356
+#: ui/ApplicationConfiguration.qml:373
 #, kde-format
 msgctxt "Reset the notification sound to a default one"
 msgid "Reset"
 msgstr "Ponovno nastavi"
 
-#: ui/ApplicationConfiguration.qml:368
+#: ui/ApplicationConfiguration.qml:385
 #, kde-format
 msgctxt "@action:button opens file dialog"
 msgid "Choose sound file…"

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fc57ad16a28d02dea100ceb1c60de14e\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 10:57+0000\n"
+"POT-Creation-Date: 2026-12-25 11:41+0000\n"
 "PO-Revision-Date: 2024-11-04 22:00\n"
 "Last-Translator: Zmicier <zmicerturok@gmail.com>\n"
 "Language-Team: Belarusian\n"
@@ -78,57 +78,82 @@ msgid ""
 msgstr ""
 "Гэтая праграма не падтрымлівае наладжванне апавяшчэнняў для кожнай падзеі"
 
-#: ui/ApplicationConfiguration.qml:254
+#: ui/ApplicationConfiguration.qml:258
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will be shown as a popup"
 msgstr ""
 
-#: ui/ApplicationConfiguration.qml:254
+#: ui/ApplicationConfiguration.qml:258
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will not be shown as a popup"
 msgstr ""
 
-#: ui/ApplicationConfiguration.qml:274
+#: ui/ApplicationConfiguration.qml:278
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will play a sound"
 msgstr ""
 
-#: ui/ApplicationConfiguration.qml:274
+#: ui/ApplicationConfiguration.qml:278
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will not play a sound"
 msgstr ""
 
-#: ui/ApplicationConfiguration.qml:310
+#: ui/ApplicationConfiguration.qml:291
+#, kde-format
+msgctxt "@action:button unexpands delegate"
+msgid "Hide options"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:292
+#, fuzzy, kde-format
+#| msgid "Show popups"
+msgctxt "@action:button expands delegate"
+msgid "Show options"
+msgstr "Паказваць выплыўныя вокны"
+
+#: ui/ApplicationConfiguration.qml:300
+#, kde-format
+msgctxt "@action:button unexpands delegate accesssible %1 is event name"
+msgid "Hide options for %1"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:302
+#, kde-format
+msgctxt "@action:button expands delegate accesssible %1 is event name"
+msgid "Show options for %1"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:327
 #, fuzzy, kde-format
 #| msgid "Show a message in a pop-up"
 msgctxt "option:check"
 msgid "Show a message in a pop-up"
 msgstr "Паказваць выплыўное паведамленне"
 
-#: ui/ApplicationConfiguration.qml:319
+#: ui/ApplicationConfiguration.qml:336
 #, fuzzy, kde-format
 #| msgid "Play a sound"
 msgctxt "@option:check"
 msgid "Play a sound"
 msgstr "Прайграць гук"
 
-#: ui/ApplicationConfiguration.qml:330
+#: ui/ApplicationConfiguration.qml:347
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound"
 msgstr "Папярэдняе праслухоўванне гуку"
 
-#: ui/ApplicationConfiguration.qml:356
+#: ui/ApplicationConfiguration.qml:373
 #, kde-format
 msgctxt "Reset the notification sound to a default one"
 msgid "Reset"
 msgstr "Скінуць"
 
-#: ui/ApplicationConfiguration.qml:368
+#: ui/ApplicationConfiguration.qml:385
 #, fuzzy, kde-format
 #| msgid "Choose sound file"
 msgctxt "@action:button opens file dialog"

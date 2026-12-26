@@ -8,13 +8,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2011.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kfontinst\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-17 01:10+0000\n"
-"PO-Revision-Date: 2024-05-27 08:03+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -22,7 +23,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 24.02.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -49,17 +50,16 @@ msgid "Where to Install"
 msgstr "Kur instalēt"
 
 #: apps/kfontinst/Installer.cpp:115
-#, fuzzy, kde-format
-#| msgid "KDE Font Installer"
+#, kde-format
 msgctxt "@title application name"
 msgid "Font Management"
-msgstr "KDE fontu instalētājs"
+msgstr "Fontu pārvaldība"
 
 #: apps/kfontinst/Installer.cpp:117
 #, kde-format
 msgctxt "@info application description"
 msgid "Install, manage, and preview fonts"
-msgstr ""
+msgstr "Instalēt, pārvaldīt un priekšskatīt fontus"
 
 #: apps/kfontinst/Installer.cpp:119 apps/kfontprint/Printer.cpp:327
 #, kde-format
@@ -99,7 +99,8 @@ msgstr "Vienkāršs fontu drukātājs"
 #: apps/kfontprint/Printer.cpp:333
 #, kde-format
 msgid "Makes the dialog transient for an X app specified by winid"
-msgstr "Padara dialogu par „winid“ norādītās X programmas izcelošu logu"
+msgstr ""
+"Padara dialoglodziņu pārejošu X lietotnes logam, kas norādīts ar „winid“"
 
 #: apps/kfontprint/Printer.cpp:335
 #, kde-format
@@ -143,7 +144,7 @@ msgstr "Izvēlēties apskatāmo fontu"
 #: apps/kfontview/Viewer.cpp:108
 #, kde-format
 msgid "URL to open"
-msgstr "Atveramā URL"
+msgstr "Atveramais URL"
 
 #: apps/kfontview/Viewer.cpp:150
 #, kde-format
@@ -163,7 +164,7 @@ msgstr "(C) Craig Drummond, 2004–2007"
 #: kio/KioFonts.cpp:209
 #, kde-format
 msgid "Can only install fonts to either \"%1\" or \"%2\"."
-msgstr "Fontus var instalēt tikai no „%1“ vai „%2“."
+msgstr "Fontus var instalēt tikai „%1“ vai „%2“."
 
 #: kio/KioFonts.cpp:212
 #, kde-format
@@ -238,7 +239,7 @@ msgstr "%1 nav fonts."
 #: kio/KioFonts.cpp:716
 #, kde-format
 msgid "Could not remove all files associated with %1"
-msgstr "Neizdevās izņemt visas ar „%1“ saistītās datnes"
+msgstr "Neizdevās noņemt visas ar „%1“ saistītās datnes"
 
 #: kio/KioFonts.cpp:719 manager/JobRunner.cpp:708
 #, kde-format
@@ -446,7 +447,7 @@ msgstr "Meklē dublējošos fontus. Uzgaidiet…"
 #: manager/DuplicatesDialog.cpp:98
 #, kde-format
 msgid "No duplicate fonts found."
-msgstr "Nav atrast vienādi fonti."
+msgstr "Dublējušies fonti nav atrasti."
 
 #: manager/DuplicatesDialog.cpp:106
 #, kde-format
@@ -483,7 +484,7 @@ msgstr "Pārtraukt fontu skenēšanu?"
 #: manager/DuplicatesDialog.cpp:384
 #, kde-format
 msgid "Font/File"
-msgstr "Fonti/Datne"
+msgstr "Fonts/datne"
 
 #: manager/DuplicatesDialog.cpp:386
 #, kde-format
@@ -498,7 +499,7 @@ msgstr "Datums"
 #: manager/DuplicatesDialog.cpp:388
 #, kde-format
 msgid "Links To"
-msgstr "Saitē uz"
+msgstr "Saite uz"
 
 #: manager/DuplicatesDialog.cpp:401 manager/FontList.cpp:1310
 #, kde-format
@@ -598,7 +599,7 @@ msgstr "Statuss"
 msgid ""
 "This column shows the status of the font family, and of the individual font "
 "styles."
-msgstr "Šī kolonna rāda fonta saimes statusu un atsevišķu fontu stilus."
+msgstr "Šī kolonna rāda fonta saimes un atsevišķu fonta stilu statusu."
 
 #: manager/FontList.cpp:671
 #, kde-format
@@ -616,7 +617,7 @@ msgstr ""
 #: manager/FontList.cpp:950 manager/FontList.cpp:974
 #, kde-format
 msgid "…plus %1 more"
-msgstr "…un vēl par %1 vairāk"
+msgstr "…un vēl %1"
 
 #: manager/FontList.cpp:1001
 #, kde-format
@@ -683,7 +684,7 @@ msgstr "Šī iespēja rāda izvēlētā fonta priekšskatījumu."
 #: manager/FontManager.cpp:243
 #, kde-format
 msgid "Find Duplicates…"
-msgstr "Atrast dublējošos fontus…"
+msgstr "Meklēt dublējošos fontus…"
 
 #: manager/FontManager.cpp:243
 #, kde-format
@@ -733,7 +734,7 @@ msgstr "Neizdevās saglabāt sarakstu ar fontiem drukāšanai."
 #: manager/FontManager.cpp:562
 #, kde-format
 msgid "Failed to start font printer."
-msgstr "Neizdevās palaist fontu printeri."
+msgstr "Neizdevās palaist fontu drukātāju."
 
 #: manager/FontManager.cpp:569
 #, kde-format
@@ -907,8 +908,8 @@ msgid ""
 msgstr ""
 "<table><tr><td align=\"right\">Ieslēgti:</td><td>%1</td></tr><tr><td align="
 "\"right\">Izslēgti:</td><td>%2</td></tr><tr><td align=\"right\">Daļēji "
-"ieslēgti:</td><td>%3</td></tr><tr><td align=\"right\">Total:</td><td>%4</"
-"td></tr></table>"
+"ieslēgti:</td><td>%3</td></tr><tr><td align=\"right\">Kopā:</td><td>%4</td></"
+"tr></table>"
 
 #: manager/FontManager.cpp:891
 #, kde-format
@@ -1035,8 +1036,8 @@ msgstr[1] ""
 "<p>Vai tiešām vēlaties ieslēgt šos %1 fontus, kas atrodas grupā „<b>%2</b>“?"
 "</p>"
 msgstr[2] ""
-"<p>Vai tiešām vēlaties ieslēgt šos %1 fontu, kas atrodas grupā „<b>%2</b>“?</"
-"p>"
+"<p>Vai tiešām vēlaties ieslēgt šos %1 fontus, kas atrodas grupā „<b>%2</b>“?"
+"</p>"
 
 #: manager/FontManager.cpp:1115
 #, kde-format
@@ -1137,11 +1138,12 @@ msgid ""
 "li></ul></p>"
 msgstr ""
 "<h3>Fontu grupas</h3><p>Šis saraksts rāda jūsu datorā pieejamās fontu "
-"grupas. Ir divi galvenie fontu grupu tipi: :<ul><li><b>Standarta</b> ir "
+"grupas. Ir divi galvenie fontu grupu tipi:<ul><li><b>Standarta</b> ir "
 "speciālas fontu pārvaldnieka izmantotas grupas.<ul>%1</ul></"
 "li><li><b>Pielāgotas</b> ir jūsu izveidotas grupas. Lai pievienotu fontu "
-"saimi kādai no grupām, vienkārši ievelciet to no fontu saraksta. Fontu no "
-"grupas var izņemt, ievelkot to grupā „Visi fonti“.</li></ul></p>"
+"saimi kādai no šīm grupām, vienkārši ievelciet to no fontu saraksta "
+"vajadzīgajā grupā. Lai noņemtu saimi no grupas, ievelciet fontu grupā „Visi "
+"fonti“.</li></ul></p>"
 
 #: manager/GroupList.cpp:597
 #, kde-format
@@ -1193,7 +1195,7 @@ msgstr "Pievienot „%1“."
 #: manager/GroupList.cpp:898
 #, kde-format
 msgid "Remove from current group."
-msgstr "Izņemt no šīs grupas."
+msgstr "Noņemt no šīs grupas."
 
 #: manager/GroupList.cpp:900
 #, kde-format
@@ -1226,8 +1228,8 @@ msgid ""
 "<h3>Finished</h3><p>Please note that any open applications will need to be "
 "restarted in order for any changes to be noticed.</p>"
 msgstr ""
-"<h3>Pabeigts</h3><p>Ņemiet vērā ka, lai izmaiņas stātos spēkā, būs "
-"jāpārstartē visas palaistās programmas.</p>"
+"<h3>Pabeigts</h3><p>Ņemiet vērā, ka, lai izmaiņas stātos spēkā, būs "
+"jāpārstartē visas palaistās lietotnes.</p>"
 
 #: manager/JobRunner.cpp:207
 #, kde-format
@@ -1262,7 +1264,7 @@ msgstr "Atjaunina"
 #: manager/JobRunner.cpp:331
 #, kde-format
 msgid "Removing"
-msgstr "Izņemt"
+msgstr "Noņem"
 
 #: manager/JobRunner.cpp:335
 #, kde-format
@@ -1336,7 +1338,7 @@ msgstr "<i>%1</i> neeksistē."
 #: manager/JobRunner.cpp:713
 #, kde-format
 msgid "Permission denied.<br><i>%1</i>"
-msgstr "Piekļuve liegta.<br><i>%1</i>"
+msgstr "Atļauja liegta.<br><i>%1</i>"
 
 #: manager/JobRunner.cpp:715
 #, kde-format
@@ -1396,7 +1398,7 @@ msgstr "48pt"
 #: viewpart/CharTip.cpp:44
 #, kde-format
 msgid "Other, Control"
-msgstr "Cits, kotrole"
+msgstr "Cits, vadības"
 
 #: viewpart/CharTip.cpp:46
 #, kde-format
@@ -1441,7 +1443,7 @@ msgstr "Burts, virsraksts"
 #: viewpart/CharTip.cpp:62
 #, kde-format
 msgid "Letter, Uppercase"
-msgstr "Burts, lielie simboli"
+msgstr "Burts, lielie burti"
 
 #: viewpart/CharTip.cpp:64
 #, kde-format
@@ -1566,7 +1568,7 @@ msgstr "UTF-8"
 #: viewpart/CharTip.cpp:186
 #, kde-format
 msgid "XML Decimal Entity"
-msgstr "XML decimālā vienība"
+msgstr "XML decimālā entītija"
 
 #: viewpart/FontViewPart.cpp:90
 #, kde-format
@@ -1667,7 +1669,7 @@ msgstr "Kirilica"
 
 #: viewpart/UnicodeBlocks.h:26
 msgid "Cyrillic Supplement"
-msgstr "Kirilicas atbalsta"
+msgstr "Kirilicas papildinājums"
 
 #: viewpart/UnicodeBlocks.h:27 viewpart/UnicodeScripts.h:16
 msgid "Armenian"
@@ -1839,7 +1841,7 @@ msgstr "Fonētiskie paplašinājumi"
 
 #: viewpart/UnicodeBlocks.h:69
 msgid "Phonetic Extensions Supplement"
-msgstr "Fonētiskie paplašinājumi papildinājums"
+msgstr "Fonētisko paplašinājumu papildinājums"
 
 #: viewpart/UnicodeBlocks.h:70
 msgid "Combining Diacritical Marks Supplement"
@@ -1855,7 +1857,7 @@ msgstr "Paplašinātais grieķu"
 
 #: viewpart/UnicodeBlocks.h:73
 msgid "General Punctuation"
-msgstr "Pamata pieturzīmes"
+msgstr "Vispārīgās pieturzīmes"
 
 #: viewpart/UnicodeBlocks.h:74
 msgid "Superscripts and Subscripts"
@@ -1891,7 +1893,7 @@ msgstr "Dažādi tehniskie"
 
 #: viewpart/UnicodeBlocks.h:82
 msgid "Control Pictures"
-msgstr "Kontroles attēli"
+msgstr "Vadības rakstzīmju attēli"
 
 #: viewpart/UnicodeBlocks.h:83
 msgid "Optical Character Recognition"
@@ -1903,7 +1905,7 @@ msgstr "Apvilktie burti un cipari"
 
 #: viewpart/UnicodeBlocks.h:85
 msgid "Box Drawing"
-msgstr "Kvadrāta rakstzīmes"
+msgstr "Rāmju zīmēšanas simboli"
 
 #: viewpart/UnicodeBlocks.h:86
 msgid "Block Elements"
@@ -1935,7 +1937,7 @@ msgstr "Braila raksts"
 
 #: viewpart/UnicodeBlocks.h:93
 msgid "Supplemental Arrows-B"
-msgstr "Papildus bultas B"
+msgstr "Papildu bultas B"
 
 #: viewpart/UnicodeBlocks.h:94
 msgid "Miscellaneous Mathematical Symbols-B"
@@ -1943,7 +1945,7 @@ msgstr "Dažādi matemātiskie simboli B"
 
 #: viewpart/UnicodeBlocks.h:95
 msgid "Supplemental Mathematical Operators"
-msgstr "Papildus matemātiskie operatori"
+msgstr "Papildu matemātiskie operatori"
 
 #: viewpart/UnicodeBlocks.h:96
 msgid "Miscellaneous Symbols and Arrows"
@@ -2035,11 +2037,11 @@ msgstr "CJK savietojamība"
 
 #: viewpart/UnicodeBlocks.h:118
 msgid "CJK Unified Ideographs Extension A"
-msgstr "CJK unificētie ideogrāfiskie paplašinājums A"
+msgstr "CJK unificēto ideogrammu paplašinājums A"
 
 #: viewpart/UnicodeBlocks.h:119
 msgid "Yijing Hexagram Symbols"
-msgstr "Jidzjin sešstūra simboli"
+msgstr "Jidzjin heksagrammu simboli"
 
 #: viewpart/UnicodeBlocks.h:120
 msgid "CJK Unified Ideographs"
@@ -2099,7 +2101,7 @@ msgstr "Alfabētiskās prezentācijas formas"
 
 #: viewpart/UnicodeBlocks.h:134
 msgid "Arabic Presentation Forms-A"
-msgstr "Alfabētiskās prezentācijas formas-A"
+msgstr "Arābu prezentācijas formas-A"
 
 #: viewpart/UnicodeBlocks.h:135
 msgid "Variation Selectors"
@@ -2223,7 +2225,7 @@ msgstr "Matemātiski alfanumeriskie simboli"
 
 #: viewpart/UnicodeBlocks.h:165
 msgid "CJK Unified Ideographs Extension B"
-msgstr "CJK unificētie ideogrāfi paplašinājums B"
+msgstr "CJK unificēto ideogrammu paplašinājums B"
 
 #: viewpart/UnicodeBlocks.h:166
 msgid "CJK Compatibility Ideographs Supplement"
@@ -2239,11 +2241,11 @@ msgstr "Variāciju selektoru pielikums"
 
 #: viewpart/UnicodeBlocks.h:169
 msgid "Supplementary Private Use Area-A"
-msgstr "Papildus privātas lietošanas lauks-A"
+msgstr "Papildu privātas lietošanas lauks-A"
 
 #: viewpart/UnicodeBlocks.h:170
 msgid "Supplementary Private Use Area-B"
-msgstr "Papildus privātas lietošanas lauks-B"
+msgstr "Papildu privātas lietošanas lauks-B"
 
 #: viewpart/UnicodeScripts.h:20
 msgid "Braille"
@@ -2342,12 +2344,10 @@ msgstr "Ji raksts"
 #~ msgstr "Drukāt..."
 
 #, fuzzy
-#~| msgid "Create New Group"
 #~ msgid "Create New Group..."
 #~ msgstr "Izveidot jaunu grupu"
 
 #, fuzzy
-#~| msgid "Remove Group"
 #~ msgid "Remove Group..."
 #~ msgstr "Izdzēst grupu"
 
@@ -2355,7 +2355,6 @@ msgstr "Ji raksts"
 #~ msgstr "Instalēt..."
 
 #, fuzzy
-#~| msgid "Font Viewer"
 #~ msgid "FontViewPart"
 #~ msgstr "Fontu caurlūkotājs"
 

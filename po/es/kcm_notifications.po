@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_notifications\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 10:57+0000\n"
+"POT-Creation-Date: 2026-12-25 11:41+0000\n"
 "PO-Revision-Date: 2026-12-01 22:23+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -69,55 +69,81 @@ msgstr ""
 "Esta aplicación no permite configurar notificaciones para eventos "
 "individuales"
 
-#: ui/ApplicationConfiguration.qml:254
+#: ui/ApplicationConfiguration.qml:258
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will be shown as a popup"
 msgstr "Esta notificación se mostrará como una ventana emergente"
 
-#: ui/ApplicationConfiguration.qml:254
+#: ui/ApplicationConfiguration.qml:258
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will not be shown as a popup"
 msgstr "Esta notificación no se mostrará como una ventana emergente"
 
-#: ui/ApplicationConfiguration.qml:274
+#: ui/ApplicationConfiguration.qml:278
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will play a sound"
 msgstr "Esta notificación reproducirá un sonido"
 
-#: ui/ApplicationConfiguration.qml:274
+#: ui/ApplicationConfiguration.qml:278
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will not play a sound"
 msgstr "Esta notificación no reproducirá un sonido"
 
-#: ui/ApplicationConfiguration.qml:310
+#: ui/ApplicationConfiguration.qml:291
+#, kde-format
+msgctxt "@action:button unexpands delegate"
+msgid "Hide options"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:292
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Show popups"
+msgctxt "@action:button expands delegate"
+msgid "Show options"
+msgstr "Mostrar ventanas emergentes"
+
+#: ui/ApplicationConfiguration.qml:300
+#, kde-format
+msgctxt "@action:button unexpands delegate accesssible %1 is event name"
+msgid "Hide options for %1"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:302
+#, kde-format
+msgctxt "@action:button expands delegate accesssible %1 is event name"
+msgid "Show options for %1"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:327
 #, kde-format
 msgctxt "option:check"
 msgid "Show a message in a pop-up"
 msgstr "Mostrar un mensaje en una ventana emergente"
 
-#: ui/ApplicationConfiguration.qml:319
+#: ui/ApplicationConfiguration.qml:336
 #, kde-format
 msgctxt "@option:check"
 msgid "Play a sound"
 msgstr "Reproducir un sonido"
 
-#: ui/ApplicationConfiguration.qml:330
+#: ui/ApplicationConfiguration.qml:347
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound"
 msgstr "Probar el sonido"
 
-#: ui/ApplicationConfiguration.qml:356
+#: ui/ApplicationConfiguration.qml:373
 #, kde-format
 msgctxt "Reset the notification sound to a default one"
 msgid "Reset"
 msgstr "Reiniciar"
 
-#: ui/ApplicationConfiguration.qml:368
+#: ui/ApplicationConfiguration.qml:385
 #, kde-format
 msgctxt "@action:button opens file dialog"
 msgid "Choose sound file…"

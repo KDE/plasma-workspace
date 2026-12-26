@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 10:57+0000\n"
+"POT-Creation-Date: 2026-12-25 11:41+0000\n"
 "PO-Revision-Date: 2026-10-04 11:46+0200\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -72,57 +72,82 @@ msgid ""
 "basis"
 msgstr "தனிப்பட்ட நிகழ்வுகளுக்கான அறிவிப்புகளை அமைத்தலை இந்த செயலி ஆதரிக்கவில்லை"
 
-#: ui/ApplicationConfiguration.qml:254
+#: ui/ApplicationConfiguration.qml:258
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will be shown as a popup"
 msgstr "இவ்வறிவிப்பு மேல்தோன்றுவதாக காட்டப்படும்"
 
-#: ui/ApplicationConfiguration.qml:254
+#: ui/ApplicationConfiguration.qml:258
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will not be shown as a popup"
 msgstr "இவ்வறிவிப்பு மேல்தோன்றுவதாக காட்டப்படாது"
 
-#: ui/ApplicationConfiguration.qml:274
+#: ui/ApplicationConfiguration.qml:278
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will play a sound"
 msgstr "இவ்வறிவிப்பு ஒலியை இசைக்கும்"
 
-#: ui/ApplicationConfiguration.qml:274
+#: ui/ApplicationConfiguration.qml:278
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will not play a sound"
 msgstr "இவ்வறிவிப்பு ஒலியை இசைக்காது"
 
-#: ui/ApplicationConfiguration.qml:310
+#: ui/ApplicationConfiguration.qml:291
+#, kde-format
+msgctxt "@action:button unexpands delegate"
+msgid "Hide options"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:292
+#, fuzzy, kde-format
+#| msgid "Show popups"
+msgctxt "@action:button expands delegate"
+msgid "Show options"
+msgstr "தெரித்தெழும் அறிவிப்புகளை காட்டு"
+
+#: ui/ApplicationConfiguration.qml:300
+#, kde-format
+msgctxt "@action:button unexpands delegate accesssible %1 is event name"
+msgid "Hide options for %1"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:302
+#, kde-format
+msgctxt "@action:button expands delegate accesssible %1 is event name"
+msgid "Show options for %1"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:327
 #, fuzzy, kde-format
 #| msgid "Show a message in a pop-up"
 msgctxt "option:check"
 msgid "Show a message in a pop-up"
 msgstr "மேல்தோன்றும் அறிவிப்பை காட்டு"
 
-#: ui/ApplicationConfiguration.qml:319
+#: ui/ApplicationConfiguration.qml:336
 #, fuzzy, kde-format
 #| msgid "Play a sound"
 msgctxt "@option:check"
 msgid "Play a sound"
 msgstr "ஒலியெழுப்பு"
 
-#: ui/ApplicationConfiguration.qml:330
+#: ui/ApplicationConfiguration.qml:347
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound"
 msgstr "ஒலியின் முன்னோட்டம்"
 
-#: ui/ApplicationConfiguration.qml:356
+#: ui/ApplicationConfiguration.qml:373
 #, kde-format
 msgctxt "Reset the notification sound to a default one"
 msgid "Reset"
 msgstr "மீட்டமை"
 
-#: ui/ApplicationConfiguration.qml:368
+#: ui/ApplicationConfiguration.qml:385
 #, fuzzy, kde-format
 #| msgid "Choose sound file"
 msgctxt "@action:button opens file dialog"

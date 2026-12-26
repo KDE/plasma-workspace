@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-workspace package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 10:57+0000\n"
-"PO-Revision-Date: 2026-11-13 11:03+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"POT-Creation-Date: 2026-12-25 11:41+0000\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kcm.cpp:64
 #, kde-format
@@ -26,32 +27,28 @@ msgstr "Ieslēgt/izslēgt netraucēšanas režīmu"
 #: sourcesmodel.cpp:404
 #, kde-format
 msgid "Other Applications"
-msgstr "Citas programmas"
+msgstr "Citas lietotnes"
 
 #: ui/ApplicationConfiguration.qml:106
-#, fuzzy, kde-format
-#| msgid "Show popups"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show popups"
 msgstr "Rādīt uznirstošos paziņojumus"
 
 #: ui/ApplicationConfiguration.qml:120
-#, fuzzy, kde-format
-#| msgid "Show in do not disturb mode"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show in do not disturb mode"
 msgstr "Rādīt netraucēšanas režīmā"
 
 #: ui/ApplicationConfiguration.qml:133
-#, fuzzy, kde-format
-#| msgid "Show in history"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show in history"
 msgstr "Rādīt vēsturē"
 
 #: ui/ApplicationConfiguration.qml:145
-#, fuzzy, kde-format
-#| msgid "Show notification badges"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show notification badges"
 msgstr "Rādīt paziņojumu nozīmītes"
@@ -63,73 +60,93 @@ msgid "Configure Events"
 msgstr "Konfigurēt notikumus"
 
 #: ui/ApplicationConfiguration.qml:192
-#, fuzzy, kde-format
-#| msgid ""
-#| "This application does not support configuring notifications on a per-"
-#| "event basis"
+#, kde-format
 msgctxt "@info PlaceholderMessage if no events are registered"
 msgid ""
 "This application does not support configuring notifications on a per-event "
 "basis"
 msgstr ""
-"Šī programma neatbalsta paziņojumu konfigurēšanu katram notikumam atsevišķi"
+"Šī lietotne neatbalsta paziņojumu konfigurēšanu katram notikumam atsevišķi"
 
-#: ui/ApplicationConfiguration.qml:254
+#: ui/ApplicationConfiguration.qml:258
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will be shown as a popup"
 msgstr "Šis paziņojums tiks parādīts kā uznirstošais paziņojums"
 
-#: ui/ApplicationConfiguration.qml:254
+#: ui/ApplicationConfiguration.qml:258
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will not be shown as a popup"
-msgstr "Šis paziņojums tiks parādīts kā uznirstošais paziņojums"
+msgstr "Šis paziņojums netiks parādīts kā uznirstošais paziņojums"
 
-#: ui/ApplicationConfiguration.qml:274
+#: ui/ApplicationConfiguration.qml:278
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will play a sound"
 msgstr "Šis paziņojums atskaņos skaņu"
 
-#: ui/ApplicationConfiguration.qml:274
+#: ui/ApplicationConfiguration.qml:278
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This notification will not play a sound"
 msgstr "Šis paziņojums neatskaņos skaņu"
 
-#: ui/ApplicationConfiguration.qml:310
+#: ui/ApplicationConfiguration.qml:291
+#, kde-format
+msgctxt "@action:button unexpands delegate"
+msgid "Hide options"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:292
 #, fuzzy, kde-format
-#| msgid "Show a message in a pop-up"
+#| msgctxt "@option:check"
+#| msgid "Show popups"
+msgctxt "@action:button expands delegate"
+msgid "Show options"
+msgstr "Rādīt uznirstošos paziņojumus"
+
+#: ui/ApplicationConfiguration.qml:300
+#, kde-format
+msgctxt "@action:button unexpands delegate accesssible %1 is event name"
+msgid "Hide options for %1"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:302
+#, kde-format
+msgctxt "@action:button expands delegate accesssible %1 is event name"
+msgid "Show options for %1"
+msgstr ""
+
+#: ui/ApplicationConfiguration.qml:327
+#, kde-format
 msgctxt "option:check"
 msgid "Show a message in a pop-up"
-msgstr "Ziņojumu rādīt uznirstošā paziņojumā"
+msgstr "Rādīt ziņojumu uznirstošā paziņojumā"
 
-#: ui/ApplicationConfiguration.qml:319
-#, fuzzy, kde-format
-#| msgid "Play a sound"
+#: ui/ApplicationConfiguration.qml:336
+#, kde-format
 msgctxt "@option:check"
 msgid "Play a sound"
 msgstr "Atskaņot skaņu"
 
-#: ui/ApplicationConfiguration.qml:330
+#: ui/ApplicationConfiguration.qml:347
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound"
 msgstr "Izmēģināt skaņu"
 
-#: ui/ApplicationConfiguration.qml:356
+#: ui/ApplicationConfiguration.qml:373
 #, kde-format
 msgctxt "Reset the notification sound to a default one"
 msgid "Reset"
 msgstr "Atiestatīt"
 
-#: ui/ApplicationConfiguration.qml:368
-#, fuzzy, kde-format
-#| msgid "Choose sound file"
+#: ui/ApplicationConfiguration.qml:385
+#, kde-format
 msgctxt "@action:button opens file dialog"
 msgid "Choose sound file…"
-msgstr "Atlasīt skaņas datni"
+msgstr "Izvēlēties skaņas datni…"
 
 #: ui/main.qml:47
 #, kde-format
@@ -141,33 +158,28 @@ msgstr "Pielāgot sistēmai…"
 #, kde-format
 msgctxt "@action:button Application-specific notifications"
 msgid "Configure for Applications…"
-msgstr "Pielāgot programmām…"
+msgstr "Pielāgot lietotnēm…"
 
 #: ui/main.qml:96
-#, fuzzy, kde-format
-#| msgid ""
-#| "Could not find a 'Notifications' widget, which is required for displaying "
-#| "notifications. Make sure that it is enabled either in your System Tray or "
-#| "as a standalone widget."
+#, kde-format
 msgctxt "@info:usagetip Inline message"
 msgid ""
 "Could not find a 'Notifications' widget, which is required for displaying "
 "notifications. Make sure that it is enabled either in your System Tray or as "
 "a standalone widget."
 msgstr ""
-"Neizdevās atrast „Paziņojumu“ logdaļu, kas ir nepieciešama paziņojumu "
-"rādīšanai. Pārliecinieties, ka tā ir pievienota ikonu joslai vai kā "
-"atsevišķa logdaļa."
+"Neizdevās atrast „Paziņojumu“ logrīku, kas nepieciešams paziņojumu "
+"rādīšanai. Pārliecinieties, ka tas ir ieslēgts sistēmas ikonu joslā vai kā "
+"atsevišķs logrīks."
 
 #: ui/main.qml:107
 #, kde-format
 msgctxt "Vendor and product name"
 msgid "Notifications are currently provided by '%1 %2' instead of Plasma."
-msgstr "Šobrīd paziņojumus nenodrošina „Plasma“, bet gan „%1“ „%2“."
+msgstr "Šobrīd paziņojumus nenodrošina „Plasma“, bet gan „%1 %2“."
 
 #: ui/main.qml:112
-#, fuzzy, kde-format
-#| msgid "Notifications are currently not provided by Plasma."
+#, kde-format
 msgctxt ""
 "@info:status InlineMessage another notification provider is running but we "
 "don't have info which one"
@@ -204,7 +216,7 @@ msgctxt ""
 "Automatically enable Do Not Disturb mode while a fullscreen application is "
 "focused"
 msgid "While a fullscreen application is focused"
-msgstr "Kad fokuss ir uz pilnekrāna programmas"
+msgstr "Kad fokuss ir uz pilnekrāna lietotnes"
 
 #: ui/main.qml:170
 #, kde-format
@@ -219,36 +231,31 @@ msgid "Visibility conditions"
 msgstr "Rādīšanas nosacījumi"
 
 #: ui/main.qml:181
-#, fuzzy, kde-format
-#| msgid "Critical notifications:"
+#, kde-format
 msgctxt "@option:check prefix, completes … Show in Do Not Disturb mode"
 msgid "Critical notifications:"
 msgstr "Kritiskie paziņojumi:"
 
 #: ui/main.qml:183
-#, fuzzy, kde-format
-#| msgid "Show in Do Not Disturb mode"
+#, kde-format
 msgctxt "@option:check for Critical notifications"
 msgid "Show in Do Not Disturb mode"
 msgstr "Rādīt netraucēšanas režīmā"
 
 #: ui/main.qml:195
-#, fuzzy, kde-format
-#| msgid "Low priority notifications:"
+#, kde-format
 msgctxt "@title:group"
 msgid "Low priority notifications:"
 msgstr "Zemas prioritātes paziņojumi:"
 
 #: ui/main.qml:197
-#, fuzzy, kde-format
-#| msgid "Show popup"
+#, kde-format
 msgctxt "option:check for low priority notifications"
 msgid "Show popup"
 msgstr "Rādīt uznirstošo paziņojumu"
 
 #: ui/main.qml:210
-#, fuzzy, kde-format
-#| msgid "Show in history"
+#, kde-format
 msgctxt "option:check for low priority notifications"
 msgid "Show in history"
 msgstr "Rādīt vēsturē"
@@ -305,39 +312,32 @@ msgid "Additional feedback"
 msgstr "Papildu informēšana"
 
 #: ui/main.qml:323
-#, fuzzy, kde-format
-#| msgid "Application progress:"
+#, kde-format
 msgctxt "@title:group:"
 msgid "Application progress:"
-msgstr "Programmas progress:"
+msgstr "Lietotņu progress:"
 
 #: ui/main.qml:326
-#, fuzzy, kde-format
-#| msgctxt "Show application jobs in notification widget"
-#| msgid "Show in notifications"
+#, kde-format
 msgctxt "@option:check Show application jobs in notification widget"
 msgid "Show in notifications"
 msgstr "Rādīt paziņojumos"
 
 #: ui/main.qml:340
-#, fuzzy, kde-format
-#| msgctxt "Keep application job popup open for entire duration of job"
-#| msgid "Keep popup open during progress"
+#, kde-format
 msgctxt ""
 "@option:check Keep application job popup open for entire duration of job"
 msgid "Keep popup open during progress"
 msgstr "Progresa laikā uznirstošo paziņojumu nepaslēpt"
 
 #: ui/main.qml:352
-#, fuzzy, kde-format
-#| msgid "Notification badges:"
+#, kde-format
 msgctxt "@option:check prefix, completes …Show in task manager"
 msgid "Notification badges:"
 msgstr "Paziņojumu nozīmītes:"
 
 #: ui/main.qml:354
-#, fuzzy, kde-format
-#| msgid "Show in task manager"
+#, kde-format
 msgctxt "@option:check completes Notification badges: …"
 msgid "Show in task manager"
 msgstr "Rādīt uzdevumu pārvaldniekā"
@@ -352,22 +352,22 @@ msgstr "Uznirstošā paziņojuma vieta"
 msgctxt ""
 "@title:window kcm page title, configure app-specific notification settings"
 msgid "Application Notifications"
-msgstr "Programmu paziņojumi"
+msgstr "Lietotņu paziņojumi"
 
 #: ui/SourcesPage.qml:108
 #, kde-format
 msgid "Applications"
-msgstr "Programmas"
+msgstr "Lietotnes"
 
 #: ui/SourcesPage.qml:109
 #, kde-format
 msgid "System Services"
-msgstr "Sistēmas servisi"
+msgstr "Sistēmas pakalpojumi"
 
 #: ui/SourcesPage.qml:157
 #, kde-format
 msgid "No application or event matches your search term"
-msgstr "Meklēšanas vārdiem neatbilda neviena programma un notikums"
+msgstr "Meklēšanas vārdiem neatbilda neviena lietotne un notikums"
 
 #: ui/SourcesPage.qml:181
 #, kde-format
@@ -375,7 +375,7 @@ msgid ""
 "Select an application from the list to configure its notification settings "
 "and behavior"
 msgstr ""
-"Sarakstā atlasiet programmu, lai konfigurētu tās paziņojumu iestatījumus un "
+"Sarakstā atlasiet lietotni, lai konfigurētu tās paziņojumu iestatījumus un "
 "uzvedību"
 
 #~ msgctxt "@action:button Plasma-specific notifications"

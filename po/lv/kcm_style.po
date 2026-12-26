@@ -7,38 +7,39 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011.
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmstyle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2026-11-13 14:16+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: gtkpage.cpp:83
 #, kde-format
 msgid "%1 is not a valid GTK Theme archive."
-msgstr "„%1“ nav derīga GTK motīva arhīvs."
+msgstr "„%1“ nav derīgs GTK motīva arhīvs."
 
 #: kcmstyle.cpp:117
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: Cannot install a style from a remote location."
-msgstr "Instalācija neizdevās: nevar ieinstalēt stilu un attālas vietas."
+msgstr "Instalācija neizdevās: nevar ieinstalēt stilu no attālas vietas."
 
 #: kcmstyle.cpp:123
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: The style file could not be read."
-msgstr "Instalācija neizdevās: stilu neizdevās nolasīt."
+msgstr "Instalācija neizdevās: stila datni neizdevās nolasīt."
 
 #: kcmstyle.cpp:128
 #, kde-format
@@ -169,7 +170,7 @@ msgstr "Kļūme, ielādējot konfigurācijas logu šim stilam."
 #: kcmstyle.cpp:420
 #, kde-format
 msgid "Failed to apply selected style '%1'."
-msgstr "Neizdevās pielietot atlasīto stilu „%1“."
+msgstr "Neizdevās lietot atlasīto stilu „%1“."
 
 #: styleconfdialog.cpp:21
 #, kde-format
@@ -229,7 +230,7 @@ msgstr "2. cilne"
 #: stylesettings.kcfg:9
 #, kde-format
 msgid "Application style"
-msgstr "Programmas stils"
+msgstr "Lietotņu stils"
 
 #. i18n: ectx: label, entry (unionStyle), group (KDE)
 #: stylesettings.kcfg:13
@@ -241,7 +242,7 @@ msgstr "„Union“ stila ID"
 #: stylesettings.kcfg:17
 #, kde-format
 msgid "Show icons on buttons"
-msgstr "Rādīt ikonas uz pogām:"
+msgstr "Rādīt ikonas uz pogām"
 
 #. i18n: ectx: label, entry (iconsInMenus), group (KDE)
 #: stylesettings.kcfg:21
@@ -253,19 +254,19 @@ msgstr "Rādīt ikonas izvēlnēs"
 #: stylesettings.kcfg:25
 #, kde-format
 msgid "Colorize Adwaita apps"
-msgstr ""
+msgstr "Iekrāsot „Adwaita“ lietotnes"
 
 #. i18n: ectx: label, entry (toolButtonStyle), group (Toolbar style)
 #: stylesettings.kcfg:31
 #, kde-format
 msgid "Main toolbar label"
-msgstr "Galvenais rīkjoslas teksts"
+msgstr "Galvenās rīkjoslas etiķetes"
 
 #. i18n: ectx: label, entry (toolButtonStyleOtherToolbars), group (Toolbar style)
 #: stylesettings.kcfg:35
 #, kde-format
 msgid "Secondary toolbar label"
-msgstr "Sekundārais rīkjoslas teksts"
+msgstr "Sekundārās rīkjoslas etiķetes"
 
 #: ui/EffectSettingsPopup.qml:19
 #, kde-format
@@ -291,7 +292,7 @@ msgstr "Izvēlnēs"
 #: ui/EffectSettingsPopup.qml:60
 #, kde-format
 msgid "Main toolbar label:"
-msgstr "Galvenais rīkjoslas teksts:"
+msgstr "Galvenās rīkjoslas etiķetes:"
 
 #: ui/EffectSettingsPopup.qml:62
 #, kde-format
@@ -316,14 +317,13 @@ msgstr "Zem ikonām"
 #: ui/EffectSettingsPopup.qml:80
 #, kde-format
 msgid "Secondary toolbar label:"
-msgstr "Sekundārais rīkjoslas teksts:"
+msgstr "Sekundārās rīkjoslas etiķetes:"
 
 #: ui/GtkStylePage.qml:19
-#, fuzzy, kde-format
-#| msgid "GNOME/GTK Application Style"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "GNOME/GTK Application Style"
-msgstr "GNOME/GTK programmu stils"
+msgstr "GNOME/GTK lietotņu stils"
 
 #: ui/GtkStylePage.qml:44
 #, kde-format
@@ -332,6 +332,8 @@ msgid ""
 "This theme does not support GTK %1. Applications built with those versions "
 "will fall back to GTK defaults."
 msgstr ""
+"Šis motīvs neatbalsta GTK %1. Lietotnes, kas būvētas ar šīm versijām, lietos "
+"GTK noklusējuma iestatījumus."
 
 #: ui/GtkStylePage.qml:51
 #, kde-format
@@ -346,8 +348,7 @@ msgid "Get New…"
 msgstr "Iegūt jaunu…"
 
 #: ui/GtkStylePage.qml:69
-#, fuzzy, kde-format
-#| msgid "GTK theme:"
+#, kde-format
 msgctxt "@label:listbox with trailing buttons"
 msgid "GTK theme:"
 msgstr "GTK motīvs:"
@@ -356,43 +357,40 @@ msgstr "GTK motīvs:"
 #, kde-format
 msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
 msgid "GTK %1"
-msgstr ""
+msgstr "GTK %1"
 
 #: ui/GtkStylePage.qml:111
 #, kde-format
 msgctxt "@action:button icon only remove theme"
 msgid "Remove Theme"
-msgstr ""
+msgstr "Noņemt motīvu"
 
 #: ui/GtkStylePage.qml:126
-#, fuzzy, kde-format
-#| msgid "Preview…"
+#, kde-format
 msgctxt "@action:button opens gtk preview window"
 msgid "Preview…"
-msgstr "Priekšskatījums..."
+msgstr "Priekšskatījums…"
 
 #: ui/GtkStylePage.qml:132
 #, kde-format
 msgctxt "@info:tooltip for disabled preview button"
 msgid "Preview supports GTK4 themes only"
-msgstr ""
+msgstr "Priekšskatījums atbalsta tikai GTK4 motīvus"
 
 #: ui/GtkStylePage.qml:140
 #, kde-format
 msgctxt "@option:check"
 msgid "Apply Plasma color scheme to Adwaita applications"
-msgstr ""
+msgstr "Lietot „Plasma“ krāsu shēmu „Adwaita“ lietotnēm"
 
 #: ui/GtkStylePage.qml:157
-#, fuzzy, kde-format
-#| msgid "Select GTK Theme Archive"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Select GTK Theme Archive"
 msgstr "Atlasīt GTK motīvu arhīvu"
 
 #: ui/GtkStylePage.qml:159
-#, fuzzy, kde-format
-#| msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
+#, kde-format
 msgctxt "@label file type filter, don't translate extensions"
 msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
 msgstr "GTK motīvu arhīvs (*.tar.xz *.tar.gz *.tar.bz2)"
@@ -411,7 +409,7 @@ msgstr "Konfigurēt ikonas un rīkjoslas…"
 #: ui/main.qml:108
 #, kde-format
 msgid "Configure GNOME/GTK Application Style…"
-msgstr "Konfigurēt GNOME/GTK programmu stilu..."
+msgstr "Konfigurēt GNOME/GTK lietotņu stilu…"
 
 #: ui/main.qml:170
 #, kde-format
@@ -427,7 +425,7 @@ msgstr ""
 #: ui/main.qml:174
 #, kde-format
 msgid "Configure Style…"
-msgstr "Konfigurēt stilu..."
+msgstr "Konfigurēt stilu…"
 
 #: ui/main.qml:182
 #, kde-format
@@ -522,9 +520,6 @@ msgstr "%1 %"
 #~ msgstr "Iegūt jaunus GNOME/GTK programmu stilus..."
 
 #, fuzzy
-#~| msgid ""
-#~| "<h1>Style</h1>This module allows you to modify the visual appearance of "
-#~| "user interface elements, such as the widget style and effects."
 #~ msgid ""
 #~ "This module allows you to modify the visual appearance of applications' "
 #~ "user interface elements."
@@ -541,13 +536,10 @@ msgstr "%1 %"
 #~ msgstr "andzha@latnet.lv,orvils@gmail.com, viesturs.zarins@mii.lu.lv"
 
 #, fuzzy
-#~| msgctxt "@title:tab"
-#~| msgid "&Applications"
 #~ msgid "Application Style"
 #~ msgstr "&Lietotnes"
 
 #, fuzzy
-#~| msgid "(c) 2002 Karol Szwed, Daniel Molkentin"
 #~ msgid "(c) 2002 Karol Szwed, Daniel Molkentin, (c) 2019 Kai Uwe Broulik "
 #~ msgstr "(C) 2002 Karol Szwed, Daniel Molkentin"
 
@@ -558,26 +550,18 @@ msgstr "%1 %"
 #~ msgstr "Daniel Molkentin"
 
 #, fuzzy
-#~| msgctxt "@title:tab"
-#~| msgid "&Applications"
 #~ msgid "Download New GNOME/GTK2 Application Styles..."
 #~ msgstr "&Lietotnes"
 
 #, fuzzy
-#~| msgctxt "@title:tab"
-#~| msgid "&Applications"
 #~ msgid "GNOME/GTK2 Application Styles"
 #~ msgstr "&Lietotnes"
 
 #, fuzzy
-#~| msgctxt "@title:tab"
-#~| msgid "&Applications"
 #~ msgid "Download New GNOME/GTK3 Application Styles..."
 #~ msgstr "&Lietotnes"
 
 #, fuzzy
-#~| msgctxt "@title:tab"
-#~| msgid "&Applications"
 #~ msgid "GNOME/GTK3 Application Styles"
 #~ msgstr "&Lietotnes"
 
@@ -604,9 +588,6 @@ msgstr "%1 %"
 #~ "tēmu (papildus informācija kā marmora tekstūra vai gradients)."
 
 #, fuzzy
-#~| msgid ""
-#~| "If you enable this option, KDE Applications will show small icons "
-#~| "alongside some important buttons."
 #~ msgid ""
 #~ "If you enable this option, applications will show small icons alongside "
 #~ "some important buttons."
@@ -615,9 +596,6 @@ msgstr "%1 %"
 #~ "svarīgām pogām."
 
 #, fuzzy
-#~| msgid ""
-#~| "If you enable this option, KDE Applications will show small icons "
-#~| "alongside most menu items."
 #~ msgid ""
 #~ "If you enable this option, applications will show small icons alongside "
 #~ "most menu items."
@@ -626,13 +604,6 @@ msgstr "%1 %"
 #~ "izvēlnes vienumiem."
 
 #, fuzzy
-#~| msgid ""
-#~| "<p><b>No Text:</b> Shows only icons on toolbar buttons. Best option for "
-#~| "low resolutions.</p><p><b>Text Only: </b>Shows only text on toolbar "
-#~| "buttons.</p><p><b>Text Beside Icons: </b> Shows icons and text on "
-#~| "toolbar buttons. Text is aligned beside the icon.</p><b>Text Below "
-#~| "Icons: </b> Shows icons and text on toolbar buttons. Text is aligned "
-#~| "below the icon."
 #~ msgid ""
 #~ "<p><b>No text:</b> Shows only icons on toolbar buttons. Best option for "
 #~ "low resolutions.</p><p><b>Text only: </b>Shows only text on toolbar "
@@ -653,7 +624,6 @@ msgstr "%1 %"
 #~ msgstr "Bez teksta"
 
 #, fuzzy
-#~| msgid "Widget style:"
 #~ msgid "Widget Style"
 #~ msgstr "Logdaļu stils:"
 
@@ -681,14 +651,10 @@ msgstr "%1 %"
 #~ msgstr "Ralf Nolden"
 
 #, fuzzy
-#~| msgctxt "@title:tab"
-#~| msgid "&Applications"
 #~ msgid "In application"
 #~ msgstr "&Lietotnes"
 
 #, fuzzy
-#~| msgctxt "@title:tab"
-#~| msgid "&Applications"
 #~ msgid "Global Menu widget"
 #~ msgstr "&Lietotnes"
 

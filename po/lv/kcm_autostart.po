@@ -11,16 +11,16 @@ msgstr ""
 "Project-Id-Version: kcm_autostart\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-30 00:56+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: autostartmodel.cpp:378
 #, kde-format
@@ -101,7 +101,7 @@ msgstr "Datnei „%1“ ir jābūt izpildāmai, lai to palaistu izrakstoties."
 #: ui/main.qml:57
 #, kde-format
 msgid "The file '%1' must be executable to run at login."
-msgstr "Datnei „%1“ ir jābūt izpildāmai, lai to palaistu ierakstoties."
+msgstr "Datnei „%1“ ir jābūt izpildāmai, lai to palaistu pierakstoties."
 
 #: ui/main.qml:68
 #, kde-format
@@ -113,31 +113,31 @@ msgstr "Pievienot jaunu"
 #, kde-format
 msgctxt "@title:menu accessible menu button"
 msgid "Add new application or script"
-msgstr "Pievienot jaunu programmu vai skriptu"
+msgstr "Pievienot jaunu lietotni vai skriptu"
 
 #: ui/main.qml:73
 #, kde-format
 msgctxt "@action:inmenu completes: add new application"
 msgid "Application…"
-msgstr "Programmu…"
+msgstr "Lietotni…"
 
 #: ui/main.qml:75
 #, kde-format
 msgctxt "@action:inmenu accessible"
 msgid "Add application"
-msgstr "Pievienot programmu"
+msgstr "Pievienot lietotni"
 
 #: ui/main.qml:79
 #, kde-format
 msgctxt "@action:inmenu completes: add new login script"
 msgid "Login Script…"
-msgstr "Ierakstīšanās skriptu…"
+msgstr "Pierakstīšanās skriptu…"
 
 #: ui/main.qml:81
 #, kde-format
 msgctxt "@action:inmenu accessible"
 msgid "Add login script"
-msgstr "Pievienot ierakstīšanās skriptu"
+msgstr "Pievienot pierakstīšanās skriptu"
 
 #: ui/main.qml:85
 #, kde-format
@@ -206,12 +206,12 @@ msgstr "Noņemt ierakstu"
 #: ui/main.qml:198
 #, kde-format
 msgid "Applications"
-msgstr "Programmas"
+msgstr "Lietotnes"
 
 #: ui/main.qml:201
 #, kde-format
 msgid "Login Scripts"
-msgstr "Ierakstīšanās skripti"
+msgstr "Pierakstīšanās skripti"
 
 #: ui/main.qml:204
 #, kde-format
@@ -237,7 +237,7 @@ msgstr "Spiediet uz <interface>Pievienot jaunu</interface>, lai pievienotu"
 #: ui/main.qml:232
 #, kde-format
 msgid "Choose Login Script"
-msgstr "Izvēlieties ierakstīšanās skriptu"
+msgstr "Izvēlieties pierakstīšanās skriptu"
 
 #: ui/main.qml:252
 #, kde-format
@@ -297,12 +297,10 @@ msgstr "Neizdevās atvērt žurnālu"
 #~ msgstr "viesturs.zarins@mi.lu.lv"
 
 #, fuzzy
-#~| msgid "KDE Autostart Manager Control Panel Module"
 #~ msgid "Session Autostart Manager Control Panel Module"
 #~ msgstr "KDE automātiskās palaišanas pārvaldnieka kontroles centra modulis"
 
 #, fuzzy
-#~| msgid "Copyright © 2006–2010 Autostart Manager team"
 #~ msgid "Copyright © 2006–2020 Autostart Manager team"
 #~ msgstr "Autortiesības © 2006–2010 Autostart Manager komanda"
 
@@ -316,12 +314,10 @@ msgstr "Neizdevās atvērt žurnālu"
 #~ msgstr "Uzturētājs"
 
 #, fuzzy
-#~| msgid "Advanced"
 #~ msgid "Add..."
 #~ msgstr "Paplašināti"
 
 #, fuzzy
-#~| msgid "Shell script:"
 #~ msgid "Shell script path:"
 #~ msgstr "Čaulas skripts:"
 
@@ -329,7 +325,6 @@ msgstr "Neizdevās atvērt žurnālu"
 #~ msgstr "Veidot simbolsaiti"
 
 #, fuzzy
-#~| msgid "Autostart only in KDE"
 #~ msgid "Autostart only in Plasma"
 #~ msgstr "Automātiski palaist tikai lietojot KDE"
 
@@ -337,10 +332,6 @@ msgstr "Neizdevās atvērt žurnālu"
 #~ msgstr "Komanda"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "@title:column The name of the column that decides if the program is run "
-#~| "on kde startup, on kde shutdown, etc"
-#~| msgid "Run On"
 #~ msgctxt ""
 #~ "@title:column The name of the column that decides if the program is run "
 #~ "on session startup, on session shutdown, etc"
@@ -348,7 +339,6 @@ msgstr "Neizdevās atvērt žurnālu"
 #~ msgstr "Darbināt"
 
 #, fuzzy
-#~| msgid "KDE Autostart Manager"
 #~ msgid "Session Autostart Manager"
 #~ msgstr "KDE automātiskās palaišanas pārvaldnieks"
 

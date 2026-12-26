@@ -3,13 +3,14 @@
 #
 # Māris Nartišs <maris.kde@gmail.com>, 2023.
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 15:23+0000\n"
-"PO-Revision-Date: 2026-08-16 21:39+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #: CalendarView.qml:137
 #, kde-format
@@ -40,13 +41,13 @@ msgstr "Pievienot jaunu notikumu"
 #, kde-format
 msgctxt "@action:button"
 msgid "Collapse"
-msgstr ""
+msgstr "Sakļaut"
 
 #: CalendarView.qml:421
 #, kde-format
 msgctxt "@action:button"
 msgid "Expand"
-msgstr ""
+msgstr "Izvērst"
 
 #: CalendarView.qml:442
 #, kde-format
@@ -84,36 +85,31 @@ msgid "Calendar"
 msgstr "Kalendārs"
 
 #: configAppearance.qml:61
-#, fuzzy, kde-format
-#| msgid "Show date"
+#, kde-format
 msgctxt "@option:check also @label:listbox"
 msgid "Show date:"
-msgstr "Rādīt datumu"
+msgstr "Rādīt datumu:"
 
 #: configAppearance.qml:66
-#, fuzzy, kde-format
-#| msgid "Always below time"
+#, kde-format
 msgctxt "@option:check completes Show date …"
 msgid "Below time"
-msgstr "Vienmēr zem laika"
+msgstr "Zem laika"
 
 #: configAppearance.qml:75
-#, fuzzy, kde-format
-#| msgid "Adaptive location"
+#, kde-format
 msgctxt "@item:inlistbox for Show date"
 msgid "Adaptive location"
 msgstr "Adaptīvs novietojums"
 
 #: configAppearance.qml:76
-#, fuzzy, kde-format
-#| msgid "Always beside time"
+#, kde-format
 msgctxt "@item:inlistbox for Show date"
 msgid "Always beside time"
 msgstr "Vienmēr blakus laikam"
 
 #: configAppearance.qml:77
-#, fuzzy, kde-format
-#| msgid "Always below time"
+#, kde-format
 msgctxt "@item:inlistbox for Show date"
 msgid "Always below time"
 msgstr "Vienmēr zem laika"
@@ -124,73 +120,61 @@ msgid "Show seconds:"
 msgstr "Rādīt sekundes:"
 
 #: configAppearance.qml:89
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Never"
+#, kde-format
 msgctxt "@item:inlistbox Show Seconds"
 msgid "Never"
 msgstr "Nekad"
 
 #: configAppearance.qml:90
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Only in the tooltip"
+#, kde-format
 msgctxt "@item:inlistbox Show Seconds"
 msgid "Only in the tooltip"
-msgstr "Tikai paskaidrē"
+msgstr "Tikai rīkpadomā"
 
 #: configAppearance.qml:91
-#, fuzzy, kde-format
-#| msgid "Always"
+#, kde-format
 msgctxt "@item:inlistbox Show Seconds"
 msgid "Always"
 msgstr "Vienmēr"
 
 #: configAppearance.qml:98
-#, fuzzy, kde-format
-#| msgid "Show time zone:"
+#, kde-format
 msgctxt "@title:group prefix for group of radio buttons, e.g. Always"
 msgid "Show time zone:"
 msgstr "Rādīt laika joslu:"
 
 #: configAppearance.qml:102
-#, fuzzy, kde-format
-#| msgid "Only when different from local time zone"
+#, kde-format
 msgctxt "@option:radio Show time zone"
 msgid "Only when different from local time zone"
 msgstr "Tikai, ja atšķiras no vietējās laika joslas"
 
 #: configAppearance.qml:110
-#, fuzzy, kde-format
-#| msgid "Always"
+#, kde-format
 msgctxt "@option:radio Show time zone"
 msgid "Always"
 msgstr "Vienmēr"
 
 #: configAppearance.qml:117
-#, fuzzy, kde-format
-#| msgid "Display time zone as:"
+#, kde-format
 msgctxt "@label:listbox e.g. City"
 msgid "Display time zone as:"
 msgstr "Rādīt laika joslu kā:"
 
 #: configAppearance.qml:123
-#, fuzzy, kde-format
-#| msgid "Code"
+#, kde-format
 msgctxt "@item:inlistbox Display time zone as"
 msgid "Code"
 msgstr "Kodu"
 
 #: configAppearance.qml:124
-#, fuzzy, kde-format
-#| msgid "City"
+#, kde-format
 msgctxt "@item:inlistbox Display time zone as"
 msgid "City"
 msgstr "Pilsētu"
 
 #: configAppearance.qml:125
-#, fuzzy, kde-format
-#| msgid "Offset from UTC time"
+#, kde-format
 msgctxt "@item:inlistbox Display time zone as"
 msgid "Offset from UTC time"
 msgstr "Atšķirību no UTC laika"
@@ -264,10 +248,7 @@ msgid "Custom"
 msgstr "Pielāgots"
 
 #: configAppearance.qml:236
-#, fuzzy, kde-format
-#| msgid ""
-#| "<a href=\"https://doc.qt.io/qt-6/qml-qtqml-qt.html#formatDateTime-method"
-#| "\">Time Format Documentation</a>"
+#, kde-format
 msgctxt "@info:usagetip"
 msgid ""
 "<a href=\"https://doc.qt.io/qt-6/qml-qtqml-qt.html#formatDateTime-method"
@@ -312,7 +293,7 @@ msgstr "Izvēlēties stilu…"
 msgctxt "@info"
 msgid "Note: size may be reduced if the panel is not thick enough."
 msgstr ""
-"Ievērībai: izmēru sistēma var nesamazināt, ja panelis nav pietiekami biezs."
+"Ievērībai: ja panelis nav pietiekami biezs, izmērs var tikt samazināts."
 
 #: configAppearance.qml:282
 #, kde-format
@@ -383,7 +364,7 @@ msgctxt ""
 "local time zone's city, and will be hidden in the time zone display in the "
 "plasmoid's popup"
 msgid "Hidden while this is the local time zone's city"
-msgstr "Paslēpta, kamēr šī pilsēta atrodas vietējā laika joslā"
+msgstr "Paslēpta, kamēr šī ir vietējās laika joslas pilsēta"
 
 #: configTimeZones.qml:185
 #, kde-format
@@ -411,8 +392,8 @@ msgid ""
 "Add more time zones to display all of them in the applet's pop-up, or use "
 "one of them for the clock itself"
 msgstr ""
-"Pievienojiet papildu laika joslas, ko rādīt pulksteņa paskaidrē un uz kurām "
-"ātri pārslēgt pulksteni, kad vajadzīgs"
+"Pievienojiet vairāk laika joslu, lai tās visas rādītu sīklietotnes "
+"uznirstošajā logā, vai izmantojiet kādu no tām pašam pulkstenim"
 
 #: configTimeZones.qml:235
 #, kde-format
@@ -422,12 +403,12 @@ msgid ""
 "you're traveling. It will not be shown twice while at home."
 msgstr ""
 "Padoms: ja ceļojot vēlaties redzēt laiku mājās, pievienojiet sarakstam savu "
-"mājas laika joslu. Esot mājās, sistēma šo laiku divreiz nerādās."
+"mājas laika joslu. Esot mājās, sistēma šo laiku divreiz nerādīs."
 
 #: configTimeZones.qml:245
 #, kde-format
 msgid "Switch displayed time zone by scrolling over clock applet"
-msgstr "Pārslēgt laika joslas ritinot peles ritenīti virs pulksteņa"
+msgstr "Pārslēgt rādīto laika joslu, ritinot virs pulksteņa sīklietotnes"
 
 #: configTimeZones.qml:254
 #, kde-format
@@ -447,13 +428,13 @@ msgstr "Izvēlieties laika joslu"
 #, kde-format
 msgctxt "@info time in another time zone, where it is already the next day"
 msgid "%1 tomorrow"
-msgstr ""
+msgstr "%1 rīt"
 
 #: main.qml:70
 #, kde-format
 msgctxt "@info time in another time zone, where it is still the previous day"
 msgid "%1 yesterday"
-msgstr ""
+msgstr "%1 vakar"
 
 #: main.qml:91
 #, kde-format
@@ -488,7 +469,7 @@ msgstr " • %1:%2 agrāk"
 #: main.qml:203
 #, kde-format
 msgid "Copy to Clipboard"
-msgstr "Kopēt uz starpliktuvi"
+msgstr "Kopēt starpliktuvē"
 
 #: NoTimezoneWarning.qml:37
 #, kde-format
@@ -497,7 +478,7 @@ msgid ""
 "Time zone is not set; click here to open Date & Time settings and set one"
 msgstr ""
 "Nav norādīta laika josla. Spiediet te, lai atvērtu datuma un laika "
-"iestatījumus un to norādītu."
+"iestatījumus un to norādītu"
 
 #: plugin/clipboardmenu.cpp:107
 #, kde-format
@@ -514,7 +495,7 @@ msgstr "%1 (UNIX laiks)"
 #, kde-format
 msgctxt "for astronomers (days and decimals since ~7000 years ago)"
 msgid "%1 (Julian Date)"
-msgstr "%1 (datums pēc Jūlija kalendāra)"
+msgstr "%1 (Jūlija datums)"
 
 #: plugin/timezonemodel.cpp:151
 #, kde-format

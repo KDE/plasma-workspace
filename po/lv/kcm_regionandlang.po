@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 01:01+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgid "Inherit Language"
@@ -471,7 +471,7 @@ msgid ""
 "some applications. If you would like to use your system in English, remove "
 "all other languages."
 msgstr ""
-"Jebkādas citas valodas novietošana zem angļu valodas dažās programmās var "
+"Jebkādas citas valodas novietošana zem angļu valodas dažās lietotnēs var "
 "radīt nevēlamus rezultātus. Ja vēlaties sistēmu izmantot angļu valodā, "
 "noņemiet visas pārējās valodas."
 
@@ -484,7 +484,7 @@ msgstr "%1 valoda nav atbalstīta"
 #: ui/AdvancedLanguageSelectPage.qml:60
 #, kde-format
 msgid "Add languages in the order you want to see them in your applications."
-msgstr "Pievienojiet valodas tādā secībā, kādā vēlaties tās redzēt programmās."
+msgstr "Pievienojiet valodas tādā secībā, kādā vēlaties tās redzēt lietotnēs."
 
 #: ui/AdvancedLanguageSelectPage.qml:119
 #, kde-format
@@ -548,7 +548,7 @@ msgstr "Pievienot vairāk…"
 #, kde-format
 msgctxt "@info"
 msgid "Changes will take effect the next time you log in."
-msgstr "Izmaiņas stāsies spēkā pēc nākamās ierakstīšanās."
+msgstr "Izmaiņas stāsies spēkā pēc nākamās pierakstīšanās."
 
 #: ui/main.qml:40
 #, kde-format
@@ -645,7 +645,7 @@ msgstr "Tālruņa numurs"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "This system does not include settings for “%1”"
-msgstr "Šī sistēma nesatur iestatījumus priekš „%1“"
+msgstr "Šajā sistēmā nav „%1“ iestatījumu"
 
 #: ui/main.qml:432
 #, kde-format

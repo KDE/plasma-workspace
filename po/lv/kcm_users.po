@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-workspace package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 11:44+0000\n"
-"PO-Revision-Date: 2026-08-14 23:10+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #: src/fingerprintmodel.cpp:144 src/fingerprintmodel.cpp:228
 #, kde-format
@@ -104,7 +105,7 @@ msgid ""
 "Now that you have changed your login password, consider changing the "
 "password on your default KWallet to match it."
 msgstr ""
-"Pēc ierakstīšanās paroles maiņas apsveriet uz atbilstošu paroli mainīt arī "
+"Pēc pierakstīšanās paroles maiņas apsveriet uz atbilstošu paroli mainīt arī "
 "noklusējuma „KWallet“ paroli."
 
 #: src/ui/ChangeWalletPassword.qml:35
@@ -123,8 +124,8 @@ msgid ""
 msgstr ""
 "„KWallet“ ir paroļu pārvaldnieks, kas glabā paroles bezvadu tīkliem un "
 "citiem šifrētiem resursiem. Tas ir bloķēts ar savu paroli, kas var "
-"atšķirties no ierakstīšanās paroles. Ja abas paroles sakrīt, šis maks var "
-"automātiski atslēgties ierakstīšanās brīdī, tāpēc nevajadzēs atsevišķi "
+"atšķirties no pierakstīšanās paroles. Ja abas paroles sakrīt, šis maks var "
+"automātiski atslēgties pierakstīšanās brīdī, tāpēc nevajadzēs atsevišķi "
 "ievadīt „KWallet“ paroli."
 
 #: src/ui/ChangeWalletPassword.qml:60
@@ -394,9 +395,9 @@ msgid ""
 "fingerprint is not yet supported."
 msgstr ""
 "Pirkstu nospiedumi var tikt izmantot paroļu vietā, lai atslēgtu ekrānu un "
-"programmām sniegtu administratora atļaujas, kad tās to lūdz.<nl/><nl/"
-">Pagaidām vēl nav atbalstīta ierakstīšanās sistēmā, izmantojot pirkstu "
-"nospiedumu."
+"lietotnēm un komandrindas programmām sniegtu administratora atļaujas, kad "
+"tās to lūdz.<nl/><nl/>Pagaidām vēl nav atbalstīta pierakstīšanās sistēmā, "
+"izmantojot pirkstu nospiedumu."
 
 #: src/ui/FingerprintList.qml:47
 #, kde-format
@@ -603,13 +604,13 @@ msgstr "Lietotāja profila attēla vietturis"
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User Without Deleting Files?"
-msgstr "Vai dzēst ierakstījušos lietotāju, nedzēšot šī lietotāja datnes?"
+msgstr "Vai dzēst pierakstījušos lietotāju, nedzēšot šī lietotāja datnes?"
 
 #: src/ui/UserDetailsPage.qml:114
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User?"
-msgstr "Vai dzēst ierakstījušos lietotāju?"
+msgstr "Vai dzēst pierakstījušos lietotāju?"
 
 #: src/ui/UserDetailsPage.qml:116
 #, kde-kuit-format
@@ -619,9 +620,9 @@ msgid ""
 "account instead?<nl/><nl/>This will make %1 unable to log in again, and they "
 "may experience strange behaviors until they log out."
 msgstr ""
-"%1 šobrīd ir ierakstījies(-usies), tāpēc šī lietotāja datnes dzēst nevarat. "
+"%1 šobrīd ir pierakstījies(-usies), tāpēc šī lietotāja datnes dzēst nevarat. "
 "Vai tā vietā dzēst tikai šī lietotāja kontu?<nl/><nl/>Šāda rīcība lietotājam "
-"%1 pēc izrakstīšanās no sistēmas vairs neļaus tajā ierakstīties, kā arī "
+"%1 pēc izrakstīšanās no sistēmas vairs neļaus tajā pierakstīties, kā arī "
 "lietotājs līdz izrakstīšanās brīdim var saskarties ar dažādām problēmām."
 
 #: src/ui/UserDetailsPage.qml:117
@@ -631,8 +632,8 @@ msgid ""
 "%1 is currently logged in. Deleting the account will make them unable to log "
 "in again, and they may experience strange behaviors until they log out."
 msgstr ""
-"%1 šobrīd ir ierakstījies(-usies). Konta dzēšana liegs lietotājam atkal "
-"ierakstīties, kā arī līdz izrakstīšanās brīdim lietotājs var saskarties ar "
+"%1 šobrīd ir pierakstījies(-usies). Konta dzēšana liegs lietotājam atkal "
+"pierakstīties, kā arī līdz izrakstīšanās brīdim lietotājs var saskarties ar "
 "dažādām problēmām."
 
 #: src/ui/UserDetailsPage.qml:124
@@ -653,8 +654,8 @@ msgid ""
 "Cannot change your own username while logged in; log out and then log in as "
 "another user to change this account’s username."
 msgstr ""
-"Nav iespējams mainīt savu lietotājvārdu, kamēr esat ar to ierakstījies. Lai "
-"to mainītu, izrakstieties un ierakstieties kā cits lietotājs."
+"Nav iespējams mainīt savu lietotājvārdu, kamēr esat ar to pierakstījies. Lai "
+"to mainītu, izrakstieties un pierakstieties kā cits lietotājs."
 
 #: src/ui/UserDetailsPage.qml:194
 #, kde-format
@@ -663,7 +664,7 @@ msgid ""
 "Cannot change the username of a logged-in user; wait until this user logs "
 "out first."
 msgstr ""
-"Nevar mainīt tāda lietotāja lietotājvārdu, kas ir ierakstījies. Uzgaidiet, "
+"Nevar mainīt tāda lietotāja lietotājvārdu, kas ir pierakstījies. Uzgaidiet, "
 "līdz lietotājs izrakstās."
 
 #: src/ui/UserDetailsPage.qml:209
@@ -710,7 +711,7 @@ msgid ""
 "this user account."
 msgstr ""
 "Nav iespējams sevi izdzēst! Lai dzēstu šo lietotāja kontu, izrakstieties, "
-"tad ierakstieties kā cits lietotājs."
+"tad pierakstieties kā cits lietotājs."
 
 #: src/user.cpp:141
 #, kde-format

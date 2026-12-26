@@ -13,16 +13,16 @@ msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-19 01:02+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: configdialog.cpp:86
 #, kde-format
@@ -60,7 +60,7 @@ msgid ""
 msgstr ""
 "<emphasis>Atlase</emphasis> nozīmē darbību, kad teksts ekrānā vai tā zona "
 "tiek atlasīta ar peli vai tastatūru. Pēc tam šo tekstu iespējams ielīmēt, "
-"izmantojot peles vidējo pogu.<nl/><nl/>Ja atlasi īpaši kopējat, izmantojot "
+"izmantojot peles vidējo pogu.<nl/><nl/>Ja atlasi tieši kopējat, izmantojot "
 "<interface>Kopēšanu</interface> vai <interface>Izgriešanu</interface>, "
 "sistēma to saglabā <emphasis>starpliktuvē</emphasis>. No starpliktuves šo "
 "informāciju varat ielīmēt, izmantojot <interface>Ielīmēšanu</interface>. <nl/"
@@ -87,14 +87,14 @@ msgstr "Iekļaut vēsturē:"
 msgid ""
 "Text copied explicitly is always saved unless it is marked as a password."
 msgstr ""
-"Teksts, kas ir nokopēts ar speciālu darbību, tiek vienmēr saglabāts, "
-"izņemot, ja tas ir atzīmēts kā parole."
+"Tieši nokopēts teksts tiek vienmēr saglabāts, izņemot, ja tas ir atzīmēts kā "
+"parole."
 
 #: configdialog.cpp:136
 #, kde-format
 msgctxt "@option:check Part of the setting 'Include in history:'"
 msgid "Image data copied explicitly"
-msgstr "Speciāli nokopēti attēlu dati"
+msgstr "Tieši nokopēti attēlu dati"
 
 #: configdialog.cpp:140
 #, kde-format
@@ -119,12 +119,11 @@ msgid ""
 msgstr ""
 "Starpliktuve vienmēr ļaus kopēt attēlu datnes kā datņu nosaukumus un parādīs "
 "to sīktēlus.  Šis iestatījums attiecas uz gadījumiem, kuros attēli tiek "
-"glabāti tiešā veidā kā dati.  Dažas lietojumprogrammas atbalsta abus "
-"gadījumus, bet citas attēlus pieņem tikai kā datus.<nl/><nl/>Tāpat arī "
-"ievērojiet, ka „Spectacle“ ekrānattēlu uzņemšanas rīks ignorēs šo "
-"iestatījumu, ja tas tiks konfigurēts, lai ekrānattēlus saglabātu "
-"starpliktuvē. To ignorē arī visas lietojumprogrammas, kas nosūta tekstu kopā "
-"ar attēliem."
+"glabāti tiešā veidā kā dati.  Dažas lietotnes atbalsta abus gadījumus, bet "
+"citas attēlus pieņem tikai kā datus.<nl/><nl/>Tāpat arī ievērojiet, ka "
+"„Spectacle“ ekrānattēlu uzņemšanas rīks ignorēs šo iestatījumu, ja tas tiks "
+"konfigurēts, lai ekrānattēlus saglabātu starpliktuvē. To ignorē arī visas "
+"lietotnes, kas nosūta tekstu kopā ar attēliem."
 
 #: configdialog.cpp:173
 #, kde-kuit-format
@@ -135,9 +134,8 @@ msgid ""
 "or enable at least one action to make settings on this page have any effect."
 msgstr ""
 "Lai iestatījumiem šajā lapā būtu kāds efekts, <interface>Darbību "
-"konfigurācija</interface> lapā ieslēdziet <interface>Piedāvāt "
-"lietojumprogrammas kopētām saitēm un datnēm</interface> vai ieslēdziet "
-"vismaz vienu darbību."
+"konfigurācija</interface> lapā ieslēdziet <interface>Piedāvāt lietotnes "
+"kopētām saitēm un datnēm</interface> vai ieslēdziet vismaz vienu darbību."
 
 #: configdialog.cpp:194
 #, kde-format
@@ -265,7 +263,7 @@ msgstr "Saīsnes"
 #: configdialog.cpp:538
 #, kde-format
 msgid "Shortcuts Configuration"
-msgstr "Saīsņu konfigurācija"
+msgstr "Saīšņu konfigurācija"
 
 #: declarative/qml/BarcodePage.qml:43
 #, kde-format
@@ -587,9 +585,8 @@ msgid ""
 "contents. <b>&#37;0</b> through <b>&#37;9</b> will be replaced by the "
 "corresponding captured texts from the match pattern."
 msgstr ""
-"<b>&#37;s</b> zīmi komandā aizvietos viss starpliktuves saturs. No "
-"<b>&#37;0</b> līdz <b>&#37;9</b> aizvietos attiecīgais teksts no atbilstības "
-"šablona."
+"<b>&#37;s</b> zīmi komandā aizstās viss starpliktuves saturs. No <b>&#37;0</"
+"b> līdz <b>&#37;9</b> aizstās attiecīgais teksts no atbilstības šablona."
 
 #: editcommanddialog.cpp:83
 #, kde-format
@@ -619,7 +616,7 @@ msgstr "Kas notiek ar izpildītās komandas standarta izvadi."
 #: editcommanddialog.cpp:117
 #, kde-format
 msgid "Reset the icon to the default for the command"
-msgstr "Atiestatīt ikonu uz komandas noklusēto"
+msgstr "Atiestatīt ikonu uz komandas noklusējuma ikonu"
 
 #: editcommanddialog.cpp:123
 #, kde-format
@@ -754,7 +751,7 @@ msgid ""
 "in."
 msgstr ""
 "Saglabāt starpliktuves vēsturi, lai tā ir pieejama arī pēc nākamās "
-"ierakstīšanās."
+"pierakstīšanās."
 
 #. i18n: ectx: label, entry (PreventEmptyClipboard), group (General)
 #: klipper.kcfg:18
@@ -769,7 +766,7 @@ msgid ""
 "Do not allow the clipboard to be cleared, for example when an application "
 "exits."
 msgstr ""
-"Neļaut starpliktuvei tikt iztīrītai, piemēram, kādai programmai aizveroties."
+"Neļaut starpliktuvei tikt iztīrītai, piemēram, kādai lietotnei aizveroties."
 
 #. i18n: ectx: label, entry (SyncClipboards), group (General)
 #: klipper.kcfg:23
@@ -802,7 +799,7 @@ msgid ""
 "Content selected with the pointer but not explicitly copied to the clipboard "
 "is automatically stored in the clipboard history."
 msgstr ""
-"Ar rādītāju atlasītais saturs, kas nav īpaši nokopēts uz starpliktuvi, tiek "
+"Ar rādītāju atlasītais saturs, kas nav tieši nokopēts uz starpliktuvi, tiek "
 "automātiski saglabāts starpliktuves vēsturē."
 
 #. i18n: ectx: label, entry (SaveImages), group (General)
@@ -924,8 +921,8 @@ msgid ""
 "actions, if any."
 msgstr ""
 "Saitēm, kas sākas ar <i>http://</i> vai <i>https://</i>, un datnēm līdz ar "
-"atbilstošajām darbībām (ja tādas ir) tiks piedāvātas lietojumprogrammas, kas "
-"tās var atvērt."
+"atbilstošajām darbībām (ja tādas ir) tiks piedāvātas lietotnes, kas tās var "
+"atvērt."
 
 #: klipperpopup.cpp:36
 #, kde-format
@@ -1134,14 +1131,11 @@ msgstr "&Atcelt"
 #~ msgstr "Nepalaist"
 
 #, fuzzy
-#~| msgctxt "@item:inmenu Quit Klipper"
-#~| msgid "&Quit"
 #~ msgctxt "@action:inmenu Quit Klipper"
 #~ msgid "&Quit"
 #~ msgstr "&Iziet"
 
 #, fuzzy
-#~| msgid "Klipper - Clipboard Tool"
 #~ msgctxt "%1 is application display name"
 #~ msgid "%1 - Clipboard Tool"
 #~ msgstr "Klipper - starpliktuves rīks"
@@ -1150,7 +1144,6 @@ msgstr "&Atcelt"
 #~ msgstr "Klipper"
 
 #, fuzzy
-#~| msgid "KDE cut & paste history utility"
 #~ msgid "Plasma cut & paste history utility"
 #~ msgstr "KDE izgriešanas un ielīmēšanas vēstures utilīta"
 
@@ -1209,12 +1202,6 @@ msgstr "&Atcelt"
 #~ msgstr "Regulārā izteiksme"
 
 #, fuzzy
-#~| msgid ""
-#~| "Click on a highlighted item's column to change it. \"%s\" in a command "
-#~| "will be replaced with the clipboard contents.<br>For more information "
-#~| "about regular expressions, you could have a look at the <a href=\"http://"
-#~| "en.wikipedia.org/wiki/Regular_expression\">Wikipedia entry about this "
-#~| "topic</a>."
 #~ msgid ""
 #~ "Click on a highlighted item's column to change it. \"%s\" in a command "
 #~ "will be replaced with the clipboard contents.<br>For more information "
@@ -1302,11 +1289,6 @@ msgstr "&Atcelt"
 #~ "opcija to nepieļauj."
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>When an area of the screen is selected with mouse or keyboard, this "
-#~| "is called \"the selection\".<br/>If this option is set, the selection is "
-#~| "not entered into the clipboard history, though it is still available for "
-#~| "pasting using the middle mouse button.</qt>"
 #~ msgid ""
 #~ "When an area of the screen is selected with mouse or keyboard, this is "
 #~ "called \"the selection\".<br/>If this option is set, the selection is not "
@@ -1322,15 +1304,6 @@ msgstr "&Atcelt"
 #~ msgstr "Sinhronizēt starpliktuvi un iezīmējumu"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>When an area of the screen is selected with mouse or keyboard, this "
-#~| "is called \"the selection\".<br/>If this option is selected, the "
-#~| "selection and the clipboard is kept the same, so that anything in the "
-#~| "selection is immediately available for pasting elsewhere using any "
-#~| "method, including the traditional middle mouse button. Otherwise, the "
-#~| "selection is recorded in the clipboard history, but the selection can "
-#~| "only be pasted using the middle mouse button. Also see the 'Ignore "
-#~| "Selection' option.</qt>"
 #~ msgid ""
 #~ "When an area of the screen is selected with mouse or keyboard, this is "
 #~ "called \"the selection\".<br/>If this option is selected, the selection "
@@ -1352,11 +1325,6 @@ msgstr "&Atcelt"
 #~ msgstr "Tikai iezīmētais teksts"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>When an area of the screen is selected with mouse or keyboard, this "
-#~| "is called \"the selection\".<br/>If this option is selected, only text "
-#~| "selections are stored in the history, while images and other selections "
-#~| "are not.</qt>"
 #~ msgid ""
 #~ "When an area of the screen is selected with mouse or keyboard, this is "
 #~ "called \"the selection\".<br/>If this option is selected, only text "
@@ -1397,9 +1365,6 @@ msgstr "&Atcelt"
 #~ msgstr "<tukša starpliktuve>"
 
 #, fuzzy
-#~| msgid ""
-#~| "You can enable URL actions later by right-clicking on the Klipper icon "
-#~| "and selecting 'Enable Actions'"
 #~ msgid ""
 #~ "You can enable URL actions later by left-clicking on the Klipper icon and "
 #~ "selecting 'Enable Clipboard Actions'"

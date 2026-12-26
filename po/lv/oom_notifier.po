@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-04-18 00:47+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 24.08.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: module.cpp:68
 #, kde-format
@@ -34,7 +34,7 @@ msgid ""
 "tabs."
 msgstr ""
 "„<command>%1</command>“ izbeidza „Linux“ kodols, jo sistēmai sāka trūkt "
-"atmiņas. Ieteicams aizvērt neizmantotās programmas vai pārlūkprogrammas "
+"atmiņas. Ieteicams aizvērt neizmantotās lietotnes vai pārlūkprogrammas "
 "cilnes."
 
 #: module.cpp:77
@@ -46,11 +46,11 @@ msgid ""
 "applications or browser tabs."
 msgstr ""
 "Fona pakalpojumu „<command>%1</command>“ izbeidza „Linux“ kodols, jo "
-"sistēmai sāka trūkt atmiņas. Ieteicams aizvērt neizmantotās programmas vai "
+"sistēmai sāka trūkt atmiņas. Ieteicams aizvērt neizmantotās lietotnes vai "
 "pārlūkprogrammas cilnes."
 
 #: module.cpp:85
 #, kde-format
 msgctxt "@action"
 msgid "Restart Application"
-msgstr "Pārstartēt programmu"
+msgstr "Pārstartēt lietotni"

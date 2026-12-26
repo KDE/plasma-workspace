@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_notifications\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 14:43+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #: components/ActionContainer.qml:96
 #, kde-format
@@ -184,7 +184,7 @@ msgstr "%1/sek."
 #, kde-format
 msgctxt "Hides/expands item details"
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: components/JobItem.qml:78
 #, kde-format
@@ -364,7 +364,7 @@ msgstr "Ekrāni ir spoguļoti"
 #, kde-format
 msgctxt "Do not disturb because fullscreen app is focused"
 msgid "Fullscreen app is focused"
-msgstr "Ir fokusēta pilnekrāna programma"
+msgstr "Ir fokusēta pilnekrāna lietotne"
 
 #: FullRepresentation.qml:510 FullRepresentation.qml:516
 #, kde-format
@@ -503,7 +503,6 @@ msgstr "&Konfigurēt notikumu paziņojumus un darbības…"
 #~ msgstr "Rādīt informāciju"
 
 #, fuzzy
-#~| msgid "Notifications"
 #~ msgid "No unread notifications."
 #~ msgstr "Paziņojumi"
 
@@ -511,32 +510,26 @@ msgstr "&Konfigurēt notikumu paziņojumus un darbības…"
 #~ msgstr "Informācija"
 
 #, fuzzy
-#~| msgid "Application notifications"
 #~ msgid "Show application and system notifications"
 #~ msgstr "Programmu paziņojumi"
 
 #, fuzzy
-#~| msgid "No active jobs or notifications"
 #~ msgid "Show a history of notifications"
 #~ msgstr "Nav aktīvu darbu vai paziņojumu"
 
 #, fuzzy
-#~| msgid "File transfers and other jobs"
 #~ msgid "Track file transfers and other jobs"
 #~ msgstr "Failu pārsūtīšanas un citi darbi"
 
 #, fuzzy
-#~| msgid "No notifications and no jobs"
 #~ msgid "No notifications or jobs"
 #~ msgstr "Nav ne paziņojumu, ne darbu"
 
 #, fuzzy
-#~| msgid "Application notifications"
 #~ msgid "&Application notifications:"
 #~ msgstr "Programmu paziņojumi"
 
 #, fuzzy
-#~| msgid "File transfers and other jobs"
 #~ msgid "&File transfers and jobs:"
 #~ msgstr "Failu pārsūtīšanas un citi darbi"
 
@@ -544,8 +537,6 @@ msgstr "&Konfigurēt notikumu paziņojumus un darbības…"
 #~ msgstr "Izvēlieties, kādu informāciju rādīt"
 
 #, fuzzy
-#~| msgctxt "Show all  notifications"
-#~| msgid "All"
 #~ msgid "All"
 #~ msgstr "Visi"
 

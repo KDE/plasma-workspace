@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-workspace package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 22:15+0000\n"
-"PO-Revision-Date: 2026-11-17 13:31+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #: qml/BackgroundAppItem.qml:84
 #, kde-format
@@ -27,7 +28,7 @@ msgstr "Iziet no „%1“"
 #: qml/config.qml:13
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: qml/ConfigGeneral.qml:50
 #, kde-format
@@ -54,36 +55,31 @@ msgid "Never show (disabled)"
 msgstr "Nekad nerādīt (izslēgts)"
 
 #: qml/ConfigGeneral.qml:139
-#, fuzzy, kde-format
-#| msgid "Application Status"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "Application Status"
-msgstr "Programmas statuss"
+msgstr "Lietotņu statuss"
 
 #: qml/ConfigGeneral.qml:141
-#, fuzzy, kde-format
-#| msgid "Communications"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "Communications"
 msgstr "Komunikācijas"
 
 #: qml/ConfigGeneral.qml:143
-#, fuzzy, kde-format
-#| msgid "System Services"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "System Services"
-msgstr "Sistēmas servisi"
+msgstr "Sistēmas pakalpojumi"
 
 #: qml/ConfigGeneral.qml:145
-#, fuzzy, kde-format
-#| msgid "Hardware Control"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "Hardware Control"
 msgstr "Aparatūras kontrole"
 
 #: qml/ConfigGeneral.qml:148
-#, fuzzy, kde-format
-#| msgid "Miscellaneous"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "Miscellaneous"
 msgstr "Dažādi"
@@ -98,12 +94,11 @@ msgid ""
 "><nl/>Use this setting at your own risk, and do not report issues to KDE or "
 "the app’s author."
 msgstr ""
-"Pirms izslēdzat ikonu sistēmas ikonu joslā no šejienes apskatiet, vai "
-"<application>%1</application> programma nepiedāvā to izslēgt savos "
-"iestatījumos. Dažu programmu sistēmas ikonu joslas ikonas nav paredzētas, "
-"lai tās izslēgtu, tāpēc to izslēgšana var izraisīt nevēlamu programmas "
-"darbību<nl/><nl/>Izmantojiet šos iestatījumus uz sava riska un, ja tā dēļ "
-"rodas problēmas, neziņojiet par tām KDE vai programmas autoriem."
+"Pirms izslēdzat ikonu šeit, pārbaudiet, vai <application>%1</application> "
+"savos iestatījumos nepiedāvā izslēgt savu ikonu sistēmas ikonu joslā. Dažu "
+"lietotņu ikonas nav paredzēts izslēgt, tāpēc šī iestatījuma izmantošana var "
+"izraisīt neparedzētu lietotnes uzvedību.<nl/><nl/>Izmantojiet šo iestatījumu "
+"uz savu risku un neziņojiet par problēmām KDE vai lietotnes autoram."
 
 #: qml/ConfigGeneral.qml:188
 #, kde-format
@@ -122,11 +117,11 @@ msgid ""
 "configuring the clipboard to not save history, or to only remember one item "
 "at a time."
 msgstr ""
-"Starpliktuves izslēgšana nav ieteicama, jo rezultātā, aizverot programmu, "
-"tajā nokopētie dati būs zuduši.<nl/><nl/>To dariet tikai tad, ja manuāli "
-"pievienojāt atsevišķu starpliktuves logdaļu vai kaut ko citu vai arī "
-"izmantojat trešās puses starpliktuves pārvaldnieku. Tā vietā arī apsveriet "
-"izslēgt starpliktuves vēstures funkciju vai likt tai atcerēties vienlaicīgi "
+"Starpliktuves izslēgšana nav ieteicama, jo tad nokopētie dati zudīs, tiklīdz "
+"tiks aizvērta lietotne, no kuras tie nokopēti.<nl/><nl/>To dariet tikai tad, "
+"ja kaut kur citur manuāli pievienojāt atsevišķu starpliktuves logrīku vai "
+"izmantojat trešās puses starpliktuves pārvaldnieku. Tā vietā varat arī "
+"apsvērt iespēju iestatīt, lai starpliktuve nesaglabā vēsturi vai atceras "
 "tikai vienu vienumu."
 
 #: qml/ConfigGeneral.qml:209
@@ -138,10 +133,10 @@ msgid ""
 "added a standalone Notifications widget somewhere else, or are intentionally "
 "using a 3rd-party notification manager to handle notifications."
 msgstr ""
-"Paziņojumu logdaļas izslēgšana nav ieteicama, jo tādā adījumā vairs "
-"neredzēsiet programmu sūtītos paziņojumus.<nl/><nl/>To dariet tikai tad, ja "
-"kaut kur citur manuāli pievienojāt atsevišķu paziņojumu logdaļu vai arī "
-"paziņojumu pārvaldīšanai izmantojot trešās puses paziņojumu pārvaldnieku."
+"Paziņojumu logrīka izslēgšana nav ieteicama, jo tādā gadījumā vairs "
+"neredzēsiet lietotņu sūtītos paziņojumus.<nl/><nl/>To dariet tikai tad, ja "
+"kaut kur citur manuāli pievienojāt atsevišķu paziņojumu logrīku vai apzināti "
+"izmantojat trešās puses paziņojumu pārvaldnieku."
 
 #: qml/ConfigGeneral.qml:224
 #, kde-format
@@ -191,7 +186,7 @@ msgstr "Mazas"
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Normal"
-msgstr "Normālas"
+msgstr "Parastas"
 
 #: qml/ConfigGeneral.qml:290
 #, kde-format
@@ -208,29 +203,25 @@ msgid "Direction:"
 msgstr "Virziens:"
 
 #: qml/ConfigGeneral.qml:325
-#, fuzzy, kde-format
-#| msgid "Bottom-to-top"
+#, kde-format
 msgctxt "@option:inlistbox tray orientation"
 msgid "Bottom-to-top"
-msgstr "Augšup"
+msgstr "No apakšas uz augšu"
 
 #: qml/ConfigGeneral.qml:326
-#, fuzzy, kde-format
-#| msgid "Top-to-bottom"
+#, kde-format
 msgctxt "@option:inlistbox tray orientation"
 msgid "Top-to-bottom"
-msgstr "Lejup"
+msgstr "No augšas uz leju"
 
 #: qml/ConfigGeneral.qml:331 qml/ConfigGeneral.qml:338
-#, fuzzy, kde-format
-#| msgid "Left-to-right"
+#, kde-format
 msgctxt "@option:inlistbox tray orientation"
 msgid "Left-to-right"
 msgstr "No kreisās uz labo"
 
 #: qml/ConfigGeneral.qml:332 qml/ConfigGeneral.qml:337
-#, fuzzy, kde-format
-#| msgid "Right-to-left"
+#, kde-format
 msgctxt "@option:inlistbox tray orientation"
 msgid "Right-to-left"
 msgstr "No labās uz kreiso"
@@ -248,24 +239,22 @@ msgid "Entries"
 msgstr "Ieraksti"
 
 #: qml/ConfigGeneral.qml:378
-#, fuzzy, kde-format
-#| msgctxt "@option:check, This is referring to system tray entries"
-#| msgid "Always show all"
+#, kde-format
 msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
-msgstr "Rādīt vienmēr visas"
+msgstr "Vienmēr rādīt visus"
 
 #: qml/ConfigGeneral.qml:390
 #, kde-format
 msgctxt "@action:button"
 msgid "Search"
-msgstr ""
+msgstr "Meklēt"
 
 #: qml/ConfigGeneral.qml:402
 #, kde-format
 msgctxt "@title:menu Submenu for choosing how System Tray icons are ordered"
 msgid "Icon order"
-msgstr ""
+msgstr "Ikonu secība"
 
 #: qml/ConfigGeneral.qml:418
 #, kde-format
@@ -273,25 +262,25 @@ msgctxt ""
 "@item:inlistbox Icons are grouped by category and sorted alphabetically "
 "within each category"
 msgid "Alphabetical by category"
-msgstr ""
+msgstr "Alfabētiski pa kategorijām"
 
 #: qml/ConfigGeneral.qml:426
 #, kde-format
 msgctxt "@item:inlistbox Icons are freely reordered by the user"
 msgid "Custom order"
-msgstr ""
+msgstr "Pielāgota secība"
 
 #: qml/ConfigGeneral.qml:433
 #, kde-format
 msgctxt "@action:button Clear the user-defined order of System Tray icons"
 msgid "Clear custom order"
-msgstr ""
+msgstr "Notīrīt pielāgoto secību"
 
 #: qml/ConfigGeneral.qml:557
 #, kde-format
 msgctxt "@info:whatsthis %1 is the name of the system tray entry"
 msgid "Reorder %1"
-msgstr ""
+msgstr "Pārkārtot „%1“"
 
 #: qml/ExpandedRepresentation.qml:60
 #, kde-format
@@ -317,12 +306,12 @@ msgstr "Neaizvērt"
 #: qml/ExpanderArrow.qml:25
 #, kde-format
 msgid "Show all the items in the system tray in a popup"
-msgstr "Parādīt visas sistēmas ikonu joslas vienības uzlecošā lokā"
+msgstr "Parādīt visus sistēmas ikonu joslas vienumus uznirstošajā logā"
 
 #: qml/ExpanderArrow.qml:39
 #, kde-format
 msgid "Close popup"
-msgstr "Aizvērt uzlecošo logu"
+msgstr "Aizvērt uznirstošo logu"
 
 #: qml/ExpanderArrow.qml:39
 #, kde-format

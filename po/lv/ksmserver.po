@@ -12,16 +12,16 @@ msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:06+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.08.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -72,7 +72,8 @@ msgstr "Sesija saglabāta"
 #, kde-format
 msgctxt "@info:status"
 msgid "The applications that are open now will be restored on the next login."
-msgstr "Šobrīd atvērtās lietotnes tiks atjaunotas nākamajā pieteikšanās reizē."
+msgstr ""
+"Šobrīd atvērtās lietotnes tiks atjaunotas nākamajā pierakstīšanās reizē."
 
 #: main.cpp:69 main.cpp:77
 #, kde-format
@@ -137,8 +138,8 @@ msgid ""
 "are exhausted. Here are the top three consumers of session resources:\n"
 "%1"
 msgstr ""
-"Atsevišķas programmas neizdodas pārvaldīt, jo sistēmas sesijas vadībai "
-"trūkst resursu. Šie ir trīs lielākie sistēmas resursu patērētāji:\n"
+"Atsevišķas lietotnes neizdodas pārvaldīt, jo sistēmas sesijas vadībai trūkst "
+"resursu. Šie ir trīs lielākie sistēmas resursu patērētāji:\n"
 "%1"
 
 #: server.cpp:1035
@@ -150,8 +151,8 @@ msgid ""
 "the app's developers."
 msgstr ""
 "Neizdodas atjaunot <application>%1</application>, jo tā nedarbojas un ir "
-"iztērējusi sistēmas sesijas atjaunošanas resursus. Ziņojiet par to "
-"programmas izstrādātājiem."
+"iztērējusi sistēmas sesijas atjaunošanas resursus. Ziņojiet par to lietotnes "
+"izstrādātājiem."
 
 #~ msgid "Starts the session in locked mode"
 #~ msgstr "Sesiju palaiž slēgtā režīmā"
@@ -206,7 +207,6 @@ msgstr ""
 #~ msgstr "Atteikties bez apstiprinājuma"
 
 #, fuzzy
-#~| msgid "Halt Without Confirmation"
 #~ msgid "Shut Down Without Confirmation"
 #~ msgstr "Izslēgt bez apstiprinājuma"
 
@@ -214,9 +214,6 @@ msgstr ""
 #~ msgstr "Pārstartēt bez apstiprinājuma"
 
 #, fuzzy
-#~| msgid ""
-#~| "Starts 'wm' in case no other window manager is \n"
-#~| "participating in the session. Default is 'kwin'"
 #~ msgid ""
 #~ "Starts <wm> in case no other window manager is \n"
 #~ "participating in the session. Default is 'kwin'"
@@ -225,13 +222,10 @@ msgstr ""
 #~ "nepiedalās sesijā. Noklusētais ir `kwin`"
 
 #, fuzzy
-#~| msgid "&Logout"
 #~ msgid "Logout"
 #~ msgstr "&Atteikties"
 
 #, fuzzy
-#~| msgid "Logging out in 1 second."
-#~| msgid_plural "Logging out in %1 seconds."
 #~ msgid "Sleeping in 1 second"
 #~ msgid_plural "Sleeping in %1 seconds"
 #~ msgstr[0] "Atteiksies pēc %1 sekundes."
@@ -257,12 +251,10 @@ msgstr ""
 #~ msgstr[2] "Pārstartēs datoru pēc %1 sekundēm."
 
 #, fuzzy
-#~| msgid "&Turn Off Computer"
 #~ msgid "Turn Off Computer"
 #~ msgstr "&Izslēgt datoru"
 
 #, fuzzy
-#~| msgid "&Restart Computer"
 #~ msgid "Restart Computer"
 #~ msgstr "Pā&rstartēt datoru"
 
@@ -271,7 +263,6 @@ msgstr ""
 #~ msgstr " (noklusētais)"
 
 #, fuzzy
-#~| msgid "&Cancel"
 #~ msgid "Cancel"
 #~ msgstr "At&celt"
 

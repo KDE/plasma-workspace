@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: libkworkspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 09:56+0000\n"
-"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -26,7 +26,7 @@ msgstr ""
 #, kde-format
 msgctxt "user: …"
 msgid "%1: TTY login"
-msgstr "%1: ierakstījies TTY"
+msgstr "%1: pierakstījies TTY"
 
 #: kdisplaymanager.cpp:772
 #, kde-format
@@ -37,13 +37,13 @@ msgstr "Neizmantots"
 #: kdisplaymanager.cpp:773
 #, kde-format
 msgid "X login on remote host"
-msgstr "X pieteikšanās attālajā resursdatorā"
+msgstr "X pierakstīšanās attālajā resursdatorā"
 
 #: kdisplaymanager.cpp:773
 #, kde-format
 msgctxt "… host"
 msgid "X login on %1"
-msgstr "X ierakstīšanās uz %1"
+msgstr "X pierakstīšanās uz %1"
 
 #: kdisplaymanager.cpp:775
 #, kde-format

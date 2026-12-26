@@ -12,16 +12,16 @@ msgstr ""
 "Project-Id-Version: plasma_wallpaper_image\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:03+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.04.3\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -110,7 +110,7 @@ msgstr "Vienmēr izmantot tumšo variantu"
 #, kde-format
 msgctxt "@action:button Configure day-night cycle times"
 msgid "Configure…"
-msgstr "Pielāgot…"
+msgstr "Konfigurēt…"
 
 #: imagepackage/contents/ui/config.qml:242
 #, kde-format
@@ -176,7 +176,7 @@ msgstr "Atlasīt visas"
 #, kde-format
 msgctxt "@action:button"
 msgid "Select All Slides"
-msgstr "Atlasīt visus slaidus"
+msgstr "Atlasīt visus attēlus"
 
 #: imagepackage/contents/ui/ThumbnailsComponent.qml:116
 #, kde-format
@@ -188,7 +188,7 @@ msgstr "Noņemt atlasi"
 #, kde-format
 msgctxt "@action:button"
 msgid "Unselect All Slides"
-msgstr "Noņemt atlasi visiem slaidiem"
+msgstr "Noņemt atlasi visiem attēliem"
 
 #: imagepackage/contents/ui/WallpaperDelegate.qml:33
 #, kde-format
@@ -438,40 +438,31 @@ msgstr "Kļūda, mēģinot atvērt „kscreenlockerrc“ konfigurācijas datni."
 #~ "Precīzākai laika noteikšanai izmantot ierīces pašreizējo atrašanās vietu"
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Open Image"
 #~ msgctxt "@title:window"
 #~ msgid "Open Media"
 #~ msgstr "Atvērt attēlu"
 
 #, fuzzy
-#~| msgid "Use system-installed wallpapers in slideshow"
 #~ msgid "There are no wallpapers in this slideshow"
 #~ msgstr "Slīdrādē izmantot sistēmā instalētās tapetes"
 
 #, fuzzy
-#~| msgid "&System wallpapers:"
 #~ msgid "Add Custom Wallpaper"
 #~ msgstr "&Sistēmas tapetes:"
 
 #, fuzzy
-#~| msgid "&System wallpapers:"
 #~ msgid "Remove wallpaper"
 #~ msgstr "&Sistēmas tapetes:"
 
 #, fuzzy
-#~| msgctxt "Caption to wallpaper preview, %1 author name"
-#~| msgid "by %1"
 #~ msgid "%1 by %2"
 #~ msgstr "autors %1"
 
 #, fuzzy
-#~| msgid "&System wallpapers:"
 #~ msgid "Wallpapers"
 #~ msgstr "&Sistēmas tapetes:"
 
 #, fuzzy
-#~| msgid "Download new wallpapers"
 #~ msgid "Download Wallpapers"
 #~ msgstr "Lejupielādēt jaunas tapetes"
 
