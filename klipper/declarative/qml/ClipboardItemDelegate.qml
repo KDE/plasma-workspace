@@ -32,6 +32,7 @@ PlasmaComponents.ItemDelegate {
     required property var uuid
     required property int type
 
+    readonly property ClipboardMenu clipboardMenu: ListView.view.parent as ClipboardMenu
     readonly property alias dragHandler: dragHandler
     property alias mainItem: label.contentItem
     property bool keyboardActivated: false
@@ -73,11 +74,11 @@ PlasmaComponents.ItemDelegate {
 
     onClicked: menuItem.itemSelected()
 
-    onItemSelected: (menuItem.ListView.view.parent as ClipboardMenu).itemSelected(uuid)
-    onRemove: (menuItem.ListView.view.parent as ClipboardMenu).remove(uuid)
-    onEdit: (menuItem.ListView.view.parent as ClipboardMenu).edit(model)
-    onBarcode: (menuItem.ListView.view.parent as ClipboardMenu).barcode(model.display)
-    onTriggerAction: (menuItem.ListView.view.parent as ClipboardMenu).triggerAction(uuid)
+    onItemSelected: menuItem.clipboardMenu.itemSelected(uuid)
+    onRemove: menuItem.clipboardMenu.remove(uuid)
+    onEdit: menuItem.clipboardMenu.edit(model)
+    onBarcode: menuItem.clipboardMenu.barcode(model.display)
+    onTriggerAction: menuItem.clipboardMenu.triggerAction(uuid)
 
     Accessible.onPressAction: menuItem.itemSelected()
     Keys.onEnterPressed: event => Keys.returnPressed(event)
