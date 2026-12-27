@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 11:41+0000\n"
-"PO-Revision-Date: 2026-12-01 23:50+0100\n"
+"PO-Revision-Date: 2026-12-26 15:16+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: kcm.cpp:64
 #, kde-format
@@ -94,27 +94,25 @@ msgstr "Toto oznámení nespustí zvukový signál"
 #, kde-format
 msgctxt "@action:button unexpands delegate"
 msgid "Hide options"
-msgstr ""
+msgstr "Skrýt možnosti"
 
 #: ui/ApplicationConfiguration.qml:292
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show popups"
+#, kde-format
 msgctxt "@action:button expands delegate"
 msgid "Show options"
-msgstr "Zobrazit vyskakovací okna"
+msgstr "Zobrazit možnosti"
 
 #: ui/ApplicationConfiguration.qml:300
 #, kde-format
 msgctxt "@action:button unexpands delegate accesssible %1 is event name"
 msgid "Hide options for %1"
-msgstr ""
+msgstr "Skrýt možnosti pro %1"
 
 #: ui/ApplicationConfiguration.qml:302
 #, kde-format
 msgctxt "@action:button expands delegate accesssible %1 is event name"
 msgid "Show options for %1"
-msgstr ""
+msgstr "Zobrazit možnosti pro %1"
 
 #: ui/ApplicationConfiguration.qml:327
 #, kde-format

@@ -275,7 +275,3 @@ msgctxt ""
 "'Available sizes: 24' or 'Available sizes: 24, 36, 48'"
 msgid "(Available sizes: %1)"
 msgstr "(可用大小：%1)"
-
-#~ msgctxt "@option:radio"
-#~ msgid "Blinking"
-#~ msgstr "闪烁"

@@ -642,6 +642,3 @@ msgstr "此系统不包含“%1”的设置"
 msgctxt "@info:usagetip"
 msgid "Try searching for a nearby region."
 msgstr "请尝试搜索附近区域。"
-
-#~ msgid "Another process is already running, please retry later"
-#~ msgstr "另一个进程正在运行，请稍后重试"

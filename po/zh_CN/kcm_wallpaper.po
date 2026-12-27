@@ -30,13 +30,10 @@ msgid "Set for all screens"
 msgstr "设置到所有屏幕"
 
 #: ui/main.qml:61
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
-#| msgid "Type: %1"
+#, kde-format
 msgctxt "@label:listbox Wallpaper plugin type, keep short"
 msgid "Type:"
-msgstr "类型：%1"
+msgstr "类型："
 
 #: ui/main.qml:139
 #, kde-format

@@ -96,12 +96,10 @@ msgid "Hide options"
 msgstr ""
 
 #: ui/ApplicationConfiguration.qml:292
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show popups"
+#, kde-format
 msgctxt "@action:button expands delegate"
 msgid "Show options"
-msgstr "显示弹窗通知"
+msgstr ""
 
 #: ui/ApplicationConfiguration.qml:300
 #, kde-format

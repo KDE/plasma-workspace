@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 01:02+0000\n"
+"POT-Creation-Date: 2026-12-27 01:06+0000\n"
 "PO-Revision-Date: 2026-04-27 16:15+0100\n"
 "Last-Translator: charlotte <altronic25@protonmail.com>\n"
 "Language-Team: Irish\n"
@@ -402,12 +402,12 @@ msgstr "Bainistigh Deasca agus Painéil…"
 msgid "Move keyboard focus between panels"
 msgstr ""
 
-#: shellcorona.cpp:2299
+#: shellcorona.cpp:2296
 #, kde-format
 msgid "Add Panel"
 msgstr "Cuir Painéal Leis"
 
-#: shellcorona.cpp:2386
+#: shellcorona.cpp:2383
 #, kde-format
 msgctxt "Creates an empty containment (%1 is the containment name)"
 msgid "Empty %1"
