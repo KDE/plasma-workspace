@@ -93,25 +93,25 @@ msgstr "此通知将不会播放声音"
 #, kde-format
 msgctxt "@action:button unexpands delegate"
 msgid "Hide options"
-msgstr ""
+msgstr "隐藏选项"
 
 #: ui/ApplicationConfiguration.qml:292
 #, kde-format
 msgctxt "@action:button expands delegate"
 msgid "Show options"
-msgstr ""
+msgstr "显示选项"
 
 #: ui/ApplicationConfiguration.qml:300
 #, kde-format
 msgctxt "@action:button unexpands delegate accesssible %1 is event name"
 msgid "Hide options for %1"
-msgstr ""
+msgstr "隐藏 %1 的选项"
 
 #: ui/ApplicationConfiguration.qml:302
 #, kde-format
 msgctxt "@action:button expands delegate accesssible %1 is event name"
 msgid "Show options for %1"
-msgstr ""
+msgstr "显示 %1 的选项"
 
 #: ui/ApplicationConfiguration.qml:327
 #, kde-format

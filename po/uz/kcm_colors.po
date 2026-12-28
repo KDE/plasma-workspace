@@ -68,7 +68,7 @@ msgstr "Ranglar sxemasi nomi"
 #: colorssettings.kcfg:13
 #, kde-format
 msgid "Accent color"
-msgstr "Urguli rang"
+msgstr "Urğuli rang"
 
 #. i18n: ectx: label, entry (lastUsedCustomAccentColor), group (General)
 #: colorssettings.kcfg:17
@@ -78,13 +78,13 @@ msgid ""
 "generated color or default color"
 msgstr ""
 "Foydalanuvçi fon rasmidan olingan rangga yoki birlamçi rangga ötişdan oldin "
-"oxirgi marta işlatilgan moslaştirilgan urguli rang"
+"oxirgi marta işlatilgan moslaştirilgan urğuli rang"
 
 #. i18n: ectx: label, entry (accentColorFromWallpaper), group (General)
 #: colorssettings.kcfg:21
 #, kde-format
 msgid "Whether accent color from wallpaper should be applied"
-msgstr "Fon rasmidan olingan urguli rang qöllanilişi kerakmi"
+msgstr "Fon rasmidan olingan urğuli rang qöllanilişi kerakmi"
 
 #: editor/kcolorschemeeditor.cpp:23
 #, kde-format
@@ -860,13 +860,13 @@ msgstr "Röyxatlarda saralangan ustunga &soya beriş"
 #: editor/scmeditoroptions.ui:38
 #, kde-format
 msgid "Make window titlebars a&ccent-colored"
-msgstr "Oyna sarlavha panellarini &urguli rangga böyaş"
+msgstr "Oyna sarlavha panellarini &urğuli rangga böyaş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, tintColors)
 #: editor/scmeditoroptions.ui:45
 #, kde-format
 msgid "Tint all colors with accent color"
-msgstr "Barça ranglarga urguli rang bilan tus beriş"
+msgstr "Barça ranglarga urğuli rang bilan tus beriş"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: editor/scmeditoroptions.ui:52
@@ -1186,7 +1186,7 @@ msgid ""
 "w3.org/TR/SVG11/types.html#ColorKeywords) and hex color codes are supported. "
 "Quote the hex code if there is possibility of shell expansion"
 msgstr ""
-"Örnatmoqçi bölgan urguli rang nomi. SVG rang nomlari (https://www.w3.org/TR/"
+"Örnatmoqçi bölgan urğuli rang nomi. SVG rang nomlari (https://www.w3.org/TR/"
 "SVG11/types.html#ColorKeywords) va ön oltilik (hex) rang kodlari qöllab-"
 "quvvatlanadi. Qobiq kengayişi ehtimoli bölsa, hex kodini qöştirnoq içiga "
 "oling"
@@ -1234,7 +1234,7 @@ msgstr ""
 #: plasma-apply-colorscheme.cpp:154
 #, kde-format
 msgid "Successfully applied the accent color %1"
-msgstr "%1 urguli rangi muvaffaqiyatli qöllandi"
+msgstr "%1 urğuli rangi muvaffaqiyatli qöllandi"
 
 #: plasma-apply-colorscheme.cpp:156
 #, kde-format
@@ -1255,19 +1255,19 @@ msgstr " * %1 (joriy ranglar sxemasi)"
 #, kde-format
 msgctxt "@item:inlistbox Accent color from color scheme"
 msgid "Accent color from color scheme"
-msgstr "Ranglar sxemasidan olingan urguli rang"
+msgstr "Ranglar sxemasidan olingan urğuli rang"
 
 #: ui/AccentColorUI.qml:28
 #, kde-format
 msgctxt "@item:inlistbox Accent color from wallpaper"
 msgid "Accent color from wallpaper"
-msgstr "Fon rasmidan olingan urguli rang"
+msgstr "Fon rasmidan olingan urğuli rang"
 
 #: ui/AccentColorUI.qml:29
 #, kde-format
 msgctxt "@item:inlistbox User-chosen custom accent color"
 msgid "Custom accent color"
-msgstr "Moslaştirilgan urguli rang"
+msgstr "Moslaştirilgan urğuli rang"
 
 #: ui/main.qml:96
 #, kde-format

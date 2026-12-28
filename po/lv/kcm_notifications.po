@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 11:41+0000\n"
-"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"PO-Revision-Date: 2026-12-27 17:20+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -96,27 +96,25 @@ msgstr "Šis paziņojums neatskaņos skaņu"
 #, kde-format
 msgctxt "@action:button unexpands delegate"
 msgid "Hide options"
-msgstr ""
+msgstr "Slēpt opcijas"
 
 #: ui/ApplicationConfiguration.qml:292
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show popups"
+#, kde-format
 msgctxt "@action:button expands delegate"
 msgid "Show options"
-msgstr "Rādīt uznirstošos paziņojumus"
+msgstr "Rādīt opcijas"
 
 #: ui/ApplicationConfiguration.qml:300
 #, kde-format
 msgctxt "@action:button unexpands delegate accesssible %1 is event name"
 msgid "Hide options for %1"
-msgstr ""
+msgstr "Slēpt „%1“ opcijas"
 
 #: ui/ApplicationConfiguration.qml:302
 #, kde-format
 msgctxt "@action:button expands delegate accesssible %1 is event name"
 msgid "Show options for %1"
-msgstr ""
+msgstr "Rādīt „%1“ opcijas"
 
 #: ui/ApplicationConfiguration.qml:327
 #, kde-format

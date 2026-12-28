@@ -75,8 +75,8 @@ msgstr[1] "%1 daq qoldi"
 msgctxt "hours remaining, keep short"
 msgid "%1 h remaining"
 msgid_plural "%1 h remaining"
-msgstr[0] "%1 s qoldi"
-msgstr[1] "%1 s qoldi"
+msgstr[0] "%1 soat qoldi"
+msgstr[1] "%1 soat qoldi"
 
 #: components/HeadingButtons.qml:150
 #, kde-format

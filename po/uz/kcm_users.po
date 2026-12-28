@@ -541,7 +541,7 @@ msgstr "Qoğoz mukammalligi"
 #, kde-format
 msgctxt "@item:intable"
 msgid "Cafétera Brown"
-msgstr "Kofeteriya jigarangi"
+msgstr "Kofeteriya jigarrangi"
 
 #: src/ui/PicturesSheet.qml:44
 #, kde-format
@@ -603,7 +603,7 @@ msgstr "Foydalanuvçi avatari örin egallovçi belgisi"
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User Without Deleting Files?"
-msgstr "Tizimga kirgan foydalanuvçinin hisobi öçirilib, fayllari saqlansinmi?"
+msgstr "Tizimga kirgan foydalanuvçining hisobi öçirilib, fayllari saqlansinmi?"
 
 #: src/ui/UserDetailsPage.qml:114
 #, kde-format

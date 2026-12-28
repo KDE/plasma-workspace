@@ -321,7 +321,7 @@ msgstr "Yaşirin belgilarni körsatiş"
 #, kde-format
 msgctxt "@info:whatsthis accessible description for popup grid"
 msgid "Grid with %1 items in %2 columns"
-msgstr "%2 ta ustunda %1 ta elementli katak"
+msgstr "%2 ta ustunda %1 ta elementli tör"
 
 #: qml/HiddenItemsView.qml:41
 #, kde-format

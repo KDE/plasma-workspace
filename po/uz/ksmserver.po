@@ -134,7 +134,7 @@ msgid ""
 msgstr ""
 "Tizimning seanslarni boşqariş resurslari tugaganligi sababli baʼzi "
 "ilovalarni boşqarib bölmayapti. Seans resurslarini eng köp işlatgan uçta "
-"ilovasi:\n"
+"ilova:\n"
 "%1"
 
 #: server.cpp:1035

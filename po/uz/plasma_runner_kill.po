@@ -34,7 +34,7 @@ msgstr "töxtatiş (kill)"
 #: killrunner.cpp:48
 #, kde-format
 msgid "Terminate running applications whose names match the query."
-msgstr "Nomlari sörövga mos keladigan işlab turgan ilovalarni töxtatiş."
+msgstr "Nomlari sörovga mos keladigan işlab turgan ilovalarni töxtatiş."
 
 #: killrunner.cpp:85
 #, kde-format

@@ -948,7 +948,7 @@ msgstr "Yoqiş uçun heç narsa tanlamadingiz."
 #: manager/FontManager.cpp:1081
 #, kde-format
 msgid "You did not select anything to disable."
-msgstr "Öçiriş uçun heç narsa tanlamadingiz."
+msgstr "Nofaol qiliş uçun heç narsa tanlamadingiz."
 
 #: manager/FontManager.cpp:1082
 #, kde-format
@@ -958,7 +958,7 @@ msgstr "Yoqiş uçun heç narsa yöq"
 #: manager/FontManager.cpp:1082
 #, kde-format
 msgid "Nothing to Disable"
-msgstr "Öçiriş uçun heç narsa yöq"
+msgstr "Nofaol qiliş uçun heç narsa yöq"
 
 #: manager/FontManager.cpp:1096
 #, kde-format
@@ -968,7 +968,7 @@ msgstr "<p>Haqiqatan ham</p><p>'<b>%1</b>' şriftini yoqmoqçimisiz?</p>"
 #: manager/FontManager.cpp:1097
 #, kde-format
 msgid "<p>Do you really want to disable</p><p>'<b>%1</b>'?</p>"
-msgstr "<p>Haqiqatan ham</p><p>'<b>%1</b>' şriftini öçirmoqçimisiz?</p>"
+msgstr "<p>Haqiqatan ham</p><p>'<b>%1</b>' şriftini nofaol qilmoqçimisiz?</p>"
 
 #: manager/FontManager.cpp:1098
 #, kde-format
@@ -985,8 +985,8 @@ msgid ""
 "<p>Do you really want to disable</p><p>'<b>%1</b>', contained within group "
 "'<b>%2</b>'?</p>"
 msgstr ""
-"<p>Haqiqatan ham '<b>%2</b>' guruhidagi</p><p>'<b>%1</b>' şriftini "
-"öçirmoqçimisiz?</p>"
+"<p>Haqiqatan ham '<b>%2</b>' guruhidagi</p><p>'<b>%1</b>' şriftini nofaol "
+"qilmoqçimisiz?</p>"
 
 #: manager/FontManager.cpp:1100 manager/FontManager.cpp:1101
 #, kde-format
@@ -1009,8 +1009,8 @@ msgstr[1] "Rostdan ham uşbu %1 ta şriftni yoqmoqçimisiz?"
 #, kde-format
 msgid "Do you really want to disable this font?"
 msgid_plural "Do you really want to disable these %1 fonts?"
-msgstr[0] "Rostdan ham uşbu şriftni öçirmoqçimisiz?"
-msgstr[1] "Rostdan ham uşbu %1 ta şriftni öçirmoqçimisiz?"
+msgstr[0] "Rostdan ham uşbu şriftni nofaol qilmoqçimisiz?"
+msgstr[1] "Rostdan ham uşbu %1 ta şriftni nofaol qilmoqçimisiz?"
 
 #: manager/FontManager.cpp:1111
 #, kde-format
@@ -1034,9 +1034,10 @@ msgid_plural ""
 "<p>Do you really want to disable these %1 fonts contained within group '<b>"
 "%2</b>'?</p>"
 msgstr[0] ""
-"<p>Rostdan ham '<b>%2</b>' guruhidagi uşbu şriftni öçirmoqçimisiz?</p>"
+"<p>Rostdan ham '<b>%2</b>' guruhidagi uşbu şriftni nofaol qilmoqçimisiz?</p>"
 msgstr[1] ""
-"<p>Rostdan ham '<b>%2</b>' guruhidagi uşbu %1 ta şriftni öçirmoqçimisiz?</p>"
+"<p>Rostdan ham '<b>%2</b>' guruhidagi uşbu %1 ta şriftni nofaol "
+"qilmoqçimisiz?</p>"
 
 #: manager/FontManager.cpp:1119 manager/FontManager.cpp:1121
 #, kde-format

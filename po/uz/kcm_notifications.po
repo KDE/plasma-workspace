@@ -94,27 +94,25 @@ msgstr "Bu bildirişnoma ovoz çiqarmaydi"
 #, kde-format
 msgctxt "@action:button unexpands delegate"
 msgid "Hide options"
-msgstr ""
+msgstr "Parametrlarni yaşiriş"
 
 #: ui/ApplicationConfiguration.qml:292
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show popups"
+#, kde-format
 msgctxt "@action:button expands delegate"
 msgid "Show options"
-msgstr "Qalqib çiquvçi bildirişnomalarni körsatiş"
+msgstr "Parametrlarni körsatiş"
 
 #: ui/ApplicationConfiguration.qml:300
 #, kde-format
 msgctxt "@action:button unexpands delegate accesssible %1 is event name"
 msgid "Hide options for %1"
-msgstr ""
+msgstr "%1 uçun parametrlarni yaşiriş"
 
 #: ui/ApplicationConfiguration.qml:302
 #, kde-format
 msgctxt "@action:button expands delegate accesssible %1 is event name"
 msgid "Show options for %1"
-msgstr ""
+msgstr "%1 uçun parametrlarni körsatiş"
 
 #: ui/ApplicationConfiguration.qml:327
 #, kde-format

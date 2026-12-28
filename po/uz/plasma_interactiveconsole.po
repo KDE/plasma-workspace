@@ -41,7 +41,7 @@ msgstr "Andozalar"
 #: interactiveconsole.cpp:77
 #, kde-format
 msgid "Desktop Shell Scripting Console"
-msgstr "Iş stoli qobigi skriptlar konsoli"
+msgstr "Iş stoli qobiği skriptlar konsoli"
 
 #: interactiveconsole.cpp:89
 #, kde-format

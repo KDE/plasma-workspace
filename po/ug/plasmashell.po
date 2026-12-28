@@ -152,12 +152,12 @@ msgstr "ئالدىن كۆزىتىش لەۋھەسىنى يوشۇرامدۇ؟"
 #: desktopview.cpp:522 desktopview.cpp:538
 #, kde-format
 msgid "Enter Edit Mode"
-msgstr "تەھرىرلەش ھالىتىگە كىرىدۇ"
+msgstr "تەھرىرلەش ھالىتىگە كىر"
 
 #: desktopview.cpp:536
 #, kde-format
 msgid "Exit Edit Mode"
-msgstr "تەھرىرلەش ھالىتىدىن چېكىنىدۇ"
+msgstr "تەھرىرلەش ھالىتىدىن چېكىن"
 
 #: main.cpp:132
 #, kde-format

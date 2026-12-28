@@ -25,7 +25,7 @@ msgstr "Xatolarni tekşiriş"
 #: actions/mountaction.cpp:93
 #, kde-format
 msgid "Mount"
-msgstr "Ulaniş"
+msgstr "Ulaş"
 
 #: actions/mountandopenaction.cpp:177
 #, kde-format

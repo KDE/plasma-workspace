@@ -179,7 +179,7 @@ msgid ""
 "small font size, consider adjusting the global screen scale."
 msgstr ""
 "Juda kiçik şriftlar ğalati körinişga olib kelişi mumkin. Juda kiçik şrift "
-"hajmidan foydalaniş örniga ekranning umumiy massştabini moslaştirişni körib "
+"hajmidan foydalaniş örniga ekranning umumiy masştabini moslaştirişni körib "
 "çiqing."
 
 #: ui/main.qml:134

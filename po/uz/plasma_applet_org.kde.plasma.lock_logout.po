@@ -106,4 +106,4 @@ msgstr "Gibernatsiya"
 #: data.js:55
 #, kde-format
 msgid "Hibernate (suspend to disk)"
-msgstr "Gipernatsiya (diskda töxtatib turiş)"
+msgstr "Gibernatsiya (diskda töxtatib turiş)"
