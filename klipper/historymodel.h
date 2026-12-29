@@ -146,6 +146,8 @@ private:
 
     void clearNonStarredHistory();
 
+    void removeItemsOverLimit();
+
     /**
      * Check if the item is starred before removing
      * @param uuid The UUID of the item to check

@@ -428,33 +428,19 @@ void HistoryModel::setMaxSize(qsizetype size)
         return;
     }
     m_maxSize = size;
-    if (m_items.size() > m_maxSize) {
-        // Remove non-starred items from the end until we're within the size limit
-        // or until no more non-starred items are available
-        // TODO: Consider adding a separate maxStarredItems setting in the future
-        // to prevent starred items from causing unlimited history growth
-        qsizetype itemsToRemove = m_items.size() - m_maxSize;
-        qsizetype removedCount = 0;
+    removeItemsOverLimit();
+}
 
-        for (qsizetype i = m_items.size() - 1; i >= 0 && removedCount < itemsToRemove; --i) {
-            // Check if item is starred
-            QSqlQuery query(m_db);
-            query.prepare(u"SELECT starred FROM main WHERE uuid = ?"_s);
-            query.addBindValue(m_items[i]->uuid());
-            bool isStarred = false;
-            if (query.exec() && query.isSelect() && query.next()) {
-                isStarred = query.value(0).toBool();
-            }
-
-            if (!isStarred) {
-                removeRow(i);
-                removedCount++;
-                // Note: After removeRow, indices shift, but since we're going backwards
-                // and only removing from the current position, this is safe
-            }
+void HistoryModel::removeItemsOverLimit()
+{
+    // Remove non-starred items from the end until we're within the size limit
+    // Limit does not apply to starred items
+    for (qsizetype i = m_items.size() - 1; i >= 0 && m_items.size() - m_starredCount > m_maxSize; --i) {
+        if (!isItemStarred(m_items[i]->uuid())) {
+            removeRow(i);
+            // Note: After removeRow, indices shift, but since we're going backwards
+            // and only removing from the current position, this is safe
         }
-        // If we couldn't remove enough non-starred items, the history may exceed maxSize
-        // This is acceptable as starred items are protected
     }
 }
 
@@ -798,32 +784,7 @@ bool HistoryModel::insert(const QMimeData *mimeData, qreal timestamp)
     endInsertRows();
 
     // BUG 417590: Remove only after an item is inserted to avoid clearing clipboard
-    if (m_items.size() > m_maxSize) {
-        // Find the first non-starred item from the end to remove, skipping starred items
-        int itemToRemove = -1;
-        for (qsizetype i = m_items.size() - 1; i >= 0; --i) {
-            // Check if item is starred
-            QSqlQuery query(m_db);
-            query.prepare(u"SELECT starred FROM main WHERE uuid = ?"_s);
-            query.addBindValue(m_items[i]->uuid());
-            bool isStarred = false;
-            if (query.exec() && query.isSelect() && query.next()) {
-                isStarred = query.value(0).toBool();
-            }
-
-            if (!isStarred) {
-                itemToRemove = i;
-                break;
-            }
-        }
-
-        if (itemToRemove >= 0) {
-            removeRow(itemToRemove);
-        }
-        // If no non-starred items found, we don't remove anything
-        // This means starred items can cause the history to exceed maxSize
-        // TODO: Consider implementing a separate starred item limit or warning mechanism
-    }
+    removeItemsOverLimit();
 
     ++m_pendingJobs;
     connect(updateJob, &KJob::finished, this, [this] {
@@ -903,10 +864,14 @@ bool HistoryModel::loadHistory()
         return true;
     }
 
-    // The last row is either items.size() - 1 or m_maxSize - 1.
     decltype(m_items) items;
     int starredCount = 0;
-    if (query.exec(u"SELECT * FROM main ORDER BY last_used_time DESC, added_time DESC LIMIT %1"_s.arg(QString::number(m_maxSize))) && query.isSelect()) {
+    // Load all starred items and up to m_maxSize of the others
+    if (query.exec(u"SELECT * FROM main WHERE starred = 1 "
+                   "UNION ALL "
+                   "SELECT * FROM (SELECT * FROM main WHERE starred = 0 OR starred IS NULL ORDER BY last_used_time DESC, added_time DESC LIMIT %1) "
+                   "ORDER BY last_used_time DESC, added_time DESC"_s.arg(QString::number(m_maxSize)))
+        && query.isSelect()) {
         items.reserve(std::max(query.size(), 1));
         while (query.next()) {
             if (HistoryItemPtr item = HistoryItem::create(query)) {
