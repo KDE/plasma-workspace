@@ -238,6 +238,12 @@ bool CFcEngine::Xft::init(const QColor &txt, const QColor &bnd, int w, int h)
         return false;
     }
 
+    // The text has no size if the font doesn't contain its letters. There would
+    // be no pixmap to draw to then.
+    if (w <= 0 || h <= 0) {
+        return false;
+    }
+
     if (m_draw
         && (txt.red() << 8 != m_txtColor.color.red || txt.green() << 8 != m_txtColor.color.green || txt.blue() << 8 != m_txtColor.color.blue
             || bnd.red() << 8 != m_bgndColor.color.red || bnd.green() << 8 != m_bgndColor.color.green || bnd.blue() << 8 != m_bgndColor.color.blue)) {
