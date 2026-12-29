@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 01:06+0000\n"
+"POT-Creation-Date: 2026-12-29 01:01+0000\n"
 "PO-Revision-Date: 2023-02-28 21:23+0530\n"
 "Last-Translator: Raghavendra Kamath <raghu@raghukamath.com>\n"
 "Language-Team: Hindi <kde-l10n-hi@kde.org>\n"
@@ -209,79 +209,79 @@ msgstr ""
 "नहीं कर सका।\n"
 "कृपया जांचें कि आपके ग्राफिक ड्राइवर सही तरीके से स्थापित हैं।"
 
-#: osd.cpp:70
+#: osd.cpp:68
 #, kde-format
 msgctxt "Brightness OSD: display name and brightness percentage"
 msgid "%1: %2%"
 msgstr ""
 
-#: osd.cpp:98
+#: osd.cpp:95
 #, kde-format
 msgctxt "OSD informing that the system is muted, keep short"
 msgid "Audio Muted"
 msgstr "ध्वनी बंद है"
 
-#: osd.cpp:121
+#: osd.cpp:118
 #, kde-format
 msgctxt "OSD informing that the microphone is muted, keep short"
 msgid "Microphone Muted"
 msgstr "माइक्रोफोन बंद है"
 
-#: osd.cpp:137
+#: osd.cpp:134
 #, kde-format
 msgctxt "OSD informing that some media app is muted, eg. Amarok Muted"
 msgid "%1 Muted"
 msgstr "%1 मूक है"
 
-#: osd.cpp:159
+#: osd.cpp:156
 #, kde-format
 msgctxt "touchpad was enabled, keep short"
 msgid "Touchpad On"
 msgstr "स्पर्श-पैड चालू है"
 
-#: osd.cpp:161
+#: osd.cpp:158
 #, kde-format
 msgctxt "touchpad was disabled, keep short"
 msgid "Touchpad Off"
 msgstr "स्पर्श-पैड बंद है"
 
-#: osd.cpp:168
+#: osd.cpp:165
 #, kde-format
 msgctxt "wireless lan was enabled, keep short"
 msgid "Wifi On"
 msgstr "वाइफाइ चालू है"
 
-#: osd.cpp:170
+#: osd.cpp:167
 #, kde-format
 msgctxt "wireless lan was disabled, keep short"
 msgid "Wifi Off"
 msgstr "वाइफाइ बंद है"
 
-#: osd.cpp:177
+#: osd.cpp:174
 #, kde-format
 msgctxt "Bluetooth was enabled, keep short"
 msgid "Bluetooth On"
 msgstr "ब्लूटूथ चालू है"
 
-#: osd.cpp:179
+#: osd.cpp:176
 #, kde-format
 msgctxt "Bluetooth was disabled, keep short"
 msgid "Bluetooth Off"
 msgstr "ब्लूटूथ बंद है"
 
-#: osd.cpp:186
+#: osd.cpp:183
 #, kde-format
 msgctxt "mobile internet was enabled, keep short"
 msgid "Mobile Internet On"
 msgstr "मोबाइल इन्टरनेट चालू है"
 
-#: osd.cpp:188
+#: osd.cpp:185
 #, kde-format
 msgctxt "mobile internet was disabled, keep short"
 msgid "Mobile Internet Off"
 msgstr "मोबाइल इन्टरनेट बंद है"
 
-#: osd.cpp:196
+#: osd.cpp:193
 #, kde-format
 msgctxt ""
 "on screen keyboard was enabled because physical keyboard got unplugged, keep "
@@ -289,7 +289,7 @@ msgctxt ""
 msgid "On-Screen Keyboard Activated"
 msgstr "स्क्रीन पर कुंजीपटल सक्रिय"
 
-#: osd.cpp:199
+#: osd.cpp:196
 #, kde-format
 msgctxt ""
 "on screen keyboard was disabled because physical keyboard was plugged in, "
@@ -297,31 +297,31 @@ msgctxt ""
 msgid "On-Screen Keyboard Deactivated"
 msgstr "स्क्रीन पर कुंजीपटल निष्क्रिय"
 
-#: osd.cpp:206
+#: osd.cpp:203
 #, kde-format
 msgctxt "power management was inhibited, keep short"
 msgid "Sleep and Screen Locking Blocked"
 msgstr ""
 
-#: osd.cpp:208
+#: osd.cpp:205
 #, kde-format
 msgctxt "power management was uninhibited, keep short"
 msgid "Sleep and Screen Locking Unblocked"
 msgstr ""
 
-#: osd.cpp:218
+#: osd.cpp:215
 #, kde-format
 msgctxt "Power profile was changed to power save mode, keep short"
 msgid "Power Save Mode"
 msgstr ""
 
-#: osd.cpp:221
+#: osd.cpp:218
 #, kde-format
 msgctxt "Power profile was changed to balanced mode, keep short"
 msgid "Balanced Power Mode"
 msgstr ""
 
-#: osd.cpp:224
+#: osd.cpp:221
 #, kde-format
 msgctxt "Power profile was changed to performance mode, keep short"
 msgid "Performance Mode"
