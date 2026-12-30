@@ -1,4 +1,5 @@
 # SPDX-FileCopyrightText: 2024 Fushan Wen <qydwhotmail@gmail.com>
+# SPDX-FileCopyrightText: 2026 Kristen McWilliam <kristen@kde.org>
 # SPDX-License-Identifier: BSD-3-Clause
 
 set(notificationstest_env "KACTIVITYMANAGERD_PATH=${KDE_INSTALL_FULL_LIBEXECDIR}/kactivitymanagerd;USE_CUSTOM_BUS=1")
@@ -50,3 +51,9 @@ add_test(
     COMMAND selenium-webdriver-at-spi-run ${CMAKE_CURRENT_SOURCE_DIR}/test_9_do_not_disturb.py --failfast
 )
 set_tests_properties(notificationstest_do_not_disturb PROPERTIES ENVIRONMENT "${notificationstest_env}")
+
+add_test(
+    NAME notificationstest_do_not_disturb_allowed_app
+    COMMAND selenium-webdriver-at-spi-run ${CMAKE_CURRENT_SOURCE_DIR}/test_10_do_not_disturb_allowed_app.py --failfast
+)
+set_tests_properties(notificationstest_do_not_disturb_allowed_app PROPERTIES ENVIRONMENT "${notificationstest_env}")

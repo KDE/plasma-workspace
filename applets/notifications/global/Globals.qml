@@ -1,5 +1,6 @@
 /*
     SPDX-FileCopyrightText: 2019 Kai Uwe Broulik <kde@privat.broulik.de>
+    SPDX-FileCopyrightText: 2026 Kristen McWilliam <kristen@kde.org>
 
     SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 */
@@ -42,6 +43,10 @@ QtObject {
             const urgency = notificationSettings.lowPriorityHistory ? NotificationManager.Notifications.LowUrgency : NotificationManager.Notifications.NormalUrgency;
             popupNotificationsModel.showInhibitionSummary(urgency, notificationSettings.popupBlacklistedApplications, notificationSettings.popupBlacklistedServices);
         }
+
+        // After the summary, which expires the notifications it covers, so they don't pop up now.
+        // Those below its urgency threshold are not expired, and may still pop up.
+        updatePopupFilters();
 
         var pa = pulseAudio.item;
         if (!pa) {
@@ -194,7 +199,10 @@ QtObject {
 
     onPopupLocationChanged: Qt.callLater(positionPopups)
 
-    Component.onCompleted: checkInhibition()
+    Component.onCompleted: {
+        checkInhibition();
+        updatePopupFilters();
+    }
 
     function adopt(plasmoid) {
         // this doesn't Q_EMIT a change, only in ratePlasmoids() it will detect the change
@@ -300,6 +308,40 @@ QtObject {
 
             return inhibited;
         });
+    }
+
+    /*!
+        Updates which notifications \c popupNotificationsModel lets through, based on
+        \c inhibited and the notification settings.
+
+        Each of the properties set here re-filters the model immediately. They are deliberately
+        not bindings, since those have no defined order: a popup allowed through do not disturb
+        mode could be filtered out by one and let back in by the next, and get recreated under
+        the user's cursor, swallowing their click.
+
+        Therefore, when entering or leaving do not disturb mode, always allow more notifications
+        before disallowing others.
+    */
+    function updatePopupFilters() {
+        const model = popupNotificationsModel;
+
+        if (inhibited) {
+            model.whitelistedDesktopEntries = notificationSettings.doNotDisturbPopupWhitelistedApplications;
+            model.whitelistedNotifyRcNames = notificationSettings.doNotDisturbPopupWhitelistedServices;
+
+            // Only critical in do not disturb mode, unless disabled in settings
+            model.urgencies = notificationSettings.criticalPopupsInDoNotDisturbMode ? NotificationManager.Notifications.CriticalUrgency : 0;
+        } else {
+            let urgencies = NotificationManager.Notifications.CriticalUrgency | NotificationManager.Notifications.NormalUrgency;
+            // Low only when enabled in settings
+            if (notificationSettings.lowPriorityPopups) {
+                urgencies |= NotificationManager.Notifications.LowUrgency;
+            }
+            model.urgencies = urgencies;
+
+            model.whitelistedDesktopEntries = [];
+            model.whitelistedNotifyRcNames = [];
+        }
     }
 
     function revokeInhibitions() {
@@ -440,37 +482,17 @@ QtObject {
         showAddedDuringInhibition: false
         blacklistedDesktopEntries: globals.notificationSettings.popupBlacklistedApplications
         blacklistedNotifyRcNames: globals.notificationSettings.popupBlacklistedServices
-        whitelistedDesktopEntries: globals.inhibited ? globals.notificationSettings.doNotDisturbPopupWhitelistedApplications : []
-        whitelistedNotifyRcNames: globals.inhibited ? globals.notificationSettings.doNotDisturbPopupWhitelistedServices : []
         showJobs: globals.notificationSettings.jobsInNotifications
         sortMode: NotificationManager.Notifications.SortByTypeAndUrgency
         sortOrder: Qt.AscendingOrder
         groupMode: NotificationManager.Notifications.GroupDisabled
         window: globals.visualParent ? globals.visualParent.Window.window : null
-        urgencies: {
-            var urgencies = 0;
-
-            // Critical always except in do not disturb mode when disabled in settings
-            if (!globals.inhibited || globals.notificationSettings.criticalPopupsInDoNotDisturbMode) {
-                urgencies |= NotificationManager.Notifications.CriticalUrgency;
-            }
-
-            // Normal only when not in do not disturb mode
-            if (!globals.inhibited) {
-                urgencies |= NotificationManager.Notifications.NormalUrgency;
-            }
-
-            // Low only when enabled in settings and not in do not disturb mode
-            if (!globals.inhibited && globals.notificationSettings.lowPriorityPopups) {
-                urgencies |=NotificationManager.Notifications.LowUrgency;
-            }
-
-            return urgencies;
-        }
+        // urgencies and whitelists are set in updatePopupFilters()
     }
 
     property NotificationManager.Settings notificationSettings: NotificationManager.Settings {
         onNotificationsInhibitedUntilChanged: globals.checkInhibition()
+        onSettingsChanged: globals.updatePopupFilters()
     }
 
     property TaskManager.TasksModel tasksModel: TaskManager.TasksModel {
