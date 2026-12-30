@@ -54,15 +54,13 @@ msgstr "Kurulacak Yer"
 
 #: apps/Installer.cpp:113
 #, fuzzy, kde-format
-#| msgid "Font Printer"
 msgid "Font Installer"
-msgstr "Yazı Tipi Yazıcısı"
+msgstr "Yazı Tipi Kurucusu"
 
 #: apps/Installer.cpp:115
 #, fuzzy, kde-format
-#| msgid "Simple font printer"
 msgid "Simple font installer"
-msgstr "Basit yazı tipi yazıcısı"
+msgstr "Basit yazı tipi kurucusu"
 
 #: apps/Installer.cpp:117 apps/Printer.cpp:327
 #, kde-format
