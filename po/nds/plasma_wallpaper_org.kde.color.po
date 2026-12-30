@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-12-29 17:46+0000\n"
 "PO-Revision-Date: 2014-08-11 12:30+0200\n"
 "Last-Translator: Sönke Dibbern <s_dibbern@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -17,12 +17,27 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 1.4\n"
 
-#: contents/ui/config.qml:21
-#, kde-format
+#: contents/ui/config.qml:25
+#, fuzzy, kde-format
+#| msgid "Color:"
+msgctxt "@action:button prefix for colorButton"
 msgid "Color:"
 msgstr "Klöör:"
 
-#: contents/ui/config.qml:22
+#: contents/ui/config.qml:28
 #, kde-format
+msgctxt "@title:window dialog title"
 msgid "Select Background Color"
+msgstr ""
+
+#: contents/ui/config.qml:29
+#, kde-format
+msgctxt "@action:button accessible"
+msgid "Select Color"
+msgstr ""
+
+#: contents/ui/config.qml:30
+#, kde-format
+msgctxt "@info accessible"
+msgid "Currently selected: %1"
 msgstr ""

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kfontinst\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-17 01:10+0000\n"
+"POT-Creation-Date: 2026-12-30 01:14+0000\n"
 "PO-Revision-Date: 2026-09-24 20:32-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -248,13 +248,13 @@ msgstr "<i>%1</i> مەۋجۇت."
 msgid "Unknown"
 msgstr "يوچۇن"
 
-#: lib/FcEngine.cpp:889
+#: lib/FcEngine.cpp:895
 #, kde-format
 msgctxt "First letter of the alphabet (in upper then lower case)"
 msgid "Aa"
 msgstr "ئاا"
 
-#: lib/FcEngine.cpp:892
+#: lib/FcEngine.cpp:898
 #, kde-format
 msgctxt ""
 "All letters of the alphabet (in upper/lower case pairs), followed by numbers"
@@ -265,41 +265,41 @@ msgstr ""
 "م ﻧ ﻨ ﻦ ن ﮬ ﮭ ﮫ ھ ئو ﻮ ﻭ ﺌﻮ ئۇ ﯘ ۇ ﺌﯘ ئۆ ﯚ ۆ ﺌﯚ ئۈ ﯜ ۈ ﺌﯜ ۋ ﯟئې ې ﺋﯧ ﯦ ﯧ ﺌﯧ "
 "ئې ﺌﯥ ﯥ ئى ى ﺋﯩ ﯨ ﯩ ﺌﯩ ﺌﻰ ﻰ ﻳ ﻴ ﻲ ي0123456789"
 
-#: lib/FcEngine.cpp:1054
+#: lib/FcEngine.cpp:1060
 #, kde-format
 msgid "No characters found."
 msgstr "ھەرپ تاپالمىدى."
 
-#: lib/FcEngine.cpp:1092
+#: lib/FcEngine.cpp:1098
 #, kde-format
 msgctxt "A sentence that uses all of the letters of the alphabet"
 msgid "The quick brown fox jumps over the lazy dog"
 msgstr "The quick brown fox jumps over the lazy dog"
 
-#: lib/FcEngine.cpp:1097
+#: lib/FcEngine.cpp:1103
 #, kde-format
 msgctxt "All of the letters of the alphabet, uppercase"
 msgid "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 msgstr "ئا ئە ب پ ت ج چ خ د ر ز ژ س ش ف ق ك گ ڭ ل م ن ھ ئو ئۇ ئۆ ئۈ ۋ ئې ئى ي"
 
-#: lib/FcEngine.cpp:1102
+#: lib/FcEngine.cpp:1108
 #, kde-format
 msgctxt "All of the letters of the alphabet, lowercase"
 msgid "abcdefghijklmnopqrstuvwxyz"
 msgstr "ئا ئە ب پ ت ج چ خ د ر ز ژ س ش ف ق ك گ ڭ ل م ن ھ ئو ئۇ ئۆ ئۈ ۋ ئې ئى ي"
 
-#: lib/FcEngine.cpp:1107
+#: lib/FcEngine.cpp:1113
 #, kde-format
 msgctxt "Numbers and characters"
 msgid "0123456789.:,;(*!?'/\\\")£$€%^&-+@~#<>{}[]"
 msgstr "0123456789.:,;(*!?'/\\\")£$€%^&-+@~#<>{}[]"
 
-#: lib/FcEngine.cpp:1505
+#: lib/FcEngine.cpp:1511
 #, kde-format
 msgid "ERROR: Could not determine font's name."
 msgstr "خاتالىق: خەت نۇسخا ئاتىنى جەزملىيەلمىدى."
 
-#: lib/FcEngine.cpp:1508
+#: lib/FcEngine.cpp:1514
 #, kde-format
 msgid "%2 [1 pixel]"
 msgid_plural "%2 [%1 pixels]"

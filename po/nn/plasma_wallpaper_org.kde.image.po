@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KDE 4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:03+0000\n"
+"POT-Creation-Date: 2026-12-30 01:14+0000\n"
 "PO-Revision-Date: 2026-06-28 11:17+0200\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -43,92 +43,165 @@ msgctxt "@title:window"
 msgid "Directory with the wallpaper to show slides from"
 msgstr "Mappe med bakgrunnsbilete å visa lysbilete frå"
 
-#: imagepackage/contents/ui/config.qml:156
+#: imagepackage/contents/ui/config.qml:165
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Positioning:"
 msgstr "Plassering:"
 
-#: imagepackage/contents/ui/config.qml:159
+#: imagepackage/contents/ui/config.qml:168
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Scaled and cropped"
 msgstr "Skalert og avskore"
 
-#: imagepackage/contents/ui/config.qml:163
+#: imagepackage/contents/ui/config.qml:172
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Scaled"
 msgstr "Skalert"
 
-#: imagepackage/contents/ui/config.qml:167
+#: imagepackage/contents/ui/config.qml:176
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Scaled, keep proportions"
 msgstr "Skalert, behald storleiksforhold"
 
-#: imagepackage/contents/ui/config.qml:171
+#: imagepackage/contents/ui/config.qml:180
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Centered"
 msgstr "Sentrert"
 
-#: imagepackage/contents/ui/config.qml:199
+#: imagepackage/contents/ui/config.qml:204
 #, kde-format
 msgctxt ""
 "@label:listbox part of a sentence: 'Switch dynamic wallpapers [based on]'"
 msgid "Switch dynamic wallpapers:"
 msgstr "Byt dynamiske bakgrunnsbilete:"
 
-#: imagepackage/contents/ui/config.qml:207
+#: imagepackage/contents/ui/config.qml:211
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
 msgid "Based on whether the Plasma style is light or dark "
 msgstr "Basert på om Plasma-stilen er lys eller mørk "
 
-#: imagepackage/contents/ui/config.qml:209
+#: imagepackage/contents/ui/config.qml:216
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
 msgid "Based on the day-night cycle"
 msgstr "Basert på dag–natt-syklus"
 
-#: imagepackage/contents/ui/config.qml:213
+#: imagepackage/contents/ui/config.qml:220
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Always use light variant"
 msgstr "Bruk alltid lys variant"
 
-#: imagepackage/contents/ui/config.qml:217
+#: imagepackage/contents/ui/config.qml:224
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Always use dark variant"
 msgstr "Bruk alltid mørk variant"
 
-#: imagepackage/contents/ui/config.qml:231
+#: imagepackage/contents/ui/config.qml:238
 #, kde-format
 msgctxt "@action:button Configure day-night cycle times"
 msgid "Configure…"
 msgstr "Set opp …"
 
-#: imagepackage/contents/ui/config.qml:242
+#: imagepackage/contents/ui/config.qml:252
 #, kde-format
 msgid "Background:"
 msgstr "Bakgrunn:"
 
-#: imagepackage/contents/ui/config.qml:243
+#: imagepackage/contents/ui/config.qml:255
 #, kde-format
 msgid "Blur"
 msgstr "Uklar"
 
-#: imagepackage/contents/ui/config.qml:252
+#: imagepackage/contents/ui/config.qml:264
 #, kde-format
 msgid "Solid color"
 msgstr "Einsfarga"
 
-#: imagepackage/contents/ui/config.qml:263
+#: imagepackage/contents/ui/config.qml:276
 #, kde-format
 msgid "Select Background Color"
 msgstr "Vel bakgrunnsfarge"
+
+#: imagepackage/contents/ui/config.qml:291
+#, kde-format
+msgid "Order:"
+msgstr "Rekkjefølgje:"
+
+#: imagepackage/contents/ui/config.qml:297
+#, kde-format
+msgid "Random"
+msgstr "Tilfeldig"
+
+#: imagepackage/contents/ui/config.qml:301
+#, kde-format
+msgid "A to Z"
+msgstr "A til Å"
+
+#: imagepackage/contents/ui/config.qml:305
+#, kde-format
+msgid "Z to A"
+msgstr "Å til A"
+
+#: imagepackage/contents/ui/config.qml:309
+#, kde-format
+msgid "Date modified (newest first)"
+msgstr "Dato endra (nyaste først)"
+
+#: imagepackage/contents/ui/config.qml:313
+#, kde-format
+msgid "Date modified (oldest first)"
+msgstr "Dato endra (eldste første)"
+
+#: imagepackage/contents/ui/config.qml:338
+#, kde-format
+msgid "Group by folders"
+msgstr "Grupper etter mapper"
+
+#: imagepackage/contents/ui/config.qml:350
+#, kde-format
+msgid "Change every:"
+msgstr "Byt bilete kvar:"
+
+#: imagepackage/contents/ui/config.qml:360
+#, kde-format
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "%1 time"
+msgstr[1] "%1 timar"
+
+#: imagepackage/contents/ui/config.qml:380
+#, kde-format
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "%1 minutt"
+msgstr[1] "%1 minutt"
+
+#: imagepackage/contents/ui/config.qml:400
+#, kde-format
+msgid "%1 second"
+msgid_plural "%1 seconds"
+msgstr[0] "%1 sekund"
+msgstr[1] "%1 sekund"
+
+#: imagepackage/contents/ui/config.qml:412
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"Set all times to 0 to disable automatic wallpaper changing. You can still "
+"change wallpapers manually with the <interface>Next Wallpaper Image</"
+"interface> menu item in the desktop context menu."
+msgstr ""
+"Vel alle tidene til 0 for å slå av automatisk byte av bakgrunnsbilete. Du "
+"kan framleis endra bakgrunnsbilete ved å velja <interface>Neste "
+"bakgrunnsbilete</interface> i sprettopp­menyen på skrivebordet."
 
 #: imagepackage/contents/ui/main.qml:37
 #, kde-format
@@ -276,107 +349,34 @@ msgstr "Neste bakgrunnsbilete"
 msgid "Media Files"
 msgstr "Mediefiler"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:53
-#, kde-format
-msgid "Order:"
-msgstr "Rekkjefølgje:"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:60
-#, kde-format
-msgid "Random"
-msgstr "Tilfeldig"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:64
-#, kde-format
-msgid "A to Z"
-msgstr "A til Å"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:68
-#, kde-format
-msgid "Z to A"
-msgstr "Å til A"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:72
-#, kde-format
-msgid "Date modified (newest first)"
-msgstr "Dato endra (nyaste først)"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:76
-#, kde-format
-msgid "Date modified (oldest first)"
-msgstr "Dato endra (eldste første)"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:101
-#, kde-format
-msgid "Group by folders"
-msgstr "Grupper etter mapper"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:113
-#, kde-format
-msgid "Change every:"
-msgstr "Byt bilete kvar:"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:123
-#, kde-format
-msgid "%1 hour"
-msgid_plural "%1 hours"
-msgstr[0] "%1 time"
-msgstr[1] "%1 timar"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:143
-#, kde-format
-msgid "%1 minute"
-msgid_plural "%1 minutes"
-msgstr[0] "%1 minutt"
-msgstr[1] "%1 minutt"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:163
-#, kde-format
-msgid "%1 second"
-msgid_plural "%1 seconds"
-msgstr[0] "%1 sekund"
-msgstr[1] "%1 sekund"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:175
-#, kde-kuit-format
-msgctxt "@info:tooltip"
-msgid ""
-"Set all times to 0 to disable automatic wallpaper changing. You can still "
-"change wallpapers manually with the <interface>Next Wallpaper Image</"
-"interface> menu item in the desktop context menu."
-msgstr ""
-"Vel alle tidene til 0 for å slå av automatisk byte av bakgrunnsbilete. Du "
-"kan framleis endra bakgrunnsbilete ved å velja <interface>Neste "
-"bakgrunnsbilete</interface> i sprettopp­menyen på skrivebordet."
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:207
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:55
 #, kde-format
 msgid "Folders"
 msgstr "Mapper"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:211
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:59
 #, kde-format
 msgctxt "@action button the thing being added is a folder"
 msgid "Add…"
 msgstr "Legg til …"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:212
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:60
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Folder…"
 msgstr "Legg til mappe …"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:250
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:98
 #, kde-format
 msgid "Remove Folder"
 msgstr "Fjern mappe"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:261
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:109
 #, kde-format
 msgid "Open Folder…"
 msgstr "Opna mappe …"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:276
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:124
 #, kde-format
 msgid "There are no wallpaper locations configured"
 msgstr "Ingen mapper for bakgrunnsbiletmapper er definerte"

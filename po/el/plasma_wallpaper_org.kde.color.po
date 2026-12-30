@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-12-29 17:46+0000\n"
 "PO-Revision-Date: 2024-08-24 15:39+0300\n"
 "Last-Translator: Αντώνης Γέραλης <capoiosct@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-doc@kde.org>\n"
@@ -18,12 +18,29 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 24.05.2\n"
 
-#: contents/ui/config.qml:21
-#, kde-format
+#: contents/ui/config.qml:25
+#, fuzzy, kde-format
+#| msgid "Color:"
+msgctxt "@action:button prefix for colorButton"
 msgid "Color:"
 msgstr "Χρώμα:"
 
-#: contents/ui/config.qml:22
-#, kde-format
+#: contents/ui/config.qml:28
+#, fuzzy, kde-format
+#| msgid "Select Background Color"
+msgctxt "@title:window dialog title"
 msgid "Select Background Color"
 msgstr "Επιλογή χρώματος φόντου"
+
+#: contents/ui/config.qml:29
+#, fuzzy, kde-format
+#| msgid "Select Background Color"
+msgctxt "@action:button accessible"
+msgid "Select Color"
+msgstr "Επιλογή χρώματος φόντου"
+
+#: contents/ui/config.qml:30
+#, kde-format
+msgctxt "@info accessible"
+msgid "Currently selected: %1"
+msgstr ""

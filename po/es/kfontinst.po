@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kfontinst\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-17 01:10+0000\n"
+"POT-Creation-Date: 2026-12-30 01:14+0000\n"
 "PO-Revision-Date: 2026-11-17 19:55+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -256,54 +256,54 @@ msgstr "<i>%1</i> ya existe."
 msgid "Unknown"
 msgstr "Desconocido"
 
-#: lib/FcEngine.cpp:889
+#: lib/FcEngine.cpp:895
 #, kde-format
 msgctxt "First letter of the alphabet (in upper then lower case)"
 msgid "Aa"
 msgstr "Aa"
 
-#: lib/FcEngine.cpp:892
+#: lib/FcEngine.cpp:898
 #, kde-format
 msgctxt ""
 "All letters of the alphabet (in upper/lower case pairs), followed by numbers"
 msgid "AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz0123456789"
 msgstr "AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz0123456789"
 
-#: lib/FcEngine.cpp:1054
+#: lib/FcEngine.cpp:1060
 #, kde-format
 msgid "No characters found."
 msgstr "No se encontraron caracteres."
 
-#: lib/FcEngine.cpp:1092
+#: lib/FcEngine.cpp:1098
 #, kde-format
 msgctxt "A sentence that uses all of the letters of the alphabet"
 msgid "The quick brown fox jumps over the lazy dog"
 msgstr "Jovencillo emponzoñado de whisky: ¡qué figurota exhibe!"
 
-#: lib/FcEngine.cpp:1097
+#: lib/FcEngine.cpp:1103
 #, kde-format
 msgctxt "All of the letters of the alphabet, uppercase"
 msgid "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 msgstr "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 
-#: lib/FcEngine.cpp:1102
+#: lib/FcEngine.cpp:1108
 #, kde-format
 msgctxt "All of the letters of the alphabet, lowercase"
 msgid "abcdefghijklmnopqrstuvwxyz"
 msgstr "abcdefghijklmnopqrstuvwxyz"
 
-#: lib/FcEngine.cpp:1107
+#: lib/FcEngine.cpp:1113
 #, kde-format
 msgctxt "Numbers and characters"
 msgid "0123456789.:,;(*!?'/\\\")£$€%^&-+@~#<>{}[]"
 msgstr "0123456789.:,;(*!?'/\\\")£$€%^&-+@~#<>{}[]"
 
-#: lib/FcEngine.cpp:1505
+#: lib/FcEngine.cpp:1511
 #, kde-format
 msgid "ERROR: Could not determine font's name."
 msgstr "ERROR: No fue posible determinar el nombre del tipo de letra."
 
-#: lib/FcEngine.cpp:1508
+#: lib/FcEngine.cpp:1514
 #, kde-format
 msgid "%2 [1 pixel]"
 msgid_plural "%2 [%1 pixels]"

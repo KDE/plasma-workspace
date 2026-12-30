@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:03+0000\n"
+"POT-Creation-Date: 2026-12-30 01:14+0000\n"
 "PO-Revision-Date: 2026-08-01 17:49+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -39,92 +39,165 @@ msgctxt "@title:window"
 msgid "Directory with the wallpaper to show slides from"
 msgstr "காட்ட வேண்டிய படங்களை கொண்ட அடைவு"
 
-#: imagepackage/contents/ui/config.qml:156
+#: imagepackage/contents/ui/config.qml:165
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Positioning:"
 msgstr "காட்டப்படும் விதம்:"
 
-#: imagepackage/contents/ui/config.qml:159
+#: imagepackage/contents/ui/config.qml:168
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Scaled and cropped"
 msgstr "வெட்டி அளவுமாற்றி"
 
-#: imagepackage/contents/ui/config.qml:163
+#: imagepackage/contents/ui/config.qml:172
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Scaled"
 msgstr "அளவுமாற்றி"
 
-#: imagepackage/contents/ui/config.qml:167
+#: imagepackage/contents/ui/config.qml:176
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Scaled, keep proportions"
 msgstr "அளவுமாற்றி, உருவத்தை மாற்றாமல்"
 
-#: imagepackage/contents/ui/config.qml:171
+#: imagepackage/contents/ui/config.qml:180
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Centered"
 msgstr "நடுப்படுத்தி"
 
-#: imagepackage/contents/ui/config.qml:199
+#: imagepackage/contents/ui/config.qml:204
 #, kde-format
 msgctxt ""
 "@label:listbox part of a sentence: 'Switch dynamic wallpapers [based on]'"
 msgid "Switch dynamic wallpapers:"
 msgstr "மாறக்கூடிய பின்புலப்படங்களை மாற்றுவது:"
 
-#: imagepackage/contents/ui/config.qml:207
+#: imagepackage/contents/ui/config.qml:211
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
 msgid "Based on whether the Plasma style is light or dark "
 msgstr "நிறத்திட்டம் வெளிர்ந்தோ கருமையாகவோ இருப்பதைப் பொறுத்து "
 
-#: imagepackage/contents/ui/config.qml:209
+#: imagepackage/contents/ui/config.qml:216
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
 msgid "Based on the day-night cycle"
 msgstr "பகல்-இரவு நேரத்தைப் பொறுத்து"
 
-#: imagepackage/contents/ui/config.qml:213
+#: imagepackage/contents/ui/config.qml:220
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Always use light variant"
 msgstr "எப்போதும் வெளிந்ததையே பயன்படுத்து"
 
-#: imagepackage/contents/ui/config.qml:217
+#: imagepackage/contents/ui/config.qml:224
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Always use dark variant"
 msgstr "எப்போதும் கருமையானதையே காட்டு"
 
-#: imagepackage/contents/ui/config.qml:231
+#: imagepackage/contents/ui/config.qml:238
 #, kde-format
 msgctxt "@action:button Configure day-night cycle times"
 msgid "Configure…"
 msgstr "அமை..."
 
-#: imagepackage/contents/ui/config.qml:242
+#: imagepackage/contents/ui/config.qml:252
 #, kde-format
 msgid "Background:"
 msgstr "பின்புலம்:"
 
-#: imagepackage/contents/ui/config.qml:243
+#: imagepackage/contents/ui/config.qml:255
 #, kde-format
 msgid "Blur"
 msgstr "மங்கலாக்கு"
 
-#: imagepackage/contents/ui/config.qml:252
+#: imagepackage/contents/ui/config.qml:264
 #, kde-format
 msgid "Solid color"
 msgstr "நிறத்தால் நிரப்பு"
 
-#: imagepackage/contents/ui/config.qml:263
+#: imagepackage/contents/ui/config.qml:276
 #, kde-format
 msgid "Select Background Color"
 msgstr "பின்புல நிறத்தை தேர்ந்தெடுத்தல்"
+
+#: imagepackage/contents/ui/config.qml:291
+#, kde-format
+msgid "Order:"
+msgstr "வரிசைப்படுத்தல்:"
+
+#: imagepackage/contents/ui/config.qml:297
+#, kde-format
+msgid "Random"
+msgstr "குறிப்பிட்ட முறையில் இல்லாமல்"
+
+#: imagepackage/contents/ui/config.qml:301
+#, kde-format
+msgid "A to Z"
+msgstr "அகரவரிசையாக"
+
+#: imagepackage/contents/ui/config.qml:305
+#, kde-format
+msgid "Z to A"
+msgstr "பின்னோக்கி அகரவரிசையாக"
+
+#: imagepackage/contents/ui/config.qml:309
+#, kde-format
+msgid "Date modified (newest first)"
+msgstr "மாற்றிய தேதி (புதியது முதலில்)"
+
+#: imagepackage/contents/ui/config.qml:313
+#, kde-format
+msgid "Date modified (oldest first)"
+msgstr "மாற்றிய தேதி (பழையது முதலில்)"
+
+#: imagepackage/contents/ui/config.qml:338
+#, kde-format
+msgid "Group by folders"
+msgstr "அடைவின் பெயரை பொறுத்து வரிசைப்படுத்து"
+
+#: imagepackage/contents/ui/config.qml:350
+#, kde-format
+msgid "Change every:"
+msgstr "இந்த இடைவெளியில் மாற்று:"
+
+#: imagepackage/contents/ui/config.qml:360
+#, kde-format
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "%1 மணிநேரம்"
+msgstr[1] "%1 மணிநேரம்"
+
+#: imagepackage/contents/ui/config.qml:380
+#, kde-format
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "%1 நிமிடம்"
+msgstr[1] "%1 நிமிடங்கள்"
+
+#: imagepackage/contents/ui/config.qml:400
+#, kde-format
+msgid "%1 second"
+msgid_plural "%1 seconds"
+msgstr[0] "%1 நொடி"
+msgstr[1] "%1 நொடிகள்"
+
+#: imagepackage/contents/ui/config.qml:412
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"Set all times to 0 to disable automatic wallpaper changing. You can still "
+"change wallpapers manually with the <interface>Next Wallpaper Image</"
+"interface> menu item in the desktop context menu."
+msgstr ""
+"பின்புலப்படத்தைத் தானாக மாற்ற வேண்டாமெனில், இடைவெளியை 0 என அமைக்கவும். கைமுறையாக "
+"பின்புலப்படத்தை மாற்ற வேண்டுமெனில், வலது கிளிக் பட்டியிலுள்ள <interface>அடுத்த பின்புலப் "
+"படம்</interface> என்பதை கிளிக் செய்யலாம்."
 
 #: imagepackage/contents/ui/main.qml:37
 #, kde-format
@@ -269,107 +342,34 @@ msgstr "அடுத்த பின்புல படம்"
 msgid "Media Files"
 msgstr "ஊடகக்கோப்புகள்"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:53
-#, kde-format
-msgid "Order:"
-msgstr "வரிசைப்படுத்தல்:"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:60
-#, kde-format
-msgid "Random"
-msgstr "குறிப்பிட்ட முறையில் இல்லாமல்"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:64
-#, kde-format
-msgid "A to Z"
-msgstr "அகரவரிசையாக"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:68
-#, kde-format
-msgid "Z to A"
-msgstr "பின்னோக்கி அகரவரிசையாக"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:72
-#, kde-format
-msgid "Date modified (newest first)"
-msgstr "மாற்றிய தேதி (புதியது முதலில்)"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:76
-#, kde-format
-msgid "Date modified (oldest first)"
-msgstr "மாற்றிய தேதி (பழையது முதலில்)"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:101
-#, kde-format
-msgid "Group by folders"
-msgstr "அடைவின் பெயரை பொறுத்து வரிசைப்படுத்து"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:113
-#, kde-format
-msgid "Change every:"
-msgstr "இந்த இடைவெளியில் மாற்று:"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:123
-#, kde-format
-msgid "%1 hour"
-msgid_plural "%1 hours"
-msgstr[0] "%1 மணிநேரம்"
-msgstr[1] "%1 மணிநேரம்"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:143
-#, kde-format
-msgid "%1 minute"
-msgid_plural "%1 minutes"
-msgstr[0] "%1 நிமிடம்"
-msgstr[1] "%1 நிமிடங்கள்"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:163
-#, kde-format
-msgid "%1 second"
-msgid_plural "%1 seconds"
-msgstr[0] "%1 நொடி"
-msgstr[1] "%1 நொடிகள்"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:175
-#, kde-kuit-format
-msgctxt "@info:tooltip"
-msgid ""
-"Set all times to 0 to disable automatic wallpaper changing. You can still "
-"change wallpapers manually with the <interface>Next Wallpaper Image</"
-"interface> menu item in the desktop context menu."
-msgstr ""
-"பின்புலப்படத்தைத் தானாக மாற்ற வேண்டாமெனில், இடைவெளியை 0 என அமைக்கவும். கைமுறையாக "
-"பின்புலப்படத்தை மாற்ற வேண்டுமெனில், வலது கிளிக் பட்டியிலுள்ள <interface>அடுத்த பின்புலப் "
-"படம்</interface> என்பதை கிளிக் செய்யலாம்."
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:207
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:55
 #, kde-format
 msgid "Folders"
 msgstr "அடைவுகள்"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:211
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:59
 #, kde-format
 msgctxt "@action button the thing being added is a folder"
 msgid "Add…"
 msgstr "சேர்…"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:212
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:60
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Folder…"
 msgstr "அடைவை சேர்…"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:250
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:98
 #, kde-format
 msgid "Remove Folder"
 msgstr "அடைவை நீக்கு"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:261
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:109
 #, kde-format
 msgid "Open Folder…"
 msgstr "அடைவை திற…"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:276
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:124
 #, kde-format
 msgid "There are no wallpaper locations configured"
 msgstr "பின்புல படங்களை கொண்ட இடங்கள் அமைக்கப்படவில்லை"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:03+0000\n"
+"POT-Creation-Date: 2026-12-30 01:14+0000\n"
 "PO-Revision-Date: 2026-06-21 12:16+0200\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -39,92 +39,166 @@ msgctxt "@title:window"
 msgid "Directory with the wallpaper to show slides from"
 msgstr "Директория с тапета, от който да се показват сменяемите изображения"
 
-#: imagepackage/contents/ui/config.qml:156
+#: imagepackage/contents/ui/config.qml:165
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Positioning:"
 msgstr "Позициониране:"
 
-#: imagepackage/contents/ui/config.qml:159
+#: imagepackage/contents/ui/config.qml:168
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Scaled and cropped"
 msgstr "Мащабирано и изрязано"
 
-#: imagepackage/contents/ui/config.qml:163
+#: imagepackage/contents/ui/config.qml:172
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Scaled"
 msgstr "Мащабирано"
 
-#: imagepackage/contents/ui/config.qml:167
+#: imagepackage/contents/ui/config.qml:176
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Scaled, keep proportions"
 msgstr "Мащабирано, запазени пропорции"
 
-#: imagepackage/contents/ui/config.qml:171
+#: imagepackage/contents/ui/config.qml:180
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Centered"
 msgstr "Центрирано"
 
-#: imagepackage/contents/ui/config.qml:199
+#: imagepackage/contents/ui/config.qml:204
 #, kde-format
 msgctxt ""
 "@label:listbox part of a sentence: 'Switch dynamic wallpapers [based on]'"
 msgid "Switch dynamic wallpapers:"
 msgstr "Превключване на динамични тапети:"
 
-#: imagepackage/contents/ui/config.qml:207
+#: imagepackage/contents/ui/config.qml:211
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
 msgid "Based on whether the Plasma style is light or dark "
 msgstr "В зависимост от това, дали стилът на Plasma е тъмен или светъл "
 
-#: imagepackage/contents/ui/config.qml:209
+#: imagepackage/contents/ui/config.qml:216
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
 msgid "Based on the day-night cycle"
 msgstr "Според цикъла ден–нощ"
 
-#: imagepackage/contents/ui/config.qml:213
+#: imagepackage/contents/ui/config.qml:220
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Always use light variant"
 msgstr "Винаги да се използва светла тема"
 
-#: imagepackage/contents/ui/config.qml:217
+#: imagepackage/contents/ui/config.qml:224
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Always use dark variant"
 msgstr "Винаги да се използва тъмна тема"
 
-#: imagepackage/contents/ui/config.qml:231
+#: imagepackage/contents/ui/config.qml:238
 #, kde-format
 msgctxt "@action:button Configure day-night cycle times"
 msgid "Configure…"
 msgstr "Конфигуриране…"
 
-#: imagepackage/contents/ui/config.qml:242
+#: imagepackage/contents/ui/config.qml:252
 #, kde-format
 msgid "Background:"
 msgstr "Фон:"
 
-#: imagepackage/contents/ui/config.qml:243
+#: imagepackage/contents/ui/config.qml:255
 #, kde-format
 msgid "Blur"
 msgstr "Замъгляване"
 
-#: imagepackage/contents/ui/config.qml:252
+#: imagepackage/contents/ui/config.qml:264
 #, kde-format
 msgid "Solid color"
 msgstr "Плътен цвят"
 
-#: imagepackage/contents/ui/config.qml:263
+#: imagepackage/contents/ui/config.qml:276
 #, kde-format
 msgid "Select Background Color"
 msgstr "Избиране на цвят на фона"
+
+#: imagepackage/contents/ui/config.qml:291
+#, kde-format
+msgid "Order:"
+msgstr "Ред на показване:"
+
+#: imagepackage/contents/ui/config.qml:297
+#, kde-format
+msgid "Random"
+msgstr "Случайно"
+
+#: imagepackage/contents/ui/config.qml:301
+#, kde-format
+msgid "A to Z"
+msgstr "А до Я"
+
+#: imagepackage/contents/ui/config.qml:305
+#, kde-format
+msgid "Z to A"
+msgstr "Я до A"
+
+#: imagepackage/contents/ui/config.qml:309
+#, kde-format
+msgid "Date modified (newest first)"
+msgstr "Дата на промяна (първо най-новата)"
+
+#: imagepackage/contents/ui/config.qml:313
+#, kde-format
+msgid "Date modified (oldest first)"
+msgstr "Дата на промяна (първо най-старата)"
+
+#: imagepackage/contents/ui/config.qml:338
+#, kde-format
+msgid "Group by folders"
+msgstr "Групиране по папки"
+
+#: imagepackage/contents/ui/config.qml:350
+#, kde-format
+msgid "Change every:"
+msgstr "Промяна на всеки:"
+
+#: imagepackage/contents/ui/config.qml:360
+#, kde-format
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "%1 час"
+msgstr[1] "%1 часа"
+
+#: imagepackage/contents/ui/config.qml:380
+#, kde-format
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "%1 минута"
+msgstr[1] "%1 минути"
+
+#: imagepackage/contents/ui/config.qml:400
+#, kde-format
+msgid "%1 second"
+msgid_plural "%1 seconds"
+msgstr[0] "%1 секунда"
+msgstr[1] "%1 секунди"
+
+#: imagepackage/contents/ui/config.qml:412
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"Set all times to 0 to disable automatic wallpaper changing. You can still "
+"change wallpapers manually with the <interface>Next Wallpaper Image</"
+"interface> menu item in the desktop context menu."
+msgstr ""
+"Настройка на всички часове на 0 за деактивиране на автоматичното променяне "
+"на тапети. Възможно е ръчно променяне на тапети с елемент на менюто "
+"<interface>Следващо изображение на тапет</interface> в контекстното меню на "
+"работния площ."
 
 #: imagepackage/contents/ui/main.qml:37
 #, kde-format
@@ -274,108 +348,34 @@ msgstr "Следващо изображение на тапет"
 msgid "Media Files"
 msgstr "Медийни файлове"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:53
-#, kde-format
-msgid "Order:"
-msgstr "Ред на показване:"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:60
-#, kde-format
-msgid "Random"
-msgstr "Случайно"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:64
-#, kde-format
-msgid "A to Z"
-msgstr "А до Я"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:68
-#, kde-format
-msgid "Z to A"
-msgstr "Я до A"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:72
-#, kde-format
-msgid "Date modified (newest first)"
-msgstr "Дата на промяна (първо най-новата)"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:76
-#, kde-format
-msgid "Date modified (oldest first)"
-msgstr "Дата на промяна (първо най-старата)"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:101
-#, kde-format
-msgid "Group by folders"
-msgstr "Групиране по папки"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:113
-#, kde-format
-msgid "Change every:"
-msgstr "Промяна на всеки:"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:123
-#, kde-format
-msgid "%1 hour"
-msgid_plural "%1 hours"
-msgstr[0] "%1 час"
-msgstr[1] "%1 часа"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:143
-#, kde-format
-msgid "%1 minute"
-msgid_plural "%1 minutes"
-msgstr[0] "%1 минута"
-msgstr[1] "%1 минути"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:163
-#, kde-format
-msgid "%1 second"
-msgid_plural "%1 seconds"
-msgstr[0] "%1 секунда"
-msgstr[1] "%1 секунди"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:175
-#, kde-kuit-format
-msgctxt "@info:tooltip"
-msgid ""
-"Set all times to 0 to disable automatic wallpaper changing. You can still "
-"change wallpapers manually with the <interface>Next Wallpaper Image</"
-"interface> menu item in the desktop context menu."
-msgstr ""
-"Настройка на всички часове на 0 за деактивиране на автоматичното променяне "
-"на тапети. Възможно е ръчно променяне на тапети с елемент на менюто "
-"<interface>Следващо изображение на тапет</interface> в контекстното меню на "
-"работния площ."
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:207
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:55
 #, kde-format
 msgid "Folders"
 msgstr "Папки"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:211
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:59
 #, kde-format
 msgctxt "@action button the thing being added is a folder"
 msgid "Add…"
 msgstr "Добавяне…"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:212
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:60
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Folder…"
 msgstr "Добавяне на папка…"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:250
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:98
 #, kde-format
 msgid "Remove Folder"
 msgstr "Премахване на папка"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:261
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:109
 #, kde-format
 msgid "Open Folder…"
 msgstr "Отваряне на папка…"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:276
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:124
 #, kde-format
 msgid "There are no wallpaper locations configured"
 msgstr "Няма конфигурирано местоположение за тапети"

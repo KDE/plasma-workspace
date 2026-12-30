@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-12-29 17:46+0000\n"
 "PO-Revision-Date: 2022-07-08 04:45+0000\n"
 "Last-Translator: Weblate Admin <admin@example.com>\n"
 "Language-Team: Toki Pona <http://weblate.blackquill.cc/projects/ante-toki-pi-"
@@ -19,12 +19,29 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=n == 0 ? 0 : n == 1 ? 1 : n == 2 ? 2 : 3;\n"
 "X-Generator: Weblate 4.10.1\n"
 
-#: contents/ui/config.qml:21
-#, kde-format
+#: contents/ui/config.qml:25
+#, fuzzy, kde-format
+#| msgid "Color:"
+msgctxt "@action:button prefix for colorButton"
 msgid "Color:"
 msgstr "kule wile:"
 
-#: contents/ui/config.qml:22
-#, kde-format
+#: contents/ui/config.qml:28
+#, fuzzy, kde-format
+#| msgid "Select Background Color"
+msgctxt "@title:window dialog title"
 msgid "Select Background Color"
 msgstr "o pana e kule sinpin pi wile sina"
+
+#: contents/ui/config.qml:29
+#, fuzzy, kde-format
+#| msgid "Select Background Color"
+msgctxt "@action:button accessible"
+msgid "Select Color"
+msgstr "o pana e kule sinpin pi wile sina"
+
+#: contents/ui/config.qml:30
+#, kde-format
+msgctxt "@info accessible"
+msgid "Currently selected: %1"
+msgstr ""

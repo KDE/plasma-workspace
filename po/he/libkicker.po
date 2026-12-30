@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.kicker\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 06:22+0000\n"
-"PO-Revision-Date: 2026-12-24 09:56+0200\n"
+"PO-Revision-Date: 2026-12-28 19:33+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -166,19 +166,19 @@ msgstr "סמל:"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
-msgstr ""
+msgstr "תווית טקסט:"
 
 #: qml/FormEntries/MenuLabelEntry.qml:29
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
-msgstr ""
+msgstr "נא להקליד כאן כדי להוסיף תווית טקסט"
 
 #: qml/FormEntries/MenuLabelEntry.qml:36
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
-msgstr ""
+msgstr "איפוס תווית תפריט"
 
 #: qml/FormEntries/MenuLabelEntry.qml:45
 #, kde-format
@@ -206,7 +206,7 @@ msgctxt "@info:whatsthis"
 msgid ""
 "This doesn't affect how applications are sorted in either search results or "
 "the favorites page."
-msgstr ""
+msgstr "לא משפיע על סדר היישומים בתוצאות החיפוש או בעמוד המועדפים."
 
 #: qml/IconButton.qml:41
 #, kde-format

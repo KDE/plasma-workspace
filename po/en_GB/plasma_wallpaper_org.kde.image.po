@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:03+0000\n"
+"POT-Creation-Date: 2026-12-30 01:14+0000\n"
 "PO-Revision-Date: 2024-09-07 12:02+0100\n"
 "Last-Translator: Steve Allewell <steve.allewell@gmail.com>\n"
 "Language-Team: British English\n"
@@ -39,37 +39,37 @@ msgctxt "@title:window"
 msgid "Directory with the wallpaper to show slides from"
 msgstr "Directory with the wallpaper to show slides from"
 
-#: imagepackage/contents/ui/config.qml:156
+#: imagepackage/contents/ui/config.qml:165
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Positioning:"
 msgstr "Positioning:"
 
-#: imagepackage/contents/ui/config.qml:159
+#: imagepackage/contents/ui/config.qml:168
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Scaled and cropped"
 msgstr "Scaled and cropped"
 
-#: imagepackage/contents/ui/config.qml:163
+#: imagepackage/contents/ui/config.qml:172
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Scaled"
 msgstr "Scaled"
 
-#: imagepackage/contents/ui/config.qml:167
+#: imagepackage/contents/ui/config.qml:176
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Scaled, keep proportions"
 msgstr "Scaled, keep proportions"
 
-#: imagepackage/contents/ui/config.qml:171
+#: imagepackage/contents/ui/config.qml:180
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Centered"
 msgstr "Centred"
 
-#: imagepackage/contents/ui/config.qml:199
+#: imagepackage/contents/ui/config.qml:204
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "Set as Wallpaper"
@@ -78,55 +78,125 @@ msgctxt ""
 msgid "Switch dynamic wallpapers:"
 msgstr "Set as Wallpaper"
 
-#: imagepackage/contents/ui/config.qml:207
+#: imagepackage/contents/ui/config.qml:211
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
 msgid "Based on whether the Plasma style is light or dark "
 msgstr ""
 
-#: imagepackage/contents/ui/config.qml:209
+#: imagepackage/contents/ui/config.qml:216
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
 msgid "Based on the day-night cycle"
 msgstr ""
 
-#: imagepackage/contents/ui/config.qml:213
+#: imagepackage/contents/ui/config.qml:220
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Always use light variant"
 msgstr ""
 
-#: imagepackage/contents/ui/config.qml:217
+#: imagepackage/contents/ui/config.qml:224
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Always use dark variant"
 msgstr ""
 
-#: imagepackage/contents/ui/config.qml:231
+#: imagepackage/contents/ui/config.qml:238
 #, kde-format
 msgctxt "@action:button Configure day-night cycle times"
 msgid "Configure…"
 msgstr ""
 
-#: imagepackage/contents/ui/config.qml:242
+#: imagepackage/contents/ui/config.qml:252
 #, kde-format
 msgid "Background:"
 msgstr "Background:"
 
-#: imagepackage/contents/ui/config.qml:243
+#: imagepackage/contents/ui/config.qml:255
 #, kde-format
 msgid "Blur"
 msgstr "Blur"
 
-#: imagepackage/contents/ui/config.qml:252
+#: imagepackage/contents/ui/config.qml:264
 #, kde-format
 msgid "Solid color"
 msgstr "Solid colour"
 
-#: imagepackage/contents/ui/config.qml:263
+#: imagepackage/contents/ui/config.qml:276
 #, kde-format
 msgid "Select Background Color"
 msgstr "Select Background Colour"
+
+#: imagepackage/contents/ui/config.qml:291
+#, kde-format
+msgid "Order:"
+msgstr "Order:"
+
+#: imagepackage/contents/ui/config.qml:297
+#, kde-format
+msgid "Random"
+msgstr "Random"
+
+#: imagepackage/contents/ui/config.qml:301
+#, kde-format
+msgid "A to Z"
+msgstr "A to Z"
+
+#: imagepackage/contents/ui/config.qml:305
+#, kde-format
+msgid "Z to A"
+msgstr "Z to A"
+
+#: imagepackage/contents/ui/config.qml:309
+#, kde-format
+msgid "Date modified (newest first)"
+msgstr "Date modified (newest first)"
+
+#: imagepackage/contents/ui/config.qml:313
+#, kde-format
+msgid "Date modified (oldest first)"
+msgstr "Date modified (oldest first)"
+
+#: imagepackage/contents/ui/config.qml:338
+#, kde-format
+msgid "Group by folders"
+msgstr "Group by folders"
+
+#: imagepackage/contents/ui/config.qml:350
+#, kde-format
+msgid "Change every:"
+msgstr "Change every:"
+
+#: imagepackage/contents/ui/config.qml:360
+#, kde-format
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "%1 hour"
+msgstr[1] "%1 hours"
+
+#: imagepackage/contents/ui/config.qml:380
+#, kde-format
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "%1 minute"
+msgstr[1] "%1 minutes"
+
+#: imagepackage/contents/ui/config.qml:400
+#, kde-format
+msgid "%1 second"
+msgid_plural "%1 seconds"
+msgstr[0] "%1 second"
+msgstr[1] "%1 seconds"
+
+#: imagepackage/contents/ui/config.qml:412
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"Set all times to 0 to disable automatic wallpaper changing. You can still "
+"change wallpapers manually with the <interface>Next Wallpaper Image</"
+"interface> menu item in the desktop context menu."
+msgstr ""
 
 #: imagepackage/contents/ui/main.qml:37
 #, kde-format
@@ -275,104 +345,34 @@ msgstr "Next Wallpaper Image"
 msgid "Media Files"
 msgstr "Media Files"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:53
-#, kde-format
-msgid "Order:"
-msgstr "Order:"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:60
-#, kde-format
-msgid "Random"
-msgstr "Random"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:64
-#, kde-format
-msgid "A to Z"
-msgstr "A to Z"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:68
-#, kde-format
-msgid "Z to A"
-msgstr "Z to A"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:72
-#, kde-format
-msgid "Date modified (newest first)"
-msgstr "Date modified (newest first)"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:76
-#, kde-format
-msgid "Date modified (oldest first)"
-msgstr "Date modified (oldest first)"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:101
-#, kde-format
-msgid "Group by folders"
-msgstr "Group by folders"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:113
-#, kde-format
-msgid "Change every:"
-msgstr "Change every:"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:123
-#, kde-format
-msgid "%1 hour"
-msgid_plural "%1 hours"
-msgstr[0] "%1 hour"
-msgstr[1] "%1 hours"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:143
-#, kde-format
-msgid "%1 minute"
-msgid_plural "%1 minutes"
-msgstr[0] "%1 minute"
-msgstr[1] "%1 minutes"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:163
-#, kde-format
-msgid "%1 second"
-msgid_plural "%1 seconds"
-msgstr[0] "%1 second"
-msgstr[1] "%1 seconds"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:175
-#, kde-kuit-format
-msgctxt "@info:tooltip"
-msgid ""
-"Set all times to 0 to disable automatic wallpaper changing. You can still "
-"change wallpapers manually with the <interface>Next Wallpaper Image</"
-"interface> menu item in the desktop context menu."
-msgstr ""
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:207
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:55
 #, kde-format
 msgid "Folders"
 msgstr "Folders"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:211
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:59
 #, kde-format
 msgctxt "@action button the thing being added is a folder"
 msgid "Add…"
 msgstr "Add…"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:212
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:60
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Folder…"
 msgstr "Add Folder…"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:250
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:98
 #, kde-format
 msgid "Remove Folder"
 msgstr "Remove Folder"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:261
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:109
 #, kde-format
 msgid "Open Folder…"
 msgstr "Open Folder…"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:276
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:124
 #, kde-format
 msgid "There are no wallpaper locations configured"
 msgstr "There are no wallpaper locations configured"

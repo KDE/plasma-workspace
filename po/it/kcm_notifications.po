@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 11:41+0000\n"
-"PO-Revision-Date: 2026-12-03 14:57+0100\n"
+"PO-Revision-Date: 2026-12-26 19:01+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: kcm.cpp:64
 #, kde-format
@@ -95,27 +95,25 @@ msgstr "Questa notifica non riprodurrà un suono"
 #, kde-format
 msgctxt "@action:button unexpands delegate"
 msgid "Hide options"
-msgstr ""
+msgstr "Nascondi opzioni"
 
 #: ui/ApplicationConfiguration.qml:292
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show popups"
+#, kde-format
 msgctxt "@action:button expands delegate"
 msgid "Show options"
-msgstr "Mostra finestre a comparsa"
+msgstr "Mostra opzioni"
 
 #: ui/ApplicationConfiguration.qml:300
 #, kde-format
 msgctxt "@action:button unexpands delegate accesssible %1 is event name"
 msgid "Hide options for %1"
-msgstr ""
+msgstr "Nascondi le opzioni per %1"
 
 #: ui/ApplicationConfiguration.qml:302
 #, kde-format
 msgctxt "@action:button expands delegate accesssible %1 is event name"
 msgid "Show options for %1"
-msgstr ""
+msgstr "Mostra le opzioni per %1"
 
 #: ui/ApplicationConfiguration.qml:327
 #, kde-format

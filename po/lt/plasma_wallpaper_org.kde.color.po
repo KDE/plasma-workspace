@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: trunk-kf 5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-12-29 17:46+0000\n"
 "PO-Revision-Date: 2019-06-01 19:22+0000\n"
 "Last-Translator: Moo\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -21,12 +21,29 @@ msgstr ""
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
 "X-Generator: Poedit 2.0.6\n"
 
-#: contents/ui/config.qml:21
-#, kde-format
+#: contents/ui/config.qml:25
+#, fuzzy, kde-format
+#| msgid "Color:"
+msgctxt "@action:button prefix for colorButton"
 msgid "Color:"
 msgstr "Spalva:"
 
-#: contents/ui/config.qml:22
-#, kde-format
+#: contents/ui/config.qml:28
+#, fuzzy, kde-format
+#| msgid "Select Background Color"
+msgctxt "@title:window dialog title"
 msgid "Select Background Color"
 msgstr "Pasirinkti fono spalvą"
+
+#: contents/ui/config.qml:29
+#, fuzzy, kde-format
+#| msgid "Select Background Color"
+msgctxt "@action:button accessible"
+msgid "Select Color"
+msgstr "Pasirinkti fono spalvą"
+
+#: contents/ui/config.qml:30
+#, kde-format
+msgctxt "@info accessible"
+msgid "Currently selected: %1"
+msgstr ""

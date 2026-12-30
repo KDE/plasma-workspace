@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:03+0000\n"
+"POT-Creation-Date: 2026-12-30 01:14+0000\n"
 "PO-Revision-Date: 2024-12-24 20:39+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -41,37 +41,37 @@ msgctxt "@title:window"
 msgid "Directory with the wallpaper to show slides from"
 msgstr "स्लाइड्स् दर्शयितुं वॉलपेपरसहितं निर्देशिका"
 
-#: imagepackage/contents/ui/config.qml:156
+#: imagepackage/contents/ui/config.qml:165
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Positioning:"
 msgstr "स्थितिः :"
 
-#: imagepackage/contents/ui/config.qml:159
+#: imagepackage/contents/ui/config.qml:168
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Scaled and cropped"
 msgstr "स्केल कृत्वा क्रॉप् कृतम्"
 
-#: imagepackage/contents/ui/config.qml:163
+#: imagepackage/contents/ui/config.qml:172
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Scaled"
 msgstr "स्केल कृतम्"
 
-#: imagepackage/contents/ui/config.qml:167
+#: imagepackage/contents/ui/config.qml:176
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Scaled, keep proportions"
 msgstr "स्केल कृत्वा, अनुपातं रक्षन्तु"
 
-#: imagepackage/contents/ui/config.qml:171
+#: imagepackage/contents/ui/config.qml:180
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Centered"
 msgstr "केन्द्रित"
 
-#: imagepackage/contents/ui/config.qml:199
+#: imagepackage/contents/ui/config.qml:204
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "Set as Wallpaper"
@@ -80,55 +80,125 @@ msgctxt ""
 msgid "Switch dynamic wallpapers:"
 msgstr "Wallpaper इति सेट् कुर्वन्तु"
 
-#: imagepackage/contents/ui/config.qml:207
+#: imagepackage/contents/ui/config.qml:211
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
 msgid "Based on whether the Plasma style is light or dark "
 msgstr ""
 
-#: imagepackage/contents/ui/config.qml:209
+#: imagepackage/contents/ui/config.qml:216
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
 msgid "Based on the day-night cycle"
 msgstr ""
 
-#: imagepackage/contents/ui/config.qml:213
+#: imagepackage/contents/ui/config.qml:220
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Always use light variant"
 msgstr ""
 
-#: imagepackage/contents/ui/config.qml:217
+#: imagepackage/contents/ui/config.qml:224
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Always use dark variant"
 msgstr ""
 
-#: imagepackage/contents/ui/config.qml:231
+#: imagepackage/contents/ui/config.qml:238
 #, kde-format
 msgctxt "@action:button Configure day-night cycle times"
 msgid "Configure…"
 msgstr ""
 
-#: imagepackage/contents/ui/config.qml:242
+#: imagepackage/contents/ui/config.qml:252
 #, kde-format
 msgid "Background:"
 msgstr "पृष्ठभूमि:"
 
-#: imagepackage/contents/ui/config.qml:243
+#: imagepackage/contents/ui/config.qml:255
 #, kde-format
 msgid "Blur"
 msgstr "धुन्धला"
 
-#: imagepackage/contents/ui/config.qml:252
+#: imagepackage/contents/ui/config.qml:264
 #, kde-format
 msgid "Solid color"
 msgstr "ठोसवर्णः"
 
-#: imagepackage/contents/ui/config.qml:263
+#: imagepackage/contents/ui/config.qml:276
 #, kde-format
 msgid "Select Background Color"
 msgstr "Background Color इति चिनोतु"
+
+#: imagepackage/contents/ui/config.qml:291
+#, kde-format
+msgid "Order:"
+msgstr "आदेशः:"
+
+#: imagepackage/contents/ui/config.qml:297
+#, kde-format
+msgid "Random"
+msgstr "यदृच्छासङ्ख्या"
+
+#: imagepackage/contents/ui/config.qml:301
+#, kde-format
+msgid "A to Z"
+msgstr "अयं च Z"
+
+#: imagepackage/contents/ui/config.qml:305
+#, kde-format
+msgid "Z to A"
+msgstr "Z इति A"
+
+#: imagepackage/contents/ui/config.qml:309
+#, kde-format
+msgid "Date modified (newest first)"
+msgstr "परिवर्तिता तिथि (नवीनतम प्रथम) ."
+
+#: imagepackage/contents/ui/config.qml:313
+#, kde-format
+msgid "Date modified (oldest first)"
+msgstr "परिवर्तिता तिथि (प्राचीनतमः प्रथमः)"
+
+#: imagepackage/contents/ui/config.qml:338
+#, kde-format
+msgid "Group by folders"
+msgstr "पुटैः समूहयन्तु"
+
+#: imagepackage/contents/ui/config.qml:350
+#, kde-format
+msgid "Change every:"
+msgstr "प्रत्येकं परिवर्तनं कुर्वन्तु:"
+
+#: imagepackage/contents/ui/config.qml:360
+#, kde-format
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "%1 घण्टा"
+msgstr[1] "%1 घण्टा"
+
+#: imagepackage/contents/ui/config.qml:380
+#, kde-format
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "%1 मिनिट्"
+msgstr[1] "%1 निमेषाः"
+
+#: imagepackage/contents/ui/config.qml:400
+#, kde-format
+msgid "%1 second"
+msgid_plural "%1 seconds"
+msgstr[0] "%1 द्वितीयम्"
+msgstr[1] "%1 सेकण्ड्"
+
+#: imagepackage/contents/ui/config.qml:412
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"Set all times to 0 to disable automatic wallpaper changing. You can still "
+"change wallpapers manually with the <interface>Next Wallpaper Image</"
+"interface> menu item in the desktop context menu."
+msgstr ""
 
 #: imagepackage/contents/ui/main.qml:37
 #, kde-format
@@ -274,104 +344,34 @@ msgstr "अग्रिमः वॉलपेपरः चित्रः"
 msgid "Media Files"
 msgstr "मीडिया सञ्चिकाः"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:53
-#, kde-format
-msgid "Order:"
-msgstr "आदेशः:"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:60
-#, kde-format
-msgid "Random"
-msgstr "यदृच्छासङ्ख्या"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:64
-#, kde-format
-msgid "A to Z"
-msgstr "अयं च Z"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:68
-#, kde-format
-msgid "Z to A"
-msgstr "Z इति A"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:72
-#, kde-format
-msgid "Date modified (newest first)"
-msgstr "परिवर्तिता तिथि (नवीनतम प्रथम) ."
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:76
-#, kde-format
-msgid "Date modified (oldest first)"
-msgstr "परिवर्तिता तिथि (प्राचीनतमः प्रथमः)"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:101
-#, kde-format
-msgid "Group by folders"
-msgstr "पुटैः समूहयन्तु"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:113
-#, kde-format
-msgid "Change every:"
-msgstr "प्रत्येकं परिवर्तनं कुर्वन्तु:"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:123
-#, kde-format
-msgid "%1 hour"
-msgid_plural "%1 hours"
-msgstr[0] "%1 घण्टा"
-msgstr[1] "%1 घण्टा"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:143
-#, kde-format
-msgid "%1 minute"
-msgid_plural "%1 minutes"
-msgstr[0] "%1 मिनिट्"
-msgstr[1] "%1 निमेषाः"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:163
-#, kde-format
-msgid "%1 second"
-msgid_plural "%1 seconds"
-msgstr[0] "%1 द्वितीयम्"
-msgstr[1] "%1 सेकण्ड्"
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:175
-#, kde-kuit-format
-msgctxt "@info:tooltip"
-msgid ""
-"Set all times to 0 to disable automatic wallpaper changing. You can still "
-"change wallpapers manually with the <interface>Next Wallpaper Image</"
-"interface> menu item in the desktop context menu."
-msgstr ""
-
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:207
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:55
 #, kde-format
 msgid "Folders"
 msgstr "पुटम्"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:211
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:59
 #, kde-format
 msgctxt "@action button the thing being added is a folder"
 msgid "Add…"
 msgstr "संयोजयति…"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:212
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:60
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Folder…"
 msgstr "पुटं योजयतु..."
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:250
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:98
 #, kde-format
 msgid "Remove Folder"
 msgstr "फोल्डरं निष्कासयन्तु"
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:261
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:109
 #, kde-format
 msgid "Open Folder…"
 msgstr "Open Folder..."
 
-#: slideshowpackage/contents/ui/SlideshowComponent.qml:276
+#: slideshowpackage/contents/ui/SlideshowComponent.qml:124
 #, kde-format
 msgid "There are no wallpaper locations configured"
 msgstr "तत्र वॉलपेपरस्थानानि विन्यस्तानि नास्ति"

@@ -109,7 +109,7 @@ msgstr "KRunner işlaş tartibini sozlaş"
 #: qml/RunCommand.qml:325
 #, kde-format
 msgid "Configure KRunner…"
-msgstr "KRunnerʼni sozlaş…"
+msgstr "KRunnerni sozlaş…"
 
 #: qml/RunCommand.qml:334
 #, kde-format

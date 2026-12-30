@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.color\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-12-29 17:46+0000\n"
 "PO-Revision-Date: 2017-11-11 23:48+0100\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@euskalnet.net>\n"
 "Language-Team: Basque <kde-i18n-doc@kde.org>\n"
@@ -20,12 +20,29 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 2.0\n"
 
-#: contents/ui/config.qml:21
-#, kde-format
+#: contents/ui/config.qml:25
+#, fuzzy, kde-format
+#| msgid "Color:"
+msgctxt "@action:button prefix for colorButton"
 msgid "Color:"
 msgstr "Kolorea:"
 
-#: contents/ui/config.qml:22
-#, kde-format
+#: contents/ui/config.qml:28
+#, fuzzy, kde-format
+#| msgid "Select Background Color"
+msgctxt "@title:window dialog title"
 msgid "Select Background Color"
 msgstr "Hautatu atzeko planoko kolorea"
+
+#: contents/ui/config.qml:29
+#, fuzzy, kde-format
+#| msgid "Select Background Color"
+msgctxt "@action:button accessible"
+msgid "Select Color"
+msgstr "Hautatu atzeko planoko kolorea"
+
+#: contents/ui/config.qml:30
+#, kde-format
+msgctxt "@info accessible"
+msgid "Currently selected: %1"
+msgstr ""

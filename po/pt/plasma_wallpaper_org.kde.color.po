@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-12-29 17:46+0000\n"
 "PO-Revision-Date: 2014-12-28 12:52+0000\n"
 "Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-pt@kde.org>\n"
@@ -17,12 +17,29 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: contents/ui/config.qml:21
-#, kde-format
+#: contents/ui/config.qml:25
+#, fuzzy, kde-format
+#| msgid "Color:"
+msgctxt "@action:button prefix for colorButton"
 msgid "Color:"
 msgstr "Cor:"
 
-#: contents/ui/config.qml:22
-#, kde-format
+#: contents/ui/config.qml:28
+#, fuzzy, kde-format
+#| msgid "Select Background Color"
+msgctxt "@title:window dialog title"
 msgid "Select Background Color"
 msgstr "Seleccionar a Cor de Fundo"
+
+#: contents/ui/config.qml:29
+#, fuzzy, kde-format
+#| msgid "Select Background Color"
+msgctxt "@action:button accessible"
+msgid "Select Color"
+msgstr "Seleccionar a Cor de Fundo"
+
+#: contents/ui/config.qml:30
+#, kde-format
+msgctxt "@info accessible"
+msgid "Currently selected: %1"
+msgstr ""

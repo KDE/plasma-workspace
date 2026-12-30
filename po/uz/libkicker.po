@@ -98,7 +98,7 @@ msgstr "'%1' dagi ilovalarni körsatiş"
 #: computermodel.cpp:91
 #, kde-format
 msgid "Show KRunner"
-msgstr "KRunnerʼni körsatiş"
+msgstr "KRunnerni körsatiş"
 
 #: computermodel.cpp:95
 #, kde-format
