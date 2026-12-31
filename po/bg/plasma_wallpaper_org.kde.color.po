@@ -1,45 +1,42 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR This file is copyright:
+# Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the plasma-workspace package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
+# SPDX-FileCopyrightText: 2026 Mincho Kondarev <mkondarev@yahoo.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 17:46+0000\n"
-"PO-Revision-Date: 2022-01-02 14:17+0100\n"
-"Last-Translator: mkkDr2010 <mkondarev@yahoo.de>\n"
+"PO-Revision-Date: 2026-12-30 21:03+0100\n"
+"Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: contents/ui/config.qml:25
-#, fuzzy, kde-format
-#| msgid "Color:"
+#, kde-format
 msgctxt "@action:button prefix for colorButton"
 msgid "Color:"
 msgstr "Цвят:"
 
 #: contents/ui/config.qml:28
-#, fuzzy, kde-format
-#| msgid "Select Background Color"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Select Background Color"
 msgstr "Избиране на цвят на фона"
 
 #: contents/ui/config.qml:29
-#, fuzzy, kde-format
-#| msgid "Select Background Color"
+#, kde-format
 msgctxt "@action:button accessible"
 msgid "Select Color"
-msgstr "Избиране на цвят на фона"
+msgstr "Избиране на цвят"
 
 #: contents/ui/config.qml:30
 #, kde-format
 msgctxt "@info accessible"
 msgid "Currently selected: %1"
-msgstr ""
+msgstr "В момента е избрано: %1"

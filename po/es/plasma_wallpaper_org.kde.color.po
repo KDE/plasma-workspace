@@ -1,15 +1,15 @@
 # Spanish translations for plasma_wallpaper_org.kde.color.po package.
-# Copyright (C) 2014-2025 This file is copyright:
+# Copyright (C) 2014-2026 This file is copyright:
 # This file is distributed under the same license as the plasma-workspace package.
 # Automatically generated, 2014.
 #
-# SPDX-FileCopyrightText: 2014, 2025 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2014, 2025-2026 Eloy Cuadra <ecuadra@eloihr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma_wallpaper_org.kde.color\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 17:46+0000\n"
-"PO-Revision-Date: 2025-06-04 19:42+0100\n"
+"PO-Revision-Date: 2026-12-31 00:55+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,31 +17,28 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 1.5\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: contents/ui/config.qml:25
-#, fuzzy, kde-format
-#| msgid "Color:"
+#, kde-format
 msgctxt "@action:button prefix for colorButton"
 msgid "Color:"
 msgstr "Color:"
 
 #: contents/ui/config.qml:28
-#, fuzzy, kde-format
-#| msgid "Select Background Color"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Select Background Color"
 msgstr "Selección del color de fondo"
 
 #: contents/ui/config.qml:29
-#, fuzzy, kde-format
-#| msgid "Select Background Color"
+#, kde-format
 msgctxt "@action:button accessible"
 msgid "Select Color"
-msgstr "Selección del color de fondo"
+msgstr "Seleccionar color"
 
 #: contents/ui/config.qml:30
 #, kde-format
 msgctxt "@info accessible"
 msgid "Currently selected: %1"
-msgstr ""
+msgstr "Seleccionado actualmente: %1"

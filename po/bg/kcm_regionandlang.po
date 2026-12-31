@@ -654,6 +654,3 @@ msgstr "Тази система не включва настройки за „%
 msgctxt "@info:usagetip"
 msgid "Try searching for a nearby region."
 msgstr "Опитайте да потърсите за близък регион."
-
-#~ msgid "Another process is already running, please retry later"
-#~ msgstr "Вече се изпълнява друг процес. Моля, опитайте отново по-късно"

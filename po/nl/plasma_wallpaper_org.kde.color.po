@@ -1,45 +1,42 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 #
-# Freek de Kruijf <freekdekruijf@kde.nl>, 2014.
+# SPDX-FileCopyrightText: 2014, 2026 Freek de Kruijf <freekdekruijf@kde.nl>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 17:46+0000\n"
-"PO-Revision-Date: 2014-12-28 18:05+0100\n"
+"PO-Revision-Date: 2026-12-30 18:02+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
-"Language-Team: Dutch <kde-i18n-nl@kde.org>\n"
+"Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 1.5\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: contents/ui/config.qml:25
-#, fuzzy, kde-format
-#| msgid "Color:"
+#, kde-format
 msgctxt "@action:button prefix for colorButton"
 msgid "Color:"
 msgstr "Kleur:"
 
 #: contents/ui/config.qml:28
-#, fuzzy, kde-format
-#| msgid "Select Background Color"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Select Background Color"
 msgstr "Achtergrond kleur kiezen"
 
 #: contents/ui/config.qml:29
-#, fuzzy, kde-format
-#| msgid "Select Background Color"
+#, kde-format
 msgctxt "@action:button accessible"
 msgid "Select Color"
-msgstr "Achtergrond kleur kiezen"
+msgstr "Kleur selecteren"
 
 #: contents/ui/config.qml:30
 #, kde-format
 msgctxt "@info accessible"
 msgid "Currently selected: %1"
-msgstr ""
+msgstr "Nu geselecteerd: %1"

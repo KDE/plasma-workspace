@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 17:46+0000\n"
-"PO-Revision-Date: 2022-09-02 07:26+0200\n"
+"PO-Revision-Date: 2026-12-30 07:06+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,31 +16,28 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.1.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #: contents/ui/config.qml:25
-#, fuzzy, kde-format
-#| msgid "Color:"
+#, kde-format
 msgctxt "@action:button prefix for colorButton"
 msgid "Color:"
 msgstr "ფერი:"
 
 #: contents/ui/config.qml:28
-#, fuzzy, kde-format
-#| msgid "Select Background Color"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Select Background Color"
 msgstr "ფონის ფერის არჩევა"
 
 #: contents/ui/config.qml:29
-#, fuzzy, kde-format
-#| msgid "Select Background Color"
+#, kde-format
 msgctxt "@action:button accessible"
 msgid "Select Color"
-msgstr "ფონის ფერის არჩევა"
+msgstr "ფერის არჩევა"
 
 #: contents/ui/config.qml:30
 #, kde-format
 msgctxt "@info accessible"
 msgid "Currently selected: %1"
-msgstr ""
+msgstr "ამჟამად არჩეულია: %1"
