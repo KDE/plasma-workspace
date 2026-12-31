@@ -164,11 +164,14 @@ std::shared_ptr<SystemClipboard> SystemClipboard::self()
 
 SystemClipboard::SystemClipboard()
     : QObject(nullptr)
-    , m_clip(KSystemClipboard::instance())
+    // The database migration runs without a GUI, where there is no clipboard
+    , m_clip(qobject_cast<QGuiApplication *>(QCoreApplication::instance()) ? KSystemClipboard::instance() : nullptr)
 {
-    connect(m_clip, &KSystemClipboard::changed, this, [this](QClipboard::Mode mode) {
-        checkClipData(mode);
-    });
+    if (m_clip) {
+        connect(m_clip, &KSystemClipboard::changed, this, [this](QClipboard::Mode mode) {
+            checkClipData(mode);
+        });
+    }
 
     m_pendingCheckTimer.setSingleShot(true);
     connect(&m_pendingCheckTimer, &QTimer::timeout, this, &SystemClipboard::slotCheckPending);
@@ -217,6 +220,9 @@ void SystemClipboard::checkClipData(QClipboard::Mode mode, const QMimeData *data
 void SystemClipboard::clear(SelectionMode mode)
 {
     Q_ASSERT((mode & 1) == 0); // Warn if trying to pass a boolean as a mode.
+    if (!m_clip) {
+        return;
+    }
 
     if (mode & Selection) {
         Ignore lock(m_selectionLocklevel);
