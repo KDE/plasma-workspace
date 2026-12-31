@@ -11,7 +11,6 @@ Restart=on-failure
 Type=dbus
 BusName=org.kde.plasmashell
 Slice=session.slice
-TimeoutSec=40sec
 
 [Install]
 WantedBy=plasma-core.target
