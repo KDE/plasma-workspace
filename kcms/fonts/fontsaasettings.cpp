@@ -189,6 +189,7 @@ public:
             }
         }
 
+        config->sync();
         xft.apply();
 
         m_subPixelChanged = false;
