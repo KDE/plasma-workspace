@@ -6,6 +6,7 @@
 
 #include "job.h"
 #include "job_p.h"
+#include "utils_p.h"
 
 #include <QDebug>
 #include <QVariant>
@@ -103,7 +104,7 @@ QString Job::applicationIconName() const
 void Job::setApplicationIconName(const QString &applicationIconName)
 {
     Q_ASSERT(d->m_applicationIconName.isNull());
-    d->m_applicationIconName = applicationIconName;
+    d->m_applicationIconName = Utils::sanitizeIconName(applicationIconName);
 }
 
 Notifications::JobState Job::state() const

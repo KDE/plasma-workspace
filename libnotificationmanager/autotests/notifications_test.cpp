@@ -30,6 +30,7 @@ private Q_SLOTS:
 
     void compressNotificationRemoval();
     void discardedNotificationsAreClosed();
+    void iconNameSanitization();
 
 private:
     QTemporaryDir m_tempDir ;
@@ -197,6 +198,17 @@ void NotificationTest::discardedNotificationsAreClosed()
     // The newest ones are still there
     QCOMPARE(model->rowOfNotification(limit + 1), int(limit / 2));
     QCOMPARE(model->rowOfNotification(limit / 2), -1);
+}
+
+void NotificationTest::iconNameSanitization()
+{
+    Notification notification;
+
+    notification.setApplicationIconName(QStringLiteral("file:///tmp/icon.png"));
+    QCOMPARE(notification.applicationIconName(), QString());
+
+    notification.setApplicationIconName(QStringLiteral("document-edit"));
+    QCOMPARE(notification.applicationIconName(), QStringLiteral("document-edit"));
 }
 
 } // namespace NotificationManager

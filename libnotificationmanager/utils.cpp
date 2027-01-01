@@ -6,8 +6,10 @@
 
 #include "utils_p.h"
 
+#include <algorithm>
 #include <ranges>
 
+#include "debug.h"
 #include "notifications.h"
 
 #include <QAbstractItemModel>
@@ -104,6 +106,19 @@ QString Utils::desktopEntryFromPid(uint pid)
     }
 
     return {};
+}
+
+QString Utils::sanitizeIconName(const QString &iconName)
+{
+    const bool validIconName = std::all_of(iconName.begin(), iconName.end(), [](QChar c) {
+        return c.isLetterOrNumber() || c == u'-' || c == u'_' || c == u'.';
+    });
+    if (!validIconName) {
+        qCDebug(NOTIFICATIONMANAGER) << "Ignoring invalid application icon name" << iconName;
+        return {};
+    }
+
+    return iconName;
 }
 
 QString Utils::settingsDesktopEntry(const QModelIndex &idx)

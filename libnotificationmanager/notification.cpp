@@ -9,6 +9,7 @@
 #include "notification.h"
 #include "notification_p.h"
 #include "portal_p.h"
+#include "utils_p.h"
 
 #include <algorithm>
 
@@ -354,7 +355,7 @@ void Notification::Private::setDesktopEntry(const QString &desktopEntry)
     if (service) {
         this->desktopEntry = service->desktopEntryName();
         serviceName = service->name();
-        applicationIconName = service->icon();
+        applicationIconName = Utils::sanitizeIconName(service->icon());
         configurableService = !service->noDisplay();
     }
 
@@ -365,7 +366,7 @@ void Notification::Private::setDesktopEntry(const QString &desktopEntry)
         KConfig config(NotifyRcPaths::locate(notifyRcName), KConfig::NoGlobals);
         KConfigGroup globalGroup(&config, u"Global"_s);
 
-        const QString iconName = globalGroup.readEntry("IconName");
+        const QString iconName = Utils::sanitizeIconName(globalGroup.readEntry("IconName"));
 
         // also only overwrite application icon name for non-default events (or if we don't have a service icon)
         if (!iconName.isEmpty() && (!isDefaultEvent || applicationIconName.isEmpty())) {
@@ -737,7 +738,7 @@ QString Notification::applicationIconName() const
 
 void Notification::setApplicationIconName(const QString &applicationIconName)
 {
-    d->applicationIconName = applicationIconName;
+    d->applicationIconName = Utils::sanitizeIconName(applicationIconName);
 }
 
 QString Notification::originName() const

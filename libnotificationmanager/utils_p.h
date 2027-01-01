@@ -19,6 +19,8 @@ QString processNameFromPid(uint pid);
 
 QString desktopEntryFromPid(uint pid);
 
+QString sanitizeIconName(const QString &iconName);
+
 QString settingsDesktopEntry(const QModelIndex &idx);
 
 /**
