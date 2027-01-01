@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-28 00:48+0000\n"
-"PO-Revision-Date: 2026-05-09 15:14+0200\n"
+"PO-Revision-Date: 2026-12-31 13:40+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
 "Language: pl\n"
@@ -61,7 +61,7 @@ msgstr "Stany programu"
 #: qml/ConfigGeneral.qml:130
 #, kde-format
 msgid "Communications"
-msgstr "Porozumiewanie"
+msgstr "Porozumiewanie się"
 
 #: qml/ConfigGeneral.qml:132
 #, kde-format
