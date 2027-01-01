@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.kicker\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 06:22+0000\n"
-"PO-Revision-Date: 2026-12-28 19:33+0200\n"
+"PO-Revision-Date: 2026-12-29 12:02+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -187,6 +187,8 @@ msgid ""
 "You can use basic html markup, like <tt>&&lt;b&&gt;</tt> to make text "
 "<b>bold</b>. To use an actual &&lt; character, type <tt>&&amp;lt;</tt>"
 msgstr ""
+"אפשר להשתמש בתחביר html בסיסי, כגון <tt>&&lt;b&&gt;</tt> כדי <b>להדגיש</b> "
+"כתב. כדי להשתמש בתו &&lt; במפורש, יש להקליד <tt>&&amp;lt;</tt>"
 
 #: qml/FormEntries/MenuLabelEntry.qml:48
 #, kde-format

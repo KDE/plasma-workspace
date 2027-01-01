@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 22:15+0000\n"
-"PO-Revision-Date: 2026-11-11 18:44+0100\n"
+"PO-Revision-Date: 2026-12-31 13:40+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
 "Language: pl\n"
@@ -54,36 +54,31 @@ msgid "Never show (disabled)"
 msgstr "Nie pokazuj nigdy (wyłączone)"
 
 #: qml/ConfigGeneral.qml:139
-#, fuzzy, kde-format
-#| msgid "Application Status"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "Application Status"
 msgstr "Stany programu"
 
 #: qml/ConfigGeneral.qml:141
-#, fuzzy, kde-format
-#| msgid "Communications"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "Communications"
-msgstr "Porozumiewanie"
+msgstr "Porozumiewanie się"
 
 #: qml/ConfigGeneral.qml:143
-#, fuzzy, kde-format
-#| msgid "System Services"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "System Services"
 msgstr "Usługi systemowe"
 
 #: qml/ConfigGeneral.qml:145
-#, fuzzy, kde-format
-#| msgid "Hardware Control"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "Hardware Control"
 msgstr "Obsługa sprzętu"
 
 #: qml/ConfigGeneral.qml:148
-#, fuzzy, kde-format
-#| msgid "Miscellaneous"
+#, kde-format
 msgctxt "@title:group section title"
 msgid "Miscellaneous"
 msgstr "Różne"
@@ -208,29 +203,25 @@ msgid "Direction:"
 msgstr "Kierunek:"
 
 #: qml/ConfigGeneral.qml:325
-#, fuzzy, kde-format
-#| msgid "Bottom-to-top"
+#, kde-format
 msgctxt "@option:inlistbox tray orientation"
 msgid "Bottom-to-top"
 msgstr "Z dołu do góry"
 
 #: qml/ConfigGeneral.qml:326
-#, fuzzy, kde-format
-#| msgid "Top-to-bottom"
+#, kde-format
 msgctxt "@option:inlistbox tray orientation"
 msgid "Top-to-bottom"
 msgstr "Z góry na dół"
 
 #: qml/ConfigGeneral.qml:331 qml/ConfigGeneral.qml:338
-#, fuzzy, kde-format
-#| msgid "Left-to-right"
+#, kde-format
 msgctxt "@option:inlistbox tray orientation"
 msgid "Left-to-right"
 msgstr "Od lewej do prawej"
 
 #: qml/ConfigGeneral.qml:332 qml/ConfigGeneral.qml:337
-#, fuzzy, kde-format
-#| msgid "Right-to-left"
+#, kde-format
 msgctxt "@option:inlistbox tray orientation"
 msgid "Right-to-left"
 msgstr "Od prawej do lewej"
@@ -248,9 +239,7 @@ msgid "Entries"
 msgstr "Wpisy"
 
 #: qml/ConfigGeneral.qml:378
-#, fuzzy, kde-format
-#| msgctxt "@option:check, This is referring to system tray entries"
-#| msgid "Always show all"
+#, kde-format
 msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
 msgstr "Zawsze wszystkie widoczne"
@@ -259,13 +248,13 @@ msgstr "Zawsze wszystkie widoczne"
 #, kde-format
 msgctxt "@action:button"
 msgid "Search"
-msgstr ""
+msgstr "Poszukaj"
 
 #: qml/ConfigGeneral.qml:402
 #, kde-format
 msgctxt "@title:menu Submenu for choosing how System Tray icons are ordered"
 msgid "Icon order"
-msgstr ""
+msgstr "Kolejność ikon"
 
 #: qml/ConfigGeneral.qml:418
 #, kde-format
@@ -273,25 +262,25 @@ msgctxt ""
 "@item:inlistbox Icons are grouped by category and sorted alphabetically "
 "within each category"
 msgid "Alphabetical by category"
-msgstr ""
+msgstr "Alfabetycznie po kategorii"
 
 #: qml/ConfigGeneral.qml:426
 #, kde-format
 msgctxt "@item:inlistbox Icons are freely reordered by the user"
 msgid "Custom order"
-msgstr ""
+msgstr "Własna kolejność"
 
 #: qml/ConfigGeneral.qml:433
 #, kde-format
 msgctxt "@action:button Clear the user-defined order of System Tray icons"
 msgid "Clear custom order"
-msgstr ""
+msgstr "Wyczyść własną kolejność"
 
 #: qml/ConfigGeneral.qml:557
 #, kde-format
 msgctxt "@info:whatsthis %1 is the name of the system tray entry"
 msgid "Reorder %1"
-msgstr ""
+msgstr "Zmień porządek %1"
 
 #: qml/ExpandedRepresentation.qml:60
 #, kde-format

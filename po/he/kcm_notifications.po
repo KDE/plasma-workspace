@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 11:41+0000\n"
-"PO-Revision-Date: 2026-12-24 09:57+0200\n"
+"PO-Revision-Date: 2026-12-29 12:02+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -94,27 +94,25 @@ msgstr "ההתראה הזאת לא תשמיע צליל"
 #, kde-format
 msgctxt "@action:button unexpands delegate"
 msgid "Hide options"
-msgstr ""
+msgstr "הסתרת אפשרויות"
 
 #: ui/ApplicationConfiguration.qml:292
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show popups"
+#, kde-format
 msgctxt "@action:button expands delegate"
 msgid "Show options"
-msgstr "להציג חלוניות קופצות"
+msgstr "הצגת אפשרויות"
 
 #: ui/ApplicationConfiguration.qml:300
 #, kde-format
 msgctxt "@action:button unexpands delegate accesssible %1 is event name"
 msgid "Hide options for %1"
-msgstr ""
+msgstr "הסתרת אפשרויות עבור %1"
 
 #: ui/ApplicationConfiguration.qml:302
 #, kde-format
 msgctxt "@action:button expands delegate accesssible %1 is event name"
 msgid "Show options for %1"
-msgstr ""
+msgstr "הצגת אפשרויות עבור %1"
 
 #: ui/ApplicationConfiguration.qml:327
 #, kde-format

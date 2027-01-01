@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 06:22+0000\n"
-"PO-Revision-Date: 2026-05-16 12:38+0200\n"
+"PO-Revision-Date: 2026-12-31 13:33+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
 "Language: pl\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #: actionlist.cpp:93
 #, kde-format
@@ -56,13 +56,13 @@ msgstr "Zapomnij o ostatnich dokumentach"
 #: actionlist.cpp:393
 #, kde-format
 msgid "Edit Application…"
-msgstr "Edytuj programy..."
+msgstr "Dostosuj programy…"
 
 #: actionlist.cpp:454
 #, kde-format
 msgctxt "@action opens a software center with the application"
 msgid "Uninstall or Manage Add-Ons…"
-msgstr "Usuwaj lub zarządzaj dodatkami..."
+msgstr "Usuwaj lub zarządzaj dodatkami…"
 
 #: appentry.cpp:420
 #, kde-format
@@ -119,50 +119,43 @@ msgid "Favorites"
 msgstr "Ulubione"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:20
-#, fuzzy, kde-format
-#| msgid "Show applications as:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Show applications as:"
-msgstr "Pokazuj programy jako:"
+msgstr "Pokazuj aplikacje jako:"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:25
-#, fuzzy, kde-format
-#| msgid "Name only"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name only"
 msgstr "Tylko nazwy"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:26
-#, fuzzy, kde-format
-#| msgid "Description only"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description only"
 msgstr "Tylko opisy"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:27
-#, fuzzy, kde-format
-#| msgid "Name (Description)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
 msgstr "Nazwa (opis)"
 
 #: qml/FormEntries/AppNameFormatEntry.qml:28
-#, fuzzy, kde-format
-#| msgid "Description (Name)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
 msgstr "Opis (nazwa)"
 
 #: qml/FormEntries/HighlightNewEntry.qml:22
-#, fuzzy, kde-format
-#| msgid "Often used applications"
+#, kde-format
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
-msgstr "Najczęściej używane programy"
+msgstr "Wyróżnij nowo wgrane aplikacje"
 
 #: qml/FormEntries/IconEntry.qml:23 qml/IconButton.qml:30
-#, fuzzy, kde-format
-#| msgid "Icon:"
+#, kde-format
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
 msgstr "Ikona:"
@@ -171,19 +164,19 @@ msgstr "Ikona:"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
-msgstr ""
+msgstr "Napis:"
 
 #: qml/FormEntries/MenuLabelEntry.qml:29
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
-msgstr ""
+msgstr "Zacznij pisać tutaj, aby dodać napis"
 
 #: qml/FormEntries/MenuLabelEntry.qml:36
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
-msgstr ""
+msgstr "Wyzeruj napis w menu"
 
 #: qml/FormEntries/MenuLabelEntry.qml:45
 #, kde-format
@@ -192,16 +185,18 @@ msgid ""
 "You can use basic html markup, like <tt>&&lt;b&&gt;</tt> to make text "
 "<b>bold</b>. To use an actual &&lt; character, type <tt>&&amp;lt;</tt>"
 msgstr ""
+"Możesz używać podstawowej składni HTML, takiej jak <tt>&&lt;b&&gt;</tt> aby "
+"<b>wytłuścić</b> tekst. Aby wpisać znak &&lt; dosłownie, wpisz <tt>&&amp;lt;"
+"</tt>"
 
 #: qml/FormEntries/MenuLabelEntry.qml:48
 #, kde-format
 msgctxt "@info"
 msgid "A text label cannot be set when the Panel is vertical."
-msgstr ""
+msgstr "Nie można ustawić napisu, gdy panel jest w pionie."
 
 #: qml/FormEntries/SortEntry.qml:22
-#, fuzzy, kde-format
-#| msgid "Sort applications alphabetically"
+#, kde-format
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
 msgstr "Uszereguj aplikacje alfabetycznie"
@@ -213,12 +208,14 @@ msgid ""
 "This doesn't affect how applications are sorted in either search results or "
 "the favorites page."
 msgstr ""
+"Nie wpływa to na uszeregowanie aplikacji ani w wynikach wyszukiwania, ani na "
+"stronie ulubionych."
 
 #: qml/IconButton.qml:41
 #, kde-format
 msgctxt "@action:button %1 is widget name"
 msgid "Change %1's icon"
-msgstr ""
+msgstr "Zmień ikonę %1"
 
 #: qml/IconButton.qml:42
 #, kde-format
@@ -227,39 +224,38 @@ msgid ""
 "Current icon is %1. Click to open menu to change the current icon or reset "
 "to the default icon."
 msgstr ""
+"Bieżąca ikona to %1. Naciśnij, aby otworzyć menu do zmiany bieżącej ikony "
+"lub przywrócić ikonę domyślną."
 
 #: qml/IconButton.qml:46
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Icon name is \"%1\""
-msgstr ""
+msgstr "Nazwa ikony to \"%1\""
 
 #: qml/IconButton.qml:113
-#, fuzzy, kde-format
-#| msgctxt "@item:inmenu Open icon chooser dialog"
-#| msgid "Choose..."
+#, kde-format
 msgctxt "@item:inmenu Open icon chooser dialog"
 msgid "Choose…"
-msgstr "Wybierz..."
+msgstr "Wybierz…"
 
 #: qml/IconButton.qml:115
-#, fuzzy, kde-format
-#| msgid "Choose an image"
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose an icon for %1"
-msgstr "Wybierz obraz"
+msgstr "Wybierz ikonę dla %1"
 
 #: qml/IconButton.qml:119
 #, kde-format
 msgctxt "@item:inmenu Reset icon to default"
 msgid "Reset to default icon"
-msgstr ""
+msgstr "Przywróć domyślną ikonę"
 
 #: qml/IconButton.qml:125
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove icon"
-msgstr ""
+msgstr "Usuń ikonę"
 
 #: recentusagemodel.cpp:143
 #, kde-format

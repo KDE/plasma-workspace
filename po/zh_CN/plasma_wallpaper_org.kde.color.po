@@ -19,25 +19,22 @@ msgstr ""
 "X-Crowdin-File-ID: 42913\n"
 
 #: contents/ui/config.qml:25
-#, fuzzy, kde-format
-#| msgid "Color:"
+#, kde-format
 msgctxt "@action:button prefix for colorButton"
 msgid "Color:"
 msgstr "颜色："
 
 #: contents/ui/config.qml:28
-#, fuzzy, kde-format
-#| msgid "Select Background Color"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Select Background Color"
 msgstr "选择背景色"
 
 #: contents/ui/config.qml:29
-#, fuzzy, kde-format
-#| msgid "Select Background Color"
+#, kde-format
 msgctxt "@action:button accessible"
 msgid "Select Color"
-msgstr "选择背景色"
+msgstr ""
 
 #: contents/ui/config.qml:30
 #, kde-format
